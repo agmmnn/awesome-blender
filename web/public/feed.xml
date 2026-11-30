@@ -16,6 +16,14 @@
       <description>Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server. — https://polyfork.dev/</description>
     </item>
     <item>
+      <title>JadeRealms</title>
+      <link>https://3dmodelhub.io/models/</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#jaderealms</guid>
+      <category>Resources / 3D Models</category>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Free GLB models and Blender sources where supplied, with browser previews. AI-assisted JadeRealms assets use custom commercial-use terms; other collections retain their CC0 or CC BY licenses. Licenses — https://3dmodelhub.io/models/</description>
+    </item>
+    <item>
       <title>PseudoRenderingFarm</title>
       <link>https://extensions.blender.org/add-ons/pseudo-rendering-farm/</link>
       <guid isPermaLink="true">https://awesome-blender.vercel.app/#pseudorenderingfarm</guid>
@@ -398,14 +406,6 @@
       <category>Resources / Blender Scenes/Files</category>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
       <description>Official Cycles and hardware performance benchmark .blend scenes and open test database. — https://opendata.blender.org/</description>
-    </item>
-    <item>
-      <title>NVIDIA ORCA</title>
-      <link>https://developer.nvidia.com/orca</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#nvidia-orca</guid>
-      <category>Resources / Blender Scenes/Files</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Open Research Content Archive hosting large-scale PBR and ray-tracing benchmark scenes such as Amazon Lumberyard Bistro. — https://developer.nvidia.com/orca</description>
     </item>
   </channel>
 </rss>

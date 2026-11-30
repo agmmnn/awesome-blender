@@ -96,10 +96,10 @@
 ### [✨ 最近新增](RECENT.md)
 
 - **[Polyfork](https://polyfork.dev/)** [`3D模型`](#-3d模型) — Library of 3,600+… _(11月30日)_
+- **[JadeRealms](https://3dmodelhub.io/models/)** [`3D模型`](#-3d模型) — Free GLB models and… _(11月30日)_
 - **[PseudoRenderingFarm](https://extensions.blender.org/add-ons/pseudo-rendering-farm/)** [`渲染引擎`](#-渲染引擎) — Blender add-on… _(11月28日)_
 - **[OGC 3D Tiles Streaming](https://blender-3dtiles.iconem.com/)** [`管线、导入导出与 3D 扫描`](#-管线导入导出与-3d-扫描) — Streams OGC 3D… _(11月27日)_
 - **[OpenSKP Import/Export](https://extensions.blender.org/add-ons/openskp-import-export/)** [`管线、导入导出与 3D 扫描`](#-管线导入导出与-3d-扫描) — Imports and… _(11月26日)_
-- **[AnyMachine](https://github.com/apekshik/anymachine)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 基于智能体的 Blender… _(11月22日)_
 
 <!-- RECENT:END -->
 
@@ -430,6 +430,7 @@
     - [CGTrader](https://www.cgtrader.com/free-3d-models)：来自cgtrader的免费3D模型。
     - [TurboSquid/free](https://www.turbosquid.com/Search/3D-Models/free)：来自TurboSquid的免费模型。
     - [Free3D](https://free3d.com/)：分享并下载 `.blend`、`.obj` 与 `.fbx` 等多种格式免费 3D 资产的社区平台。 [![][cc]](https://free3d.com/terms-conditions)
+    - [JadeRealms](https://3dmodelhub.io/models/) : Free GLB models and Blender sources where supplied, with browser previews. AI-assisted JadeRealms assets use custom commercial-use terms; other collections retain their CC0 or CC BY licenses. [Licenses](https://3dmodelhub.io/license/)
     - [3D Warehouse](https://3dwarehouse.sketchup.com/search/)：下载sketchup模型。
     - [RenderHub/free](https://www.renderhub.com/free-3d-models)：Daz内容、3D模型、纹理和材质。
     - [FlyingArchitecture](https://flyingarchitecture.com/)：既是一个建筑可视化工作室，也是一个专门提供3D模型、场景、材质和教程的在线商店。
