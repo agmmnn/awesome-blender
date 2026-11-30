@@ -95,11 +95,11 @@
 
 ### [✨ 最近新增](RECENT.md)
 
+- **[Polyfork](https://polyfork.dev/)** [`3D模型`](#-3d模型) — Library of 3,600+… _(11月30日)_
 - **[PseudoRenderingFarm](https://extensions.blender.org/add-ons/pseudo-rendering-farm/)** [`渲染引擎`](#-渲染引擎) — Blender add-on… _(11月28日)_
 - **[OGC 3D Tiles Streaming](https://blender-3dtiles.iconem.com/)** [`管线、导入导出与 3D 扫描`](#-管线导入导出与-3d-扫描) — Streams OGC 3D… _(11月27日)_
 - **[OpenSKP Import/Export](https://extensions.blender.org/add-ons/openskp-import-export/)** [`管线、导入导出与 3D 扫描`](#-管线导入导出与-3d-扫描) — Imports and… _(11月26日)_
 - **[AnyMachine](https://github.com/apekshik/anymachine)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 基于智能体的 Blender… _(11月22日)_
-- **[anymove](https://github.com/patch-gg/anymove)** [`生成式 3D 与 ComfyUI`](#-%E7%94%9F%E6%88%90%E5%BC%8F-3d-%E4%B8%8E-comfyui) — 面向任意绑定生物（支持翅膀、尾巴与多足… _(11月19日)_
 
 <!-- RECENT:END -->
 
@@ -423,6 +423,7 @@
     - [Rigmodels](https://rigmodels.com/)：免费绑定、动画和低多边形模型
     - [NASA-3D-Resources](https://science.nasa.gov/3d-resources/)：NASA 官方开源与免费 3D 模型、航天器、地形扫描与纹理合集。[![][repo]](https://github.com/nasa/NASA-3D-Resources)
     - [Patch Toolbox](https://patch.gg/create/toolbox/assets)：聚合 50,000+ 免费开源游戏级 3D 模型、贴图与带骨骼角色的可检索资产库，支持网页、CLI 与 MCP 访问。
+    - [Polyfork](https://polyfork.dev/) : Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server.
 - 资产市场与综合模型库：
     - [Fab (Quixel Megascans)](https://www.fab.com/)：Epic Games 旗下统一 3D 资产市场，提供完整的永久免费 Quixel Megascans 扫描库及各类免费与商用 Blender 资产。
     - [Sketchfab](https://sketchfab.com/search?features=downloadable&sort_by=-pertinence&type=models)：来自sketchfab的免费可下载模型。

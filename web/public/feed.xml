@@ -6,7 +6,15 @@
     <atom:link href="https://awesome-blender.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>Latest curated Blender add-ons, AI &amp; MCP tools, 3D assets, standalone software, tutorials, and community links.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Polyfork</title>
+      <link>https://polyfork.dev/</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#polyfork</guid>
+      <category>Resources / 3D Models</category>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server. — https://polyfork.dev/</description>
+    </item>
     <item>
       <title>PseudoRenderingFarm</title>
       <link>https://extensions.blender.org/add-ons/pseudo-rendering-farm/</link>
@@ -398,14 +406,6 @@
       <category>Resources / Blender Scenes/Files</category>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
       <description>Open Research Content Archive hosting large-scale PBR and ray-tracing benchmark scenes such as Amazon Lumberyard Bistro. — https://developer.nvidia.com/orca</description>
-    </item>
-    <item>
-      <title>Disney Moana Island Scene</title>
-      <link>https://www.disneyanimation.com/resources/moana-island-scene/</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#disney-moana-island-scene</guid>
-      <category>Resources / Blender Scenes/Files</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Production OpenUSD Motunui Island dataset released by Walt Disney Animation Studios for large-scale instancing and lighting tests. — https://www.disneyanimation.com/resources/moana-island-scene/</description>
     </item>
   </channel>
 </rss>
