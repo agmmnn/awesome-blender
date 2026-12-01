@@ -18,6 +18,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 from collections import Counter
 from datetime import date, datetime, timezone
 from email.utils import format_datetime
@@ -1484,11 +1485,29 @@ def build_directory_lite(catalog: dict[str, Any]) -> dict[str, Any]:
     return {"sections": lite_sections}
 
 
-def _truncate_text(text: str, max_len: int) -> str:
+def _visual_width(text: str) -> int:
+    """Estimate terminal/display column width (CJK full-width = 2, Latin/ASCII = 1)."""
+    return sum(2 if unicodedata.east_asian_width(ch) in ("W", "F") else 1 for ch in text)
+
+
+def _truncate_text(text: str, max_width: int) -> str:
     clean = re.sub(r"\s+", " ", text).strip()
-    if len(clean) <= max_len:
+    if _visual_width(clean) <= max_width:
         return clean
-    cut = clean[: max_len - 1].rsplit(" ", 1)[0].rstrip(" ,;:-")
+    target = max(1, max_width - 1)
+    width = 0
+    idx = 0
+    for i, ch in enumerate(clean):
+        w = 2 if unicodedata.east_asian_width(ch) in ("W", "F") else 1
+        if width + w > target:
+            break
+        width += w
+        idx = i + 1
+    cut = clean[:idx]
+    # Avoid chopping mid-token for space-separated (Latin) text
+    if idx < len(clean) and clean[idx].isascii() and not clean[idx].isspace() and " " in cut:
+        cut = cut.rsplit(" ", 1)[0]
+    cut = cut.rstrip(" ,;:-、，；：")
     return f"{cut}…"
 
 
@@ -1552,10 +1571,14 @@ def build_readme_recent_block(
         desc_raw = item["descriptionZh"] if lang == "zh" else item["description"]
         dt_short = _format_short_month_day(item["addedAt"], lang) if item["addedAt"] else ""
         date_suffix = f" _({dt_short})_" if dt_short else ""
-        # Budget description length so each bullet (including date) stays cleanly on a single line
-        used_len = len(title) + len(cat_title) + (len(dt_short) + 3 if dt_short else 0)
-        max_desc = max(20, (44 if lang == "zh" else 92) - used_len)
-        desc = _truncate_text(desc_raw, max_desc)
+        # Budget description visual width (CJK=2, ASCII=1) so each bullet stays cleanly on one line
+        used_width = (
+            _visual_width(title)
+            + _visual_width(cat_title)
+            + (_visual_width(dt_short) + 3 if dt_short else 0)
+        )
+        max_desc_width = max(24, 92 - used_width)
+        desc = _truncate_text(desc_raw, max_desc_width)
         desc_part = f" — {desc}" if desc else ""
         lines.append(
             f"- **[{title}]({item['url']})** [`{cat_title}`]({anchor}){desc_part}{date_suffix}"

@@ -95,11 +95,11 @@
 
 ### [✨ 最近新增](RECENT.md)
 
-- **[GLSL Studies](https://github.com/gokayfem/glsl-studies)** [`各种工具`](#-各种工具) — Collection of 454… _(12月1日)_
-- **[Polyfork](https://polyfork.dev/)** [`3D模型`](#-3d模型) — Library of 3,600+… _(11月30日)_
-- **[JadeRealms](https://3dmodelhub.io/models/)** [`3D模型`](#-3d模型) — Free GLB models and… _(11月30日)_
-- **[PseudoRenderingFarm](https://extensions.blender.org/add-ons/pseudo-rendering-farm/)** [`渲染引擎`](#-渲染引擎) — Blender add-on… _(11月28日)_
-- **[OGC 3D Tiles Streaming](https://blender-3dtiles.iconem.com/)** [`管线、导入导出与 3D 扫描`](#-管线导入导出与-3d-扫描) — Streams OGC 3D… _(11月27日)_
+- **[GLSL Studies](https://github.com/gokayfem/glsl-studies)** [`各种工具`](#-各种工具) — Collection of 454 procedural graphics studies in GLSL ES 3.00… _(12月1日)_
+- **[Polyfork](https://polyfork.dev/)** [`3D模型`](#-3d模型) — Library of 3,600+ free parametric low-poly 3D models and themed… _(11月30日)_
+- **[JadeRealms](https://3dmodelhub.io/models/)** [`3D模型`](#-3d模型) — Free GLB models and Blender sources where supplied, with browser… _(11月30日)_
+- **[PseudoRenderingFarm](https://extensions.blender.org/add-ons/pseudo-rendering-farm/)** [`渲染引擎`](#-渲染引擎) — Blender add-on that renders EEVEE animations 1.3–2.4×… _(11月28日)_
+- **[OGC 3D Tiles Streaming](https://blender-3dtiles.iconem.com/)** [`管线、导入导出与 3D 扫描`](#-管线导入导出与-3d-扫描) — Streams OGC 3D Tiles into Blender… _(11月27日)_
 
 <!-- RECENT:END -->
 
