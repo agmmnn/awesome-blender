@@ -6,7 +6,15 @@
     <atom:link href="https://awesome-blender.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>Latest curated Blender add-ons, AI &amp; MCP tools, 3D assets, standalone software, tutorials, and community links.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>GLSL Studies</title>
+      <link>https://github.com/gokayfem/glsl-studies</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#glsl-studies</guid>
+      <category>Standalone / Various Tools</category>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Collection of 454 procedural graphics studies in GLSL ES 3.00 / WebGL2 covering cloth, fur, terrain, volumes, optics, and surface wear with shader source and rendered previews. — https://github.com/gokayfem/glsl-studies</description>
+    </item>
     <item>
       <title>Polyfork</title>
       <link>https://polyfork.dev/</link>
@@ -398,14 +406,6 @@
       <category>Resources / Blender Scenes/Files</category>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
       <description>Official production .blend files, rigs, and open-movie breakdown scenes from Blender Studio. — https://studio.blender.org/films/</description>
-    </item>
-    <item>
-      <title>Blender Open Data</title>
-      <link>https://opendata.blender.org/</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#blender-open-data</guid>
-      <category>Resources / Blender Scenes/Files</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Official Cycles and hardware performance benchmark .blend scenes and open test database. — https://opendata.blender.org/</description>
     </item>
   </channel>
 </rss>

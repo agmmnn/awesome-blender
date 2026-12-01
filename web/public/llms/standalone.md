@@ -1,6 +1,6 @@
 # Standalone
 
-> 76 curated entries across 6 categories. Index: https://awesome-blender.vercel.app/llms.txt
+> 77 curated entries across 6 categories. Index: https://awesome-blender.vercel.app/llms.txt
 
 ## 3D Tools
 
@@ -49,6 +49,7 @@
 
 - [SHADERed](https://github.com/dfranx/SHADERed): Lightweight tool for creating and testing HLSL and GLSL shaders. `[open-source]`
 - [CineShader](https://cineshader.com/editor): CineShader is a real-time 3D shader visualiser. It leverages the _Shadertoy_ API to bring thousands of existing shader artworks into a cinematic 3D environment.
+- [GLSL Studies](https://github.com/gokayfem/glsl-studies): Collection of 454 procedural graphics studies in GLSL ES 3.00 / WebGL2 covering cloth, fur, terrain, volumes, optics, and surface wear with shader source and rendered previews. `[MIT]`
 - [Light Tracer Render](https://lighttracer.org/): Provides you with everything you need to create photorealistic renderings interactively, in both desktop Web browsers and Windows application.
 - [Effekseer](https://effekseer.github.io/en/): Open source particle effect creating tool.
 - [Particle Illusion](https://borisfx.com/products/particle-illusion/): Free GPU-accelerated 2D particle generator.

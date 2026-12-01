@@ -95,11 +95,11 @@
 
 ### [✨ 最近新增](RECENT.md)
 
+- **[GLSL Studies](https://github.com/gokayfem/glsl-studies)** [`各种工具`](#-各种工具) — Collection of 454… _(12月1日)_
 - **[Polyfork](https://polyfork.dev/)** [`3D模型`](#-3d模型) — Library of 3,600+… _(11月30日)_
 - **[JadeRealms](https://3dmodelhub.io/models/)** [`3D模型`](#-3d模型) — Free GLB models and… _(11月30日)_
 - **[PseudoRenderingFarm](https://extensions.blender.org/add-ons/pseudo-rendering-farm/)** [`渲染引擎`](#-渲染引擎) — Blender add-on… _(11月28日)_
 - **[OGC 3D Tiles Streaming](https://blender-3dtiles.iconem.com/)** [`管线、导入导出与 3D 扫描`](#-管线导入导出与-3d-扫描) — Streams OGC 3D… _(11月27日)_
-- **[OpenSKP Import/Export](https://extensions.blender.org/add-ons/openskp-import-export/)** [`管线、导入导出与 3D 扫描`](#-管线导入导出与-3d-扫描) — Imports and… _(11月26日)_
 
 <!-- RECENT:END -->
 
@@ -650,6 +650,7 @@
 - 着色器、粒子与 3D 查看器：
     - [SHADERed](https://github.com/dfranx/SHADERed)：是一个轻量级工具，用于创建和测试HLSL和GLSL着色器。
     - [CineShader](https://cineshader.com/editor)：CineShader是一个实时3D着色器可视化工具。它利用Shadertoy API将数千个现有的着色器艺术作品带入电影3D环境。
+    - [GLSL Studies](https://github.com/gokayfem/glsl-studies) : Collection of 454 procedural graphics studies in GLSL ES 3.00 / WebGL2 covering cloth, fur, terrain, volumes, optics, and surface wear with shader source and rendered previews. ![][mit]
     - [Light Tracer Render](https://lighttracer.org/)：提供您需要的一切，以交互式方式创建逼真的渲染，无论是在桌面Web浏览器还是Windows应用程序中。
     - [Effekseer](https://effekseer.github.io/en/)：开源粒子效果创建工具。
     - [Particle Illusion](https://borisfx.com/products/particle-illusion/)：免费的GPU加速2D粒子生成器。

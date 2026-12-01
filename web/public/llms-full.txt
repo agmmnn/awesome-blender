@@ -1,6 +1,6 @@
 # Awesome Blender — Full Catalog
 
-> Complete plain-Markdown index of 596 curated Blender add-ons, AI & MCP workflows, 3D assets, standalone tools, tutorials, and community links (565 free, 31 paid, 204 GitHub repos, 54 Blender Extensions). Index: https://awesome-blender.vercel.app/llms.txt
+> Complete plain-Markdown index of 597 curated Blender add-ons, AI & MCP workflows, 3D assets, standalone tools, tutorials, and community links (566 free, 31 paid, 205 GitHub repos, 54 Blender Extensions). Index: https://awesome-blender.vercel.app/llms.txt
 ## Add-ons
 
 - [Blender Extensions Platform](https://extensions.blender.org/)
@@ -587,6 +587,7 @@
 
 - [SHADERed](https://github.com/dfranx/SHADERed): Lightweight tool for creating and testing HLSL and GLSL shaders. `[open-source]`
 - [CineShader](https://cineshader.com/editor): CineShader is a real-time 3D shader visualiser. It leverages the _Shadertoy_ API to bring thousands of existing shader artworks into a cinematic 3D environment.
+- [GLSL Studies](https://github.com/gokayfem/glsl-studies): Collection of 454 procedural graphics studies in GLSL ES 3.00 / WebGL2 covering cloth, fur, terrain, volumes, optics, and surface wear with shader source and rendered previews. `[MIT]`
 - [Light Tracer Render](https://lighttracer.org/): Provides you with everything you need to create photorealistic renderings interactively, in both desktop Web browsers and Windows application.
 - [Effekseer](https://effekseer.github.io/en/): Open source particle effect creating tool.
 - [Particle Illusion](https://borisfx.com/products/particle-illusion/): Free GPU-accelerated 2D particle generator.
