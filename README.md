@@ -665,6 +665,8 @@
     - [Blender Launcher V2](https://github.com/Victor-IX/Blender-Launcher-V2) : Standalone client for managing official builds of Blender.
     - [Blender Manager](https://github.com/verlorengest/BlenderManager) : Auto-Update, Project Management and Time Tracking, Addon Control, Version Handling, Render Management, and More.
     - [Sheep it Render Farm](https://www.sheepit-renderfarm.com/) : Free distributed render farm for Blender.
+- Security:
+    - [Sandboxie Minus](https://github.com/Amnamnanm/Sandboxie-Minus) : Run Blender and other apps securely sandboxed inside AppContainer with an open-source tool. ![][gpl]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
