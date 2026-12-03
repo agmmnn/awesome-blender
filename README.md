@@ -216,6 +216,7 @@
     - [Extra Lights](https://github.com/jlampel/extra_lights) : Adds physically based, photometric lighting presets to the Add menu. [![market]](https://superhivemarket.com/products/extra-lights)
     - [HDRI Sun Aligner](https://github.com/akej74/hdri-sun-aligner) : Automatically rotates a sun lamp or object to match the brightest point in an HDRI environment texture.
     - [LeoMoon LightStudio](https://leomoon.com/store/plugins/leomoon-lightstudio/) : Interactive studio lighting system for Blender. [![market]](https://superhivemarket.com/products/leomoon-lightstudio)
+    - [Catchlight](https://catchlight.denisvisualstudio.com/) : Virtual photo studio with strobes and modifiers modelled from published specs, an incident flash meter, studio rooms and a camera that exposes in real stops. [![][repo]](https://github.com/DenisVisualStudio/Catchlight) ![][gpl]
     - [Physical Starlight and Atmosphere](https://superhivemarket.com/products/physical-starlight-and-atmosphere) 💰 : Full procedural sky, sunlight, and atmosphere simulator for visual consistency across scenes.
     - [Sun Position](https://extensions.blender.org/add-ons/sun-position/) : Positions the sun lamp and Sky texture accurately by geographic coordinates, date, and time. ![][gpl]
     - [Projectors](https://extensions.blender.org/add-ons/eevee-projectors/) : Creates physically plausible optical projectors with gobo textures in Cycles and EEVEE. [![][repo]](https://github.com/Ocupe/Projectors) ![][gpl]
