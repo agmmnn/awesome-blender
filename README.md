@@ -696,6 +696,7 @@
 - [Architextures](https://architextures.org/create) : Browser-based generator for seamless architectural textures, bump maps, and CAD hatch patterns.
 - [NVIDIA Texture Tools Exporter](https://developer.nvidia.com/texture-tools-exporter) : CUDA-accelerated standalone compressor and mipmap generator exporting `.dds` and `.ktx2` textures.
 - [Agama Materials](https://agama.itch.io/agama-materials) : Freeware desktop tool for creating procedural PBR materials and painting directly on 3D models.
+- [Seamless Texture](https://seamlesstexture.com/) : Free browser-based toolkit for making photos tileable and generating OpenGL/DirectX normal, 16-bit height, roughness, and packed ORM/mask PBR maps locally with no uploads.
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
