@@ -432,6 +432,7 @@
     - [TurboSquid/free](https://www.turbosquid.com/Search/3D-Models/free) : Free models from Turbosquid.
     - [Free3D](https://free3d.com/) : Community platform to browse and download free 3D assets in `.blend`, `.obj`, and `.fbx` formats. [![][cc]](https://free3d.com/terms-conditions)
     - [JadeRealms](https://3dmodelhub.io/models/) : Free GLB models and Blender sources where supplied, with browser previews. AI-assisted JadeRealms assets use custom commercial-use terms; other collections retain their CC0 or CC BY licenses. [Licenses](https://3dmodelhub.io/license/)
+    - [Coconut Palm for Blender](https://peaktower.gumroad.com/l/flora-coconut) : Asset Browser library with 48 coconut palm collections across eight life stages, with Hero and Proxy meshes. Pay what you want, including $0. [Single-user commercial use in finished work](https://peaktower.gumroad.com/license)
     - [3D Warehouse](https://3dwarehouse.sketchup.com/search/) : Download sketchup models.
     - [RenderHub/free](https://www.renderhub.com/free-3d-models) : Daz Content, 3D models, textures and materials.
     - [FlyingArchitecture](https://flyingarchitecture.com/) : Is both an architectural visualizations studio as well as an online store dedicated to 3D models, scenes, materials and tutorials.
