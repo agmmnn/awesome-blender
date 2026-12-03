@@ -28,6 +28,9 @@ const githubMetaMap = rawGithubMetaJson as unknown as Record<
   GithubRepoMeta
 >;
 
+export const REPO_STARS: number | null =
+  githubMetaMap["agmmnn/awesome-blender"]?.stars ?? null;
+
 export type DirectorySectionId =
   | "add-ons"
   | "ai-mcp"

@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import {
   DIRECTORY_DATA,
+  REPO_STARS,
   type DirectoryItem,
   type DirectorySectionId,
   type DirectorySortId,
@@ -120,6 +121,7 @@ export const Route = createFileRoute("/")({
         ? true
         : undefined;
     const sort =
+      search.sort === "curated" ||
       search.sort === "added" ||
       search.sort === "stars" ||
       search.sort === "updated" ||
@@ -183,7 +185,7 @@ function DirectoryPage() {
   const activePlatform = search.platform ?? "all";
   const activeLicense = search.license ?? "all";
   const activeRecent = Boolean(search.recent);
-  const activeSort: DirectorySortId = search.sort ?? "curated";
+  const activeSort: DirectorySortId = search.sort ?? "added";
   const lang: Locale = search.lang ?? "en";
   const query = search.q ?? "";
 
@@ -384,7 +386,7 @@ function DirectoryPage() {
               next.license && next.license !== "all" ? next.license : undefined,
             recent: next.recent ? true : undefined,
             sort:
-              next.sort && next.sort !== "curated" ? next.sort : undefined,
+              next.sort && next.sort !== "added" ? next.sort : undefined,
             lang: next.lang === "zh" ? "zh" : undefined,
           };
         },
@@ -548,7 +550,7 @@ function DirectoryPage() {
     activePlatform !== "all" ||
     activeLicense !== "all" ||
     activeRecent ||
-    activeSort !== "curated" ||
+    activeSort !== "added" ||
     searchInput.trim() !== "";
 
   const handleResetFilters = () => {
@@ -575,9 +577,9 @@ function DirectoryPage() {
       <div className="min-h-screen w-full flex flex-col items-center overflow-x-clip">
         {/* Sticky Minimal Navbar (Centered) */}
         <header className="sticky top-0 z-30 w-full border-b border-border bg-background/90 backdrop-blur-md">
-          <div className="mx-auto flex h-18 sm:h-20 w-full max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto flex h-16 sm:h-18 w-full max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
             {/* Brand */}
-            <div className="flex items-center gap-3.5 min-w-0">
+            <div className="flex items-center shrink-0">
               <button
                 type="button"
                 onClick={handleResetFilters}
@@ -591,13 +593,13 @@ function DirectoryPage() {
                   height={36}
                   fetchPriority="high"
                   decoding="async"
-                  className="h-8 sm:h-9 w-auto object-contain shrink-0 drop-shadow-[0_1px_1.5px_rgba(0,0,0,0.28)]"
+                  className="h-7 sm:h-8 w-auto object-contain shrink-0 drop-shadow-[0_1px_1.5px_rgba(0,0,0,0.28)]"
                 />
               </button>
             </div>
 
             {/* Primary Section Tabs (Desktop) */}
-            <div className="hidden lg:flex items-center">
+            <div className="hidden xl:flex items-center min-w-0 shrink overflow-x-auto no-scrollbar">
               <Tabs
                 value={activeSection}
                 onValueChange={(val) =>
@@ -608,17 +610,21 @@ function DirectoryPage() {
                   })
                 }
               >
-                <TabsList>
-                  <TabsTrigger value="all">
+                <TabsList className="h-8 p-0.5">
+                  <TabsTrigger value="all" className="px-2.5 gap-1">
                     <span>{lang === "zh" ? "全部" : "All"}</span>
-                    <span className="rounded bg-foreground/10 px-1.5 py-0.2 text-[11px] font-semibold text-foreground/85">
+                    <span className="rounded bg-foreground/10 px-1 py-0.2 text-[10px] font-semibold text-foreground/85 tabular-nums">
                       {DIRECTORY_DATA.totalCount}
                     </span>
                   </TabsTrigger>
                   {DIRECTORY_DATA.sections.map((sec) => (
-                    <TabsTrigger key={sec.id} value={sec.id}>
+                    <TabsTrigger
+                      key={sec.id}
+                      value={sec.id}
+                      className="px-2.5 gap-1"
+                    >
                       <span>{sec.title[lang] || sec.title.en}</span>
-                      <span className="rounded bg-foreground/10 px-1.5 py-0.2 text-[11px] font-semibold text-foreground/85">
+                      <span className="rounded bg-foreground/10 px-1 py-0.2 text-[10px] font-semibold text-foreground/85 tabular-nums">
                         {sec.itemCount}
                       </span>
                     </TabsTrigger>
@@ -628,7 +634,7 @@ function DirectoryPage() {
             </div>
 
             {/* Right Actions */}
-            <div className="flex items-center gap-2 shrink-0">
+            <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
               {/* Language Switcher */}
               <div
                 className="inline-flex h-8 items-center rounded-md border border-input bg-background p-0.5 text-xs"
@@ -670,7 +676,7 @@ function DirectoryPage() {
                     className="gap-1.5"
                   >
                     <Bookmark className="size-3.5" />
-                    <span className="hidden sm:inline">
+                    <span className="hidden sm:inline xl:hidden 2xl:inline">
                       {lang === "zh" ? "收藏夹" : "Saved"}
                     </span>
                     <Badge
@@ -712,7 +718,12 @@ function DirectoryPage() {
               {/* GitHub Repo Link */}
               <Tooltip>
                 <TooltipTrigger asChild>
-                  <Button asChild variant="outline" size="icon">
+                  <Button
+                    asChild
+                    variant="outline"
+                    size={REPO_STARS !== null ? "sm" : "icon"}
+                    className={REPO_STARS !== null ? "gap-1.5" : undefined}
+                  >
                     <a
                       href="https://github.com/agmmnn/awesome-blender"
                       target="_blank"
@@ -722,18 +733,25 @@ function DirectoryPage() {
                       <svg
                         viewBox="0 0 24 24"
                         fill="currentColor"
-                        className="size-4"
+                        className="size-4 shrink-0"
                         aria-hidden="true"
                       >
                         <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
                       </svg>
+                      {REPO_STARS !== null && (
+                        <span className="text-xs font-semibold tabular-nums">
+                          {REPO_STARS >= 1000
+                            ? `${(REPO_STARS / 1000).toFixed(1).replace(/\.0$/, "")}k`
+                            : REPO_STARS}
+                        </span>
+                      )}
                     </a>
                   </Button>
                 </TooltipTrigger>
                 <TooltipContent>
                   {lang === "zh"
-                    ? "GitHub 仓库 (agmmnn/awesome-blender)"
-                    : "GitHub Repository (agmmnn/awesome-blender)"}
+                    ? `GitHub 仓库 (agmmnn/awesome-blender${REPO_STARS !== null ? ` · ★ ${REPO_STARS.toLocaleString()}` : ""})`
+                    : `GitHub Repository (agmmnn/awesome-blender${REPO_STARS !== null ? ` · ★ ${REPO_STARS.toLocaleString()}` : ""})`}
                 </TooltipContent>
               </Tooltip>
 
@@ -755,8 +773,8 @@ function DirectoryPage() {
             </p>
           </div>
 
-          {/* Mobile Section Switcher */}
-          <div className="lg:hidden">
+          {/* Mobile & Tablet Section Switcher */}
+          <div className="xl:hidden">
             <Tabs
               value={activeSection}
               onValueChange={(val) =>
@@ -831,67 +849,8 @@ function DirectoryPage() {
               )}
             </div>
 
-            {/* Quick Presets & Facet Selects */}
+            {/* Facet Selects */}
             <div className="flex flex-wrap items-center gap-2">
-              {/* Quick One-Click Preset Toggles */}
-              <Button
-                type="button"
-                variant={activeRecent ? "default" : "outline"}
-                size="xs"
-                onClick={() =>
-                  updateSearch({
-                    recent: activeRecent ? undefined : true,
-                    sort: activeRecent
-                      ? activeSort === "added"
-                        ? undefined
-                        : activeSort
-                      : "added",
-                  })
-                }
-                className="rounded-full h-8 px-2.5 text-xs"
-              >
-                <span>
-                  ✨ {lang === "zh" ? "最近新增" : "New"}
-                </span>
-              </Button>
-
-              <Button
-                type="button"
-                variant={
-                  activePlatform === "open-source" ? "default" : "outline"
-                }
-                size="xs"
-                onClick={() =>
-                  updateSearch({
-                    platform:
-                      activePlatform === "open-source"
-                        ? undefined
-                        : "open-source",
-                  })
-                }
-                className="rounded-full h-8 px-2.5 text-xs"
-              >
-                <span>
-                  🔓 {lang === "zh" ? "开源" : "Open Source"}
-                </span>
-              </Button>
-
-              <Button
-                type="button"
-                variant={activePrice === "free" ? "default" : "outline"}
-                size="xs"
-                onClick={() =>
-                  updateSearch({
-                    price: activePrice === "free" ? undefined : "free",
-                  })
-                }
-                className="rounded-full h-8 px-2.5 text-xs"
-              >
-                <span>
-                  🆓 {lang === "zh" ? "仅限免费" : "Free Only"}
-                </span>
-              </Button>
-
               <Select
                 value={activePrice}
                 onValueChange={(val) =>
@@ -1261,18 +1220,18 @@ function DirectoryPage() {
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent align="end">
+                  <SelectItem value="added">
+                    {lang === "zh"
+                      ? "最近新增优先"
+                      : "Sort: Recently Added"}
+                  </SelectItem>
                   <SelectItem value="curated">
                     {lang === "zh" ? "精选推荐排序" : "Sort: Curated"}
                   </SelectItem>
-                  <SelectItem value="added">
-                    {lang === "zh"
-                      ? "最近新增优先 (✨)"
-                      : "Sort: Recently Added (✨)"}
-                  </SelectItem>
                   <SelectItem value="stars">
                     {lang === "zh"
-                      ? "GitHub 星标最多 (★)"
-                      : "Sort: Most Stars (★)"}
+                      ? "GitHub 星标最多"
+                      : "Sort: Most Stars"}
                   </SelectItem>
                   <SelectItem value="updated">
                     {lang === "zh" ? "最近更新优先" : "Sort: Recently Updated"}

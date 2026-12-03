@@ -18,7 +18,7 @@ OUTPUT_META_JSON = WEB_DIR / "src" / "data" / "github_meta.json"
 
 def collect_repos() -> list[str]:
     catalog = json.loads(CATALOG_JSON.read_text(encoding="utf-8"))
-    repos: set[str] = set()
+    repos: set[str] = {"agmmnn/awesome-blender"}
     for sec in catalog.get("sections", []):
         for cat in sec.get("categories", []):
             for entry in cat.get("entries", []):

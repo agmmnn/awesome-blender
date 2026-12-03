@@ -11,8 +11,14 @@
     "customOgImage": null,
     "isArchived": false
   },
+  "agmmnn/awesome-blender": {
+    "stars": 7836,
+    "pushedAt": "2026-12-03",
+    "customOgImage": "https://repository-images.githubusercontent.com/234972124/23ae135d-fe2c-49a9-a363-7f8a7cfa2282",
+    "isArchived": false
+  },
   "ahujasid/mcp-for-blender": {
-    "stars": 36965,
+    "stars": 36968,
     "pushedAt": "2026-12-03",
     "customOgImage": null,
     "isArchived": false
@@ -102,7 +108,7 @@
     "isArchived": false
   },
   "ArthurBrussee/brush": {
-    "stars": 5444,
+    "stars": 5445,
     "pushedAt": "2026-11-30",
     "customOgImage": null,
     "isArchived": false
@@ -318,7 +324,7 @@
     "isArchived": false
   },
   "EL4CTEO/blender-skills": {
-    "stars": 4595,
+    "stars": 4598,
     "pushedAt": "2026-12-01",
     "customOgImage": null,
     "isArchived": false
@@ -876,7 +882,7 @@
     "isArchived": false
   },
   "ProfRino/Blender-MCP-Assembly-Skill": {
-    "stars": 111,
+    "stars": 112,
     "pushedAt": "2026-05-25",
     "customOgImage": null,
     "isArchived": false
@@ -972,7 +978,7 @@
     "isArchived": false
   },
   "scenario-labs/blender-plugin": {
-    "stars": 1672,
+    "stars": 1673,
     "pushedAt": "2026-11-27",
     "customOgImage": "https://repository-images.githubusercontent.com/1351289337/cb81a0f3-8e6b-49f3-b500-b5d06f2ac10a",
     "isArchived": false

@@ -7,6 +7,7 @@ import {
   createRootRoute,
   useRouterState,
 } from "@tanstack/react-router";
+import { Analytics } from "@vercel/analytics/react";
 import { OG_IMAGE_URL, SITE_NAME } from "@/lib/seo";
 import appCss from "@/styles/app.css?url";
 
@@ -87,6 +88,7 @@ function RootComponent() {
       </head>
       <body className="min-h-screen bg-background text-foreground font-sans antialiased selection:bg-primary selection:text-primary-foreground">
         <Outlet />
+        <Analytics />
         <Scripts />
       </body>
     </html>

@@ -42,7 +42,7 @@ export function filterDirectoryItems(
   const activePlatform = input.platform ?? "all";
   const activeLicense = input.license ?? "all";
   const activeRecent = Boolean(input.recent);
-  const activeSort = input.sort ?? "curated";
+  const activeSort = input.sort ?? "added";
   const lang: Locale = input.lang === "zh" ? "zh" : "en";
   const qLower = (searchOverride ?? input.q ?? "").trim().toLowerCase();
 
