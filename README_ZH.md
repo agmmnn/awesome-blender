@@ -95,11 +95,11 @@
 
 ### [✨ 最近新增](RECENT.md)
 
+- **[Sofa3D Furniture Models](https://www.sofa3d.com/3d-models)** [`3D模型`](#-3d模型) — Download furniture and decor models with real-world… _(12月3日)_
 - **[GLSL Studies](https://github.com/gokayfem/glsl-studies)** [`各种工具`](#-各种工具) — Collection of 454 procedural graphics studies in GLSL ES 3.00… _(12月1日)_
 - **[Polyfork](https://polyfork.dev/)** [`3D模型`](#-3d模型) — Library of 3,600+ free parametric low-poly 3D models and themed… _(11月30日)_
 - **[JadeRealms](https://3dmodelhub.io/models/)** [`3D模型`](#-3d模型) — Free GLB models and Blender sources where supplied, with browser… _(11月30日)_
 - **[PseudoRenderingFarm](https://extensions.blender.org/add-ons/pseudo-rendering-farm/)** [`渲染引擎`](#-渲染引擎) — Blender add-on that renders EEVEE animations 1.3–2.4×… _(11月28日)_
-- **[OGC 3D Tiles Streaming](https://blender-3dtiles.iconem.com/)** [`管线、导入导出与 3D 扫描`](#-管线导入导出与-3d-扫描) — Streams OGC 3D Tiles into Blender… _(11月27日)_
 
 <!-- RECENT:END -->
 
@@ -426,6 +426,7 @@
     - [Polyfork](https://polyfork.dev/) : Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server.
 - 资产市场与综合模型库：
     - [Fab (Quixel Megascans)](https://www.fab.com/)：Epic Games 旗下统一 3D 资产市场，提供完整的永久免费 Quixel Megascans 扫描库及各类免费与商用 Blender 资产。
+    - [Sofa3D Furniture Models](https://www.sofa3d.com/3d-models) : Download furniture and decor models with real-world dimensions in GLB or OBJ. Model pages identify CC0 or CC BY 4.0 terms and attribution. ![][cc]
     - [Sketchfab](https://sketchfab.com/search?features=downloadable&sort_by=-pertinence&type=models)：来自sketchfab的免费可下载模型。
     - [CGTrader](https://www.cgtrader.com/free-3d-models)：来自cgtrader的免费3D模型。
     - [TurboSquid/free](https://www.turbosquid.com/Search/3D-Models/free)：来自TurboSquid的免费模型。

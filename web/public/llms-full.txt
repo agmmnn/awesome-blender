@@ -1,6 +1,6 @@
 # Awesome Blender — Full Catalog
 
-> Complete plain-Markdown index of 597 curated Blender add-ons, AI & MCP workflows, 3D assets, standalone tools, tutorials, and community links (566 free, 31 paid, 205 GitHub repos, 54 Blender Extensions). Index: https://awesome-blender.vercel.app/llms.txt
+> Complete plain-Markdown index of 598 curated Blender add-ons, AI & MCP workflows, 3D assets, standalone tools, tutorials, and community links (567 free, 31 paid, 205 GitHub repos, 54 Blender Extensions). Index: https://awesome-blender.vercel.app/llms.txt
 ## Add-ons
 
 - [Blender Extensions Platform](https://extensions.blender.org/)
@@ -341,6 +341,7 @@
 #### Marketplaces & Mixed-License Hubs
 
 - [Fab (Quixel Megascans)](https://www.fab.com/): Epic Games' unified 3D marketplace featuring the entire permanently free Quixel Megascans library alongside free and commercial assets for Blender and other DCC tools.
+- [Sofa3D Furniture Models](https://www.sofa3d.com/3d-models): Download furniture and decor models with real-world dimensions in GLB or OBJ. Model pages identify CC0 or CC BY 4.0 terms and attribution. `[CC]`
 - [Sketchfab](https://sketchfab.com/search?features=downloadable&sort_by=-pertinence&type=models): Free downloadable models from Sketchfab.
 - [CGTrader](https://www.cgtrader.com/free-3d-models): Free 3D models from CGTrader.
 - [TurboSquid/free](https://www.turbosquid.com/Search/3D-Models/free): Free models from Turbosquid.

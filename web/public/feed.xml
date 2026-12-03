@@ -6,7 +6,15 @@
     <atom:link href="https://awesome-blender.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>Latest curated Blender add-ons, AI &amp; MCP tools, 3D assets, standalone software, tutorials, and community links.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Sofa3D Furniture Models</title>
+      <link>https://www.sofa3d.com/3d-models</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#sofa3d-furniture-models</guid>
+      <category>Resources / 3D Models</category>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Download furniture and decor models with real-world dimensions in GLB or OBJ. Model pages identify CC0 or CC BY 4.0 terms and attribution. — https://www.sofa3d.com/3d-models</description>
+    </item>
     <item>
       <title>GLSL Studies</title>
       <link>https://github.com/gokayfem/glsl-studies</link>
@@ -398,14 +406,6 @@
       <category>Resources / Mocap/Animation</category>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
       <description>Browser-based AI video-to-mocap and keyframe cleanup platform exporting FBX and BVH animations. — https://plask.ai/en-US</description>
-    </item>
-    <item>
-      <title>Blender Studio Open Movies</title>
-      <link>https://studio.blender.org/films/</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#blender-studio-open-movies</guid>
-      <category>Resources / Blender Scenes/Files</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Official production .blend files, rigs, and open-movie breakdown scenes from Blender Studio. — https://studio.blender.org/films/</description>
     </item>
   </channel>
 </rss>
