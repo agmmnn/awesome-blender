@@ -516,6 +516,7 @@
     - [MatCaps](https://github.com/nidorx/matcaps) : Huge library of matcap PNG textures organized by color.
     - [LivePBR](https://livepbr.com/) : Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+ materials) with browser WebGPU .sbsar parameter tweaking, Vertex Blend packs, and a free Blender 4.2+ add-on. [![][zero]](https://livepbr.com/license/)
     - [PBR Surface Library](https://pbr.corysimmons.com/) : Hundreds of free, tileable 1K–4K PBR materials (16-bit height, OpenGL normals) generated with ComfyUI's open-weight model, with a 3D browser viewer, Blender/glTF and Unreal export, bulk packs, and a JSON API. [![][repo]](https://github.com/corysimmons/pbr) ![][mit]
+    - [Free for Creators](https://github.com/skyzhao1223/free-for-creators) : Directory of free asset sources that records, for each entry, the licence, whether attribution is required and whether the asset is safe in monetized work. The data is CC0 and every link is re-checked weekly.
 - Freemium, Commercial & Specialized Libraries:
     - [Textures.com](https://www.textures.com/) 💰 : Website that offers digital pictures of all sorts of materials. Sign up for free and download 15 free images every day!
     - [LotPixel](https://www.lotpixel.com/texture-library?credit=free) : Free scan-based textures of interior and exterior materials at up to 8K resolution. For commercial use.
