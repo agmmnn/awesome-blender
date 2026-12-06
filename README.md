@@ -361,6 +361,7 @@
 - [Blender Agent Studio](https://github.com/ifBars/blender-agent-studio) : Open-source Blender AI plugin and skill suite for Claude Code and Codex that produces editable `.blend` scenes, Python scripts, and visually reviewed renders locally. ![][mit]
 - [blender-mcp-bridge](https://github.com/seehiong/blender-mcp-bridge) : MCP bridge with 93 tools for Blender modeling, sculpting, architecture/MEP, materials, and 3D-print prep, plus a visual record/replay session editor. ![][mit]
 - [bpy-dev/blender-mcp](https://github.com/bpy-dev/blender-mcp) : Enhanced Blender MCP distribution offering standalone `bpy` execution, runtime API documentation lookup, and benchmark tooling. ![][gpl]
+- [huggingface-models-hub-mcp](https://github.com/theluckystrike/huggingface-models-hub-mcp) - Zero-key MCP server for searching Hugging Face 3D, vision, and multimodal models and model cards.
 - [Blender Assembly Skill](https://github.com/ProfRino/Blender-MCP-Assembly-Skill) : Geometry-planning agent skill for Blender MCP workflows that verifies connections, primitive scaling, rotations, and object overlaps to prevent common AI modeling errors.
 - [dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender) : Typed Blender MCP add-on in the multi-DCC `dcc-mcp` ecosystem enabling AI agents to model, edit UVs, rig, build materials, and render scenes. ![][mit]
 
