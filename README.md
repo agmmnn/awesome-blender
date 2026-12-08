@@ -425,6 +425,7 @@
     - [Patch Toolbox](https://patch.gg/create/toolbox/assets) : Searchable library of 50,000+ free, open-source game-ready 3D models, textures, and rigged characters accessible via web, CLI, and MCP.
     - [Polyfork](https://polyfork.dev/) : Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server.
     - [Grab3D](https://grab3d.com) : 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads, including themed kits that share one style and scale and 90 rigged characters. Some high-detail models are generated with a 3D AI model and cleaned up in Blender. [![][zero]](https://grab3d.com/license/)
+    - [Mint Free 3D Models](https://mint.gg/free-3d-models) : Library of 8,500+ free CC0 3D models in GLB format across 38 categories with browser previews, triangle counts, direct downloads without an account, and a public GitHub catalog. [![][repo]](https://github.com/mintdotgg/free-3d-models) ![][zero]
 - Marketplaces & Mixed-License Hubs:
     - [Fab (Quixel Megascans)](https://www.fab.com/) : Epic Games' unified 3D marketplace featuring the entire permanently free Quixel Megascans library alongside free and commercial assets for Blender and other DCC tools.
     - [Sofa3D Furniture Models](https://www.sofa3d.com/3d-models) : Download furniture and decor models with real-world dimensions in GLB or OBJ. Model pages identify CC0 or CC BY 4.0 terms and attribution. ![][cc]
