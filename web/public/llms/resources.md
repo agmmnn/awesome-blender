@@ -1,6 +1,6 @@
 # Resources
 
-> 133 curated entries across 8 categories. Index: https://awesome-blender.vercel.app/llms.txt
+> 134 curated entries across 8 categories. Index: https://awesome-blender.vercel.app/llms.txt
 
 ## 3D Models
 
@@ -17,6 +17,7 @@
 - [NASA-3D-Resources](https://science.nasa.gov/3d-resources/): Growing collection of free 3D models, spacecraft, terrain scans, and textures from NASA. `[open-source]` ([Repository](https://github.com/nasa/NASA-3D-Resources))
 - [Patch Toolbox](https://patch.gg/create/toolbox/assets): Searchable library of 50,000+ free, open-source game-ready 3D models, textures, and rigged characters accessible via web, CLI, and MCP.
 - [Polyfork](https://polyfork.dev/): Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server.
+- [Grab3D](https://grab3d.com): 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads, including themed kits that share one style and scale and 90 rigged characters. Some high-detail models are generated with a 3D AI model and cleaned up in Blender. `[ZERO]`
 
 ### Marketplaces & Mixed-License Hubs
 

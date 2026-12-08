@@ -6,7 +6,15 @@
     <atom:link href="https://awesome-blender.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>Latest curated Blender add-ons, AI &amp; MCP tools, 3D assets, standalone software, tutorials, and community links.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Grab3D</title>
+      <link>https://grab3d.com</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#grab3d</guid>
+      <category>Resources / 3D Models</category>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <description>3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads, including themed kits that share one style and scale and 90 rigged characters. Some high-detail models are generated with a 3D AI model and cleaned up in Blender. — https://grab3d.com</description>
+    </item>
     <item>
       <title>Sofa3D Furniture Models</title>
       <link>https://www.sofa3d.com/3d-models</link>
@@ -398,14 +406,6 @@
       <category>Resources / Mocap/Animation</category>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
       <description>Markerless single- and multi-camera AI motion capture with production FBX export. — https://www.move.ai/</description>
-    </item>
-    <item>
-      <title>Plask</title>
-      <link>https://plask.ai/en-US</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#plask</guid>
-      <category>Resources / Mocap/Animation</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Browser-based AI video-to-mocap and keyframe cleanup platform exporting FBX and BVH animations. — https://plask.ai/en-US</description>
     </item>
   </channel>
 </rss>

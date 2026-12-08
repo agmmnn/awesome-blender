@@ -2,6 +2,10 @@
 
 > Latest 100 curated additions to [Awesome Blender](README.md) (auto-generated, capped at 100 entries). Browse interactively at [Web Directory](https://awesome-blender.vercel.app/?sort=added) · [RSS Feed](https://awesome-blender.vercel.app/feed.xml)
 
+## 2026-12-08 · 1 new
+
+- **[Grab3D](https://grab3d.com)** ([`📦 Resources · 3D Models`](README.md#-3d-models)) — 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads, including themed kits that share one style and scale and 90 rigged characters. Some high-detail models are generated with a 3D AI model and cleaned up in Blender. · [Details](https://awesome-blender.vercel.app/#grab3d)
+
 ## 2026-12-03 · 1 new
 
 - **[Sofa3D Furniture Models](https://www.sofa3d.com/3d-models)** ([`📦 Resources · 3D Models`](README.md#-3d-models)) — Download furniture and decor models with real-world dimensions in GLB or OBJ. Model pages identify CC0 or CC BY 4.0 terms and attribution. · [Details](https://awesome-blender.vercel.app/#sofa3d-furniture-models)
@@ -38,7 +42,7 @@
 - **[Potemkin 3D](https://github.com/wrong-nebula/potemkin3D)** ([`🤖 AI & MCP · Generative 3D & ComfyUI`](README.md#-generative-3d--comfyui)) — Extends trompe with automatic xatlas UV unwrapping, SAM/MoGe seam and geometry checks, surface relief, KTX2 GLB export, an MCP server, and Blender dcc-sync. · [Details](https://awesome-blender.vercel.app/#potemkin-3d)
 - **[Patch Toolbox](https://patch.gg/create/toolbox/assets)** ([`📦 Resources · 3D Models`](README.md#-3d-models)) — Searchable library of 50,000+ free, open-source game-ready 3D models, textures, and rigged characters accessible via web, CLI, and MCP. · [Details](https://awesome-blender.vercel.app/#patch-toolbox)
 
-## 2026-11-18 · 88 new
+## 2026-11-18 · 87 new
 
 - **[LoopTools](https://extensions.blender.org/add-ons/looptools/)** ([`🧩 Add-ons · Modeling`](README.md#-modeling)) — Essential Edit Mode mesh utilities including bridge, loft, circle, flatten, relax, and space tools. · [Details](https://awesome-blender.vercel.app/#looptools)
 - **[F2](https://extensions.blender.org/add-ons/f2/)** ([`🧩 Add-ons · Modeling`](README.md#-modeling)) — Extends single-vertex and edge face creation in Edit Mode for faster quad retopology and modeling. · [Details](https://awesome-blender.vercel.app/#f2)
@@ -127,4 +131,3 @@
 - **[Blender 5 - UV Unwrapping Just Got WAY Easier by Grant Abbitt](https://www.youtube.com/watch?v=DmuZTw3UZ-c)** ([`🎓 Tutorials · UV Mapping`](README.md#-uv-mapping)) · [Details](https://awesome-blender.vercel.app/#blender-5-uv-unwrapping-just-got-way-easier-by-g)
 - **[How to UV Unwrap Anything in Blender by Ice Guy](https://www.youtube.com/watch?v=wo-Ov--FtGk)** ([`🎓 Tutorials · UV Mapping`](README.md#-uv-mapping)) · [Details](https://awesome-blender.vercel.app/#how-to-uv-unwrap-anything-in-blender-by-ice-guy)
 - **[UV Unwrap and Add Product Labelling in Blender by Blender Express](https://www.youtube.com/watch?v=yHOu6M-lCcQ)** ([`🎓 Tutorials · UV Mapping`](README.md#-uv-mapping)) · [Details](https://awesome-blender.vercel.app/#uv-unwrap-and-add-product-labelling-in-blender-b)
-- **[Texture Painting Quick Start Guide for Beginners by Ryan King Art](https://www.youtube.com/watch?v=NIdfIIjNP5o)** ([`🎓 Tutorials · Texture Painting`](README.md#-texture-painting)) · [Details](https://awesome-blender.vercel.app/#texture-painting-quick-start-guide-for-beginners)
