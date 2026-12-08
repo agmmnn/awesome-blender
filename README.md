@@ -363,6 +363,7 @@
 - [bpy-dev/blender-mcp](https://github.com/bpy-dev/blender-mcp) : Enhanced Blender MCP distribution offering standalone `bpy` execution, runtime API documentation lookup, and benchmark tooling. ![][gpl]
 - [Blender Assembly Skill](https://github.com/ProfRino/Blender-MCP-Assembly-Skill) : Geometry-planning agent skill for Blender MCP workflows that verifies connections, primitive scaling, rotations, and object overlaps to prevent common AI modeling errors.
 - [dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender) : Typed Blender MCP add-on in the multi-DCC `dcc-mcp` ecosystem enabling AI agents to model, edit UVs, rig, build materials, and render scenes. ![][mit]
+- [AURA Studio](https://github.com/pandarey0130-lab/aura-3d-studio) : 6-Agent autonomous Blender 5.2 synthetic data & 4D World-Model production engine with zero-dependency STDIO MCP server (8 tools), CC0/HDRI asset loader, 0-frame-synced Target/Multi-LOD Clay/Depth/Normal passes, OpenGL/OpenCV trajectories, and VLM visual self-healing. ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
