@@ -96,10 +96,10 @@
 ### [✨ 最近新增](RECENT.md)
 
 - **[Grab3D](https://grab3d.com)** [`3D模型`](#-3d模型) — 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads… _(12月8日)_
+- **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`3D模型`](#-3d模型) — Library of 8,500+ free CC0 3D models in GLB format… _(12月8日)_
 - **[Sofa3D Furniture Models](https://www.sofa3d.com/3d-models)** [`3D模型`](#-3d模型) — Download furniture and decor models with real-world… _(12月3日)_
 - **[GLSL Studies](https://github.com/gokayfem/glsl-studies)** [`各种工具`](#-各种工具) — Collection of 454 procedural graphics studies in GLSL ES 3.00… _(12月1日)_
 - **[Polyfork](https://polyfork.dev/)** [`3D模型`](#-3d模型) — Library of 3,600+ free parametric low-poly 3D models and themed… _(11月30日)_
-- **[JadeRealms](https://3dmodelhub.io/models/)** [`3D模型`](#-3d模型) — Free GLB models and Blender sources where supplied, with browser… _(11月30日)_
 
 <!-- RECENT:END -->
 
@@ -425,6 +425,7 @@
     - [Patch Toolbox](https://patch.gg/create/toolbox/assets)：聚合 50,000+ 免费开源游戏级 3D 模型、贴图与带骨骼角色的可检索资产库，支持网页、CLI 与 MCP 访问。
     - [Polyfork](https://polyfork.dev/) : Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server.
     - [Grab3D](https://grab3d.com) : 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads, including themed kits that share one style and scale and 90 rigged characters. Some high-detail models are generated with a 3D AI model and cleaned up in Blender. [![][zero]](https://grab3d.com/license/)
+    - [Mint Free 3D Models](https://mint.gg/free-3d-models) : Library of 8,500+ free CC0 3D models in GLB format across 38 categories with browser previews, triangle counts, direct downloads without an account, and a public GitHub catalog. [![][repo]](https://github.com/mintdotgg/free-3d-models) ![][zero]
 - 资产市场与综合模型库：
     - [Fab (Quixel Megascans)](https://www.fab.com/)：Epic Games 旗下统一 3D 资产市场，提供完整的永久免费 Quixel Megascans 扫描库及各类免费与商用 Blender 资产。
     - [Sofa3D Furniture Models](https://www.sofa3d.com/3d-models) : Download furniture and decor models with real-world dimensions in GLB or OBJ. Model pages identify CC0 or CC BY 4.0 terms and attribution. ![][cc]

@@ -1,6 +1,6 @@
 # Resources
 
-> 134 curated entries across 8 categories. Index: https://awesome-blender.vercel.app/llms.txt
+> 135 curated entries across 8 categories. Index: https://awesome-blender.vercel.app/llms.txt
 
 ## 3D Models
 
@@ -18,6 +18,7 @@
 - [Patch Toolbox](https://patch.gg/create/toolbox/assets): Searchable library of 50,000+ free, open-source game-ready 3D models, textures, and rigged characters accessible via web, CLI, and MCP.
 - [Polyfork](https://polyfork.dev/): Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server.
 - [Grab3D](https://grab3d.com): 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads, including themed kits that share one style and scale and 90 rigged characters. Some high-detail models are generated with a 3D AI model and cleaned up in Blender. `[ZERO]`
+- [Mint Free 3D Models](https://mint.gg/free-3d-models): Library of 8,500+ free CC0 3D models in GLB format across 38 categories with browser previews, triangle counts, direct downloads without an account, and a public GitHub catalog. `[ZERO]` ([Repository](https://github.com/mintdotgg/free-3d-models))
 
 ### Marketplaces & Mixed-License Hubs
 

@@ -96,10 +96,10 @@
 ### [✨ Recently Added](RECENT.md)
 
 - **[Grab3D](https://grab3d.com)** [`3D Models`](#-3d-models) — 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads… _(Dec 8)_
+- **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`3D Models`](#-3d-models) — Library of 8,500+ free CC0 3D models in GLB format… _(Dec 8)_
 - **[Sofa3D Furniture Models](https://www.sofa3d.com/3d-models)** [`3D Models`](#-3d-models) — Download furniture and decor models with real-world… _(Dec 3)_
 - **[GLSL Studies](https://github.com/gokayfem/glsl-studies)** [`Various Tools`](#-various-tools) — Collection of 454 procedural graphics studies in GLSL ES… _(Dec 1)_
 - **[Polyfork](https://polyfork.dev/)** [`3D Models`](#-3d-models) — Library of 3,600+ free parametric low-poly 3D models and themed… _(Nov 30)_
-- **[JadeRealms](https://3dmodelhub.io/models/)** [`3D Models`](#-3d-models) — Free GLB models and Blender sources where supplied, with… _(Nov 30)_
 
 <!-- RECENT:END -->
 
