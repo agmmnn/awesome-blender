@@ -4318,11 +4318,11 @@
               "url": "https://extensions.blender.org/add-ons/pseudo-rendering-farm/",
               "description": {
                 "en": "Blender add-on that renders EEVEE animations 1.3–2.4× faster on one PC by running several render instances in parallel, raising GPU utilisation. Multi-GPU via Vulkan.",
-                "zh": "Blender add-on that renders EEVEE animations 1.3–2.4× faster on one PC by running several render instances in parallel, raising GPU utilisation. Multi-GPU via Vulkan."
+                "zh": "通过在同一台电脑上并行运行多个渲染实例来提高 GPU 利用率，使 EEVEE 动画渲染提速 1.3–2.4×，并通过 Vulkan 支持多 GPU。"
               },
               "descriptionMd": {
                 "en": "Blender add-on that renders EEVEE animations 1.3–2.4× faster on one PC by running several render instances in parallel, raising GPU utilisation. Multi-GPU via Vulkan.",
-                "zh": "Blender add-on that renders EEVEE animations 1.3–2.4× faster on one PC by running several render instances in parallel, raising GPU utilisation. Multi-GPU via Vulkan."
+                "zh": "通过在同一台电脑上并行运行多个渲染实例来提高 GPU 利用率，使 EEVEE 动画渲染提速 1.3–2.4×，并通过 Vulkan 支持多 GPU。"
               },
               "secondaryLinks": [
                 {
@@ -6024,11 +6024,11 @@
               "url": "https://extensions.blender.org/add-ons/openskp-import-export/",
               "description": {
                 "en": "Imports and exports SketchUp .skp files without SketchUp or Trimble's SDK, placing repeated components as collection instances.",
-                "zh": "Imports and exports SketchUp .skp files without SketchUp or Trimble's SDK, placing repeated components as collection instances."
+                "zh": "无需安装 SketchUp 或 Trimble SDK 即可导入/导出 SketchUp .skp 文件，并将重复组件放置为集合实例。"
               },
               "descriptionMd": {
                 "en": "Imports and exports SketchUp `.skp` files without SketchUp or Trimble's SDK, placing repeated components as collection instances.",
-                "zh": "Imports and exports SketchUp `.skp` files without SketchUp or Trimble's SDK, placing repeated components as collection instances."
+                "zh": "无需安装 SketchUp 或 Trimble SDK 即可导入/导出 SketchUp `.skp` 文件，并将重复组件放置为集合实例。"
               },
               "secondaryLinks": [
                 {
@@ -6683,11 +6683,11 @@
               "url": "https://blender-3dtiles.iconem.com/",
               "description": {
                 "en": "Streams OGC 3D Tiles into Blender with level of detail, for the viewport and renders: Google Photorealistic 3D Tiles, Cesium ion, photogrammetry meshes, point clouds and Gaussian splats.",
-                "zh": "Streams OGC 3D Tiles into Blender with level of detail, for the viewport and renders: Google Photorealistic 3D Tiles, Cesium ion, photogrammetry meshes, point clouds and Gaussian splats."
+                "zh": "在视口和渲染中按 LOD 流式加载 OGC 3D Tiles，支持 Google Photorealistic 3D Tiles、Cesium ion、摄影测量网格、点云与 3D 高斯溅射。"
               },
               "descriptionMd": {
                 "en": "Streams OGC 3D Tiles into Blender with level of detail, for the viewport and renders: Google Photorealistic 3D Tiles, Cesium ion, photogrammetry meshes, point clouds and Gaussian splats.",
-                "zh": "Streams OGC 3D Tiles into Blender with level of detail, for the viewport and renders: Google Photorealistic 3D Tiles, Cesium ion, photogrammetry meshes, point clouds and Gaussian splats."
+                "zh": "在视口和渲染中按 LOD 流式加载 OGC 3D Tiles，支持 Google Photorealistic 3D Tiles、Cesium ion、摄影测量网格、点云与 3D 高斯溅射。"
               },
               "secondaryLinks": [
                 {
@@ -9833,11 +9833,11 @@
               "url": "https://polyfork.dev/",
               "description": {
                 "en": "Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server.",
-                "zh": "Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server."
+                "zh": "包含 3,600+ 免费参数化低多边形 3D 模型与主题套件的资源库（可商用、免署名），支持浏览器内调色/变形、GLB/FBX/USDZ 导出与 MCP 服务器。"
               },
               "descriptionMd": {
                 "en": "Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server.",
-                "zh": "Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server."
+                "zh": "包含 3,600+ 免费参数化低多边形 3D 模型与主题套件的资源库（可商用、免署名），支持浏览器内调色/变形、GLB/FBX/USDZ 导出与 MCP 服务器。"
               },
               "secondaryLinks": [],
               "allUrls": [
@@ -9870,11 +9870,11 @@
               "url": "https://grab3d.com",
               "description": {
                 "en": "3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads, including themed kits that share one style and scale and 90 rigged characters. Some high-detail models are generated with a 3D AI model and cleaned up in Blender.",
-                "zh": "3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads, including themed kits that share one style and scale and 90 rigged characters. Some high-detail models are generated with a 3D AI model and cleaned up in Blender."
+                "zh": "3,000+ CC0 3D 模型，提供 .blend、GLB、FBX、OBJ 与 USDZ 下载，包含统一风格和比例的主题套件及 90 个已绑定角色；部分高精度模型由 3D AI 生成并在 Blender 中手工清理。"
               },
               "descriptionMd": {
                 "en": "3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads, including themed kits that share one style and scale and 90 rigged characters. Some high-detail models are generated with a 3D AI model and cleaned up in Blender.",
-                "zh": "3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads, including themed kits that share one style and scale and 90 rigged characters. Some high-detail models are generated with a 3D AI model and cleaned up in Blender."
+                "zh": "3,000+ CC0 3D 模型，提供 `.blend`、GLB、FBX、OBJ 与 USDZ 下载，包含统一风格和比例的主题套件及 90 个已绑定角色；部分高精度模型由 3D AI 生成并在 Blender 中手工清理。"
               },
               "secondaryLinks": [
                 {
@@ -9919,11 +9919,11 @@
               "url": "https://mint.gg/free-3d-models",
               "description": {
                 "en": "Library of 8,500+ free CC0 3D models in GLB format across 38 categories with browser previews, triangle counts, direct downloads without an account, and a public GitHub catalog.",
-                "zh": "Library of 8,500+ free CC0 3D models in GLB format across 38 categories with browser previews, triangle counts, direct downloads without an account, and a public GitHub catalog."
+                "zh": "涵盖 38 个类别的 8,500+ 免费 CC0 GLB 3D 模型库，提供浏览器预览、三角面数标注、免账号直链下载与公开 GitHub 目录。"
               },
               "descriptionMd": {
                 "en": "Library of 8,500+ free CC0 3D models in GLB format across 38 categories with browser previews, triangle counts, direct downloads without an account, and a public GitHub catalog.",
-                "zh": "Library of 8,500+ free CC0 3D models in GLB format across 38 categories with browser previews, triangle counts, direct downloads without an account, and a public GitHub catalog."
+                "zh": "涵盖 38 个类别的 8,500+ 免费 CC0 GLB 3D 模型库，提供浏览器预览、三角面数标注、免账号直链下载与公开 GitHub 目录。"
               },
               "secondaryLinks": [
                 {
@@ -10008,11 +10008,11 @@
               "url": "https://www.sofa3d.com/3d-models",
               "description": {
                 "en": "Download furniture and decor models with real-world dimensions in GLB or OBJ. Model pages identify CC0 or CC BY 4.0 terms and attribution.",
-                "zh": "Download furniture and decor models with real-world dimensions in GLB or OBJ. Model pages identify CC0 or CC BY 4.0 terms and attribution."
+                "zh": "按真实世界尺寸提供 GLB 或 OBJ 格式的家具与装饰 3D 模型下载，模型页明确标注 CC0 或 CC BY 4.0 协议及署名要求。"
               },
               "descriptionMd": {
                 "en": "Download furniture and decor models with real-world dimensions in GLB or OBJ. Model pages identify CC0 or CC BY 4.0 terms and attribution.",
-                "zh": "Download furniture and decor models with real-world dimensions in GLB or OBJ. Model pages identify CC0 or CC BY 4.0 terms and attribution."
+                "zh": "按真实世界尺寸提供 GLB 或 OBJ 格式的家具与装饰 3D 模型下载，模型页明确标注 CC0 或 CC BY 4.0 协议及署名要求。"
               },
               "secondaryLinks": [],
               "allUrls": [
@@ -10207,17 +10207,17 @@
               "url": "https://3dmodelhub.io/models/",
               "description": {
                 "en": "Free GLB models and Blender sources where supplied, with browser previews. AI-assisted JadeRealms assets use custom commercial-use terms; other collections retain their CC0 or CC BY licenses. Licenses",
-                "zh": "Free GLB models and Blender sources where supplied, with browser previews. AI-assisted JadeRealms assets use custom commercial-use terms; other collections retain their CC0 or CC BY licenses. Licenses"
+                "zh": "免费 GLB 模型及附带的 Blender 源文件，提供浏览器预览；AI 辅助制作的 JadeRealms 资产采用自定义商用条款，其余合集保留其 CC0 或 CC BY 协议。协议说明"
               },
               "descriptionMd": {
                 "en": "Free GLB models and Blender sources where supplied, with browser previews. AI-assisted JadeRealms assets use custom commercial-use terms; other collections retain their CC0 or CC BY licenses. [Licenses](https://3dmodelhub.io/license/)",
-                "zh": "Free GLB models and Blender sources where supplied, with browser previews. AI-assisted JadeRealms assets use custom commercial-use terms; other collections retain their CC0 or CC BY licenses. [Licenses](https://3dmodelhub.io/license/)"
+                "zh": "免费 GLB 模型及附带的 Blender 源文件，提供浏览器预览；AI 辅助制作的 JadeRealms 资产采用自定义商用条款，其余合集保留其 CC0 或 CC BY 协议。[协议说明](https://3dmodelhub.io/license/)"
               },
               "secondaryLinks": [
                 {
                   "label": {
                     "en": "Licenses",
-                    "zh": "Licenses"
+                    "zh": "协议说明"
                   },
                   "url": "https://3dmodelhub.io/license/",
                   "type": "other"
@@ -16752,11 +16752,11 @@
               "url": "https://github.com/gokayfem/glsl-studies",
               "description": {
                 "en": "Collection of 454 procedural graphics studies in GLSL ES 3.00 / WebGL2 covering cloth, fur, terrain, volumes, optics, and surface wear with shader source and rendered previews.",
-                "zh": "Collection of 454 procedural graphics studies in GLSL ES 3.00 / WebGL2 covering cloth, fur, terrain, volumes, optics, and surface wear with shader source and rendered previews."
+                "zh": "454 个 GLSL ES 3.00 / WebGL2 程序化图形研究合集，涵盖织物、毛发、地形、体积、光学与表面磨损，附带着色器源码和渲染预览。"
               },
               "descriptionMd": {
                 "en": "Collection of 454 procedural graphics studies in GLSL ES 3.00 / WebGL2 covering cloth, fur, terrain, volumes, optics, and surface wear with shader source and rendered previews.",
-                "zh": "Collection of 454 procedural graphics studies in GLSL ES 3.00 / WebGL2 covering cloth, fur, terrain, volumes, optics, and surface wear with shader source and rendered previews."
+                "zh": "454 个 GLSL ES 3.00 / WebGL2 程序化图形研究合集，涵盖织物、毛发、地形、体积、光学与表面磨损，附带着色器源码和渲染预览。"
               },
               "secondaryLinks": [],
               "allUrls": [

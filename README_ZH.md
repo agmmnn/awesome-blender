@@ -97,9 +97,9 @@
 
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向 AI 智能体的轻量级纯 Rust 无头 B-rep 3D 建模引擎、CLI… _(12月9日)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向 AI 智能体的开源 3D 技术栈，提供统一 MCP 服务器… _(12月9日)_
-- **[Grab3D](https://grab3d.com)** [`3D模型`](#-3d模型) — 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads… _(12月8日)_
-- **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`3D模型`](#-3d模型) — Library of 8,500+ free CC0 3D models in GLB format… _(12月8日)_
-- **[Sofa3D Furniture Models](https://www.sofa3d.com/3d-models)** [`3D模型`](#-3d模型) — Download furniture and decor models with real-world… _(12月3日)_
+- **[Grab3D](https://grab3d.com)** [`3D模型`](#-3d模型) — 3,000+ CC0 3D 模型，提供 .blend、GLB、FBX、OBJ 与 USDZ 下载，包含统一… _(12月8日)_
+- **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`3D模型`](#-3d模型) — 涵盖 38 个类别的 8,500+ 免费 CC0 GLB 3D 模型库，提供浏览… _(12月8日)_
+- **[Sofa3D Furniture Models](https://www.sofa3d.com/3d-models)** [`3D模型`](#-3d模型) — 按真实世界尺寸提供 GLB 或 OBJ 格式的家具与装饰 3D 模… _(12月3日)_
 
 <!-- RECENT:END -->
 
@@ -240,7 +240,7 @@
 - [Malt](https://malt3d.com/)：Malt是一个非真实感渲染(NPR)框架。它为动画和插图提供了完全可定制的实时渲染框架。 [![][repo]](https://github.com/bnpr/Malt) ![][mit]
 - [Mitsuba Renderer](https://www.mitsuba-renderer.org/)：Mitsuba 3是一个面向研究的可重定向渲染系统，用于前向和反向光传输模拟。[![][repo]](https://github.com/mitsuba-renderer/mitsuba3) [(Blender插件)](https://github.com/mitsuba-renderer/mitsuba-blender)
 - [K-Cycles](https://superhivemarket.com/products/k-cycles) 💰：面向 Cycles 的优化定制版 Blender 构建，提供更快的 GPU 渲染、后期处理效果和性能预设。
-- [PseudoRenderingFarm](https://extensions.blender.org/add-ons/pseudo-rendering-farm/): Blender add-on that renders EEVEE animations 1.3–2.4× faster on one PC by running several render instances in parallel, raising GPU utilisation. Multi-GPU via Vulkan. [![][repo]](https://github.com/MKlimenko/PseudoRenderingFarm) ![][gpl]
+- [PseudoRenderingFarm](https://extensions.blender.org/add-ons/pseudo-rendering-farm/)：通过在同一台电脑上并行运行多个渲染实例来提高 GPU 利用率，使 EEVEE 动画渲染提速 1.3–2.4×，并通过 Vulkan 支持多 GPU。[![][repo]](https://github.com/MKlimenko/PseudoRenderingFarm) ![][gpl]
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
 
@@ -299,7 +299,7 @@
     - [Substance 3D add-on for Blender by Adobe](https://substance3d.adobe.com/magazine/the-substance-3d-add-on-for-blender-is-here/)：在 Blender 中直接加载并调整参数化 Substance `.sbsar` 材质。
     - [Daz to Blender Bridge](https://www.daz3d.com/daz-to-blender-bridge)：将 Daz Studio 中的 Genesis 角色与绑定直接传输至 Blender。
     - [LibSM64-Blender](https://github.com/libsm64/libsm64-blender)：将 `libsm64` 物理与《超级马里奥 64》角色工作流集成至 Blender。
-    - [OpenSKP Import/Export](https://extensions.blender.org/add-ons/openskp-import-export/) : Imports and exports SketchUp `.skp` files without SketchUp or Trimble's SDK, placing repeated components as collection instances. [![][repo]](https://github.com/iamahsanmehmood/blender-openskp) ![][gpl]
+    - [OpenSKP Import/Export](https://extensions.blender.org/add-ons/openskp-import-export/)：无需安装 SketchUp 或 Trimble SDK 即可导入/导出 SketchUp `.skp` 文件，并将重复组件放置为集合实例。[![][repo]](https://github.com/iamahsanmehmood/blender-openskp) ![][gpl]
     - 格式导入器：[Daz Importer](https://bitbucket.org/Diffeomorphic/import_daz), [Rhinoceros 3D (`.3dm`)](https://blenderartists.org/t/import-rhinoceros-3d-files-into-blender/1136070), [XPS/XNALara](https://github.com/johnzero7/XNALaraMesh)。
 - 导出与格式转换：
     - [Export Paper Model from Blender](https://extensions.blender.org/add-ons/export-paper-model/)：将 3D 网格展开为可打印的 SVG/PDF 纸模图纸。[[文档]](https://addam.github.io/Export-Paper-Model-from-Blender/) [![][repo]](https://github.com/addam/Export-Paper-Model-from-Blender)
@@ -316,7 +316,7 @@
     - [BlenderGIS](https://github.com/domlysz/BlenderGIS)：在 Blender 与地理空间数据（Shapefile、DEM 高程图、卫星影像与 OpenStreetMap）之间架起桥梁。
     - [Maps Models Importer](https://github.com/eliemichel/MapsModelsImporter)：从 Google Maps 导入 3D 城市网格模型至 Blender。[更多信息](https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps)
     - [blender-osm](https://gumroad.com/l/blender-osm)：一键下载并导入 OpenStreetMap 建筑与地形数据。
-    - [OGC 3D Tiles Streaming](https://blender-3dtiles.iconem.com/) : Streams OGC 3D Tiles into Blender with level of detail, for the viewport and renders: Google Photorealistic 3D Tiles, Cesium ion, photogrammetry meshes, point clouds and Gaussian splats. [![][repo]](https://github.com/Iconem/blender_ogc3dtiles) ![][mit]
+    - [OGC 3D Tiles Streaming](https://blender-3dtiles.iconem.com/)：在视口和渲染中按 LOD 流式加载 OGC 3D Tiles，支持 Google Photorealistic 3D Tiles、Cesium ion、摄影测量网格、点云与 3D 高斯溅射。[![][repo]](https://github.com/Iconem/blender_ogc3dtiles) ![][mit]
 - Web、XR 与实时协作：
     - [Needle Engine](https://engine.needle.tools/docs/blender/)：直接在 Blender 中创建高交互性、轻量的 Three.js / WebXR 网页应用。
     - [Verge3D](https://www.soft8soft.com/get-verge3d/)：将 Blender 场景转化为交互式 3D Web 体验与产品配置器的工具套件。
@@ -425,17 +425,17 @@
     - [Rigmodels](https://rigmodels.com/)：免费绑定、动画和低多边形模型
     - [NASA-3D-Resources](https://science.nasa.gov/3d-resources/)：NASA 官方开源与免费 3D 模型、航天器、地形扫描与纹理合集。[![][repo]](https://github.com/nasa/NASA-3D-Resources)
     - [Patch Toolbox](https://patch.gg/create/toolbox/assets)：聚合 50,000+ 免费开源游戏级 3D 模型、贴图与带骨骼角色的可检索资产库，支持网页、CLI 与 MCP 访问。
-    - [Polyfork](https://polyfork.dev/) : Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server.
-    - [Grab3D](https://grab3d.com) : 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads, including themed kits that share one style and scale and 90 rigged characters. Some high-detail models are generated with a 3D AI model and cleaned up in Blender. [![][zero]](https://grab3d.com/license/)
-    - [Mint Free 3D Models](https://mint.gg/free-3d-models) : Library of 8,500+ free CC0 3D models in GLB format across 38 categories with browser previews, triangle counts, direct downloads without an account, and a public GitHub catalog. [![][repo]](https://github.com/mintdotgg/free-3d-models) ![][zero]
+    - [Polyfork](https://polyfork.dev/)：包含 3,600+ 免费参数化低多边形 3D 模型与主题套件的资源库（可商用、免署名），支持浏览器内调色/变形、GLB/FBX/USDZ 导出与 MCP 服务器。
+    - [Grab3D](https://grab3d.com)：3,000+ CC0 3D 模型，提供 `.blend`、GLB、FBX、OBJ 与 USDZ 下载，包含统一风格和比例的主题套件及 90 个已绑定角色；部分高精度模型由 3D AI 生成并在 Blender 中手工清理。[![][zero]](https://grab3d.com/license/)
+    - [Mint Free 3D Models](https://mint.gg/free-3d-models)：涵盖 38 个类别的 8,500+ 免费 CC0 GLB 3D 模型库，提供浏览器预览、三角面数标注、免账号直链下载与公开 GitHub 目录。[![][repo]](https://github.com/mintdotgg/free-3d-models) ![][zero]
 - 资产市场与综合模型库：
     - [Fab (Quixel Megascans)](https://www.fab.com/)：Epic Games 旗下统一 3D 资产市场，提供完整的永久免费 Quixel Megascans 扫描库及各类免费与商用 Blender 资产。
-    - [Sofa3D Furniture Models](https://www.sofa3d.com/3d-models) : Download furniture and decor models with real-world dimensions in GLB or OBJ. Model pages identify CC0 or CC BY 4.0 terms and attribution. ![][cc]
+    - [Sofa3D Furniture Models](https://www.sofa3d.com/3d-models)：按真实世界尺寸提供 GLB 或 OBJ 格式的家具与装饰 3D 模型下载，模型页明确标注 CC0 或 CC BY 4.0 协议及署名要求。![][cc]
     - [Sketchfab](https://sketchfab.com/search?features=downloadable&sort_by=-pertinence&type=models)：来自sketchfab的免费可下载模型。
     - [CGTrader](https://www.cgtrader.com/free-3d-models)：来自cgtrader的免费3D模型。
     - [TurboSquid/free](https://www.turbosquid.com/Search/3D-Models/free)：来自TurboSquid的免费模型。
     - [Free3D](https://free3d.com/)：分享并下载 `.blend`、`.obj` 与 `.fbx` 等多种格式免费 3D 资产的社区平台。 [![][cc]](https://free3d.com/terms-conditions)
-    - [JadeRealms](https://3dmodelhub.io/models/) : Free GLB models and Blender sources where supplied, with browser previews. AI-assisted JadeRealms assets use custom commercial-use terms; other collections retain their CC0 or CC BY licenses. [Licenses](https://3dmodelhub.io/license/)
+    - [JadeRealms](https://3dmodelhub.io/models/)：免费 GLB 模型及附带的 Blender 源文件，提供浏览器预览；AI 辅助制作的 JadeRealms 资产采用自定义商用条款，其余合集保留其 CC0 或 CC BY 协议。[协议说明](https://3dmodelhub.io/license/)
     - [3D Warehouse](https://3dwarehouse.sketchup.com/search/)：下载sketchup模型。
     - [RenderHub/free](https://www.renderhub.com/free-3d-models)：Daz内容、3D模型、纹理和材质。
     - [FlyingArchitecture](https://flyingarchitecture.com/)：既是一个建筑可视化工作室，也是一个专门提供3D模型、场景、材质和教程的在线商店。
@@ -655,7 +655,7 @@
 - 着色器、粒子与 3D 查看器：
     - [SHADERed](https://github.com/dfranx/SHADERed)：是一个轻量级工具，用于创建和测试HLSL和GLSL着色器。
     - [CineShader](https://cineshader.com/editor)：CineShader是一个实时3D着色器可视化工具。它利用Shadertoy API将数千个现有的着色器艺术作品带入电影3D环境。
-    - [GLSL Studies](https://github.com/gokayfem/glsl-studies) : Collection of 454 procedural graphics studies in GLSL ES 3.00 / WebGL2 covering cloth, fur, terrain, volumes, optics, and surface wear with shader source and rendered previews. ![][mit]
+    - [GLSL Studies](https://github.com/gokayfem/glsl-studies)：454 个 GLSL ES 3.00 / WebGL2 程序化图形研究合集，涵盖织物、毛发、地形、体积、光学与表面磨损，附带着色器源码和渲染预览。![][mit]
     - [Light Tracer Render](https://lighttracer.org/)：提供您需要的一切，以交互式方式创建逼真的渲染，无论是在桌面Web浏览器还是Windows应用程序中。
     - [Effekseer](https://effekseer.github.io/en/)：开源粒子效果创建工具。
     - [Particle Illusion](https://borisfx.com/products/particle-illusion/)：免费的GPU加速2D粒子生成器。
