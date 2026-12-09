@@ -5,7 +5,7 @@
 ## 2026-12-09 · 2 new
 
 - **[Sculta](https://github.com/wrong-nebula/sculta)** ([`🤖 AI & MCP · MCP, Agents & Skills`](README.md#-mcp-agents--skills)) — Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender. · [Details](https://awesome-blender.vercel.app/#sculta)
-- **[wrong.systems](https://wrong.systems/)** ([`🖥️ Standalone · 3D Tools`](README.md#-3d-tools)) — Open-source 3D stack of six lightweight pure-Rust/WASM headless engines (CAD, mesh repair/UVs, rigging/cloth, OpenPBR path tracing, procedural worlds, 2D vector) with a unified MCP server and TexelAtlas 3D technique guide. · [Details](https://awesome-blender.vercel.app/#wrongsystems)
+- **[wrong.systems](https://wrong.systems/)** ([`🤖 AI & MCP · MCP, Agents & Skills`](README.md#-mcp-agents--skills)) — Agent-ready open-source 3D stack with a unified MCP server and llms.txt to drive six lightweight Rust/WASM engines (CAD, mesh repair/UVs, rigging, path tracing, terrain, 2D vector). · [Details](https://awesome-blender.vercel.app/#wrongsystems)
 
 ## 2026-12-08 · 2 new
 

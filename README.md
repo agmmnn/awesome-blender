@@ -96,7 +96,7 @@
 ### [✨ Recently Added](RECENT.md)
 
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Lightweight pure-Rust headless B-rep 3D modeling engine… _(Dec 9)_
-- **[wrong.systems](https://wrong.systems/)** [`3D Tools`](#-3d-tools) — Open-source 3D stack of six lightweight pure-Rust/WASM… _(Dec 9)_
+- **[wrong.systems](https://wrong.systems/)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Agent-ready open-source 3D stack with a unified… _(Dec 9)_
 - **[Grab3D](https://grab3d.com)** [`3D Models`](#-3d-models) — 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads… _(Dec 8)_
 - **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`3D Models`](#-3d-models) — Library of 8,500+ free CC0 3D models in GLB format… _(Dec 8)_
 - **[Sofa3D Furniture Models](https://www.sofa3d.com/3d-models)** [`3D Models`](#-3d-models) — Download furniture and decor models with real-world… _(Dec 3)_
@@ -364,6 +364,7 @@
 - [Blender Assembly Skill](https://github.com/ProfRino/Blender-MCP-Assembly-Skill) : Geometry-planning agent skill for Blender MCP workflows that verifies connections, primitive scaling, rotations, and object overlaps to prevent common AI modeling errors.
 - [dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender) : Typed Blender MCP add-on in the multi-DCC `dcc-mcp` ecosystem enabling AI agents to model, edit UVs, rig, build materials, and render scenes. ![][mit]
 - [Sculta](https://github.com/wrong-nebula/sculta) : Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender. ![][gpl]
+- [wrong.systems](https://wrong.systems/) : Agent-ready open-source 3D stack with a unified MCP server and `llms.txt` to drive six lightweight Rust/WASM engines (CAD, mesh repair/UVs, rigging, path tracing, terrain, 2D vector).
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
@@ -623,7 +624,6 @@
     - [Blockbench](https://blockbench.net/) : Open-source low-poly and pixel-textured 3D model editor with native glTF/OBJ workflows for Blender and game engines. [![][repo]](https://github.com/JannisX11/blockbench) ![][gpl]
     - [TrenchBroom](https://trenchbroom.github.io/) : Open-source brush-based 3D level editor widely used for fast architectural blockouts and indie game environments exported to Blender. [![][repo]](https://github.com/TrenchBroom/TrenchBroom) ![][gpl]
     - [Sweet Home 3D](https://www.sweethome3d.com/) : Free interior design application for drawing floor plans, arranging furniture, and exporting 3D room layouts. [![][repo]](https://sourceforge.net/projects/sweethome3d/files/)
-    - [wrong.systems](https://wrong.systems/) : Open-source 3D stack of six lightweight pure-Rust/WASM headless engines (CAD, mesh repair/UVs, rigging/cloth, OpenPBR path tracing, procedural worlds, 2D vector) with a unified MCP server and TexelAtlas 3D technique guide.
 - Mesh Processing, Retopology & Voxels:
     - [MeshLab](https://www.meshlab.net/) : Open-source system for processing, cleaning, and converting 3D triangular meshes. [![][repo]](https://github.com/cnr-isti-vclab/meshlab)
     - [CloudCompare](https://www.cloudcompare.org/) : Open-source 3D point-cloud and triangular mesh processing suite for scan alignment, inspection, and decimation. [![][repo]](https://github.com/CloudCompare/CloudCompare) ![][gpl]

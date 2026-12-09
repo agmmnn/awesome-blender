@@ -1682,7 +1682,8 @@ def align_readme_zh() -> tuple[bool, int]:
             aligned_body.append(s)
             continue
         if urls and urls in zh_by_urls:
-            aligned_body.append(zh_by_urls[urls])
+            en_indent = s[: len(s) - len(s.lstrip(" "))]
+            aligned_body.append(en_indent + zh_by_urls[urls].lstrip(" "))
             continue
 
         if s.startswith("## "):

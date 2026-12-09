@@ -19,9 +19,9 @@
       <title>wrong.systems</title>
       <link>https://wrong.systems/</link>
       <guid isPermaLink="true">https://awesome-blender.vercel.app/#wrongsystems</guid>
-      <category>Standalone / 3D Tools</category>
+      <category>AI &amp; MCP / MCP, Agents &amp; Skills</category>
       <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Open-source 3D stack of six lightweight pure-Rust/WASM headless engines (CAD, mesh repair/UVs, rigging/cloth, OpenPBR path tracing, procedural worlds, 2D vector) with a unified MCP server and TexelAtlas 3D technique guide. — https://wrong.systems/</description>
+      <description>Agent-ready open-source 3D stack with a unified MCP server and llms.txt to drive six lightweight Rust/WASM engines (CAD, mesh repair/UVs, rigging, path tracing, terrain, 2D vector). — https://wrong.systems/</description>
     </item>
     <item>
       <title>Grab3D</title>

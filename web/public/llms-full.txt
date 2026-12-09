@@ -281,6 +281,7 @@
 - [Blender Assembly Skill](https://github.com/ProfRino/Blender-MCP-Assembly-Skill): Geometry-planning agent skill for Blender MCP workflows that verifies connections, primitive scaling, rotations, and object overlaps to prevent common AI modeling errors. `[open-source]`
 - [dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender): Typed Blender MCP add-on in the multi-DCC `dcc-mcp` ecosystem enabling AI agents to model, edit UVs, rig, build materials, and render scenes. `[MIT]`
 - [Sculta](https://github.com/wrong-nebula/sculta): Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender. `[GPL]`
+- [wrong.systems](https://wrong.systems/): Agent-ready open-source 3D stack with a unified MCP server and `llms.txt` to drive six lightweight Rust/WASM engines (CAD, mesh repair/UVs, rigging, path tracing, terrain, 2D vector).
 
 ### Generative 3D & ComfyUI
 
@@ -553,7 +554,6 @@
 - [Blockbench](https://blockbench.net/): Open-source low-poly and pixel-textured 3D model editor with native glTF/OBJ workflows for Blender and game engines. `[GPL]` ([Repository](https://github.com/JannisX11/blockbench))
 - [TrenchBroom](https://trenchbroom.github.io/): Open-source brush-based 3D level editor widely used for fast architectural blockouts and indie game environments exported to Blender. `[GPL]` ([Repository](https://github.com/TrenchBroom/TrenchBroom))
 - [Sweet Home 3D](https://www.sweethome3d.com/): Free interior design application for drawing floor plans, arranging furniture, and exporting 3D room layouts. `[open-source]` ([Repository](https://sourceforge.net/projects/sweethome3d/files/))
-- [wrong.systems](https://wrong.systems/): Open-source 3D stack of six lightweight pure-Rust/WASM headless engines (CAD, mesh repair/UVs, rigging/cloth, OpenPBR path tracing, procedural worlds, 2D vector) with a unified MCP server and TexelAtlas 3D technique guide.
 
 #### Mesh Processing, Retopology & Voxels
 
