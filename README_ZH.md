@@ -95,11 +95,11 @@
 
 ### [✨ 最近新增](RECENT.md)
 
+- **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP、智能体与技能`](#-mcp智能体与技能) — Lightweight pure-Rust headless B-rep 3D modeling engine… _(12月9日)_
+- **[wrong.systems](https://wrong.systems/)** [`3D工具`](#-3d工具) — Open-source 3D stack of six lightweight pure-Rust/WASM… _(12月9日)_
 - **[Grab3D](https://grab3d.com)** [`3D模型`](#-3d模型) — 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads… _(12月8日)_
 - **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`3D模型`](#-3d模型) — Library of 8,500+ free CC0 3D models in GLB format… _(12月8日)_
 - **[Sofa3D Furniture Models](https://www.sofa3d.com/3d-models)** [`3D模型`](#-3d模型) — Download furniture and decor models with real-world… _(12月3日)_
-- **[GLSL Studies](https://github.com/gokayfem/glsl-studies)** [`各种工具`](#-各种工具) — Collection of 454 procedural graphics studies in GLSL ES 3.00… _(12月1日)_
-- **[Polyfork](https://polyfork.dev/)** [`3D模型`](#-3d模型) — Library of 3,600+ free parametric low-poly 3D models and themed… _(11月30日)_
 
 <!-- RECENT:END -->
 
@@ -363,6 +363,7 @@
 - [bpy-dev/blender-mcp](https://github.com/bpy-dev/blender-mcp)：增强型 Blender MCP 发行版，提供独立 `bpy` 执行、运行时 API 文档检索及基准测试工具。![][gpl]
 - [Blender Assembly Skill](https://github.com/ProfRino/Blender-MCP-Assembly-Skill)：专为 Blender MCP 工作流打造的几何装配规划智能体技能，可校验连接关系、基本体缩放、旋转和重叠问题以减少 AI 建模错误。
 - [dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender)：隶属多 DCC 生态 `dcc-mcp` 的强类型 Blender MCP 插件，支持 AI 智能体完成建模、UV 编辑、绑定、材质构建和渲染。![][mit]
+- [Sculta](https://github.com/wrong-nebula/sculta) : Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender. ![][gpl]
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
 
@@ -622,6 +623,7 @@
     - [Blockbench](https://blockbench.net/)：免费开源的低多边形与像素贴图 3D 建模编辑器，原生支持 glTF/OBJ 导出至 Blender 与游戏引擎。[![][repo]](https://github.com/JannisX11/blockbench) ![][gpl]
     - [TrenchBroom](https://trenchbroom.github.io/)：开源笔刷式（Brush-based）3D 关卡编辑器，广泛用于快速建筑白模搭建与独立游戏场景设计并导出至 Blender。[![][repo]](https://github.com/TrenchBroom/TrenchBroom) ![][gpl]
     - [Sweet Home 3D](https://www.sweethome3d.com/)：免费的室内设计应用程序，支持绘制户型图、布置家具并导出 3D 室内空间模型。[![][repo]](https://sourceforge.net/projects/sweethome3d/files/)
+    - [wrong.systems](https://wrong.systems/) : Open-source 3D stack of six lightweight pure-Rust/WASM headless engines (CAD, mesh repair/UVs, rigging/cloth, OpenPBR path tracing, procedural worlds, 2D vector) with a unified MCP server and TexelAtlas 3D technique guide.
 - 网格处理、重拓扑与体素：
     - [MeshLab](https://www.meshlab.net/)：用于处理、清理和转换 3D 三角网格的开源系统。[![][repo]](https://github.com/cnr-isti-vclab/meshlab)
     - [CloudCompare](https://www.cloudcompare.org/)：开源 3D 点云与三角网格处理套件，广泛用于扫描对齐、比对检测与网格简化。[![][repo]](https://github.com/CloudCompare/CloudCompare) ![][gpl]

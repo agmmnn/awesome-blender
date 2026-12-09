@@ -1,6 +1,6 @@
 # Standalone
 
-> 77 curated entries across 6 categories. Index: https://awesome-blender.vercel.app/llms.txt
+> 78 curated entries across 6 categories. Index: https://awesome-blender.vercel.app/llms.txt
 
 ## 3D Tools
 
@@ -11,6 +11,7 @@
 - [Blockbench](https://blockbench.net/): Open-source low-poly and pixel-textured 3D model editor with native glTF/OBJ workflows for Blender and game engines. `[GPL]` ([Repository](https://github.com/JannisX11/blockbench))
 - [TrenchBroom](https://trenchbroom.github.io/): Open-source brush-based 3D level editor widely used for fast architectural blockouts and indie game environments exported to Blender. `[GPL]` ([Repository](https://github.com/TrenchBroom/TrenchBroom))
 - [Sweet Home 3D](https://www.sweethome3d.com/): Free interior design application for drawing floor plans, arranging furniture, and exporting 3D room layouts. `[open-source]` ([Repository](https://sourceforge.net/projects/sweethome3d/files/))
+- [wrong.systems](https://wrong.systems/): Open-source 3D stack of six lightweight pure-Rust/WASM headless engines (CAD, mesh repair/UVs, rigging/cloth, OpenPBR path tracing, procedural worlds, 2D vector) with a unified MCP server and TexelAtlas 3D technique guide.
 
 ### Mesh Processing, Retopology & Voxels
 

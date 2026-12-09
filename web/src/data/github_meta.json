@@ -1,24 +1,24 @@
 {
   "ad-si/awesome-3d-printing": {
-    "stars": 2190,
+    "stars": 2191,
     "pushedAt": "2026-11-25",
     "customOgImage": null,
     "isArchived": false
   },
   "addam/Export-Paper-Model-from-Blender": {
-    "stars": 447,
+    "stars": 448,
     "pushedAt": "2026-05-26",
     "customOgImage": null,
     "isArchived": false
   },
   "agmmnn/awesome-blender": {
-    "stars": 7897,
-    "pushedAt": "2026-12-08",
+    "stars": 7912,
+    "pushedAt": "2026-12-09",
     "customOgImage": "https://repository-images.githubusercontent.com/234972124/23ae135d-fe2c-49a9-a363-7f8a7cfa2282",
     "isArchived": false
   },
   "ahujasid/mcp-for-blender": {
-    "stars": 37928,
+    "stars": 38037,
     "pushedAt": "2026-12-08",
     "customOgImage": null,
     "isArchived": false
@@ -30,7 +30,7 @@
     "isArchived": false
   },
   "AIGODLIKE/ComfyUI-BlenderAI-node": {
-    "stars": 1612,
+    "stars": 1613,
     "pushedAt": "2025-11-28",
     "customOgImage": null,
     "isArchived": false
@@ -42,7 +42,7 @@
     "isArchived": false
   },
   "alessandro-zomparelli/tissue": {
-    "stars": 1104,
+    "stars": 1105,
     "pushedAt": "2026-10-31",
     "customOgImage": null,
     "isArchived": false
@@ -54,14 +54,14 @@
     "isArchived": false
   },
   "alexjhetherington/anvil-level-design": {
-    "stars": 698,
+    "stars": 701,
     "pushedAt": "2026-11-26",
     "customOgImage": null,
     "isArchived": false
   },
   "alicevision/meshroom": {
-    "stars": 13143,
-    "pushedAt": "2026-12-08",
+    "stars": 13148,
+    "pushedAt": "2026-12-09",
     "customOgImage": "https://repository-images.githubusercontent.com/34405381/7260dde2-2359-4753-8ce0-204f7e37cbbc",
     "isArchived": false
   },
@@ -78,49 +78,49 @@
     "isArchived": false
   },
   "apekshik/anymachine": {
-    "stars": 1558,
+    "stars": 1563,
     "pushedAt": "2026-11-28",
     "customOgImage": null,
     "isArchived": false
   },
   "apekshik/anyscene": {
-    "stars": 539,
+    "stars": 540,
     "pushedAt": "2026-11-04",
     "customOgImage": null,
     "isArchived": false
   },
   "armory3d/armorpaint": {
-    "stars": 5567,
-    "pushedAt": "2026-12-08",
+    "stars": 5570,
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
   "armory3d/armory": {
-    "stars": 5567,
-    "pushedAt": "2026-12-08",
+    "stars": 5570,
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
   "artellblender/springbones": {
-    "stars": 835,
+    "stars": 836,
     "pushedAt": "2026-03-29",
     "customOgImage": null,
     "isArchived": false
   },
   "ArthurBrussee/brush": {
-    "stars": 5469,
+    "stars": 5472,
     "pushedAt": "2026-12-08",
     "customOgImage": null,
     "isArchived": false
   },
   "audacity/audacity": {
-    "stars": 19288,
-    "pushedAt": "2026-12-08",
+    "stars": 19299,
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
   "BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset": {
-    "stars": 3414,
+    "stars": 3416,
     "pushedAt": "2023-07-04",
     "customOgImage": null,
     "isArchived": false
@@ -145,12 +145,12 @@
   },
   "Bforartists/Bforartists": {
     "stars": 831,
-    "pushedAt": "2026-12-08",
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
   "Bingeljell/image-to-3dlab": {
-    "stars": 1392,
+    "stars": 1395,
     "pushedAt": "2026-12-05",
     "customOgImage": "https://repository-images.githubusercontent.com/1320384572/0b642558-002b-43bf-a0b4-32c1b159c905",
     "isArchived": false
@@ -198,26 +198,26 @@
     "isArchived": false
   },
   "carson-katri/dream-textures": {
-    "stars": 8293,
+    "stars": 8296,
     "pushedAt": "2026-09-17",
     "customOgImage": "https://repository-images.githubusercontent.com/534330590/bed2feee-70e9-45a2-ab7c-9c09aaed9eac",
     "isArchived": false
   },
   "CGCookie/retopoflow": {
-    "stars": 3391,
+    "stars": 3393,
     "pushedAt": "2026-12-07",
     "customOgImage": null,
     "isArchived": false
   },
   "chr15m/jsfxr": {
-    "stars": 487,
+    "stars": 488,
     "pushedAt": "2026-05-05",
     "customOgImage": null,
     "isArchived": false
   },
   "CloudCompare/CloudCompare": {
-    "stars": 4922,
-    "pushedAt": "2026-12-08",
+    "stars": 4924,
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
@@ -228,7 +228,7 @@
     "isArchived": false
   },
   "colmap/colmap": {
-    "stars": 13399,
+    "stars": 13402,
     "pushedAt": "2026-12-08",
     "customOgImage": null,
     "isArchived": false
@@ -252,7 +252,7 @@
     "isArchived": false
   },
   "danielboxer/UVgami": {
-    "stars": 307,
+    "stars": 309,
     "pushedAt": "2026-12-01",
     "customOgImage": "https://repository-images.githubusercontent.com/586395538/77fe22a8-fff4-4bfe-8638-40f019039ea2",
     "isArchived": false
@@ -265,7 +265,7 @@
   },
   "dcc-mcp/dcc-mcp-blender": {
     "stars": 78,
-    "pushedAt": "2026-12-08",
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
@@ -282,7 +282,7 @@
     "isArchived": false
   },
   "dfranx/SHADERed": {
-    "stars": 4816,
+    "stars": 4815,
     "pushedAt": "2023-09-22",
     "customOgImage": "https://repository-images.githubusercontent.com/149930721/5151b700-9afb-11ea-8f42-4d77299a7301",
     "isArchived": false
@@ -294,25 +294,25 @@
     "isArchived": false
   },
   "dillongoostudios/goo-engine": {
-    "stars": 1519,
+    "stars": 1522,
     "pushedAt": "2026-11-24",
     "customOgImage": null,
     "isArchived": false
   },
   "DLR-RM/BlenderProc": {
-    "stars": 3846,
+    "stars": 3848,
     "pushedAt": "2026-01-20",
     "customOgImage": "https://repository-images.githubusercontent.com/214165016/442e6580-96c0-11ea-9394-3eee6cda8bde",
     "isArchived": false
   },
   "domlysz/BlenderGIS": {
-    "stars": 9827,
+    "stars": 9830,
     "pushedAt": "2025-12-20",
     "customOgImage": null,
     "isArchived": false
   },
   "EatTheFuture/camera_shakify": {
-    "stars": 1289,
+    "stars": 1290,
     "pushedAt": "2026-02-07",
     "customOgImage": null,
     "isArchived": false
@@ -324,7 +324,7 @@
     "isArchived": false
   },
   "EL4CTEO/blender-skills": {
-    "stars": 5268,
+    "stars": 5384,
     "pushedAt": "2026-12-07",
     "customOgImage": null,
     "isArchived": false
@@ -360,13 +360,13 @@
     "isArchived": false
   },
   "f3d-app/f3d": {
-    "stars": 5170,
+    "stars": 5172,
     "pushedAt": "2026-12-08",
     "customOgImage": "https://repository-images.githubusercontent.com/241178673/63e48b80-cc25-11ea-8f2e-19543d1f0221",
     "isArchived": false
   },
   "facebookresearch/audiocraft": {
-    "stars": 24012,
+    "stars": 24013,
     "pushedAt": "2026-03-03",
     "customOgImage": null,
     "isArchived": false
@@ -384,19 +384,19 @@
     "isArchived": false
   },
   "franMarz/TexTools-Blender": {
-    "stars": 2408,
+    "stars": 2409,
     "pushedAt": "2024-12-02",
     "customOgImage": null,
     "isArchived": false
   },
   "FreeCAD/FreeCAD": {
-    "stars": 36335,
-    "pushedAt": "2026-12-08",
+    "stars": 36374,
+    "pushedAt": "2026-12-09",
     "customOgImage": "https://repository-images.githubusercontent.com/5736080/982c5fba-1a6f-4547-a430-96fbb275e6d0",
     "isArchived": false
   },
   "freemocap/freemocap": {
-    "stars": 10996,
+    "stars": 11000,
     "pushedAt": "2026-12-02",
     "customOgImage": null,
     "isArchived": false
@@ -408,7 +408,7 @@
     "isArchived": false
   },
   "ggambetta/computer-graphics-from-scratch": {
-    "stars": 1321,
+    "stars": 1322,
     "pushedAt": "2025-09-13",
     "customOgImage": null,
     "isArchived": false
@@ -420,7 +420,7 @@
     "isArchived": false
   },
   "gokayfem/glsl-studies": {
-    "stars": 1402,
+    "stars": 1413,
     "pushedAt": "2026-12-07",
     "customOgImage": null,
     "isArchived": false
@@ -432,7 +432,7 @@
     "isArchived": false
   },
   "google-research/kubric": {
-    "stars": 2870,
+    "stars": 2871,
     "pushedAt": "2026-05-21",
     "customOgImage": null,
     "isArchived": false
@@ -451,18 +451,18 @@
   },
   "grizzlypeak3d/DJV": {
     "stars": 1180,
-    "pushedAt": "2026-12-08",
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
   "guillaumechereau/goxel": {
-    "stars": 3269,
+    "stars": 3272,
     "pushedAt": "2026-07-26",
     "customOgImage": null,
     "isArchived": false
   },
   "hkchengrex/MMAudio": {
-    "stars": 2387,
+    "stars": 2388,
     "pushedAt": "2026-02-23",
     "customOgImage": null,
     "isArchived": false
@@ -511,19 +511,19 @@
   },
   "Iconem/blender_ogc3dtiles": {
     "stars": 22,
-    "pushedAt": "2026-12-08",
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
   "ifBars/blender-agent-studio": {
-    "stars": 140,
-    "pushedAt": "2026-12-06",
+    "stars": 141,
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
   "IfcOpenShell/IfcOpenShell": {
-    "stars": 3032,
-    "pushedAt": "2026-12-08",
+    "stars": 3037,
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
@@ -534,13 +534,13 @@
     "isArchived": false
   },
   "jangtrinh/design-os-3d-blender": {
-    "stars": 141,
-    "pushedAt": "2026-12-08",
+    "stars": 143,
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
   "JannisX11/blockbench": {
-    "stars": 6318,
+    "stars": 6325,
     "pushedAt": "2026-12-07",
     "customOgImage": "https://repository-images.githubusercontent.com/93747383/44c9efb5-4899-4048-851a-eb19aace86f0",
     "isArchived": false
@@ -582,7 +582,7 @@
     "isArchived": false
   },
   "Justin-sky/ai-art-engine": {
-    "stars": 309,
+    "stars": 310,
     "pushedAt": "2026-11-26",
     "customOgImage": null,
     "isArchived": false
@@ -606,8 +606,8 @@
     "isArchived": true
   },
   "KDE/krita": {
-    "stars": 10906,
-    "pushedAt": "2026-12-08",
+    "stars": 10915,
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
@@ -624,13 +624,13 @@
     "isArchived": false
   },
   "ksami/QRemeshify": {
-    "stars": 1295,
+    "stars": 1297,
     "pushedAt": "2024-10-08",
     "customOgImage": null,
     "isArchived": false
   },
   "leukbaars/DreamUV": {
-    "stars": 1821,
+    "stars": 1822,
     "pushedAt": "2026-04-17",
     "customOgImage": null,
     "isArchived": false
@@ -643,18 +643,18 @@
   },
   "lovasoa/dezoomify": {
     "stars": 866,
-    "pushedAt": "2026-12-08",
+    "pushedAt": "2026-12-09",
     "customOgImage": "https://repository-images.githubusercontent.com/15501798/3a1eb800-315e-11ea-9e38-c8dbec8ce358",
     "isArchived": false
   },
   "LuxCoreRender/LuxCore": {
     "stars": 1355,
-    "pushedAt": "2026-12-05",
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
   "makehumancommunity/mpfb2": {
-    "stars": 844,
+    "stars": 846,
     "pushedAt": "2026-12-05",
     "customOgImage": null,
     "isArchived": false
@@ -679,7 +679,7 @@
   },
   "mintdotgg/free-3d-models": {
     "stars": 0,
-    "pushedAt": "2026-12-08",
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
@@ -690,8 +690,8 @@
     "isArchived": false
   },
   "Mixar-AI/mixar-app": {
-    "stars": 645,
-    "pushedAt": "2026-12-08",
+    "stars": 648,
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
@@ -744,8 +744,8 @@
     "isArchived": false
   },
   "NatronGitHub/Natron": {
-    "stars": 5819,
-    "pushedAt": "2026-12-08",
+    "stars": 5821,
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
@@ -756,19 +756,19 @@
     "isArchived": false
   },
   "nerfstudio-project/gsplat": {
-    "stars": 6029,
+    "stars": 6031,
     "pushedAt": "2026-12-03",
     "customOgImage": "https://repository-images.githubusercontent.com/683223775/8692bf1c-2f61-4d5a-b548-f68e71449d68",
     "isArchived": false
   },
   "nerfstudio-project/nerfstudio": {
-    "stars": 12318,
+    "stars": 12317,
     "pushedAt": "2025-07-29",
     "customOgImage": "https://repository-images.githubusercontent.com/498449014/8e81d571-8f06-4801-9a95-244294990473",
     "isArchived": false
   },
   "neutraltone/awesome-stock-resources": {
-    "stars": 14924,
+    "stars": 14927,
     "pushedAt": "2026-02-11",
     "customOgImage": null,
     "isArchived": false
@@ -780,20 +780,20 @@
     "isArchived": false
   },
   "nidorx/matcaps": {
-    "stars": 3414,
+    "stars": 3416,
     "pushedAt": "2025-10-13",
     "customOgImage": "https://repository-images.githubusercontent.com/223796982/4acf3a80-1250-11ea-90b4-877cb5ea7693",
     "isArchived": false
   },
   "nkallen/plasticity": {
-    "stars": 3419,
+    "stars": 3420,
     "pushedAt": "2026-12-04",
     "customOgImage": null,
     "isArchived": false
   },
   "nortikin/sverchok": {
-    "stars": 2600,
-    "pushedAt": "2026-12-08",
+    "stars": 2601,
+    "pushedAt": "2026-12-09",
     "customOgImage": "https://repository-images.githubusercontent.com/13890450/e1c28100-d680-11ea-9b74-400f7e1b0263",
     "isArchived": false
   },
@@ -846,7 +846,7 @@
     "isArchived": false
   },
   "patch-gg/anymove": {
-    "stars": 718,
+    "stars": 719,
     "pushedAt": "2026-11-13",
     "customOgImage": null,
     "isArchived": false
@@ -864,20 +864,20 @@
     "isArchived": false
   },
   "playcanvas/supersplat": {
-    "stars": 10785,
+    "stars": 10791,
     "pushedAt": "2026-12-07",
     "customOgImage": "https://repository-images.githubusercontent.com/707265118/f42dba0a-ced5-43fb-8579-a8e8c6c39b19",
     "isArchived": false
   },
   "princeton-vl/infinigen": {
-    "stars": 7535,
+    "stars": 7538,
     "pushedAt": "2026-11-11",
     "customOgImage": null,
     "isArchived": false
   },
   "prman-pixar/RenderManForBlender": {
-    "stars": 860,
-    "pushedAt": "2026-12-08",
+    "stars": 861,
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
@@ -888,7 +888,7 @@
     "isArchived": false
   },
   "ProfRino/Blender-MCP-Assembly-Skill": {
-    "stars": 115,
+    "stars": 118,
     "pushedAt": "2026-05-25",
     "customOgImage": null,
     "isArchived": false
@@ -912,7 +912,7 @@
     "isArchived": false
   },
   "REDxEYE/SourceIO": {
-    "stars": 1007,
+    "stars": 1008,
     "pushedAt": "2026-12-08",
     "customOgImage": null,
     "isArchived": false
@@ -930,19 +930,19 @@
     "isArchived": false
   },
   "rlguy/Blender-FLIP-Fluids": {
-    "stars": 1997,
+    "stars": 1998,
     "pushedAt": "2026-11-10",
     "customOgImage": null,
     "isArchived": false
   },
   "RodZill4/material-maker": {
-    "stars": 6426,
+    "stars": 6444,
     "pushedAt": "2026-12-05",
     "customOgImage": "https://repository-images.githubusercontent.com/141905920/177bc2b6-b69a-451a-81b3-bc9e1c5f46f8",
     "isArchived": false
   },
   "rtmandreyev/construct": {
-    "stars": 198,
+    "stars": 208,
     "pushedAt": "2026-11-24",
     "customOgImage": "https://repository-images.githubusercontent.com/1431950299/e2e6951f-23de-44fa-8db6-21d37a0af156",
     "isArchived": false
@@ -954,7 +954,7 @@
     "isArchived": false
   },
   "sakalond/ComfyUI-LATO2": {
-    "stars": 62,
+    "stars": 63,
     "pushedAt": "2026-11-03",
     "customOgImage": null,
     "isArchived": false
@@ -984,7 +984,7 @@
     "isArchived": false
   },
   "scenario-labs/blender-plugin": {
-    "stars": 1907,
+    "stars": 1924,
     "pushedAt": "2026-12-04",
     "customOgImage": "https://repository-images.githubusercontent.com/1351289337/cb81a0f3-8e6b-49f3-b500-b5d06f2ac10a",
     "isArchived": false
@@ -996,7 +996,7 @@
     "isArchived": false
   },
   "seehiong/blender-mcp-bridge": {
-    "stars": 154,
+    "stars": 155,
     "pushedAt": "2026-09-13",
     "customOgImage": null,
     "isArchived": false
@@ -1044,19 +1044,19 @@
     "isArchived": false
   },
   "ssloy/tinyrenderer": {
-    "stars": 24616,
+    "stars": 24619,
     "pushedAt": "2026-07-29",
     "customOgImage": null,
     "isArchived": false
   },
   "storytold/craft-launcher": {
-    "stars": 5960,
-    "pushedAt": "2026-12-08",
+    "stars": 5974,
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
   "strike-digital/node_pie": {
-    "stars": 189,
+    "stars": 187,
     "pushedAt": "2026-10-29",
     "customOgImage": "https://repository-images.githubusercontent.com/501229751/1493a710-9231-4eb0-a3ab-4c8fda9b1993",
     "isArchived": false
@@ -1074,7 +1074,7 @@
     "isArchived": false
   },
   "Tencent-Hunyuan/Hunyuan3D-2": {
-    "stars": 15713,
+    "stars": 15724,
     "pushedAt": "2025-10-28",
     "customOgImage": null,
     "isArchived": false
@@ -1086,7 +1086,7 @@
     "isArchived": false
   },
   "the3dadvantage/Modeling-Cloth": {
-    "stars": 251,
+    "stars": 252,
     "pushedAt": "2026-09-28",
     "customOgImage": null,
     "isArchived": false
@@ -1123,7 +1123,7 @@
   },
   "TripoGrowthLab/awesome-astra-prompts": {
     "stars": 415,
-    "pushedAt": "2026-12-08",
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
@@ -1140,7 +1140,7 @@
     "isArchived": false
   },
   "ucupumar/ucupaint": {
-    "stars": 2362,
+    "stars": 2363,
     "pushedAt": "2026-12-08",
     "customOgImage": null,
     "isArchived": false
@@ -1153,7 +1153,7 @@
   },
   "UPBGE/upbge": {
     "stars": 1886,
-    "pushedAt": "2026-12-08",
+    "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
   },
@@ -1164,7 +1164,7 @@
     "isArchived": false
   },
   "VAST-AI-Research/UniRig": {
-    "stars": 2526,
+    "stars": 2532,
     "pushedAt": "2026-06-04",
     "customOgImage": null,
     "isArchived": false
@@ -1200,7 +1200,7 @@
     "isArchived": false
   },
   "waylow/boneWidget": {
-    "stars": 211,
+    "stars": 212,
     "pushedAt": "2026-11-08",
     "customOgImage": null,
     "isArchived": false
@@ -1218,7 +1218,7 @@
     "isArchived": false
   },
   "wjakob/instant-meshes": {
-    "stars": 6335,
+    "stars": 6336,
     "pushedAt": "2022-01-03",
     "customOgImage": null,
     "isArchived": false
@@ -1229,14 +1229,20 @@
     "customOgImage": null,
     "isArchived": false
   },
+  "wrong-nebula/sculta": {
+    "stars": 15025,
+    "pushedAt": "2026-12-09",
+    "customOgImage": null,
+    "isArchived": false
+  },
   "xavier150/Blender-For-UnrealEngine-Addons": {
-    "stars": 2746,
+    "stars": 2747,
     "pushedAt": "2026-12-08",
     "customOgImage": null,
     "isArchived": false
   },
   "zju3dv/GVHMR": {
-    "stars": 2366,
+    "stars": 2370,
     "pushedAt": "2026-09-15",
     "customOgImage": null,
     "isArchived": false

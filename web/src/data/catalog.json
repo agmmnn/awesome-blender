@@ -4,21 +4,21 @@
     "totalSections": 6,
     "totalCategories": 44,
     "totalSubgroups": 69,
-    "totalEntries": 600,
+    "totalEntries": 602,
     "entryKinds": {
-      "item": 546,
+      "item": 548,
       "collection": 15,
       "quick-link": 6,
       "social-handle": 33
     },
-    "totalContentUrls": 824,
-    "uniqueContentUrls": 820,
+    "totalContentUrls": 826,
+    "uniqueContentUrls": 822,
     "paidEntries": 31,
-    "freeEntries": 569,
-    "uniqueGithubRepos": 206,
+    "freeEntries": 571,
+    "uniqueGithubRepos": 207,
     "uniqueBlenderExtensions": 54,
     "licenseCounts": {
-      "gpl": 65,
+      "gpl": 66,
       "mit": 27,
       "zero": 25,
       "cc": 7,
@@ -27,8 +27,8 @@
     "platformCounts": {
       "gumroad": 18,
       "superhive": 18,
-      "github": 206,
-      "open-source": 225,
+      "github": 207,
+      "open-source": 226,
       "extensions": 54,
       "youtube": 107,
       "gitlab": 3,
@@ -8038,6 +8038,45 @@
               "githubRepo": "dcc-mcp/dcc-mcp-blender",
               "blenderExtensionId": null,
               "addedAt": "2026-11-18"
+            },
+            {
+              "id": "L366-sculta",
+              "line": 366,
+              "kind": "item",
+              "sectionId": "ai-mcp",
+              "categoryId": "ai-mcp/mcp-agents-skills",
+              "subgroupId": null,
+              "subgroup": null,
+              "title": {
+                "en": "Sculta",
+                "zh": "Sculta"
+              },
+              "url": "https://github.com/wrong-nebula/sculta",
+              "description": {
+                "en": "Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender.",
+                "zh": "Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender."
+              },
+              "descriptionMd": {
+                "en": "Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender.",
+                "zh": "Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender."
+              },
+              "secondaryLinks": [],
+              "allUrls": [
+                "https://github.com/wrong-nebula/sculta"
+              ],
+              "isPaid": false,
+              "isFree": true,
+              "licenses": [
+                "gpl"
+              ],
+              "mediaType": null,
+              "platforms": [
+                "github",
+                "open-source"
+              ],
+              "githubRepo": "wrong-nebula/sculta",
+              "blenderExtensionId": null,
+              "addedAt": "2026-12-09"
             }
           ]
         },
@@ -8045,7 +8084,7 @@
           "id": "ai-mcp/generative-3d-comfyui",
           "slug": "generative-3d-comfyui",
           "sectionId": "ai-mcp",
-          "line": 369,
+          "line": 370,
           "emoji": "🎨",
           "title": {
             "en": "Generative 3D & ComfyUI",
@@ -8056,8 +8095,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L371-comfyui-blenderai-node",
-              "line": 371,
+              "id": "L372-comfyui-blenderai-node",
+              "line": 372,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8095,8 +8134,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L372-blenderaistudio",
-              "line": 372,
+              "id": "L373-blenderaistudio",
+              "line": 373,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8134,8 +8173,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L373-comfyui-blender",
-              "line": 373,
+              "id": "L374-comfyui-blender",
+              "line": 374,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8171,8 +8210,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L374-scenario-for-blender",
-              "line": 374,
+              "id": "L375-scenario-for-blender",
+              "line": 375,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8210,8 +8249,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L375-falai-for-blender",
-              "line": 375,
+              "id": "L376-falai-for-blender",
+              "line": 376,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8249,8 +8288,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L376-unirig",
-              "line": 376,
+              "id": "L377-unirig",
+              "line": 377,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8288,8 +8327,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L377-tripo-3d-for-blender",
-              "line": 377,
+              "id": "L378-tripo-3d-for-blender",
+              "line": 378,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8327,8 +8366,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L378-meshy-for-blender",
-              "line": 378,
+              "id": "L379-meshy-for-blender",
+              "line": 379,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8361,8 +8400,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L379-trellisblender",
-              "line": 379,
+              "id": "L380-trellisblender",
+              "line": 380,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8417,8 +8456,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L380-hunyuan3d-2",
-              "line": 380,
+              "id": "L381-hunyuan3d-2",
+              "line": 381,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8454,8 +8493,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L381-comfyui-hunyuan3d-2-1",
-              "line": 381,
+              "id": "L382-comfyui-hunyuan3d-2-1",
+              "line": 382,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8501,8 +8540,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L382-comfyui-lato2",
-              "line": 382,
+              "id": "L383-comfyui-lato2",
+              "line": 383,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8540,8 +8579,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L383-assetfurnace",
-              "line": 383,
+              "id": "L384-assetfurnace",
+              "line": 384,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8577,8 +8616,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L384-anymove",
-              "line": 384,
+              "id": "L385-anymove",
+              "line": 385,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8614,8 +8653,8 @@
               "addedAt": "2026-11-19"
             },
             {
-              "id": "L385-trompe",
-              "line": 385,
+              "id": "L386-trompe",
+              "line": 386,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8651,8 +8690,8 @@
               "addedAt": "2026-11-19"
             },
             {
-              "id": "L386-potemkin-3d",
-              "line": 386,
+              "id": "L387-potemkin-3d",
+              "line": 387,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8698,8 +8737,8 @@
               "addedAt": "2026-11-19"
             },
             {
-              "id": "L387-dream-textures",
-              "line": 387,
+              "id": "L388-dream-textures",
+              "line": 388,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8737,8 +8776,8 @@
               "addedAt": "2022-09-26"
             },
             {
-              "id": "L388-ai-render",
-              "line": 388,
+              "id": "L389-ai-render",
+              "line": 389,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8774,8 +8813,8 @@
               "addedAt": "2022-10-30"
             },
             {
-              "id": "L389-pallaidium",
-              "line": 389,
+              "id": "L390-pallaidium",
+              "line": 390,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/generative-3d-comfyui",
@@ -8818,7 +8857,7 @@
           "id": "ai-mcp/synthetic-data-benchmarks",
           "slug": "synthetic-data-benchmarks",
           "sectionId": "ai-mcp",
-          "line": 393,
+          "line": 394,
           "emoji": "🔬",
           "title": {
             "en": "Synthetic Data & Benchmarks",
@@ -8829,7 +8868,7 @@
           "subgroups": [
             {
               "id": "synthetic-data-vision-ai",
-              "line": 395,
+              "line": 396,
               "title": {
                 "en": "Synthetic Data & Vision AI",
                 "zh": "合成数据与视觉 AI"
@@ -8839,7 +8878,7 @@
             },
             {
               "id": "benchmarks-prompts",
-              "line": 400,
+              "line": 401,
               "title": {
                 "en": "Benchmarks & Prompts",
                 "zh": "基准测试与提示词"
@@ -8850,8 +8889,8 @@
           ],
           "entries": [
             {
-              "id": "L396-blenderproc",
-              "line": 396,
+              "id": "L397-blenderproc",
+              "line": 397,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/synthetic-data-benchmarks",
@@ -8892,8 +8931,8 @@
               "addedAt": "2022-04-29"
             },
             {
-              "id": "L397-blendersynth",
-              "line": 397,
+              "id": "L398-blendersynth",
+              "line": 398,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/synthetic-data-benchmarks",
@@ -8932,8 +8971,8 @@
               "addedAt": "2023-10-30"
             },
             {
-              "id": "L398-kubric",
-              "line": 398,
+              "id": "L399-kubric",
+              "line": 399,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/synthetic-data-benchmarks",
@@ -8972,8 +9011,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L399-sceneweaver",
-              "line": 399,
+              "id": "L400-sceneweaver",
+              "line": 400,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/synthetic-data-benchmarks",
@@ -9012,8 +9051,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L401-blenderworld",
-              "line": 401,
+              "id": "L402-blenderworld",
+              "line": 402,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/synthetic-data-benchmarks",
@@ -9054,8 +9093,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L402-blendergym",
-              "line": 402,
+              "id": "L403-blendergym",
+              "line": 403,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/synthetic-data-benchmarks",
@@ -9094,8 +9133,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L403-blenderalchemy",
-              "line": 403,
+              "id": "L404-blenderalchemy",
+              "line": 404,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/synthetic-data-benchmarks",
@@ -9134,8 +9173,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L404-blender-ai-arena",
-              "line": 404,
+              "id": "L405-blender-ai-arena",
+              "line": 405,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/synthetic-data-benchmarks",
@@ -9171,8 +9210,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L405-awesome-astra-prompts",
-              "line": 405,
+              "id": "L406-awesome-astra-prompts",
+              "line": 406,
               "kind": "item",
               "sectionId": "ai-mcp",
               "categoryId": "ai-mcp/synthetic-data-benchmarks",
@@ -9216,7 +9255,7 @@
     },
     {
       "id": "resources",
-      "line": 411,
+      "line": 412,
       "emoji": "📦",
       "title": {
         "en": "Resources",
@@ -9228,7 +9267,7 @@
           "id": "resources/3d-models",
           "slug": "3d-models",
           "sectionId": "resources",
-          "line": 413,
+          "line": 414,
           "emoji": "🎠",
           "title": {
             "en": "3D Models",
@@ -9239,7 +9278,7 @@
           "subgroups": [
             {
               "id": "free-cc0-3d-asset-libraries",
-              "line": 415,
+              "line": 416,
               "title": {
                 "en": "Free & CC0 3D Asset Libraries",
                 "zh": "免费与 CC0 3D 资产库"
@@ -9249,7 +9288,7 @@
             },
             {
               "id": "marketplaces-mixed-license-hubs",
-              "line": 429,
+              "line": 430,
               "title": {
                 "en": "Marketplaces & Mixed-License Hubs",
                 "zh": "资产市场与综合模型库"
@@ -9259,7 +9298,7 @@
             },
             {
               "id": "scanned-models",
-              "line": 441,
+              "line": 442,
               "title": {
                 "en": "Scanned Models",
                 "zh": "扫描模型"
@@ -9269,7 +9308,7 @@
             },
             {
               "id": "various-models-test-meshes",
-              "line": 447,
+              "line": 448,
               "title": {
                 "en": "Various Models & Test Meshes",
                 "zh": "各类模型与测试网格"
@@ -9279,7 +9318,7 @@
             },
             {
               "id": "other-sites",
-              "line": 450,
+              "line": 451,
               "title": {
                 "en": "Other Sites",
                 "zh": "其他网站"
@@ -9289,7 +9328,7 @@
             },
             {
               "id": "cad-models",
-              "line": 452,
+              "line": 453,
               "title": {
                 "en": "CAD Models",
                 "zh": "CAD 模型"
@@ -9299,7 +9338,7 @@
             },
             {
               "id": "kitbash-models",
-              "line": 454,
+              "line": 455,
               "title": {
                 "en": "Kitbash Models",
                 "zh": "Kitbash 模型"
@@ -9309,7 +9348,7 @@
             },
             {
               "id": "vdb-models",
-              "line": 456,
+              "line": 457,
               "title": {
                 "en": "VDB Models",
                 "zh": "VDB 模型"
@@ -9320,8 +9359,8 @@
           ],
           "entries": [
             {
-              "id": "L416-poly-haven-models",
-              "line": 416,
+              "id": "L417-poly-haven-models",
+              "line": 417,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9369,8 +9408,8 @@
               "addedAt": "2021-09-04"
             },
             {
-              "id": "L417-thebasemeshcom",
-              "line": 417,
+              "id": "L418-thebasemeshcom",
+              "line": 418,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9408,8 +9447,8 @@
               "addedAt": "2022-11-11"
             },
             {
-              "id": "L418-kenney-3d-assets",
-              "line": 418,
+              "id": "L419-kenney-3d-assets",
+              "line": 419,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9447,8 +9486,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L419-blender-boom",
-              "line": 419,
+              "id": "L420-blender-boom",
+              "line": 420,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9496,8 +9535,8 @@
               "addedAt": "2020-02-12"
             },
             {
-              "id": "L420-chocofur-free",
-              "line": 420,
+              "id": "L421-chocofur-free",
+              "line": 421,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9545,8 +9584,8 @@
               "addedAt": "2020-06-25"
             },
             {
-              "id": "L421-greeble-town",
-              "line": 421,
+              "id": "L422-greeble-town",
+              "line": 422,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9582,8 +9621,8 @@
               "addedAt": "2026-10-31"
             },
             {
-              "id": "L422-poly-pizza",
-              "line": 422,
+              "id": "L423-poly-pizza",
+              "line": 423,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9619,8 +9658,8 @@
               "addedAt": "2022-04-29"
             },
             {
-              "id": "L423-rigmodels",
-              "line": 423,
+              "id": "L424-rigmodels",
+              "line": 424,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9656,8 +9695,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L424-nasa-3d-resources",
-              "line": 424,
+              "id": "L425-nasa-3d-resources",
+              "line": 425,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9706,8 +9745,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L425-patch-toolbox",
-              "line": 425,
+              "id": "L426-patch-toolbox",
+              "line": 426,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9743,8 +9782,8 @@
               "addedAt": "2026-11-19"
             },
             {
-              "id": "L426-polyfork",
-              "line": 426,
+              "id": "L427-polyfork",
+              "line": 427,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9780,8 +9819,8 @@
               "addedAt": "2026-11-30"
             },
             {
-              "id": "L427-grab3d",
-              "line": 427,
+              "id": "L428-grab3d",
+              "line": 428,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9829,8 +9868,8 @@
               "addedAt": "2026-12-08"
             },
             {
-              "id": "L428-mint-free-3d-models",
-              "line": 428,
+              "id": "L429-mint-free-3d-models",
+              "line": 429,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9881,8 +9920,8 @@
               "addedAt": "2026-12-08"
             },
             {
-              "id": "L430-fab-quixel-megascans",
-              "line": 430,
+              "id": "L431-fab-quixel-megascans",
+              "line": 431,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9918,8 +9957,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L431-sofa3d-furniture-models",
-              "line": 431,
+              "id": "L432-sofa3d-furniture-models",
+              "line": 432,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9957,8 +9996,8 @@
               "addedAt": "2026-12-03"
             },
             {
-              "id": "L432-sketchfab",
-              "line": 432,
+              "id": "L433-sketchfab",
+              "line": 433,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -9994,8 +10033,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L433-cgtrader",
-              "line": 433,
+              "id": "L434-cgtrader",
+              "line": 434,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10031,8 +10070,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L434-turbosquid-free",
-              "line": 434,
+              "id": "L435-turbosquid-free",
+              "line": 435,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10068,8 +10107,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L435-free3d",
-              "line": 435,
+              "id": "L436-free3d",
+              "line": 436,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10117,8 +10156,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L436-jaderealms",
-              "line": 436,
+              "id": "L437-jaderealms",
+              "line": 437,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10164,8 +10203,8 @@
               "addedAt": "2026-11-30"
             },
             {
-              "id": "L437-3d-warehouse",
-              "line": 437,
+              "id": "L438-3d-warehouse",
+              "line": 438,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10201,8 +10240,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L438-renderhub-free",
-              "line": 438,
+              "id": "L439-renderhub-free",
+              "line": 439,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10238,8 +10277,8 @@
               "addedAt": "2020-08-12"
             },
             {
-              "id": "L439-flyingarchitecture",
-              "line": 439,
+              "id": "L440-flyingarchitecture",
+              "line": 440,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10275,8 +10314,8 @@
               "addedAt": "2020-08-12"
             },
             {
-              "id": "L440-kitbash3d",
-              "line": 440,
+              "id": "L441-kitbash3d",
+              "line": 441,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10322,8 +10361,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L442-3d-digitization-smithsonian",
-              "line": 442,
+              "id": "L443-3d-digitization-smithsonian",
+              "line": 443,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10371,8 +10410,8 @@
               "addedAt": "2020-03-20"
             },
             {
-              "id": "L443-three-d-scans",
-              "line": 443,
+              "id": "L444-three-d-scans",
+              "line": 444,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10420,8 +10459,8 @@
               "addedAt": "2020-08-30"
             },
             {
-              "id": "L444-scan-the-world",
-              "line": 444,
+              "id": "L445-scan-the-world",
+              "line": 445,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10458,8 +10497,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L445-artec-3d",
-              "line": 445,
+              "id": "L446-artec-3d",
+              "line": 446,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10497,8 +10536,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L446-featured-free-scan-collections",
-              "line": 446,
+              "id": "L447-featured-free-scan-collections",
+              "line": 447,
               "kind": "collection",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10570,8 +10609,8 @@
               "addedAt": null
             },
             {
-              "id": "L448-common-3d-test-models",
-              "line": 448,
+              "id": "L449-common-3d-test-models",
+              "line": 449,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10620,8 +10659,8 @@
               "addedAt": "2020-06-25"
             },
             {
-              "id": "L449-quaterniuss-ultimate-low-poly-models-first-anima",
-              "line": 449,
+              "id": "L450-quaterniuss-ultimate-low-poly-models-first-anima",
+              "line": 450,
               "kind": "collection",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10684,8 +10723,8 @@
               "addedAt": null
             },
             {
-              "id": "L451-other-sites",
-              "line": 451,
+              "id": "L452-other-sites",
+              "line": 452,
               "kind": "collection",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10777,8 +10816,8 @@
               "addedAt": null
             },
             {
-              "id": "L453-grabcad-mcmaster-carr",
-              "line": 453,
+              "id": "L454-grabcad-mcmaster-carr",
+              "line": 454,
               "kind": "collection",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10832,8 +10871,8 @@
               "addedAt": null
             },
             {
-              "id": "L455-kitbash-models",
-              "line": 455,
+              "id": "L456-kitbash-models",
+              "line": 456,
               "kind": "collection",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10907,8 +10946,8 @@
               "addedAt": null
             },
             {
-              "id": "L457-free-vdb-simulations-by-jangafx",
-              "line": 457,
+              "id": "L458-free-vdb-simulations-by-jangafx",
+              "line": 458,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10944,8 +10983,8 @@
               "addedAt": "2020-03-13"
             },
             {
-              "id": "L458-openvdb-sample-models",
-              "line": 458,
+              "id": "L459-openvdb-sample-models",
+              "line": 459,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -10981,8 +11020,8 @@
               "addedAt": "2020-03-13"
             },
             {
-              "id": "L459-disney-animation-clouds",
-              "line": 459,
+              "id": "L460-disney-animation-clouds",
+              "line": 460,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -11018,8 +11057,8 @@
               "addedAt": "2021-10-01"
             },
             {
-              "id": "L460-community-vdb-clouds",
-              "line": 460,
+              "id": "L461-community-vdb-clouds",
+              "line": 461,
               "kind": "collection",
               "sectionId": "resources",
               "categoryId": "resources/3d-models",
@@ -11080,7 +11119,7 @@
           "id": "resources/mocap-animation",
           "slug": "mocap-animation",
           "sectionId": "resources",
-          "line": 464,
+          "line": 465,
           "emoji": "🤸🏾‍♀️",
           "title": {
             "en": "Mocap/Animation",
@@ -11091,7 +11130,7 @@
           "subgroups": [
             {
               "id": "free-mocap-animation-libraries",
-              "line": 466,
+              "line": 467,
               "title": {
                 "en": "Free Mocap & Animation Libraries",
                 "zh": "免费动作捕捉与动画库"
@@ -11101,7 +11140,7 @@
             },
             {
               "id": "ai-video-to-mocap-markerless-capture",
-              "line": 476,
+              "line": 477,
               "title": {
                 "en": "AI Video-to-Mocap & Markerless Capture",
                 "zh": "AI 视频转动作捕捉与无标记采集"
@@ -11112,8 +11151,8 @@
           ],
           "entries": [
             {
-              "id": "L467-mixamo",
-              "line": 467,
+              "id": "L468-mixamo",
+              "line": 468,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/mocap-animation",
@@ -11149,8 +11188,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L468-quaternius-universal-animation-library",
-              "line": 468,
+              "id": "L469-quaternius-universal-animation-library",
+              "line": 469,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/mocap-animation",
@@ -11188,8 +11227,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L469-cmu-motion-capture-database",
-              "line": 469,
+              "id": "L470-cmu-motion-capture-database",
+              "line": 470,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/mocap-animation",
@@ -11225,8 +11264,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L470-accad-open-motion-project",
-              "line": 470,
+              "id": "L471-accad-open-motion-project",
+              "line": 471,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/mocap-animation",
@@ -11262,8 +11301,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L471-bandai-namco-research-motiondataset",
-              "line": 471,
+              "id": "L472-bandai-namco-research-motiondataset",
+              "line": 472,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/mocap-animation",
@@ -11302,8 +11341,8 @@
               "addedAt": "2022-07-30"
             },
             {
-              "id": "L472-amass",
-              "line": 472,
+              "id": "L473-amass",
+              "line": 473,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/mocap-animation",
@@ -11339,8 +11378,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L473-rokoko-studio",
-              "line": 473,
+              "id": "L474-rokoko-studio",
+              "line": 474,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/mocap-animation",
@@ -11376,8 +11415,8 @@
               "addedAt": "2020-04-13"
             },
             {
-              "id": "L474-actorcore",
-              "line": 474,
+              "id": "L475-actorcore",
+              "line": 475,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/mocap-animation",
@@ -11413,8 +11452,8 @@
               "addedAt": "2021-04-26"
             },
             {
-              "id": "L475-turbosquid-motion-capture-sketchfab-animated",
-              "line": 475,
+              "id": "L476-turbosquid-motion-capture-sketchfab-animated",
+              "line": 476,
               "kind": "collection",
               "sectionId": "resources",
               "categoryId": "resources/mocap-animation",
@@ -11468,8 +11507,8 @@
               "addedAt": null
             },
             {
-              "id": "L477-freemocap",
-              "line": 477,
+              "id": "L478-freemocap",
+              "line": 478,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/mocap-animation",
@@ -11518,8 +11557,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L478-gvhmr",
-              "line": 478,
+              "id": "L479-gvhmr",
+              "line": 479,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/mocap-animation",
@@ -11558,8 +11597,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L479-deepmotion",
-              "line": 479,
+              "id": "L480-deepmotion",
+              "line": 480,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/mocap-animation",
@@ -11595,8 +11634,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L480-moveai",
-              "line": 480,
+              "id": "L481-moveai",
+              "line": 481,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/mocap-animation",
@@ -11632,8 +11671,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L481-plask",
-              "line": 481,
+              "id": "L482-plask",
+              "line": 482,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/mocap-animation",
@@ -11674,7 +11713,7 @@
           "id": "resources/textures",
           "slug": "textures",
           "sectionId": "resources",
-          "line": 485,
+          "line": 486,
           "emoji": "🌑",
           "title": {
             "en": "Textures",
@@ -11685,7 +11724,7 @@
           "subgroups": [
             {
               "id": "cc0-open-pbr-texture-libraries",
-              "line": 487,
+              "line": 488,
               "title": {
                 "en": "CC0 & Open PBR Texture Libraries",
                 "zh": "CC0 与免费 PBR 纹理库"
@@ -11695,7 +11734,7 @@
             },
             {
               "id": "freemium-commercial-specialized-libraries",
-              "line": 502,
+              "line": 503,
               "title": {
                 "en": "Freemium, Commercial & Specialized Libraries",
                 "zh": "商业免费专区与专项贴图库"
@@ -11705,7 +11744,7 @@
             },
             {
               "id": "other-collections",
-              "line": 513,
+              "line": 514,
               "title": {
                 "en": "Other Collections",
                 "zh": "其他纹理合集"
@@ -11716,8 +11755,8 @@
           ],
           "entries": [
             {
-              "id": "L488-poly-haven-textures",
-              "line": 488,
+              "id": "L489-poly-haven-textures",
+              "line": 489,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -11765,8 +11804,8 @@
               "addedAt": "2021-09-04"
             },
             {
-              "id": "L489-ambientcg",
-              "line": 489,
+              "id": "L490-ambientcg",
+              "line": 490,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -11814,8 +11853,8 @@
               "addedAt": "2021-10-01"
             },
             {
-              "id": "L490-cgbookcase",
-              "line": 490,
+              "id": "L491-cgbookcase",
+              "line": 491,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -11863,8 +11902,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L491-3dassetsone",
-              "line": 491,
+              "id": "L492-3dassetsone",
+              "line": 492,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -11900,8 +11939,8 @@
               "addedAt": "2021-10-01"
             },
             {
-              "id": "L492-3dtexturesme",
-              "line": 492,
+              "id": "L493-3dtexturesme",
+              "line": 493,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -11949,8 +11988,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L493-cc0-materials",
-              "line": 493,
+              "id": "L494-cc0-materials",
+              "line": 494,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -11998,8 +12037,8 @@
               "addedAt": "2026-11-17"
             },
             {
-              "id": "L494-freepbrcom",
-              "line": 494,
+              "id": "L495-freepbrcom",
+              "line": 495,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12035,8 +12074,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L495-twirl",
-              "line": 495,
+              "id": "L496-twirl",
+              "line": 496,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12072,8 +12111,8 @@
               "addedAt": "2026-10-31"
             },
             {
-              "id": "L496-sharetextures",
-              "line": 496,
+              "id": "L497-sharetextures",
+              "line": 497,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12121,8 +12160,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L497-texturecan",
-              "line": 497,
+              "id": "L498-texturecan",
+              "line": 498,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12160,8 +12199,8 @@
               "addedAt": "2021-10-01"
             },
             {
-              "id": "L498-textureninja",
-              "line": 498,
+              "id": "L499-textureninja",
+              "line": 499,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12199,8 +12238,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L499-3dtexel",
-              "line": 499,
+              "id": "L500-3dtexel",
+              "line": 500,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12248,8 +12287,8 @@
               "addedAt": "2026-10-31"
             },
             {
-              "id": "L500-texture-box",
-              "line": 500,
+              "id": "L501-texture-box",
+              "line": 501,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12285,8 +12324,8 @@
               "addedAt": "2020-02-11"
             },
             {
-              "id": "L501-matcaps",
-              "line": 501,
+              "id": "L502-matcaps",
+              "line": 502,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12325,8 +12364,8 @@
               "addedAt": "2020-05-02"
             },
             {
-              "id": "L503-texturescom",
-              "line": 503,
+              "id": "L504-texturescom",
+              "line": 504,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12362,8 +12401,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L504-lotpixel",
-              "line": 504,
+              "id": "L505-lotpixel",
+              "line": 505,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12399,8 +12438,8 @@
               "addedAt": "2022-09-27"
             },
             {
-              "id": "L505-materialx-library",
-              "line": 505,
+              "id": "L506-materialx-library",
+              "line": 506,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12436,8 +12475,8 @@
               "addedAt": "2022-02-13"
             },
             {
-              "id": "L506-ies-library",
-              "line": 506,
+              "id": "L507-ies-library",
+              "line": 507,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12473,8 +12512,8 @@
               "addedAt": "2020-08-12"
             },
             {
-              "id": "L507-adobe-substance-3d-assets",
-              "line": 507,
+              "id": "L508-adobe-substance-3d-assets",
+              "line": 508,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12520,8 +12559,8 @@
               "addedAt": "2026-11-13"
             },
             {
-              "id": "L508-scanslibrary",
-              "line": 508,
+              "id": "L509-scanslibrary",
+              "line": 509,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12557,8 +12596,8 @@
               "addedAt": "2020-03-27"
             },
             {
-              "id": "L509-poliigon-freebies",
-              "line": 509,
+              "id": "L510-poliigon-freebies",
+              "line": 510,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12594,8 +12633,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L510-texturingxyz",
-              "line": 510,
+              "id": "L511-texturingxyz",
+              "line": 511,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12631,8 +12670,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L511-solar-textures",
-              "line": 511,
+              "id": "L512-solar-textures",
+              "line": 512,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12670,8 +12709,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L512-planetary-space-maps",
-              "line": 512,
+              "id": "L513-planetary-space-maps",
+              "line": 513,
               "kind": "collection",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12745,8 +12784,8 @@
               "addedAt": null
             },
             {
-              "id": "L514-other-collections",
-              "line": 514,
+              "id": "L515-other-collections",
+              "line": 515,
               "kind": "collection",
               "sectionId": "resources",
               "categoryId": "resources/textures",
@@ -12825,7 +12864,7 @@
           "id": "resources/blender-scenes-files",
           "slug": "blender-scenes-files",
           "sectionId": "resources",
-          "line": 518,
+          "line": 519,
           "emoji": "🌲",
           "title": {
             "en": "Blender Scenes/Files",
@@ -12836,7 +12875,7 @@
           "subgroups": [
             {
               "id": "official-scenes-production-benchmarks",
-              "line": 520,
+              "line": 521,
               "title": {
                 "en": "Official Scenes & Production Benchmarks",
                 "zh": "官方演示场景与生产级基准文件"
@@ -12846,7 +12885,7 @@
             },
             {
               "id": "community-blend-libraries",
-              "line": 526,
+              "line": 527,
               "title": {
                 "en": "Community .blend Libraries",
                 "zh": "社区 .blend 资源库"
@@ -12856,7 +12895,7 @@
             },
             {
               "id": "free-character-rigs",
-              "line": 530,
+              "line": 531,
               "title": {
                 "en": "Free Character Rigs",
                 "zh": "免费绑定角色模型"
@@ -12867,8 +12906,8 @@
           ],
           "entries": [
             {
-              "id": "L521-blender-demo-files",
-              "line": 521,
+              "id": "L522-blender-demo-files",
+              "line": 522,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/blender-scenes-files",
@@ -12904,8 +12943,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L522-blender-studio-open-movies",
-              "line": 522,
+              "id": "L523-blender-studio-open-movies",
+              "line": 523,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/blender-scenes-files",
@@ -12941,8 +12980,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L523-blender-open-data",
-              "line": 523,
+              "id": "L524-blender-open-data",
+              "line": 524,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/blender-scenes-files",
@@ -12978,8 +13017,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L524-nvidia-orca",
-              "line": 524,
+              "id": "L525-nvidia-orca",
+              "line": 525,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/blender-scenes-files",
@@ -13015,8 +13054,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L525-disney-moana-island-scene",
-              "line": 525,
+              "id": "L526-disney-moana-island-scene",
+              "line": 526,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/blender-scenes-files",
@@ -13052,8 +13091,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L527-blendernation-free-models",
-              "line": 527,
+              "id": "L528-blendernation-free-models",
+              "line": 528,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/blender-scenes-files",
@@ -13089,8 +13128,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L528-mantissa-resources",
-              "line": 528,
+              "id": "L529-mantissa-resources",
+              "line": 529,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/blender-scenes-files",
@@ -13126,8 +13165,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L529-creator-gumroad-libraries",
-              "line": 529,
+              "id": "L530-creator-gumroad-libraries",
+              "line": 530,
               "kind": "collection",
               "sectionId": "resources",
               "categoryId": "resources/blender-scenes-files",
@@ -13183,8 +13222,8 @@
               "addedAt": null
             },
             {
-              "id": "L531-blender-studio-official-rigs",
-              "line": 531,
+              "id": "L532-blender-studio-official-rigs",
+              "line": 532,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/blender-scenes-files",
@@ -13239,8 +13278,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L532-agora-community-assets",
-              "line": 532,
+              "id": "L533-agora-community-assets",
+              "line": 533,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/blender-scenes-files",
@@ -13276,8 +13315,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L533-p2design-academy",
-              "line": 533,
+              "id": "L534-p2design-academy",
+              "line": 534,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/blender-scenes-files",
@@ -13318,7 +13357,7 @@
           "id": "resources/hdris",
           "slug": "hdris",
           "sectionId": "resources",
-          "line": 537,
+          "line": 538,
           "emoji": "⛅",
           "title": {
             "en": "HDRIs",
@@ -13329,7 +13368,7 @@
           "subgroups": [
             {
               "id": "cc0-production-hdri-libraries",
-              "line": 539,
+              "line": 540,
               "title": {
                 "en": "CC0 & Production HDRI Libraries",
                 "zh": "CC0 与生产级 HDRI 库"
@@ -13340,8 +13379,8 @@
           ],
           "entries": [
             {
-              "id": "L540-poly-haven-hdris",
-              "line": 540,
+              "id": "L541-poly-haven-hdris",
+              "line": 541,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/hdris",
@@ -13389,8 +13428,8 @@
               "addedAt": "2021-09-04"
             },
             {
-              "id": "L541-openhdri",
-              "line": 541,
+              "id": "L542-openhdri",
+              "line": 542,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/hdris",
@@ -13428,8 +13467,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L542-ambientcg-hdris",
-              "line": 542,
+              "id": "L543-ambientcg-hdris",
+              "line": 543,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/hdris",
@@ -13477,8 +13516,8 @@
               "addedAt": "2026-11-13"
             },
             {
-              "id": "L543-pixar-hdri",
-              "line": 543,
+              "id": "L544-pixar-hdri",
+              "line": 544,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/hdris",
@@ -13514,8 +13553,8 @@
               "addedAt": "2020-03-27"
             },
             {
-              "id": "L544-hdrmaps-freebies",
-              "line": 544,
+              "id": "L545-hdrmaps-freebies",
+              "line": 545,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/hdris",
@@ -13551,8 +13590,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L545-other-free-hdri-libraries",
-              "line": 545,
+              "id": "L546-other-free-hdri-libraries",
+              "line": 546,
               "kind": "collection",
               "sectionId": "resources",
               "categoryId": "resources/hdris",
@@ -13635,7 +13674,7 @@
           "id": "resources/art-reference",
           "slug": "art-reference",
           "sectionId": "resources",
-          "line": 549,
+          "line": 550,
           "emoji": "🖼️",
           "title": {
             "en": "Art/Reference",
@@ -13646,7 +13685,7 @@
           "subgroups": [
             {
               "id": "open-access-museums-art-archives",
-              "line": 551,
+              "line": 552,
               "title": {
                 "en": "Open-Access Museums & Art Archives",
                 "zh": "开放获取博物馆与艺术档案"
@@ -13656,7 +13695,7 @@
             },
             {
               "id": "anatomy-nature-historical-concept-references",
-              "line": 557,
+              "line": 558,
               "title": {
                 "en": "Anatomy, Nature, Historical & Concept References",
                 "zh": "解剖、自然、历史与概念参考"
@@ -13667,8 +13706,8 @@
           ],
           "entries": [
             {
-              "id": "L552-dezoomify",
-              "line": 552,
+              "id": "L553-dezoomify",
+              "line": 553,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/art-reference",
@@ -13762,8 +13801,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L553-the-metropolitan-museum-of-art",
-              "line": 553,
+              "id": "L554-the-metropolitan-museum-of-art",
+              "line": 554,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/art-reference",
@@ -13799,8 +13838,8 @@
               "addedAt": "2020-01-22"
             },
             {
-              "id": "L554-smithsonian-open-access",
-              "line": 554,
+              "id": "L555-smithsonian-open-access",
+              "line": 555,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/art-reference",
@@ -13848,8 +13887,8 @@
               "addedAt": "2020-04-03"
             },
             {
-              "id": "L555-rijksmuseum",
-              "line": 555,
+              "id": "L556-rijksmuseum",
+              "line": 556,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/art-reference",
@@ -13885,8 +13924,8 @@
               "addedAt": "2020-01-22"
             },
             {
-              "id": "L556-wikimedia-commons-art",
-              "line": 556,
+              "id": "L557-wikimedia-commons-art",
+              "line": 557,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/art-reference",
@@ -13924,8 +13963,8 @@
               "addedAt": "2020-01-22"
             },
             {
-              "id": "L558-anatomy-360-free-reference",
-              "line": 558,
+              "id": "L559-anatomy-360-free-reference",
+              "line": 559,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/art-reference",
@@ -13961,8 +14000,8 @@
               "addedAt": "2020-11-13"
             },
             {
-              "id": "L559-wildlife-reference-photos",
-              "line": 559,
+              "id": "L560-wildlife-reference-photos",
+              "line": 560,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/art-reference",
@@ -13998,8 +14037,8 @@
               "addedAt": "2020-11-13"
             },
             {
-              "id": "L560-biodiversity-heritage-library",
-              "line": 560,
+              "id": "L561-biodiversity-heritage-library",
+              "line": 561,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/art-reference",
@@ -14037,8 +14076,8 @@
               "addedAt": "2020-04-03"
             },
             {
-              "id": "L561-natural-history-museum-data-portal",
-              "line": 561,
+              "id": "L562-natural-history-museum-data-portal",
+              "line": 562,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/art-reference",
@@ -14074,8 +14113,8 @@
               "addedAt": "2020-04-13"
             },
             {
-              "id": "L562-mindat-mineral-database",
-              "line": 562,
+              "id": "L563-mindat-mineral-database",
+              "line": 563,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/art-reference",
@@ -14111,8 +14150,8 @@
               "addedAt": "2020-11-13"
             },
             {
-              "id": "L563-the-empire-university-weapons-library",
-              "line": 563,
+              "id": "L564-the-empire-university-weapons-library",
+              "line": 564,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/art-reference",
@@ -14148,8 +14187,8 @@
               "addedAt": "2021-09-27"
             },
             {
-              "id": "L564-old-maps-online",
-              "line": 564,
+              "id": "L565-old-maps-online",
+              "line": 565,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/art-reference",
@@ -14185,8 +14224,8 @@
               "addedAt": "2022-10-30"
             },
             {
-              "id": "L565-flickr-creative-commons",
-              "line": 565,
+              "id": "L566-flickr-creative-commons",
+              "line": 566,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/art-reference",
@@ -14222,8 +14261,8 @@
               "addedAt": "2020-11-13"
             },
             {
-              "id": "L566-nasa-space-imagery",
-              "line": 566,
+              "id": "L567-nasa-space-imagery",
+              "line": 567,
               "kind": "collection",
               "sectionId": "resources",
               "categoryId": "resources/art-reference",
@@ -14291,7 +14330,7 @@
           "id": "resources/sound-music",
           "slug": "sound-music",
           "sectionId": "resources",
-          "line": 570,
+          "line": 571,
           "emoji": "🎧",
           "title": {
             "en": "Sound/Music",
@@ -14302,7 +14341,7 @@
           "subgroups": [
             {
               "id": "sound-effects-sfx",
-              "line": 572,
+              "line": 573,
               "title": {
                 "en": "Sound Effects (SFX)",
                 "zh": "音效资源"
@@ -14312,7 +14351,7 @@
             },
             {
               "id": "royalty-free-creative-commons-music",
-              "line": 581,
+              "line": 582,
               "title": {
                 "en": "Royalty-Free & Creative Commons Music",
                 "zh": "免版税与创意共享音乐"
@@ -14322,7 +14361,7 @@
             },
             {
               "id": "ai-foley-video-to-audio-synth-generators",
-              "line": 588,
+              "line": 589,
               "title": {
                 "en": "AI Foley, Video-to-Audio & Synth Generators",
                 "zh": "AI 拟音、视频转音频与合成生成器"
@@ -14333,8 +14372,8 @@
           ],
           "entries": [
             {
-              "id": "L573-freesoundorg",
-              "line": 573,
+              "id": "L574-freesoundorg",
+              "line": 574,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14382,8 +14421,8 @@
               "addedAt": "2020-04-03"
             },
             {
-              "id": "L574-gameaudiogdc",
-              "line": 574,
+              "id": "L575-gameaudiogdc",
+              "line": 575,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14419,8 +14458,8 @@
               "addedAt": "2021-04-26"
             },
             {
-              "id": "L575-kenney-audio",
-              "line": 575,
+              "id": "L576-kenney-audio",
+              "line": 576,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14458,8 +14497,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L576-pixabay-sound-effects",
-              "line": 576,
+              "id": "L577-pixabay-sound-effects",
+              "line": 577,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14495,8 +14534,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L577-sfxmint",
-              "line": 577,
+              "id": "L578-sfxmint",
+              "line": 578,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14544,8 +14583,8 @@
               "addedAt": "2026-11-11"
             },
             {
-              "id": "L578-99soundsorg",
-              "line": 578,
+              "id": "L579-99soundsorg",
+              "line": 579,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14581,8 +14620,8 @@
               "addedAt": "2020-04-13"
             },
             {
-              "id": "L579-opengameartorg-sound",
-              "line": 579,
+              "id": "L580-opengameartorg-sound",
+              "line": 580,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14618,8 +14657,8 @@
               "addedAt": "2020-04-13"
             },
             {
-              "id": "L580-bbc-sound-effects",
-              "line": 580,
+              "id": "L581-bbc-sound-effects",
+              "line": 581,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14655,8 +14694,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L582-free-music-archive",
-              "line": 582,
+              "id": "L583-free-music-archive",
+              "line": 583,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14692,8 +14731,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L583-incompetech",
-              "line": 583,
+              "id": "L584-incompetech",
+              "line": 584,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14741,8 +14780,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L584-pixabay-music",
-              "line": 584,
+              "id": "L585-pixabay-music",
+              "line": 585,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14778,8 +14817,8 @@
               "addedAt": "2023-01-30"
             },
             {
-              "id": "L585-mixkit",
-              "line": 585,
+              "id": "L586-mixkit",
+              "line": 586,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14815,8 +14854,8 @@
               "addedAt": "2020-09-21"
             },
             {
-              "id": "L586-musopenorg",
-              "line": 586,
+              "id": "L587-musopenorg",
+              "line": 587,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14854,8 +14893,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L587-ccmixterorg",
-              "line": 587,
+              "id": "L588-ccmixterorg",
+              "line": 588,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14903,8 +14942,8 @@
               "addedAt": "2020-04-13"
             },
             {
-              "id": "L589-mmaudio",
-              "line": 589,
+              "id": "L590-mmaudio",
+              "line": 590,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14945,8 +14984,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L590-hunyuanvideo-foley",
-              "line": 590,
+              "id": "L591-hunyuanvideo-foley",
+              "line": 591,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -14985,8 +15024,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L591-audiocraft",
-              "line": 591,
+              "id": "L592-audiocraft",
+              "line": 592,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -15027,8 +15066,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L592-jsfxr",
-              "line": 592,
+              "id": "L593-jsfxr",
+              "line": 593,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -15077,8 +15116,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L593-elevenlabs-sound-effects",
-              "line": 593,
+              "id": "L594-elevenlabs-sound-effects",
+              "line": 594,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/sound-music",
@@ -15119,7 +15158,7 @@
           "id": "resources/related-awesome-lists",
           "slug": "related-awesome-lists",
           "sectionId": "resources",
-          "line": 597,
+          "line": 598,
           "emoji": "🔗",
           "title": {
             "en": "Related Awesome Lists",
@@ -15130,8 +15169,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L599-3d-resources",
-              "line": 599,
+              "id": "L600-3d-resources",
+              "line": 600,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/related-awesome-lists",
@@ -15167,8 +15206,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L600-awesome-3d-printing",
-              "line": 600,
+              "id": "L601-awesome-3d-printing",
+              "line": 601,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/related-awesome-lists",
@@ -15204,8 +15243,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L601-3d-machine-learning",
-              "line": 601,
+              "id": "L602-3d-machine-learning",
+              "line": 602,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/related-awesome-lists",
@@ -15241,8 +15280,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L602-photogrammetry-guide",
-              "line": 602,
+              "id": "L603-photogrammetry-guide",
+              "line": 603,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/related-awesome-lists",
@@ -15278,8 +15317,8 @@
               "addedAt": "2022-09-26"
             },
             {
-              "id": "L603-awesome-gamedev",
-              "line": 603,
+              "id": "L604-awesome-gamedev",
+              "line": 604,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/related-awesome-lists",
@@ -15315,8 +15354,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L604-gamedev-resources",
-              "line": 604,
+              "id": "L605-gamedev-resources",
+              "line": 605,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/related-awesome-lists",
@@ -15352,8 +15391,8 @@
               "addedAt": "2020-02-22"
             },
             {
-              "id": "L605-awesome-stock-resources",
-              "line": 605,
+              "id": "L606-awesome-stock-resources",
+              "line": 606,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/related-awesome-lists",
@@ -15389,8 +15428,8 @@
               "addedAt": "2020-01-23"
             },
             {
-              "id": "L606-usage-in-science-academia-and-industry",
-              "line": 606,
+              "id": "L607-usage-in-science-academia-and-industry",
+              "line": 607,
               "kind": "item",
               "sectionId": "resources",
               "categoryId": "resources/related-awesome-lists",
@@ -15431,7 +15470,7 @@
     },
     {
       "id": "standalone",
-      "line": 615,
+      "line": 616,
       "emoji": "🖥️",
       "title": {
         "en": "Standalone",
@@ -15443,7 +15482,7 @@
           "id": "standalone/3d-tools",
           "slug": "3d-tools",
           "sectionId": "standalone",
-          "line": 617,
+          "line": 618,
           "emoji": "🔧",
           "title": {
             "en": "3D Tools",
@@ -15454,7 +15493,7 @@
           "subgroups": [
             {
               "id": "cad-modeling-blockout",
-              "line": 619,
+              "line": 620,
               "title": {
                 "en": "CAD, Modeling & Blockout",
                 "zh": "CAD、建模与关卡白模 (Blockout)"
@@ -15464,7 +15503,7 @@
             },
             {
               "id": "mesh-processing-retopology-voxels",
-              "line": 625,
+              "line": 627,
               "title": {
                 "en": "Mesh Processing, Retopology & Voxels",
                 "zh": "网格处理、重拓扑与体素"
@@ -15474,7 +15513,7 @@
             },
             {
               "id": "characters-sculpting-rigging-animation",
-              "line": 631,
+              "line": 633,
               "title": {
                 "en": "Characters, Sculpting, Rigging & Animation",
                 "zh": "角色制作、雕刻、绑定与动画"
@@ -15484,7 +15523,7 @@
             },
             {
               "id": "simulation-camera-lighting-web-3d",
-              "line": 636,
+              "line": 638,
               "title": {
                 "en": "Simulation, Camera, Lighting & Web 3D",
                 "zh": "模拟、相机、灯光与 Web 3D"
@@ -15495,8 +15534,8 @@
           ],
           "entries": [
             {
-              "id": "L620-plasticity",
-              "line": 620,
+              "id": "L621-plasticity",
+              "line": 621,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -15545,8 +15584,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L621-freecad",
-              "line": 621,
+              "id": "L622-freecad",
+              "line": 622,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -15595,8 +15634,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L622-blockbench",
-              "line": 622,
+              "id": "L623-blockbench",
+              "line": 623,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -15647,8 +15686,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L623-trenchbroom",
-              "line": 623,
+              "id": "L624-trenchbroom",
+              "line": 624,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -15699,8 +15738,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L624-sweet-home-3d",
-              "line": 624,
+              "id": "L625-sweet-home-3d",
+              "line": 625,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -15748,8 +15787,45 @@
               "addedAt": "2020-04-03"
             },
             {
-              "id": "L626-meshlab",
+              "id": "L626-wrongsystems",
               "line": 626,
+              "kind": "item",
+              "sectionId": "standalone",
+              "categoryId": "standalone/3d-tools",
+              "subgroupId": "cad-modeling-blockout",
+              "subgroup": {
+                "en": "CAD, Modeling & Blockout",
+                "zh": "CAD、建模与关卡白模 (Blockout)"
+              },
+              "title": {
+                "en": "wrong.systems",
+                "zh": "wrong.systems"
+              },
+              "url": "https://wrong.systems/",
+              "description": {
+                "en": "Open-source 3D stack of six lightweight pure-Rust/WASM headless engines (CAD, mesh repair/UVs, rigging/cloth, OpenPBR path tracing, procedural worlds, 2D vector) with a unified MCP server and TexelAtlas 3D technique guide.",
+                "zh": "Open-source 3D stack of six lightweight pure-Rust/WASM headless engines (CAD, mesh repair/UVs, rigging/cloth, OpenPBR path tracing, procedural worlds, 2D vector) with a unified MCP server and TexelAtlas 3D technique guide."
+              },
+              "descriptionMd": {
+                "en": "Open-source 3D stack of six lightweight pure-Rust/WASM headless engines (CAD, mesh repair/UVs, rigging/cloth, OpenPBR path tracing, procedural worlds, 2D vector) with a unified MCP server and TexelAtlas 3D technique guide.",
+                "zh": "Open-source 3D stack of six lightweight pure-Rust/WASM headless engines (CAD, mesh repair/UVs, rigging/cloth, OpenPBR path tracing, procedural worlds, 2D vector) with a unified MCP server and TexelAtlas 3D technique guide."
+              },
+              "secondaryLinks": [],
+              "allUrls": [
+                "https://wrong.systems/"
+              ],
+              "isPaid": false,
+              "isFree": true,
+              "licenses": [],
+              "mediaType": null,
+              "platforms": [],
+              "githubRepo": null,
+              "blenderExtensionId": null,
+              "addedAt": "2026-12-09"
+            },
+            {
+              "id": "L628-meshlab",
+              "line": 628,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -15798,8 +15874,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L627-cloudcompare",
-              "line": 627,
+              "id": "L629-cloudcompare",
+              "line": 629,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -15850,8 +15926,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L628-instant-meshes",
-              "line": 628,
+              "id": "L630-instant-meshes",
+              "line": 630,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -15890,8 +15966,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L629-magicavoxel",
-              "line": 629,
+              "id": "L631-magicavoxel",
+              "line": 631,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -15927,8 +16003,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L630-goxel",
-              "line": 630,
+              "id": "L632-goxel",
+              "line": 632,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -15969,8 +16045,8 @@
               "addedAt": "2020-04-13"
             },
             {
-              "id": "L632-nomad-sculpt",
-              "line": 632,
+              "id": "L634-nomad-sculpt",
+              "line": 634,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -16006,8 +16082,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L633-cascadeur",
-              "line": 633,
+              "id": "L635-cascadeur",
+              "line": 635,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -16043,8 +16119,8 @@
               "addedAt": "2020-08-12"
             },
             {
-              "id": "L634-vroid-studio",
-              "line": 634,
+              "id": "L636-vroid-studio",
+              "line": 636,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -16080,8 +16156,8 @@
               "addedAt": "2022-02-13"
             },
             {
-              "id": "L635-accurig",
-              "line": 635,
+              "id": "L637-accurig",
+              "line": 637,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -16117,8 +16193,8 @@
               "addedAt": "2022-09-27"
             },
             {
-              "id": "L637-embergen",
-              "line": 637,
+              "id": "L639-embergen",
+              "line": 639,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -16164,8 +16240,8 @@
               "addedAt": "2020-03-21"
             },
             {
-              "id": "L638-fspy",
-              "line": 638,
+              "id": "L640-fspy",
+              "line": 640,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -16216,8 +16292,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L639-hdr-light-studio",
-              "line": 639,
+              "id": "L641-hdr-light-studio",
+              "line": 641,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -16253,8 +16329,8 @@
               "addedAt": "2020-04-03"
             },
             {
-              "id": "L640-spline",
-              "line": 640,
+              "id": "L642-spline",
+              "line": 642,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/3d-tools",
@@ -16295,7 +16371,7 @@
           "id": "standalone/various-tools",
           "slug": "various-tools",
           "sectionId": "standalone",
-          "line": 644,
+          "line": 646,
           "emoji": "🧰",
           "title": {
             "en": "Various Tools",
@@ -16306,7 +16382,7 @@
           "subgroups": [
             {
               "id": "reference-boards-media-review",
-              "line": 646,
+              "line": 648,
               "title": {
                 "en": "Reference Boards & Media Review",
                 "zh": "参考图管理与媒体审阅"
@@ -16316,7 +16392,7 @@
             },
             {
               "id": "shaders-particles-3d-viewers",
-              "line": 653,
+              "line": 655,
               "title": {
                 "en": "Shaders, Particles & 3D Viewers",
                 "zh": "着色器、粒子与 3D 查看器"
@@ -16326,7 +16402,7 @@
             },
             {
               "id": "blender-tools-custom-builds",
-              "line": 662,
+              "line": 664,
               "title": {
                 "en": "Blender Tools & Custom Builds",
                 "zh": "Blender 工具与定制构建"
@@ -16337,8 +16413,8 @@
           ],
           "entries": [
             {
-              "id": "L647-pureref",
-              "line": 647,
+              "id": "L649-pureref",
+              "line": 649,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -16374,8 +16450,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L648-allusion",
-              "line": 648,
+              "id": "L650-allusion",
+              "line": 650,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -16424,8 +16500,8 @@
               "addedAt": "2023-05-25"
             },
             {
-              "id": "L649-connecter",
-              "line": 649,
+              "id": "L651-connecter",
+              "line": 651,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -16461,8 +16537,8 @@
               "addedAt": "2022-02-13"
             },
             {
-              "id": "L650-djv",
-              "line": 650,
+              "id": "L652-djv",
+              "line": 652,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -16511,8 +16587,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L651-exr-io",
-              "line": 651,
+              "id": "L653-exr-io",
+              "line": 653,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -16548,8 +16624,8 @@
               "addedAt": "2021-04-26"
             },
             {
-              "id": "L652-gametextureviewer",
-              "line": 652,
+              "id": "L654-gametextureviewer",
+              "line": 654,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -16585,8 +16661,8 @@
               "addedAt": "2022-09-27"
             },
             {
-              "id": "L654-shadered",
-              "line": 654,
+              "id": "L656-shadered",
+              "line": 656,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -16625,8 +16701,8 @@
               "addedAt": "2020-03-01"
             },
             {
-              "id": "L655-cineshader",
-              "line": 655,
+              "id": "L657-cineshader",
+              "line": 657,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -16662,8 +16738,8 @@
               "addedAt": "2020-02-12"
             },
             {
-              "id": "L656-glsl-studies",
-              "line": 656,
+              "id": "L658-glsl-studies",
+              "line": 658,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -16704,8 +16780,8 @@
               "addedAt": "2026-12-01"
             },
             {
-              "id": "L657-light-tracer-render",
-              "line": 657,
+              "id": "L659-light-tracer-render",
+              "line": 659,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -16741,8 +16817,8 @@
               "addedAt": "2020-02-12"
             },
             {
-              "id": "L658-effekseer",
-              "line": 658,
+              "id": "L660-effekseer",
+              "line": 660,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -16778,8 +16854,8 @@
               "addedAt": "2020-03-27"
             },
             {
-              "id": "L659-particle-illusion",
-              "line": 659,
+              "id": "L661-particle-illusion",
+              "line": 661,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -16815,8 +16891,8 @@
               "addedAt": "2020-06-25"
             },
             {
-              "id": "L660-f3d",
-              "line": 660,
+              "id": "L662-f3d",
+              "line": 662,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -16865,8 +16941,8 @@
               "addedAt": "2023-05-25"
             },
             {
-              "id": "L661-processing",
-              "line": 661,
+              "id": "L663-processing",
+              "line": 663,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -16915,8 +16991,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L663-goo-engine",
-              "line": 663,
+              "id": "L665-goo-engine",
+              "line": 665,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -16957,8 +17033,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L664-upbge",
-              "line": 664,
+              "id": "L666-upbge",
+              "line": 666,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -17007,8 +17083,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L665-bforartists",
-              "line": 665,
+              "id": "L667-bforartists",
+              "line": 667,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -17057,8 +17133,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L666-blenderupdater",
-              "line": 666,
+              "id": "L668-blenderupdater",
+              "line": 668,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -17097,8 +17173,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L667-blenderupdatercli",
-              "line": 667,
+              "id": "L669-blenderupdatercli",
+              "line": 669,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -17137,8 +17213,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L668-blender-launcher-v2",
-              "line": 668,
+              "id": "L670-blender-launcher-v2",
+              "line": 670,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -17177,8 +17253,8 @@
               "addedAt": "2026-11-13"
             },
             {
-              "id": "L669-blender-manager",
-              "line": 669,
+              "id": "L671-blender-manager",
+              "line": 671,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -17217,8 +17293,8 @@
               "addedAt": "2026-01-22"
             },
             {
-              "id": "L670-sheep-it-render-farm",
-              "line": 670,
+              "id": "L672-sheep-it-render-farm",
+              "line": 672,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/various-tools",
@@ -17259,7 +17335,7 @@
           "id": "standalone/photogrammetry",
           "slug": "photogrammetry",
           "sectionId": "standalone",
-          "line": 674,
+          "line": 676,
           "emoji": "📷",
           "title": {
             "en": "Photogrammetry",
@@ -17270,8 +17346,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L676-meshroom",
-              "line": 676,
+              "id": "L678-meshroom",
+              "line": 678,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/photogrammetry",
@@ -17317,8 +17393,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L677-colmap",
-              "line": 677,
+              "id": "L679-colmap",
+              "line": 679,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/photogrammetry",
@@ -17364,8 +17440,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L678-3df-zephyr-free",
-              "line": 678,
+              "id": "L680-3df-zephyr-free",
+              "line": 680,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/photogrammetry",
@@ -17398,8 +17474,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L679-micmac",
-              "line": 679,
+              "id": "L681-micmac",
+              "line": 681,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/photogrammetry",
@@ -17435,8 +17511,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L680-realityscan",
-              "line": 680,
+              "id": "L682-realityscan",
+              "line": 682,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/photogrammetry",
@@ -17469,8 +17545,8 @@
               "addedAt": "2022-04-29"
             },
             {
-              "id": "L681-agisoft-metashape",
-              "line": 681,
+              "id": "L683-agisoft-metashape",
+              "line": 683,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/photogrammetry",
@@ -17503,8 +17579,8 @@
               "addedAt": "2020-08-12"
             },
             {
-              "id": "L682-postshot",
-              "line": 682,
+              "id": "L684-postshot",
+              "line": 684,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/photogrammetry",
@@ -17537,8 +17613,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L683-nerfstudio",
-              "line": 683,
+              "id": "L685-nerfstudio",
+              "line": 685,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/photogrammetry",
@@ -17574,8 +17650,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L684-supersplat",
-              "line": 684,
+              "id": "L686-supersplat",
+              "line": 686,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/photogrammetry",
@@ -17623,8 +17699,8 @@
               "addedAt": "2026-11-13"
             },
             {
-              "id": "L685-brush",
-              "line": 685,
+              "id": "L687-brush",
+              "line": 687,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/photogrammetry",
@@ -17660,8 +17736,8 @@
               "addedAt": "2026-11-13"
             },
             {
-              "id": "L686-gsplat",
-              "line": 686,
+              "id": "L688-gsplat",
+              "line": 688,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/photogrammetry",
@@ -17712,7 +17788,7 @@
           "id": "standalone/texture-material",
           "slug": "texture-material",
           "sectionId": "standalone",
-          "line": 690,
+          "line": 692,
           "emoji": "🧱",
           "title": {
             "en": "Texture/Material",
@@ -17723,8 +17799,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L692-material-maker",
-              "line": 692,
+              "id": "L694-material-maker",
+              "line": 694,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/texture-material",
@@ -17772,8 +17848,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L693-armorpaint",
-              "line": 693,
+              "id": "L695-armorpaint",
+              "line": 695,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/texture-material",
@@ -17819,8 +17895,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L694-instamat",
-              "line": 694,
+              "id": "L696-instamat",
+              "line": 696,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/texture-material",
@@ -17853,8 +17929,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L695-materialize",
-              "line": 695,
+              "id": "L697-materialize",
+              "line": 697,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/texture-material",
@@ -17902,8 +17978,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L696-normal-map-bench",
-              "line": 696,
+              "id": "L698-normal-map-bench",
+              "line": 698,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/texture-material",
@@ -17936,8 +18012,8 @@
               "addedAt": "2026-10-31"
             },
             {
-              "id": "L697-agisoft-de-lighter",
-              "line": 697,
+              "id": "L699-agisoft-de-lighter",
+              "line": 699,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/texture-material",
@@ -17971,8 +18047,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L698-architextures",
-              "line": 698,
+              "id": "L700-architextures",
+              "line": 700,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/texture-material",
@@ -18005,8 +18081,8 @@
               "addedAt": "2022-09-26"
             },
             {
-              "id": "L699-nvidia-texture-tools-exporter",
-              "line": 699,
+              "id": "L701-nvidia-texture-tools-exporter",
+              "line": 701,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/texture-material",
@@ -18039,8 +18115,8 @@
               "addedAt": "2020-03-25"
             },
             {
-              "id": "L700-agama-materials",
-              "line": 700,
+              "id": "L702-agama-materials",
+              "line": 702,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/texture-material",
@@ -18078,7 +18154,7 @@
           "id": "standalone/terrain-gis-lidar",
           "slug": "terrain-gis-lidar",
           "sectionId": "standalone",
-          "line": 704,
+          "line": 706,
           "emoji": "🗻",
           "title": {
             "en": "Terrain, GIS & LiDAR",
@@ -18089,7 +18165,7 @@
           "subgroups": [
             {
               "id": "terrain-generators",
-              "line": 706,
+              "line": 708,
               "title": {
                 "en": "Terrain Generators",
                 "zh": "地形生成器"
@@ -18099,7 +18175,7 @@
             },
             {
               "id": "real-world-dem-lidar-data",
-              "line": 713,
+              "line": 715,
               "title": {
                 "en": "Real-World DEM & LiDAR Data",
                 "zh": "真实世界 DEM 与 LiDAR 数据"
@@ -18110,8 +18186,8 @@
           ],
           "entries": [
             {
-              "id": "L707-terresculptor",
-              "line": 707,
+              "id": "L709-terresculptor",
+              "line": 709,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/terrain-gis-lidar",
@@ -18147,8 +18223,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L708-world-machine",
-              "line": 708,
+              "id": "L710-world-machine",
+              "line": 710,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/terrain-gis-lidar",
@@ -18184,8 +18260,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L709-terragen",
-              "line": 709,
+              "id": "L711-terragen",
+              "line": 711,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/terrain-gis-lidar",
@@ -18221,8 +18297,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L710-world-creator",
-              "line": 710,
+              "id": "L712-world-creator",
+              "line": 712,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/terrain-gis-lidar",
@@ -18258,8 +18334,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L711-gaea",
-              "line": 711,
+              "id": "L713-gaea",
+              "line": 713,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/terrain-gis-lidar",
@@ -18295,8 +18371,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L712-instant-terra",
-              "line": 712,
+              "id": "L714-instant-terra",
+              "line": 714,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/terrain-gis-lidar",
@@ -18332,8 +18408,8 @@
               "addedAt": "2020-11-13"
             },
             {
-              "id": "L714-tangram-heightmapper",
-              "line": 714,
+              "id": "L716-tangram-heightmapper",
+              "line": 716,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/terrain-gis-lidar",
@@ -18369,8 +18445,8 @@
               "addedAt": "2020-03-25"
             },
             {
-              "id": "L715-opentopography",
-              "line": 715,
+              "id": "L717-opentopography",
+              "line": 717,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/terrain-gis-lidar",
@@ -18406,8 +18482,8 @@
               "addedAt": "2020-03-25"
             },
             {
-              "id": "L716-copernicus-dem-esa",
-              "line": 716,
+              "id": "L718-copernicus-dem-esa",
+              "line": 718,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/terrain-gis-lidar",
@@ -18443,8 +18519,8 @@
               "addedAt": "2023-01-30"
             },
             {
-              "id": "L717-noaa-data-access-viewer",
-              "line": 717,
+              "id": "L719-noaa-data-access-viewer",
+              "line": 719,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/terrain-gis-lidar",
@@ -18480,8 +18556,8 @@
               "addedAt": "2020-11-13"
             },
             {
-              "id": "L718-usgs-national-map-lidar",
-              "line": 718,
+              "id": "L720-usgs-national-map-lidar",
+              "line": 720,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/terrain-gis-lidar",
@@ -18553,7 +18629,7 @@
           "id": "standalone/painting-audio-post-production",
           "slug": "painting-audio-post-production",
           "sectionId": "standalone",
-          "line": 722,
+          "line": 724,
           "emoji": "📹",
           "title": {
             "en": "Painting, Audio & Post-Production",
@@ -18564,8 +18640,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L724-artcraft",
-              "line": 724,
+              "id": "L726-artcraft",
+              "line": 726,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/painting-audio-post-production",
@@ -18613,8 +18689,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L725-davinci-resolve",
-              "line": 725,
+              "id": "L727-davinci-resolve",
+              "line": 727,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/painting-audio-post-production",
@@ -18647,8 +18723,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L726-natron",
-              "line": 726,
+              "id": "L728-natron",
+              "line": 728,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/painting-audio-post-production",
@@ -18696,8 +18772,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L727-krita",
-              "line": 727,
+              "id": "L729-krita",
+              "line": 729,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/painting-audio-post-production",
@@ -18745,8 +18821,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L728-inkscape",
-              "line": 728,
+              "id": "L730-inkscape",
+              "line": 730,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/painting-audio-post-production",
@@ -18794,8 +18870,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L729-audacity",
-              "line": 729,
+              "id": "L731-audacity",
+              "line": 731,
               "kind": "item",
               "sectionId": "standalone",
               "categoryId": "standalone/painting-audio-post-production",
@@ -18848,7 +18924,7 @@
     },
     {
       "id": "tutorials",
-      "line": 744,
+      "line": 746,
       "emoji": "🎓",
       "title": {
         "en": "Tutorials",
@@ -18856,7 +18932,7 @@
       },
       "banners": [
         {
-          "line": 746,
+          "line": 748,
           "title": {
             "en": "▷ video, ☰ playlist, ☷ channel, 🧾 doc.",
             "zh": "▷ video, ☰ playlist, ☷ channel, 🧾 doc."
@@ -18870,7 +18946,7 @@
           "id": "tutorials/beginning",
           "slug": "beginning",
           "sectionId": "tutorials",
-          "line": 748,
+          "line": 750,
           "emoji": "🍩",
           "title": {
             "en": "Beginning",
@@ -18881,8 +18957,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L750-blender-user-manual",
-              "line": 750,
+              "id": "L752-blender-user-manual",
+              "line": 752,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/beginning",
@@ -18917,8 +18993,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L751-blender-donut-tutorial-2025-by-blender-guru",
-              "line": 751,
+              "id": "L753-blender-donut-tutorial-2025-by-blender-guru",
+              "line": 753,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/beginning",
@@ -18953,8 +19029,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L752-learn-blender-5-by-grant-abbitt",
-              "line": 752,
+              "id": "L754-learn-blender-5-by-grant-abbitt",
+              "line": 754,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/beginning",
@@ -18989,8 +19065,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L753-blender-concepts-explained-core-52-lts-by-cg-coo",
-              "line": 753,
+              "id": "L755-blender-concepts-explained-core-52-lts-by-cg-coo",
+              "line": 755,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/beginning",
@@ -19025,8 +19101,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L754-the-right-way-to-learn-blender-in-2026-by-grant-",
-              "line": 754,
+              "id": "L756-the-right-way-to-learn-blender-in-2026-by-grant-",
+              "line": 756,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/beginning",
@@ -19061,8 +19137,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L755-5-blender-mistakes-id-never-make-if-i-started-in",
-              "line": 755,
+              "id": "L757-5-blender-mistakes-id-never-make-if-i-started-in",
+              "line": 757,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/beginning",
@@ -19097,8 +19173,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L756-blender-fundamentals-by-dev-null-productions",
-              "line": 756,
+              "id": "L758-blender-fundamentals-by-dev-null-productions",
+              "line": 758,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/beginning",
@@ -19136,7 +19212,7 @@
           "id": "tutorials/modeling",
           "slug": "modeling",
           "sectionId": "tutorials",
-          "line": 760,
+          "line": 762,
           "emoji": "🗿",
           "title": {
             "en": "Modeling",
@@ -19147,7 +19223,7 @@
           "subgroups": [
             {
               "id": "sculpting",
-              "line": 766,
+              "line": 768,
               "title": {
                 "en": "Sculpting",
                 "zh": "雕刻"
@@ -19157,7 +19233,7 @@
             },
             {
               "id": "character-modeling",
-              "line": 772,
+              "line": 774,
               "title": {
                 "en": "Character Modeling",
                 "zh": "角色建模"
@@ -19167,7 +19243,7 @@
             },
             {
               "id": "hard-surface",
-              "line": 775,
+              "line": 777,
               "title": {
                 "en": "Hard Surface",
                 "zh": "硬表面"
@@ -19178,8 +19254,8 @@
           ],
           "entries": [
             {
-              "id": "L762-modeling-manual",
-              "line": 762,
+              "id": "L764-modeling-manual",
+              "line": 764,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/modeling",
@@ -19214,8 +19290,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L763-blender-mesh-modeling-fundamentals-by-cg-cookie",
-              "line": 763,
+              "id": "L765-blender-mesh-modeling-fundamentals-by-cg-cookie",
+              "line": 765,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/modeling",
@@ -19250,8 +19326,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L764-get-good-blender-modeling-exercises-by-grant-abb",
-              "line": 764,
+              "id": "L766-get-good-blender-modeling-exercises-by-grant-abb",
+              "line": 766,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/modeling",
@@ -19286,8 +19362,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L765-all-50-modifiers-in-blender-explained-in-30-minu",
-              "line": 765,
+              "id": "L767-all-50-modifiers-in-blender-explained-in-30-minu",
+              "line": 767,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/modeling",
@@ -19322,8 +19398,8 @@
               "addedAt": "2020-04-26"
             },
             {
-              "id": "L767-yansculpts-channel",
-              "line": 767,
+              "id": "L769-yansculpts-channel",
+              "line": 769,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/modeling",
@@ -19361,8 +19437,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L768-julien-kaspars-channel",
-              "line": 768,
+              "id": "L770-julien-kaspars-channel",
+              "line": 770,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/modeling",
@@ -19400,8 +19476,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L769-introduction-to-sculpting-in-blender-sculpting-e",
-              "line": 769,
+              "id": "L771-introduction-to-sculpting-in-blender-sculpting-e",
+              "line": 771,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/modeling",
@@ -19439,8 +19515,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L770-the-speed-sculpting-guide-learn-from-limitation-",
-              "line": 770,
+              "id": "L772-the-speed-sculpting-guide-learn-from-limitation-",
+              "line": 772,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/modeling",
@@ -19478,8 +19554,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L771-sculpting-in-blender-beginners-detailed-guide-ev",
-              "line": 771,
+              "id": "L773-sculpting-in-blender-beginners-detailed-guide-ev",
+              "line": 773,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/modeling",
@@ -19517,8 +19593,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L773-stylized-character-workflow-with-blender",
-              "line": 773,
+              "id": "L775-stylized-character-workflow-with-blender",
+              "line": 775,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/modeling",
@@ -19556,8 +19632,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L774-modeling-a-character-basemesh-in-blender",
-              "line": 774,
+              "id": "L776-modeling-a-character-basemesh-in-blender",
+              "line": 776,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/modeling",
@@ -19595,8 +19671,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L776-hard-surface-modeling-in-blender-by-gleb-alexand",
-              "line": 776,
+              "id": "L778-hard-surface-modeling-in-blender-by-gleb-alexand",
+              "line": 778,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/modeling",
@@ -19639,7 +19715,7 @@
           "id": "tutorials/geometry-nodes",
           "slug": "geometry-nodes",
           "sectionId": "tutorials",
-          "line": 780,
+          "line": 782,
           "emoji": "🌌",
           "title": {
             "en": "Geometry Nodes",
@@ -19650,8 +19726,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L782-geometry-nodes-manual",
-              "line": 782,
+              "id": "L784-geometry-nodes-manual",
+              "line": 784,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/geometry-nodes",
@@ -19686,8 +19762,8 @@
               "addedAt": "2022-02-13"
             },
             {
-              "id": "L783-simulation-nodes-manual",
-              "line": 783,
+              "id": "L785-simulation-nodes-manual",
+              "line": 785,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/geometry-nodes",
@@ -19732,8 +19808,8 @@
               "addedAt": "2026-11-13"
             },
             {
-              "id": "L784-geometry-nodes-simulation-playlists-by-erindale",
-              "line": 784,
+              "id": "L786-geometry-nodes-simulation-playlists-by-erindale",
+              "line": 786,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/geometry-nodes",
@@ -19768,8 +19844,8 @@
               "addedAt": "2026-11-13"
             },
             {
-              "id": "L785-geometry-nodes-for-beginners-complete-course-by-",
-              "line": 785,
+              "id": "L787-geometry-nodes-for-beginners-complete-course-by-",
+              "line": 787,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/geometry-nodes",
@@ -19804,8 +19880,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L786-the-only-geometry-nodes-tutorial-youll-ever-need",
-              "line": 786,
+              "id": "L788-the-only-geometry-nodes-tutorial-youll-ever-need",
+              "line": 788,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/geometry-nodes",
@@ -19840,8 +19916,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L787-poppin-heads-with-geometry-nodes-blender-52-by-j",
-              "line": 787,
+              "id": "L789-poppin-heads-with-geometry-nodes-blender-52-by-j",
+              "line": 789,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/geometry-nodes",
@@ -19876,8 +19952,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L788-rigging-with-nodes-changes-everything-bcon-2025-",
-              "line": 788,
+              "id": "L790-rigging-with-nodes-changes-everything-bcon-2025-",
+              "line": 790,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/geometry-nodes",
@@ -19912,8 +19988,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L789-geometry-nodes-technical-breakdowns-by-johnny-ma",
-              "line": 789,
+              "id": "L791-geometry-nodes-technical-breakdowns-by-johnny-ma",
+              "line": 791,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/geometry-nodes",
@@ -19948,8 +20024,8 @@
               "addedAt": "2026-11-13"
             },
             {
-              "id": "L790-intro-to-simulation-nodes-by-erindale",
-              "line": 790,
+              "id": "L792-intro-to-simulation-nodes-by-erindale",
+              "line": 792,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/geometry-nodes",
@@ -19984,8 +20060,8 @@
               "addedAt": "2026-11-13"
             },
             {
-              "id": "L791-blender-simulation-nodes-beginner-tutorial-by-ba",
-              "line": 791,
+              "id": "L793-blender-simulation-nodes-beginner-tutorial-by-ba",
+              "line": 793,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/geometry-nodes",
@@ -20020,8 +20096,8 @@
               "addedAt": "2026-11-13"
             },
             {
-              "id": "L792-geometry-nodes-design-patterns-by-dev-null-produ",
-              "line": 792,
+              "id": "L794-geometry-nodes-design-patterns-by-dev-null-produ",
+              "line": 794,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/geometry-nodes",
@@ -20059,7 +20135,7 @@
           "id": "tutorials/shader-nodes",
           "slug": "shader-nodes",
           "sectionId": "tutorials",
-          "line": 796,
+          "line": 798,
           "emoji": "🔘",
           "title": {
             "en": "Shader Nodes",
@@ -20070,8 +20146,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L798-shader-nodes-list",
-              "line": 798,
+              "id": "L800-shader-nodes-list",
+              "line": 800,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/shader-nodes",
@@ -20106,8 +20182,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L799-blender-material-shader-design-patterns-by-dev-n",
-              "line": 799,
+              "id": "L801-blender-material-shader-design-patterns-by-dev-n",
+              "line": 801,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/shader-nodes",
@@ -20140,8 +20216,8 @@
               "addedAt": "2026-10-31"
             },
             {
-              "id": "L800-every-shader-node-you-need-to-know-in-blender-by",
-              "line": 800,
+              "id": "L802-every-shader-node-you-need-to-know-in-blender-by",
+              "line": 802,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/shader-nodes",
@@ -20176,8 +20252,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L801-how-to-create-pro-materials-in-blender-by-kaizen",
-              "line": 801,
+              "id": "L803-how-to-create-pro-materials-in-blender-by-kaizen",
+              "line": 803,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/shader-nodes",
@@ -20212,8 +20288,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L802-real-time-motion-graphics-eevee-shading-by-midge",
-              "line": 802,
+              "id": "L804-real-time-motion-graphics-eevee-shading-by-midge",
+              "line": 804,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/shader-nodes",
@@ -20248,8 +20324,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L803-blender-procedural-nodes-playlist-by-default-cub",
-              "line": 803,
+              "id": "L805-blender-procedural-nodes-playlist-by-default-cub",
+              "line": 805,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/shader-nodes",
@@ -20284,8 +20360,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L804-node-school-playlist-by-grant-abbitt",
-              "line": 804,
+              "id": "L806-node-school-playlist-by-grant-abbitt",
+              "line": 806,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/shader-nodes",
@@ -20320,8 +20396,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L805-all-80-blender-material-nodes-explained-in-under",
-              "line": 805,
+              "id": "L807-all-80-blender-material-nodes-explained-in-under",
+              "line": 807,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/shader-nodes",
@@ -20361,7 +20437,7 @@
           "id": "tutorials/animation",
           "slug": "animation",
           "sectionId": "tutorials",
-          "line": 809,
+          "line": 811,
           "emoji": "🌠",
           "title": {
             "en": "Animation",
@@ -20372,8 +20448,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L811-animation-rigging-manual",
-              "line": 811,
+              "id": "L813-animation-rigging-manual",
+              "line": 813,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/animation",
@@ -20408,8 +20484,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L812-grease-pencil-manual",
-              "line": 812,
+              "id": "L814-grease-pencil-manual",
+              "line": 814,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/animation",
@@ -20444,8 +20520,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L813-rigging-isnt-scary-complete-series-by-cgdive",
-              "line": 813,
+              "id": "L815-rigging-isnt-scary-complete-series-by-cgdive",
+              "line": 815,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/animation",
@@ -20480,8 +20556,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L814-blender-50-new-rigging-and-animation-features-by",
-              "line": 814,
+              "id": "L816-blender-50-new-rigging-and-animation-features-by",
+              "line": 816,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/animation",
@@ -20516,8 +20592,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L815-blender-52-new-rigging-and-animation-features-by",
-              "line": 815,
+              "id": "L817-blender-52-new-rigging-and-animation-features-by",
+              "line": 817,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/animation",
@@ -20552,8 +20628,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L816-grease-pencil-beginners-guide-blender-44-by-gran",
-              "line": 816,
+              "id": "L818-grease-pencil-beginners-guide-blender-44-by-gran",
+              "line": 818,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/animation",
@@ -20588,8 +20664,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L817-2d-blender-grease-pencil-basics-start-animating-",
-              "line": 817,
+              "id": "L819-2d-blender-grease-pencil-basics-start-animating-",
+              "line": 819,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/animation",
@@ -20624,8 +20700,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L818-blender-character-animation-shape-keys-by-southe",
-              "line": 818,
+              "id": "L820-blender-character-animation-shape-keys-by-southe",
+              "line": 820,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/animation",
@@ -20660,8 +20736,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L819-quick-smooth-camera-movements-by-polyfjord",
-              "line": 819,
+              "id": "L821-quick-smooth-camera-movements-by-polyfjord",
+              "line": 821,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/animation",
@@ -20701,7 +20777,7 @@
           "id": "tutorials/uv-mapping",
           "slug": "uv-mapping",
           "sectionId": "tutorials",
-          "line": 823,
+          "line": 825,
           "emoji": "🔲",
           "title": {
             "en": "UV Mapping",
@@ -20712,8 +20788,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L825-uv-editor-manual",
-              "line": 825,
+              "id": "L827-uv-editor-manual",
+              "line": 827,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/uv-mapping",
@@ -20748,8 +20824,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L826-blender-5-uv-unwrapping-just-got-way-easier-by-g",
-              "line": 826,
+              "id": "L828-blender-5-uv-unwrapping-just-got-way-easier-by-g",
+              "line": 828,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/uv-mapping",
@@ -20784,8 +20860,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L827-how-to-uv-unwrap-anything-in-blender-by-ice-guy",
-              "line": 827,
+              "id": "L829-how-to-uv-unwrap-anything-in-blender-by-ice-guy",
+              "line": 829,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/uv-mapping",
@@ -20820,8 +20896,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L828-uv-unwrap-and-add-product-labelling-in-blender-b",
-              "line": 828,
+              "id": "L830-uv-unwrap-and-add-product-labelling-in-blender-b",
+              "line": 830,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/uv-mapping",
@@ -20861,7 +20937,7 @@
           "id": "tutorials/texture-painting",
           "slug": "texture-painting",
           "sectionId": "tutorials",
-          "line": 832,
+          "line": 834,
           "emoji": "🔳",
           "title": {
             "en": "Texture Painting",
@@ -20872,8 +20948,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L834-texture-paint-manual",
-              "line": 834,
+              "id": "L836-texture-paint-manual",
+              "line": 836,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/texture-painting",
@@ -20908,8 +20984,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L835-texture-painting-quick-start-guide-for-beginners",
-              "line": 835,
+              "id": "L837-texture-painting-quick-start-guide-for-beginners",
+              "line": 837,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/texture-painting",
@@ -20944,8 +21020,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L836-how-to-texture-anything-in-5-minutes-by-on-mars-",
-              "line": 836,
+              "id": "L838-how-to-texture-anything-in-5-minutes-by-on-mars-",
+              "line": 838,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/texture-painting",
@@ -20985,7 +21061,7 @@
           "id": "tutorials/compositing",
           "slug": "compositing",
           "sectionId": "tutorials",
-          "line": 840,
+          "line": 842,
           "emoji": "📐",
           "title": {
             "en": "Compositing",
@@ -20996,8 +21072,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L842-compositing-nodes-list",
-              "line": 842,
+              "id": "L844-compositing-nodes-list",
+              "line": 844,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/compositing",
@@ -21032,8 +21108,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L843-blender-compositing-tutorials-by-ryan-king-art",
-              "line": 843,
+              "id": "L845-blender-compositing-tutorials-by-ryan-king-art",
+              "line": 845,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/compositing",
@@ -21068,8 +21144,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L844-new-compositor-and-effects-tab-in-blender-53-by-",
-              "line": 844,
+              "id": "L846-new-compositor-and-effects-tab-in-blender-53-by-",
+              "line": 846,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/compositing",
@@ -21104,8 +21180,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L845-start-compositing-in-blender-50-in-16-minutes-by",
-              "line": 845,
+              "id": "L847-start-compositing-in-blender-50-in-16-minutes-by",
+              "line": 847,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/compositing",
@@ -21140,8 +21216,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L846-compositing-for-complete-beginners-in-blender-by",
-              "line": 846,
+              "id": "L848-compositing-for-complete-beginners-in-blender-by",
+              "line": 848,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/compositing",
@@ -21181,7 +21257,7 @@
           "id": "tutorials/motion-tracking-capture",
           "slug": "motion-tracking-capture",
           "sectionId": "tutorials",
-          "line": 850,
+          "line": 852,
           "emoji": "🤺",
           "title": {
             "en": "Motion Tracking/Capture",
@@ -21192,8 +21268,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L852-motion-tracking-manual",
-              "line": 852,
+              "id": "L854-motion-tracking-manual",
+              "line": 854,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/motion-tracking-capture",
@@ -21228,8 +21304,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L853-3d-tracking-with-colmap-blender-by-polyfjord",
-              "line": 853,
+              "id": "L855-3d-tracking-with-colmap-blender-by-polyfjord",
+              "line": 855,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/motion-tracking-capture",
@@ -21264,8 +21340,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L854-how-to-animate-in-blender-with-free-ai-mocap-too",
-              "line": 854,
+              "id": "L856-how-to-animate-in-blender-with-free-ai-mocap-too",
+              "line": 856,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/motion-tracking-capture",
@@ -21300,8 +21376,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L855-blender-motion-tracking-series-by-cgmatter",
-              "line": 855,
+              "id": "L857-blender-motion-tracking-series-by-cgmatter",
+              "line": 857,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/motion-tracking-capture",
@@ -21336,8 +21412,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L856-add-vfx-to-cinematic-raw-and-log-footage-by-inli",
-              "line": 856,
+              "id": "L858-add-vfx-to-cinematic-raw-and-log-footage-by-inli",
+              "line": 858,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/motion-tracking-capture",
@@ -21377,7 +21453,7 @@
           "id": "tutorials/fundamentals-cg",
           "slug": "fundamentals-cg",
           "sectionId": "tutorials",
-          "line": 860,
+          "line": 862,
           "emoji": "🧠",
           "title": {
             "en": "Fundamentals & CG",
@@ -21388,8 +21464,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L862-pixar-in-a-box",
-              "line": 862,
+              "id": "L864-pixar-in-a-box",
+              "line": 864,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/fundamentals-cg",
@@ -21422,8 +21498,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L863-skilly-blender-fundamentals-curriculum",
-              "line": 863,
+              "id": "L865-skilly-blender-fundamentals-curriculum",
+              "line": 865,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/fundamentals-cg",
@@ -21459,8 +21535,8 @@
               "addedAt": "2026-10-31"
             },
             {
-              "id": "L864-computer-graphics-from-scratch",
-              "line": 864,
+              "id": "L866-computer-graphics-from-scratch",
+              "line": 866,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/fundamentals-cg",
@@ -21506,8 +21582,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L865-tinyraytracer",
-              "line": 865,
+              "id": "L867-tinyraytracer",
+              "line": 867,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/fundamentals-cg",
@@ -21543,8 +21619,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L866-tinyrenderer",
-              "line": 866,
+              "id": "L868-tinyrenderer",
+              "line": 868,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/fundamentals-cg",
@@ -21585,7 +21661,7 @@
           "id": "tutorials/scripting-extensions",
           "slug": "scripting-extensions",
           "sectionId": "tutorials",
-          "line": 870,
+          "line": 872,
           "emoji": "💻",
           "title": {
             "en": "Scripting & Extensions",
@@ -21596,7 +21672,7 @@
           "subgroups": [
             {
               "id": "documentation",
-              "line": 872,
+              "line": 874,
               "title": {
                 "en": "Documentation",
                 "zh": "官方文档"
@@ -21606,7 +21682,7 @@
             },
             {
               "id": "ai-assisted-extension-tutorials",
-              "line": 875,
+              "line": 877,
               "title": {
                 "en": "AI-Assisted & Extension Tutorials",
                 "zh": "AI 辅助与扩展开发教程"
@@ -21616,7 +21692,7 @@
             },
             {
               "id": "core-developer-verification-tools",
-              "line": 881,
+              "line": 883,
               "title": {
                 "en": "Core Developer & Verification Tools",
                 "zh": "核心开发与验证工具"
@@ -21627,8 +21703,8 @@
           ],
           "entries": [
             {
-              "id": "L873-blender-python-api-documentation",
-              "line": 873,
+              "id": "L875-blender-python-api-documentation",
+              "line": 875,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/scripting-extensions",
@@ -21676,8 +21752,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L874-creating-extensions-blender-42",
-              "line": 874,
+              "id": "L876-creating-extensions-blender-42",
+              "line": 876,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/scripting-extensions",
@@ -21725,8 +21801,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L876-blender-42-extensions-vs-add-ons-explained-by-cg",
-              "line": 876,
+              "id": "L878-blender-42-extensions-vs-add-ons-explained-by-cg",
+              "line": 878,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/scripting-extensions",
@@ -21764,8 +21840,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L877-i-built-a-blender-add-on-using-a-100-free-ai-age",
-              "line": 877,
+              "id": "L879-i-built-a-blender-add-on-using-a-100-free-ai-age",
+              "line": 879,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/scripting-extensions",
@@ -21803,8 +21879,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L878-ai-driven-blender-scripting-by-cg-python",
-              "line": 878,
+              "id": "L880-ai-driven-blender-scripting-by-cg-python",
+              "line": 880,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/scripting-extensions",
@@ -21842,8 +21918,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L879-how-to-setup-blender-mcp-with-claude-codex-gemin",
-              "line": 879,
+              "id": "L881-how-to-setup-blender-mcp-with-claude-codex-gemin",
+              "line": 881,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/scripting-extensions",
@@ -21881,8 +21957,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L880-item",
-              "line": 880,
+              "id": "L882-item",
+              "line": 882,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/scripting-extensions",
@@ -21916,8 +21992,8 @@
               "addedAt": null
             },
             {
-              "id": "L882-fake-bpy-module",
-              "line": 882,
+              "id": "L884-fake-bpy-module",
+              "line": 884,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/scripting-extensions",
@@ -21956,8 +22032,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L883-bpy-on-pypi",
-              "line": 883,
+              "id": "L885-bpy-on-pypi",
+              "line": 885,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/scripting-extensions",
@@ -21993,8 +22069,8 @@
               "addedAt": "2026-11-13"
             },
             {
-              "id": "L884-blender-development-in-vs-code",
-              "line": 884,
+              "id": "L886-blender-development-in-vs-code",
+              "line": 886,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/scripting-extensions",
@@ -22043,8 +22119,8 @@
               "addedAt": "2020-09-21"
             },
             {
-              "id": "L885-blender-addon-tester",
-              "line": 885,
+              "id": "L887-blender-addon-tester",
+              "line": 887,
               "kind": "item",
               "sectionId": "tutorials",
               "categoryId": "tutorials/scripting-extensions",
@@ -22088,7 +22164,7 @@
     },
     {
       "id": "social",
-      "line": 894,
+      "line": 896,
       "emoji": "🌐",
       "title": {
         "en": "Social",
@@ -22100,7 +22176,7 @@
           "id": "social/explore-artworks",
           "slug": "explore-artworks",
           "sectionId": "social",
-          "line": 896,
+          "line": 898,
           "emoji": "🔍",
           "title": {
             "en": "Explore Artworks",
@@ -22111,8 +22187,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L899-r-blender",
-              "line": 899,
+              "id": "L901-r-blender",
+              "line": 901,
               "kind": "quick-link",
               "sectionId": "social",
               "categoryId": "social/explore-artworks",
@@ -22147,8 +22223,8 @@
               "addedAt": null
             },
             {
-              "id": "L900-instagram-b3d",
-              "line": 900,
+              "id": "L902-instagram-b3d",
+              "line": 902,
               "kind": "quick-link",
               "sectionId": "social",
               "categoryId": "social/explore-artworks",
@@ -22183,8 +22259,8 @@
               "addedAt": null
             },
             {
-              "id": "L901-x-b3d",
-              "line": 901,
+              "id": "L903-x-b3d",
+              "line": 903,
               "kind": "quick-link",
               "sectionId": "social",
               "categoryId": "social/explore-artworks",
@@ -22219,8 +22295,8 @@
               "addedAt": null
             },
             {
-              "id": "L902-artstation-blender",
-              "line": 902,
+              "id": "L904-artstation-blender",
+              "line": 904,
               "kind": "quick-link",
               "sectionId": "social",
               "categoryId": "social/explore-artworks",
@@ -22255,8 +22331,8 @@
               "addedAt": null
             },
             {
-              "id": "L903-behance-blender",
-              "line": 903,
+              "id": "L905-behance-blender",
+              "line": 905,
               "kind": "quick-link",
               "sectionId": "social",
               "categoryId": "social/explore-artworks",
@@ -22291,8 +22367,8 @@
               "addedAt": null
             },
             {
-              "id": "L904-blender-artists-artwork",
-              "line": 904,
+              "id": "L906-blender-artists-artwork",
+              "line": 906,
               "kind": "quick-link",
               "sectionId": "social",
               "categoryId": "social/explore-artworks",
@@ -22332,7 +22408,7 @@
           "id": "social/communities",
           "slug": "communities",
           "sectionId": "social",
-          "line": 909,
+          "line": 911,
           "emoji": "🌐",
           "title": {
             "en": "Communities",
@@ -22343,8 +22419,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L911-blender-artists",
-              "line": 911,
+              "id": "L913-blender-artists",
+              "line": 913,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/communities",
@@ -22377,8 +22453,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L912-blendernation",
-              "line": 912,
+              "id": "L914-blendernation",
+              "line": 914,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/communities",
@@ -22411,8 +22487,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L913-blender-chat",
-              "line": 913,
+              "id": "L915-blender-chat",
+              "line": 915,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/communities",
@@ -22445,8 +22521,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L914-blender-discord",
-              "line": 914,
+              "id": "L916-blender-discord",
+              "line": 916,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/communities",
@@ -22479,8 +22555,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L915-blender-stack-exchange",
-              "line": 915,
+              "id": "L917-blender-stack-exchange",
+              "line": 917,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/communities",
@@ -22513,8 +22589,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L916-blender-facebook-group",
-              "line": 916,
+              "id": "L918-blender-facebook-group",
+              "line": 918,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/communities",
@@ -22547,8 +22623,8 @@
               "addedAt": "2020-04-26"
             },
             {
-              "id": "L917-blender-developers",
-              "line": 917,
+              "id": "L919-blender-developers",
+              "line": 919,
               "kind": "collection",
               "sectionId": "social",
               "categoryId": "social/communities",
@@ -22613,7 +22689,7 @@
           "id": "social/accounts",
           "slug": "accounts",
           "sectionId": "social",
-          "line": 921,
+          "line": 923,
           "emoji": "𝕏",
           "title": {
             "en": "Accounts",
@@ -22627,8 +22703,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L925-pablodp606",
-              "line": 925,
+              "id": "L927-pablodp606",
+              "line": 927,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -22661,8 +22737,8 @@
               "addedAt": null
             },
             {
-              "id": "L926-3dbystedt",
-              "line": 926,
+              "id": "L928-3dbystedt",
+              "line": 928,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -22695,8 +22771,8 @@
               "addedAt": null
             },
             {
-              "id": "L927-ppaawweeuu",
-              "line": 927,
+              "id": "L929-ppaawweeuu",
+              "line": 929,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -22729,8 +22805,8 @@
               "addedAt": null
             },
             {
-              "id": "L928-mxeon1001",
-              "line": 928,
+              "id": "L930-mxeon1001",
+              "line": 930,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -22763,8 +22839,8 @@
               "addedAt": null
             },
             {
-              "id": "L929-mrdodobird",
-              "line": 929,
+              "id": "L931-mrdodobird",
+              "line": 931,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -22797,8 +22873,8 @@
               "addedAt": null
             },
             {
-              "id": "L930-artfromrachel",
-              "line": 930,
+              "id": "L932-artfromrachel",
+              "line": 932,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -22831,8 +22907,8 @@
               "addedAt": null
             },
             {
-              "id": "L931-wanoco4d",
-              "line": 931,
+              "id": "L933-wanoco4d",
+              "line": 933,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -22865,8 +22941,8 @@
               "addedAt": null
             },
             {
-              "id": "L932-dedouze",
-              "line": 932,
+              "id": "L934-dedouze",
+              "line": 934,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -22899,8 +22975,8 @@
               "addedAt": null
             },
             {
-              "id": "L933-afx-lab",
-              "line": 933,
+              "id": "L935-afx-lab",
+              "line": 935,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -22933,8 +23009,8 @@
               "addedAt": null
             },
             {
-              "id": "L934-yokohara-h",
-              "line": 934,
+              "id": "L936-yokohara-h",
+              "line": 936,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -22967,8 +23043,8 @@
               "addedAt": null
             },
             {
-              "id": "L935-karl-poyzer",
-              "line": 935,
+              "id": "L937-karl-poyzer",
+              "line": 937,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23001,8 +23077,8 @@
               "addedAt": null
             },
             {
-              "id": "L936-kazlyan",
-              "line": 936,
+              "id": "L938-kazlyan",
+              "line": 938,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23035,8 +23111,8 @@
               "addedAt": null
             },
             {
-              "id": "L937-arc4g",
-              "line": 937,
+              "id": "L939-arc4g",
+              "line": 939,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23069,8 +23145,8 @@
               "addedAt": null
             },
             {
-              "id": "L938-flipfluids",
-              "line": 938,
+              "id": "L940-flipfluids",
+              "line": 940,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23103,8 +23179,8 @@
               "addedAt": null
             },
             {
-              "id": "L939-cggeeks",
-              "line": 939,
+              "id": "L941-cggeeks",
+              "line": 941,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23137,8 +23213,8 @@
               "addedAt": null
             },
             {
-              "id": "L940-pablovazquez",
-              "line": 940,
+              "id": "L942-pablovazquez",
+              "line": 942,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23171,8 +23247,8 @@
               "addedAt": null
             },
             {
-              "id": "L941-imilk-mani",
-              "line": 941,
+              "id": "L943-imilk-mani",
+              "line": 943,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23205,8 +23281,8 @@
               "addedAt": null
             },
             {
-              "id": "L942-bluefox-3d",
-              "line": 942,
+              "id": "L944-bluefox-3d",
+              "line": 944,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23239,8 +23315,8 @@
               "addedAt": null
             },
             {
-              "id": "L943-lucarood",
-              "line": 943,
+              "id": "L945-lucarood",
+              "line": 945,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23273,8 +23349,8 @@
               "addedAt": null
             },
             {
-              "id": "L944-janurschel",
-              "line": 944,
+              "id": "L946-janurschel",
+              "line": 946,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23307,8 +23383,8 @@
               "addedAt": null
             },
             {
-              "id": "L945-andrewpprice",
-              "line": 945,
+              "id": "L947-andrewpprice",
+              "line": 947,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23341,8 +23417,8 @@
               "addedAt": null
             },
             {
-              "id": "L946-brentpatterson",
-              "line": 946,
+              "id": "L948-brentpatterson",
+              "line": 948,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23375,8 +23451,8 @@
               "addedAt": null
             },
             {
-              "id": "L947-fineskimo",
-              "line": 947,
+              "id": "L949-fineskimo",
+              "line": 949,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23409,8 +23485,8 @@
               "addedAt": null
             },
             {
-              "id": "L948-vicdoval",
-              "line": 948,
+              "id": "L950-vicdoval",
+              "line": 950,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23443,8 +23519,8 @@
               "addedAt": null
             },
             {
-              "id": "L949-katdoes3d",
-              "line": 949,
+              "id": "L951-katdoes3d",
+              "line": 951,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23477,8 +23553,8 @@
               "addedAt": null
             },
             {
-              "id": "L950-jiehananana",
-              "line": 950,
+              "id": "L952-jiehananana",
+              "line": 952,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23511,8 +23587,8 @@
               "addedAt": null
             },
             {
-              "id": "L951-topolazy",
-              "line": 951,
+              "id": "L953-topolazy",
+              "line": 953,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23545,8 +23621,8 @@
               "addedAt": null
             },
             {
-              "id": "L952-yorshcp",
-              "line": 952,
+              "id": "L954-yorshcp",
+              "line": 954,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23579,8 +23655,8 @@
               "addedAt": null
             },
             {
-              "id": "L953-miladkambari",
-              "line": 953,
+              "id": "L955-miladkambari",
+              "line": 955,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23613,8 +23689,8 @@
               "addedAt": null
             },
             {
-              "id": "L954-khamurai3d",
-              "line": 954,
+              "id": "L956-khamurai3d",
+              "line": 956,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23647,8 +23723,8 @@
               "addedAt": null
             },
             {
-              "id": "L955-chiu-hans",
-              "line": 955,
+              "id": "L957-chiu-hans",
+              "line": 957,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23681,8 +23757,8 @@
               "addedAt": null
             },
             {
-              "id": "L956-reijowrites",
-              "line": 956,
+              "id": "L958-reijowrites",
+              "line": 958,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23715,8 +23791,8 @@
               "addedAt": null
             },
             {
-              "id": "L957-ibotpl",
-              "line": 957,
+              "id": "L959-ibotpl",
+              "line": 959,
               "kind": "social-handle",
               "sectionId": "social",
               "categoryId": "social/accounts",
@@ -23754,7 +23830,7 @@
           "id": "social/youtube-channels",
           "slug": "youtube-channels",
           "sectionId": "social",
-          "line": 961,
+          "line": 963,
           "emoji": "📢",
           "title": {
             "en": "YouTube Channels",
@@ -23765,7 +23841,7 @@
           "subgroups": [
             {
               "id": "general-official-beginners",
-              "line": 963,
+              "line": 965,
               "title": {
                 "en": "General, Official & Beginners",
                 "zh": "综合、官方与入门"
@@ -23775,7 +23851,7 @@
             },
             {
               "id": "modeling-hard-surface-sculpting-3d-printing",
-              "line": 977,
+              "line": 979,
               "title": {
                 "en": "Modeling, Hard-Surface, Sculpting & 3D Printing",
                 "zh": "建模、硬表面、雕刻与 3D 打印"
@@ -23785,7 +23861,7 @@
             },
             {
               "id": "geometry-nodes-shading-technical-art",
-              "line": 991,
+              "line": 993,
               "title": {
                 "en": "Geometry Nodes, Shading & Technical Art",
                 "zh": "几何节点、着色与技术美术"
@@ -23795,7 +23871,7 @@
             },
             {
               "id": "animation-rigging-vfx-stylized",
-              "line": 1004,
+              "line": 1006,
               "title": {
                 "en": "Animation, Rigging, VFX & Stylized",
                 "zh": "动画、绑定、视觉特效与风格化"
@@ -23806,8 +23882,8 @@
           ],
           "entries": [
             {
-              "id": "L964-blender",
-              "line": 964,
+              "id": "L966-blender",
+              "line": 966,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -23845,8 +23921,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L965-blender-guru",
-              "line": 965,
+              "id": "L967-blender-guru",
+              "line": 967,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -23884,8 +23960,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L966-cg-cookie",
-              "line": 966,
+              "id": "L968-cg-cookie",
+              "line": 968,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -23933,8 +24009,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L967-cg-boost",
-              "line": 967,
+              "id": "L969-cg-boost",
+              "line": 969,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -23972,8 +24048,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L968-grant-abbitt",
-              "line": 968,
+              "id": "L970-grant-abbitt",
+              "line": 970,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24011,8 +24087,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L969-ryan-king-art",
-              "line": 969,
+              "id": "L971-ryan-king-art",
+              "line": 971,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24050,8 +24126,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L970-blendervitals",
-              "line": 970,
+              "id": "L972-blendervitals",
+              "line": 972,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24089,8 +24165,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L971-cg-geek",
-              "line": 971,
+              "id": "L973-cg-geek",
+              "line": 973,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24128,8 +24204,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L972-kaizen",
-              "line": 972,
+              "id": "L974-kaizen",
+              "line": 974,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24167,8 +24243,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L973-crossmind-studio",
-              "line": 973,
+              "id": "L975-crossmind-studio",
+              "line": 975,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24206,8 +24282,8 @@
               "addedAt": "2020-03-15"
             },
             {
-              "id": "L974-3dgreenhorn",
-              "line": 974,
+              "id": "L976-3dgreenhorn",
+              "line": 976,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24245,8 +24321,8 @@
               "addedAt": "2022-02-13"
             },
             {
-              "id": "L975-cg-fast-track",
-              "line": 975,
+              "id": "L977-cg-fast-track",
+              "line": 977,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24284,8 +24360,8 @@
               "addedAt": "2020-11-13"
             },
             {
-              "id": "L976-steven-scott",
-              "line": 976,
+              "id": "L978-steven-scott",
+              "line": 978,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24323,8 +24399,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L978-josh-blender-bros",
-              "line": 978,
+              "id": "L980-josh-blender-bros",
+              "line": 980,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24362,8 +24438,8 @@
               "addedAt": "2020-08-30"
             },
             {
-              "id": "L979-polygon-runway",
-              "line": 979,
+              "id": "L981-polygon-runway",
+              "line": 981,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24401,8 +24477,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L980-gleb-alexandrov",
-              "line": 980,
+              "id": "L982-gleb-alexandrov",
+              "line": 982,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24440,8 +24516,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L981-flippednormals",
-              "line": 981,
+              "id": "L983-flippednormals",
+              "line": 983,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24479,8 +24555,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L982-noggi",
-              "line": 982,
+              "id": "L984-noggi",
+              "line": 984,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24518,8 +24594,8 @@
               "addedAt": "2022-02-13"
             },
             {
-              "id": "L983-flycat",
-              "line": 983,
+              "id": "L985-flycat",
+              "line": 985,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24557,8 +24633,8 @@
               "addedAt": "2020-08-30"
             },
             {
-              "id": "L984-danny-mac-3d",
-              "line": 984,
+              "id": "L986-danny-mac-3d",
+              "line": 986,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24596,8 +24672,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L985-jayanam",
-              "line": 985,
+              "id": "L987-jayanam",
+              "line": 987,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24635,8 +24711,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L986-cdric-lepiller",
-              "line": 986,
+              "id": "L988-cdric-lepiller",
+              "line": 988,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24674,8 +24750,8 @@
               "addedAt": "2020-08-30"
             },
             {
-              "id": "L987-cg-masters",
-              "line": 987,
+              "id": "L989-cg-masters",
+              "line": 989,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24713,8 +24789,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L988-derekelliott",
-              "line": 988,
+              "id": "L990-derekelliott",
+              "line": 990,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24752,8 +24828,8 @@
               "addedAt": "2022-11-11"
             },
             {
-              "id": "L989-imphenzia",
-              "line": 989,
+              "id": "L991-imphenzia",
+              "line": 991,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24791,8 +24867,8 @@
               "addedAt": "2020-03-15"
             },
             {
-              "id": "L990-kevandram",
-              "line": 990,
+              "id": "L992-kevandram",
+              "line": 992,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24830,8 +24906,8 @@
               "addedAt": "2022-02-13"
             },
             {
-              "id": "L992-erindale",
-              "line": 992,
+              "id": "L994-erindale",
+              "line": 994,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24869,8 +24945,8 @@
               "addedAt": "2021-04-26"
             },
             {
-              "id": "L993-cartesian-caramel",
-              "line": 993,
+              "id": "L995-cartesian-caramel",
+              "line": 995,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24908,8 +24984,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L994-joey-carlino",
-              "line": 994,
+              "id": "L996-joey-carlino",
+              "line": 996,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24947,8 +25023,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L995-default-cube",
-              "line": 995,
+              "id": "L997-default-cube",
+              "line": 997,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -24986,8 +25062,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L996-ducky-3d",
-              "line": 996,
+              "id": "L998-ducky-3d",
+              "line": 998,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25025,8 +25101,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L997-bad-normals",
-              "line": 997,
+              "id": "L999-bad-normals",
+              "line": 999,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25064,8 +25140,8 @@
               "addedAt": "2022-02-13"
             },
             {
-              "id": "L998-sharpwind",
-              "line": 998,
+              "id": "L1000-sharpwind",
+              "line": 1000,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25103,8 +25179,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L999-curtis-holt",
-              "line": 999,
+              "id": "L1001-curtis-holt",
+              "line": 1001,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25142,8 +25218,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L1000-chris-p",
-              "line": 1000,
+              "id": "L1002-chris-p",
+              "line": 1002,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25181,8 +25257,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L1001-cg-python",
-              "line": 1001,
+              "id": "L1003-cg-python",
+              "line": 1003,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25220,8 +25296,8 @@
               "addedAt": "2023-05-09"
             },
             {
-              "id": "L1002-brady-johnston",
-              "line": 1002,
+              "id": "L1004-brady-johnston",
+              "line": 1004,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25259,8 +25335,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L1003-midge-sinnaeve",
-              "line": 1003,
+              "id": "L1005-midge-sinnaeve",
+              "line": 1005,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25298,8 +25374,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L1005-cgdive",
-              "line": 1005,
+              "id": "L1007-cgdive",
+              "line": 1007,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25337,8 +25413,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L1006-the-blenderender",
-              "line": 1006,
+              "id": "L1008-the-blenderender",
+              "line": 1008,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25376,8 +25452,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L1007-polyfjord",
-              "line": 1007,
+              "id": "L1009-polyfjord",
+              "line": 1009,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25415,8 +25491,8 @@
               "addedAt": "2020-08-30"
             },
             {
-              "id": "L1008-dillongoo",
-              "line": 1008,
+              "id": "L1010-dillongoo",
+              "line": 1010,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25454,8 +25530,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L1009-southernshotty",
-              "line": 1009,
+              "id": "L1011-southernshotty",
+              "line": 1011,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25493,8 +25569,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L1010-cgmatter",
-              "line": 1010,
+              "id": "L1012-cgmatter",
+              "line": 1012,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25532,8 +25608,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L1011-ianhubert",
-              "line": 1011,
+              "id": "L1013-ianhubert",
+              "line": 1013,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25571,8 +25647,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L1012-max-hay",
-              "line": 1012,
+              "id": "L1014-max-hay",
+              "line": 1014,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25610,8 +25686,8 @@
               "addedAt": "2026-11-01"
             },
             {
-              "id": "L1013-martin-klekner",
-              "line": 1013,
+              "id": "L1015-martin-klekner",
+              "line": 1015,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25649,8 +25725,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L1014-peter-france",
-              "line": 1014,
+              "id": "L1016-peter-france",
+              "line": 1016,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25688,8 +25764,8 @@
               "addedAt": "2020-08-30"
             },
             {
-              "id": "L1015-cbaileyfilm",
-              "line": 1015,
+              "id": "L1017-cbaileyfilm",
+              "line": 1017,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25727,8 +25803,8 @@
               "addedAt": "2020-05-02"
             },
             {
-              "id": "L1016-royal-skies-llc",
-              "line": 1016,
+              "id": "L1018-royal-skies-llc",
+              "line": 1018,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/youtube-channels",
@@ -25771,7 +25847,7 @@
           "id": "social/blogs",
           "slug": "blogs",
           "sectionId": "social",
-          "line": 1020,
+          "line": 1022,
           "emoji": "💻",
           "title": {
             "en": "Blogs",
@@ -25782,8 +25858,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L1022-blender-developers-blog",
-              "line": 1022,
+              "id": "L1024-blender-developers-blog",
+              "line": 1024,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/blogs",
@@ -25816,8 +25892,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L1023-blender-studio-blog",
-              "line": 1023,
+              "id": "L1025-blender-studio-blog",
+              "line": 1025,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/blogs",
@@ -25850,8 +25926,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L1024-80-level-blender",
-              "line": 1024,
+              "id": "L1026-80-level-blender",
+              "line": 1026,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/blogs",
@@ -25884,8 +25960,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L1025-creative-shrimp",
-              "line": 1025,
+              "id": "L1027-creative-shrimp",
+              "line": 1027,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/blogs",
@@ -25918,8 +25994,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L1026-interplanety",
-              "line": 1026,
+              "id": "L1028-interplanety",
+              "line": 1028,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/blogs",
@@ -25952,8 +26028,8 @@
               "addedAt": "2020-03-27"
             },
             {
-              "id": "L1027-blender-3d-architect",
-              "line": 1027,
+              "id": "L1029-blender-3d-architect",
+              "line": 1029,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/blogs",
@@ -25986,8 +26062,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L1028-blenderaddonsorg",
-              "line": 1028,
+              "id": "L1030-blenderaddonsorg",
+              "line": 1030,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/blogs",
@@ -26025,7 +26101,7 @@
           "id": "social/challenges-events",
           "slug": "challenges-events",
           "sectionId": "social",
-          "line": 1032,
+          "line": 1034,
           "emoji": "🏆",
           "title": {
             "en": "Challenges & Events",
@@ -26036,8 +26112,8 @@
           "subgroups": [],
           "entries": [
             {
-              "id": "L1034-blender-conference",
-              "line": 1034,
+              "id": "L1036-blender-conference",
+              "line": 1036,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/challenges-events",
@@ -26109,8 +26185,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L1035-blender-artists-contests",
-              "line": 1035,
+              "id": "L1037-blender-artists-contests",
+              "line": 1037,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/challenges-events",
@@ -26143,8 +26219,8 @@
               "addedAt": "2026-11-13"
             },
             {
-              "id": "L1036-cg-boost-challenges",
-              "line": 1036,
+              "id": "L1038-cg-boost-challenges",
+              "line": 1038,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/challenges-events",
@@ -26177,8 +26253,8 @@
               "addedAt": "2026-11-13"
             },
             {
-              "id": "L1037-pwnisher",
-              "line": 1037,
+              "id": "L1039-pwnisher",
+              "line": 1039,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/challenges-events",
@@ -26213,8 +26289,8 @@
               "addedAt": "2022-04-29"
             },
             {
-              "id": "L1038-render-challenge",
-              "line": 1038,
+              "id": "L1040-render-challenge",
+              "line": 1040,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/challenges-events",
@@ -26247,8 +26323,8 @@
               "addedAt": "2022-02-13"
             },
             {
-              "id": "L1039-the-rookies-contests",
-              "line": 1039,
+              "id": "L1041-the-rookies-contests",
+              "line": 1041,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/challenges-events",
@@ -26281,8 +26357,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L1040-artstation-challenges",
-              "line": 1040,
+              "id": "L1042-artstation-challenges",
+              "line": 1042,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/challenges-events",
@@ -26315,8 +26391,8 @@
               "addedAt": "2026-11-18"
             },
             {
-              "id": "L1041-nodevember",
-              "line": 1041,
+              "id": "L1043-nodevember",
+              "line": 1043,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/challenges-events",
@@ -26349,8 +26425,8 @@
               "addedAt": "2020-01-20"
             },
             {
-              "id": "L1042-sculptjanuary",
-              "line": 1042,
+              "id": "L1044-sculptjanuary",
+              "line": 1044,
               "kind": "item",
               "sectionId": "social",
               "categoryId": "social/challenges-events",

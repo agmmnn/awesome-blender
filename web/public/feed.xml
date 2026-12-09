@@ -6,7 +6,23 @@
     <atom:link href="https://awesome-blender.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>Latest curated Blender add-ons, AI &amp; MCP tools, 3D assets, standalone software, tutorials, and community links.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Sculta</title>
+      <link>https://github.com/wrong-nebula/sculta</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#sculta</guid>
+      <category>AI &amp; MCP / MCP, Agents &amp; Skills</category>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender. — https://github.com/wrong-nebula/sculta</description>
+    </item>
+    <item>
+      <title>wrong.systems</title>
+      <link>https://wrong.systems/</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#wrongsystems</guid>
+      <category>Standalone / 3D Tools</category>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Open-source 3D stack of six lightweight pure-Rust/WASM headless engines (CAD, mesh repair/UVs, rigging/cloth, OpenPBR path tracing, procedural worlds, 2D vector) with a unified MCP server and TexelAtlas 3D technique guide. — https://wrong.systems/</description>
+    </item>
     <item>
       <title>Grab3D</title>
       <link>https://grab3d.com</link>
@@ -390,22 +406,6 @@
       <category>Resources / Mocap/Animation</category>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
       <description>Free, open-source markerless 3D motion capture studio using standard cameras/webcams with built-in Blender scene and rig export. — https://freemocap.org/</description>
-    </item>
-    <item>
-      <title>GVHMR</title>
-      <link>https://github.com/zju3dv/GVHMR</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#gvhmr</guid>
-      <category>Resources / Mocap/Animation</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Gravity-aware AI 3D human motion recovery from single-camera monocular video for animation and SMPL/Blender pipelines. — https://github.com/zju3dv/GVHMR</description>
-    </item>
-    <item>
-      <title>DeepMotion</title>
-      <link>https://www.deepmotion.com/</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#deepmotion</guid>
-      <category>Resources / Mocap/Animation</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Cloud AI video-to-mocap tool capturing full-body, hand, and facial motion with FBX, BVH, and GLB exports for Blender. — https://www.deepmotion.com/</description>
     </item>
   </channel>
 </rss>

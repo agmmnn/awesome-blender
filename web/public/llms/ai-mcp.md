@@ -1,6 +1,6 @@
 # AI & MCP
 
-> 43 curated entries across 3 categories. Index: https://awesome-blender.vercel.app/llms.txt
+> 44 curated entries across 3 categories. Index: https://awesome-blender.vercel.app/llms.txt
 
 ## MCP, Agents & Skills
 
@@ -19,6 +19,7 @@
 - [bpy-dev/blender-mcp](https://github.com/bpy-dev/blender-mcp): Enhanced Blender MCP distribution offering standalone `bpy` execution, runtime API documentation lookup, and benchmark tooling. `[GPL]`
 - [Blender Assembly Skill](https://github.com/ProfRino/Blender-MCP-Assembly-Skill): Geometry-planning agent skill for Blender MCP workflows that verifies connections, primitive scaling, rotations, and object overlaps to prevent common AI modeling errors. `[open-source]`
 - [dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender): Typed Blender MCP add-on in the multi-DCC `dcc-mcp` ecosystem enabling AI agents to model, edit UVs, rig, build materials, and render scenes. `[MIT]`
+- [Sculta](https://github.com/wrong-nebula/sculta): Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender. `[GPL]`
 
 ## Generative 3D & ComfyUI
 
