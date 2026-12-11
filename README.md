@@ -365,6 +365,7 @@
 - [dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender) : Typed Blender MCP add-on in the multi-DCC `dcc-mcp` ecosystem enabling AI agents to model, edit UVs, rig, build materials, and render scenes. ![][mit]
 - [Sculta](https://github.com/wrong-nebula/sculta) : Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender. ![][gpl]
 - [wrong.systems](https://wrong.systems/) : Agent-ready open-source 3D stack with a unified MCP server and `llms.txt` to drive six lightweight Rust/WASM engines (CAD, mesh repair/UVs, rigging, path tracing, terrain, 2D vector).
+- [ArchLux](https://jakebilu.github.io/archlux/) : Clean-room Blender 5.2+ Cycles archviz toolkit and Agent Skill with 18 deterministic pre/post render and CAD/MEP code gates (G1–G18), CPU single-swatch PBR synthesizer, walkthrough video-to-layout DXF, irradiance-separated multipass denoiser, and zero-CDN WebGL2 Baked-GI VR exporter. [![][repo]](https://github.com/JakeBilu/archlux) ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
