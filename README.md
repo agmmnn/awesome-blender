@@ -1,6 +1,6 @@
 <a id="table"></a>
 
-[![Awesome Blender](https://randomrepoimg.fly.dev/agmmnn/awesome-blender/imgs "Awesome Blender, bg: @mantissa (randomrepoimg.fly.dev)")](https://awesome-blender.vercel.app/)
+[![Awesome Blender](https://covercn.agmmnn.workers.dev/agmmnn/awesome-blender/imgs?exclude_ext=svg "Awesome Blender (covercn)")](https://awesome-blender.vercel.app/)
 
 <div align="center">
     <p>
