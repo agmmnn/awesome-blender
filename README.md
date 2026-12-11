@@ -501,6 +501,7 @@
     - [3DTexel](https://3dtexel.com/pbr-material/) : 1,000+ handmade seamless PBR materials in 4K (some up to 8K), including stylized/hand-painted ones. Free account required. [![][zero]](https://3dtexel.com/asset-license/)
     - [Texture Box](https://texturebox.com/) : We are making free textures for 3D Artists from all over the world. Also, we offer custome texture services.
     - [MatCaps](https://github.com/nidorx/matcaps) : Huge library of matcap PNG textures organized by color.
+    - [Free for Creators](https://github.com/skyzhao1223/free-for-creators) : Directory of free asset sources that records, for each entry, the licence, whether attribution is required and whether the asset is safe in monetized work. The data is CC0 and every link is re-checked weekly.
 - Freemium, Commercial & Specialized Libraries:
     - [Textures.com](https://www.textures.com/) 💰 : Website that offers digital pictures of all sorts of materials. Sign up for free and download 15 free images every day!
     - [LotPixel](https://www.lotpixel.com/texture-library?credit=free) : Free scan-based textures of interior and exterior materials at up to 8K resolution. For commercial use.
