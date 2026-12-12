@@ -405,6 +405,7 @@
     - [BlenderAlchemy](https://github.com/ianhuang0630/BlenderAlchemyOfficial) : ECCV 2024 Stanford research framework treating VLM-driven 3D Blender scene edits as iterative visual programs.
     - [Blender AI Arena](https://blenderai.org/) : Community-driven benchmark, prompt sets, and blind Elo/Glicko-2 leaderboard comparing 3D generative AI models and agents in Blender.
     - [Awesome Astra Prompts](https://github.com/TripoGrowthLab/awesome-astra-prompts) : Curated 3D prompt collection and examples for generative AI models, games, and Blender scenes.
+    - [Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts) : Pairs Blender scene and animation prompts with render previews and links to the original creators. ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
