@@ -1,0 +1,1276 @@
+sections:
+  add-ons:
+    title: Аддоны
+  resources:
+    title: Ресурсы
+  standalone:
+    title: Отдельные программы
+  tutorials:
+    title: Уроки
+    intro: '> _`▷` видео, `☰` плейлист, `☷` канал, `🧾` документация._'
+  social:
+    title: Сообщество
+categories:
+  add-ons/modeling:
+    title: Моделирование
+  add-ons/generator-builder:
+    title: Генераторы/конструкторы
+  add-ons/texture-uv:
+    title: Текстуры/UV
+  add-ons/lighting-camera-video:
+    title: Освещение, камера и видео
+  add-ons/render-engine:
+    title: Рендер-движки
+  add-ons/animation:
+    title: Анимация
+  add-ons/simulation-physics:
+    title: Симуляции/физика
+  add-ons/pipeline-i-o-3d-scanning:
+    title: Пайплайн, импорт/экспорт и 3D-сканирование
+  add-ons/workflow-ui-utilities:
+    title: Рабочий процесс, UI и утилиты
+  ai-mcp/mcp-agents-skills:
+    title: MCP, агенты и навыки
+  ai-mcp/generative-3d-comfyui:
+    title: Генеративное 3D и ComfyUI
+  ai-mcp/synthetic-data-benchmarks:
+    title: Синтетические данные и бенчмарки
+  resources/3d-models:
+    title: 3D-модели
+  resources/mocap-animation:
+    title: Mocap/Анимация
+  resources/textures:
+    title: Текстуры
+  resources/blender-scenes-files:
+    title: Сцены/файлы Blender
+  resources/hdris:
+    title: HDRI-карты
+  resources/art-reference:
+    title: Арт и референсы
+  resources/sound-music:
+    title: Звук и музыка
+  resources/related-awesome-lists:
+    title: Связанные Awesome-списки
+  standalone/3d-tools:
+    title: 3D-инструменты
+  standalone/various-tools:
+    title: Разные инструменты
+  standalone/photogrammetry:
+    title: Фотограмметрия
+  standalone/texture-material:
+    title: Текстуры и материалы
+  standalone/terrain-gis-lidar:
+    title: Ландшафты, GIS и LiDAR
+  standalone/painting-audio-post-production:
+    title: Рисование, звук и постпродакшен
+  tutorials/beginning:
+    title: Для начинающих
+  tutorials/modeling:
+    title: Моделирование
+  tutorials/animation:
+    title: Анимация
+  tutorials/uv-mapping:
+    title: UV-развёртка
+  tutorials/texture-painting:
+    title: Рисование текстур
+  tutorials/compositing:
+    title: Композитинг
+  tutorials/motion-tracking-capture:
+    title: Трекинг и захват движения
+  tutorials/fundamentals-cg:
+    title: Основы и CG
+  tutorials/scripting-extensions:
+    title: Скриптинг и расширения
+  social/explore-artworks:
+    title: Галереи и работы
+  social/communities:
+    title: Сообщества
+  social/accounts:
+    title: Аккаунты
+    intro: _Несколько аккаунтов с разнообразным контентом по Blender._
+  social/youtube-channels:
+    title: YouTube-каналы
+  social/blogs:
+    title: Блоги
+  social/challenges-events:
+    title: Челленджи и события
+groups:
+  add-ons/modeling/all-in-one-toolkits-interactive-creation: Универсальные наборы инструментов и интерактивное моделирование
+  add-ons/modeling/edit-mode-curves-modifiers: Edit Mode, кривые и модификаторы
+  add-ons/modeling/3d-printing-manufacturing-cam: 3D-печать и производство/CAM
+  add-ons/modeling/retopology-sculpt: Ретопология и скульптинг
+  add-ons/generator-builder/characters-faces: Персонажи и лица
+  add-ons/generator-builder/environment-terrain-vegetation: Окружение, ландшафт и растительность
+  add-ons/generator-builder/architecture-props-data: Архитектура, пропсы и данные
+  add-ons/generator-builder/scatter: Скаттеринг
+  add-ons/generator-builder/geometry-nodes-packs-presets: Наборы и пресеты Geometry Nodes
+  add-ons/texture-uv/uv-unwrapping-packing-texel-density: UV-развёртка, упаковка и плотность текселей
+  add-ons/texture-uv/texture-baking: Запекание текстур
+  add-ons/texture-uv/material-libraries-layer-painting-bridges: Библиотеки материалов, послойное рисование и мосты
+  add-ons/lighting-camera-video/lighting-environment: Освещение и окружение
+  add-ons/lighting-camera-video/camera-batch-rendering: Камера и пакетный рендеринг
+  add-ons/lighting-camera-video/video-sequence-editor-vse-audio: Видеоредактор (VSE) и аудио
+  add-ons/animation/animation-motion: Анимация и движение
+  add-ons/animation/rigging: Риггинг
+  add-ons/pipeline-i-o-3d-scanning/import-software-bridges: Импорт и мосты между программами
+  add-ons/pipeline-i-o-3d-scanning/export-format-converters: Экспорт и конвертеры форматов
+  add-ons/pipeline-i-o-3d-scanning/photogrammetry-gaussian-splatting: Фотограмметрия и Gaussian Splatting
+  add-ons/pipeline-i-o-3d-scanning/geographic-maps: Геоданные и карты
+  add-ons/pipeline-i-o-3d-scanning/web-xr-collaboration: Веб, XR и совместная работа
+  add-ons/workflow-ui-utilities/asset-scene-management: Управление ассетами и сценами
+  add-ons/workflow-ui-utilities/viewport-nodes-ui: Вьюпорт, ноды и UI
+  ai-mcp/synthetic-data-benchmarks/synthetic-data-vision-ai: Синтетические данные и Vision AI
+  ai-mcp/synthetic-data-benchmarks/benchmarks-prompts: Бенчмарки и промпты
+  resources/3d-models/free-cc0-3d-asset-libraries: Бесплатные и CC0-библиотеки 3D-ассетов
+  resources/3d-models/marketplaces-mixed-license-hubs: Маркетплейсы и каталоги со смешанными лицензиями
+  resources/3d-models/scanned-models: Отсканированные модели
+  resources/3d-models/various-models-test-meshes: Различные модели и тестовые меши
+  resources/3d-models/other-sites: Другие сайты
+  resources/3d-models/cad-models: CAD-модели
+  resources/3d-models/kitbash-models: Kitbash-модели
+  resources/3d-models/vdb-models: VDB-модели
+  resources/mocap-animation/free-mocap-animation-libraries: Бесплатные библиотеки Mocap и анимаций
+  resources/mocap-animation/ai-video-to-mocap-markerless-capture: AI-мокап по видео и безмаркерный захват
+  resources/textures/cc0-open-pbr-texture-libraries: Библиотеки CC0 и открытых PBR-текстур
+  resources/textures/freemium-commercial-specialized-libraries: Freemium, коммерческие и специализированные библиотеки
+  resources/textures/other-collections: Другие коллекции
+  resources/blender-scenes-files/official-scenes-production-benchmarks: Официальные сцены и продакшен-бенчмарки
+  resources/blender-scenes-files/community-blend-libraries: Библиотеки `.blend` от сообщества
+  resources/blender-scenes-files/free-character-rigs: Бесплатные риги персонажей
+  resources/hdris/cc0-production-hdri-libraries: CC0 и продакшен-библиотеки HDRI
+  resources/art-reference/open-access-museums-art-archives: Открытые музеи и арт-архивы
+  resources/art-reference/anatomy-nature-historical-concept-references: Анатомия, природа, исторические и концепт-референсы
+  resources/sound-music/sound-effects-sfx: Звуковые эффекты (SFX)
+  resources/sound-music/royalty-free-creative-commons-music: Royalty-Free и Creative Commons музыка
+  resources/sound-music/ai-foley-video-to-audio-synth-generators: AI-фоли, генерация звука по видео и синтезаторы
+  standalone/3d-tools/cad-modeling-blockout: CAD, моделирование и блокаут
+  standalone/3d-tools/mesh-processing-retopology-voxels: Обработка мешей, ретопология и воксели
+  standalone/3d-tools/characters-sculpting-rigging-animation: Персонажи, скульптинг, риггинг и анимация
+  standalone/3d-tools/simulation-camera-lighting-web-3d: Симуляции, камера, освещение и Web 3D
+  standalone/various-tools/reference-boards-media-review: Референс-доски и просмотр медиа
+  standalone/various-tools/shaders-particles-3d-viewers: Шейдеры, частицы и 3D-вьюеры
+  standalone/various-tools/blender-tools-custom-builds: Утилиты для Blender и кастомные сборки
+  standalone/terrain-gis-lidar/terrain-generators: Генераторы ландшафтов
+  standalone/terrain-gis-lidar/real-world-dem-lidar-data: Реальные данные DEM и LiDAR
+  tutorials/modeling/sculpting: Скульптинг
+  tutorials/modeling/character-modeling: Моделирование персонажей
+  tutorials/scripting-extensions/documentation: Документация
+  tutorials/scripting-extensions/ai-assisted-extension-tutorials: Уроки с AI и по разработке расширений
+  tutorials/scripting-extensions/core-developer-verification-tools: Инструменты для разработчиков ядра и верификации
+  social/youtube-channels/general-official-beginners: Общие, официальные и для начинающих
+  social/youtube-channels/modeling-hard-surface-sculpting-3d-printing: Моделирование, Hard Surface, скульптинг и 3D-печать
+  social/youtube-channels/geometry-nodes-shading-technical-art: Geometry Nodes, шейдинг и тех-арт
+  social/youtube-channels/animation-rigging-vfx-stylized: Анимация, риггинг, VFX и стилизованная графика
+entries:
+  format-importers:
+    label: Импортёры форматов
+  format-exporters:
+    label: Экспортёры форматов
+  featured-free-scan-collections:
+    label: Избранные бесплатные коллекции сканов
+  community-vdb-clouds:
+    label: VDB-облака от сообщества
+  planetary-space-maps:
+    label: Карты планет и космоса
+  creator-gumroad-libraries:
+    label: Библиотеки авторов на Gumroad
+  other-free-hdri-libraries:
+    label: Другие бесплатные библиотеки HDRI
+  nasa-space-imagery:
+    label: Космические снимки NASA
+  item:
+    note: См. также [раздел AI и MCP](#-ai--mcp) — там собраны MCP-серверы, навыки для кодинг-агентов (`DESIGN:OS`, `Blender Agent Skills`) и headless-мосты.
+  blender-developers:
+    label: Разработчики Blender
+  blender-user-manual:
+    title: Руководство пользователя Blender
+  blender-donut-tutorial-2025-by-blender-guru:
+    title: Урок по созданию пончика в Blender (2025) от Blender Guru
+  learn-blender-5-by-grant-abbitt:
+    title: Изучение Blender 5 от Grant Abbitt
+  blender-concepts-explained-core-52-lts-by-cg-coo:
+    title: Основы и концепции Blender (CORE 5.2 LTS) от CG Cookie
+  the-right-way-to-learn-blender-in-2026-by-grant-:
+    title: Как правильно изучать Blender в 2026 году от Grant Abbitt
+  5-blender-mistakes-id-never-make-if-i-started-in:
+    title: 5 ошибок в Blender, которые я бы не совершил на старте в 2026 году, от BlenderVitals
+  blender-fundamentals-by-dev-null-productions:
+    title: Основы Blender от Dev Null Productions
+  modeling-manual:
+    title: Руководство по моделированию
+  blender-mesh-modeling-fundamentals-by-cg-cookie:
+    title: Основы полигонального моделирования в Blender от CG Cookie
+  get-good-blender-modeling-exercises-by-grant-abb:
+    title: 'Прокачка в Blender: упражнения по моделированию от Grant Abbitt'
+  all-50-modifiers-in-blender-explained-in-30-minu:
+    title: Все 50+ модификаторов Blender за 30 минут от Daniel Krafft
+  yansculpts-channel:
+    title: Канал YanSculpts
+  julien-kaspars-channel:
+    title: Канал Julien Kaspar
+  introduction-to-sculpting-in-blender-sculpting-e:
+    title: Введение в скульптинг в Blender — основы скульптинга от FlippedNormals
+  the-speed-sculpting-guide-learn-from-limitation-:
+    title: Руководство по спидскульптингу — обучение через ограничения от Blender
+  sculpting-in-blender-beginners-detailed-guide-ev:
+    title: 'Скульптинг в Blender — подробный гайд для новичков: разбор всех кистей от Grant Abbitt'
+  stylized-character-workflow-with-blender:
+    title: Пайплайн создания стилизованного персонажа в Blender
+  modeling-a-character-basemesh-in-blender:
+    title: Моделирование базового меша персонажа в Blender
+  hard-surface-modeling-in-blender-by-gleb-alexand:
+    title: Hard-surface моделирование в Blender от Gleb Alexandrov
+  geometry-nodes-manual:
+    title: Руководство по Geometry Nodes
+  simulation-nodes-manual:
+    title: Руководство по Simulation Nodes
+  geometry-nodes-simulation-playlists-by-erindale:
+    title: Плейлисты по Geometry Nodes и симуляциям от Erindale
+  geometry-nodes-for-beginners-complete-course-by-:
+    title: Geometry Nodes для начинающих (полный курс) от Ryan King Art
+  the-only-geometry-nodes-tutorial-youll-ever-need:
+    title: Единственный урок по Geometry Nodes, который вам понадобится! от SharpWind
+  poppin-heads-with-geometry-nodes-blender-52-by-j:
+    title: Прыгающие головы в Geometry Nodes (Blender 5.2) от Joey Carlino
+  rigging-with-nodes-changes-everything-bcon-2025-:
+    title: Риггинг на нодах меняет всё! (BCon 2025) от Blender
+  geometry-nodes-technical-breakdowns-by-johnny-ma:
+    title: Geometry Nodes и технические разборы от Johnny Matthews
+  intro-to-simulation-nodes-by-erindale:
+    title: Введение в Simulation Nodes от Erindale
+  blender-simulation-nodes-beginner-tutorial-by-ba:
+    title: Урок по Simulation Nodes в Blender для начинающих от Bad Normals
+  geometry-nodes-design-patterns-by-dev-null-produ:
+    title: Паттерны проектирования Geometry Nodes от Dev Null Productions
+  shader-nodes-list:
+    title: Список Shader Nodes
+  blender-material-shader-design-patterns-by-dev-n:
+    title: Паттерны проектирования материалов и шейдеров в Blender от Dev Null Productions
+  every-shader-node-you-need-to-know-in-blender-by:
+    title: Все ноды шейдеров в Blender, которые вам НУЖНО знать, от SouthernShotty
+  how-to-create-pro-materials-in-blender-by-kaizen:
+    title: Как создавать PRO-материалы в Blender от Kaizen
+  real-time-motion-graphics-eevee-shading-by-midge:
+    title: Моушн-графика в реальном времени (EEVEE и шейдинг) от Midge Sinnaeve
+  blender-procedural-nodes-playlist-by-default-cub:
+    title: Плейлист по процедурным нодам в Blender от Default Cube
+  node-school-playlist-by-grant-abbitt:
+    title: Плейлист «Школа нодов» от Grant Abbitt
+  all-80-blender-material-nodes-explained-in-under:
+    title: Все 80+ нодов материалов Blender менее чем за 30 минут от Daniel Krafft
+  animation-rigging-manual:
+    title: Руководство по анимации и риггингу
+  grease-pencil-manual:
+    title: Руководство по Grease Pencil
+  rigging-isnt-scary-complete-series-by-cgdive:
+    title: Риггинг — это не страшно (полный курс) от CGDive
+  blender-50-new-rigging-and-animation-features-by:
+    title: 'Blender 5.0: НОВЫЕ функции риггинга и анимации от CGDive'
+  blender-52-new-rigging-and-animation-features-by:
+    title: 'Blender 5.2: НОВЫЕ функции риггинга и анимации от CGDive'
+  grease-pencil-beginners-guide-blender-44-by-gran:
+    title: Руководство по Grease Pencil для начинающих (Blender 4.4+) от Grant Abbitt
+  2d-blender-grease-pencil-basics-start-animating-:
+    title: 'Основы 2D в Blender Grease Pencil: начните анимировать за 10 минут от Micah Buzan'
+  blender-character-animation-shape-keys-by-southe:
+    title: 'Анимация персонажей в Blender: Shape Keys от SouthernShotty'
+  quick-smooth-camera-movements-by-polyfjord:
+    title: Быстрые плавные движения камеры от Polyfjord
+  uv-editor-manual:
+    title: Руководство по UV-редактору
+  blender-5-uv-unwrapping-just-got-way-easier-by-g:
+    title: Blender 5 — UV-развёртка стала НАМНОГО проще от Grant Abbitt
+  how-to-uv-unwrap-anything-in-blender-by-ice-guy:
+    title: Как сделать UV-развёртку чего угодно в Blender от Ice Guy
+  uv-unwrap-and-add-product-labelling-in-blender-b:
+    title: UV-развёртка и нанесение этикеток на продукт в Blender от Blender Express
+  texture-paint-manual:
+    title: Руководство по Texture Paint
+  texture-painting-quick-start-guide-for-beginners:
+    title: Быстрый старт по рисованию текстур для начинающих от Ryan King Art
+  how-to-texture-anything-in-5-minutes-by-on-mars-:
+    title: Как затекстурировать что угодно за 5 минут от On Mars 3D
+  compositing-nodes-list:
+    title: Список нод композитинга
+  blender-compositing-tutorials-by-ryan-king-art:
+    title: Уроки по композитингу в Blender от Ryan King Art
+  new-compositor-and-effects-tab-in-blender-53-by-:
+    title: Новый композитор и вкладка эффектов в Blender 5.3! от Ryan King Art
+  start-compositing-in-blender-50-in-16-minutes-by:
+    title: Освойте КОМПОЗИТИНГ в Blender 5.0 за 16 минут от Pau the Hueman
+  compositing-for-complete-beginners-in-blender-by:
+    title: Композитинг в Blender для полных новичков от Kaizen
+  motion-tracking-manual:
+    title: Руководство по трекингу движения
+  3d-tracking-with-colmap-blender-by-polyfjord:
+    title: 3D-трекинг с помощью COLMAP и Blender от Polyfjord
+  how-to-animate-in-blender-with-free-ai-mocap-too:
+    title: Как анимировать в Blender с бесплатными ИИ-инструментами для мокапа от ProductionCrate
+  blender-motion-tracking-series-by-cgmatter:
+    title: Серия уроков по трекингу движения в Blender от CGMatter
+  add-vfx-to-cinematic-raw-and-log-footage-by-inli:
+    title: Добавление VFX в кинематографичный RAW- и LOG-футаж от InLightVFX
+  blender-42-extensions-vs-add-ons-explained-by-cg:
+    title: 'Расширения против аддонов в Blender 4.2: разбор от CG Python'
+  i-built-a-blender-add-on-using-a-100-free-ai-age:
+    title: Я создал аддон для Blender с помощью на 100% БЕСПЛАТНОГО ИИ-агента от CG Python
+  ai-driven-blender-scripting-by-cg-python:
+    title: Скриптинг в Blender с помощью ИИ от CG Python
+  how-to-setup-blender-mcp-with-claude-codex-gemin:
+    title: Как настроить Blender MCP с Claude, Codex и Gemini CLI от Building Aeon
+  machin3tools:
+    description: Постоянно развивающаяся коллекция инструментов и круговых меню (pie menus) для Blender в одном настраиваемом аддоне.
+  kekit:
+    description: 'Обширный производственный набор инструментов для Blender: привязка в стиле CAD, выделение, моделирование и круговые меню.'
+  maxivzs-interactive-tools:
+    description: Контекстно-зависимый набор для моделирования со смарт-выделением, трансформациями и выравниванием по поверхности Drop It.
+  polyquilt:
+    description: Быстрый инструмент моделирования и ретопологии в Edit Mode с помощью жестов ЛКМ для создания граней, разрезов ножом, лупов рёбер и вееров без меню и горячих клавиш. [[подробнее]](https://www.youtube.com/watch?v=VKLPHh3CYCU)
+  fspy-blender:
+    description: Официальный импортёр проектов fSpy в Blender для подбора камеры и моделирования по референсным изображениям.
+  looptools:
+    description: 'Базовые утилиты для редактирования мешей в Edit Mode: bridge, loft, circle, flatten, relax и равномерное распределение вершин (space).'
+  f2:
+    description: Расширяет создание граней из одной вершины или ребра в Edit Mode для ускорения квадовой ретопологии и моделирования.
+  tinycad-mesh-tools:
+    description: 'Инструменты в стиле CAD для Edit Mode: пересечение рёбер, биссектриса, XALL и построение окружности по точкам.'
+  auto-mirror:
+    description: Автоматизирует разрезание меша пополам и настройку модификатора Mirror с включённой функцией clipping. [[обсуждение]](https://blenderartists.org/t/auto-mirror-ex/1151539)
+  mesh-align-plus:
+    description: Точное выравнивание, перемещение, измерение и подгонка объектов и элементов меша в 3D-сценах.
+  bezierutility:
+    description: Набор точных инструментов для редактирования, разделения, смещения (offset) и измерения кривых Безье в Blender.
+  tissue:
+    description: Инструментарий для вычислительного дизайна и тесселяции, позволяющий создавать процедурные паттерны на мешах.
+  by-gen:
+    description: Упрощает создание недеструктивных, процедурных и генеративных стилей моделирования с помощью модификаторов в Blender.
+  modeling-cloth:
+    description: Деформация мешей в реальном времени с имитацией ткани непосредственно в Blender.
+  jewelcraft:
+    description: Набор инструментов для ювелирного дизайна с расстановкой камней, расчётом веса и инструментами измерения.
+  bonsai-formerly-blenderbim:
+    description: Нативная среда OpenBIM и управления IFC для создания архитектурных и конструктивных данных в Blender. [[сайт]](https://bonsaibim.org)
+  archipack:
+    description: Параметрические примитивы для архитектурной визуализации (ArchViz) и редактирование стен, крыш, лестниц и окон в реальном времени прямо во вьюпорте.
+  building-tools:
+    description: Аддон для процедурной генерации зданий и фасадов в Blender.
+  sverchok:
+    description: Нодовая система параметрического визуального программирования для вычислительной архитектуры и геометрии.
+  cad-sketcher:
+    description: Инструмент для 2D CAD-эскизирования на основе ограничений и точного моделирования внутри Blender. [[сайт]](https://www.cadsketcher.com)
+  cad-transform:
+    description: Точное перемещение, вращение и масштабирование с привязками и ограничениями в стиле CAD для режимов Object Mode и Edit Mode.
+  measureit-arch:
+    description: Расширение на базе MeasureIt для архитектурного черчения, простановки размеров и векторных CAD-чертежей.
+  3d-print-toolbox:
+    description: Утилиты для проверки герметичности (manifold), очистки и экспорта моделей для 3D-печати в Blender.
+  snapsplit:
+    description: Автоматизирует разделение крупногабаритных моделей для 3D-печати с добавлением точных бесклеевых защёлок.
+  click-joints:
+    description: Вырезает пригодные для печати шаровые или штифтовые шарниры с миллиметровым зазором и предпросмотром углов столкновения.
+  blendercam:
+    description: Аддон с открытым исходным кодом для генерации управляющих траекторий ЧПУ (CNC/CAM) внутри Blender.
+  retopoflow:
+    description: Интерактивный пакет для ретопологии во вьюпорте Blender с инструментами рисования контуров, штрихов и полос полигонов.
+  qremeshify:
+    description: Простой в использовании автоматический ремешер, создающий чистую квадовую топологию.
+  gob:
+    description: GoZ-совместимый мост для бесшовного обмена данными скульптинга между ZBrush и Blender.
+  bool-tool:
+    description: Ускоряет недеструктивную и деструктивную работу с булевыми операциями с помощью горячих клавиш во вьюпорте.
+  kit-ops:
+    description: Быстрая система китбашинга и булевых вставок для промышленных и hard-surface сцен.
+  nd:
+    description: Бесплатный недеструктивный и интерактивный набор для hard-surface моделирования со смарт-модификаторами и булевыми операциями.
+  hardops-boxcutter:
+    description: Отраслевой стандарт для hard-surface моделирования (`HardOps`) и интерактивной булевой резки (`Boxcutter`).
+  edgeflow:
+    description: Выравнивает кривизну и интервалы лупов рёбер в соответствии с окружающей топологией меша.
+  charmorph:
+    description: Инструмент с открытым исходным кодом для создания персонажей в Blender, современное переосмысление MB-Lab.
+  mpfb:
+    description: Генератор людей с открытым исходным кодом для Blender — полностью переписанный MakeHuman в виде нативного аддона. [[документация]](https://static.makehumancommunity.org/mpfb.html)
+  facebuilder:
+    description: Создаёт фотореалистичные 3D-модели человеческих лиц и голов по нескольким референсным фотографиям. [[статья]](https://medium.com/keentools/facebuilder-for-blender-guide-cbb10c717f7c)
+  infinigen:
+    description: Процедурный генератор фотореалистичных 3D-миров, природы и интерьеров с реальной геометрией, оптимизированный для компьютерного зрения и обучения 3D-моделей.
+  the-grove-3d:
+    description: Симулирует естественный рост деревьев, ветвление, обрезку и сезонные изменения для визуализации и кино.
+  modular-tree:
+    description: Нодовый процедурный генератор деревьев и растительности для Blender.
+  sapling-tree-gen:
+    description: Генератор параметрических деревьев по алгоритму Вебера–Пенна с листьями, обрезкой, ригом арматуры и анимацией ветра.
+  ivygen:
+    description: Процедурно выращивает реалистичный плющ и вьющиеся растения по поверхностям мешей в Blender.
+  archimesh:
+    description: 'Генерирует параметрические архитектурные элементы: комнаты, двери, окна, лестницы и крыши.'
+  buildify:
+    description: Библиотека Geometry Nodes для модульного процедурного создания зданий.
+  scenecity:
+    description: Генерирует масштабные дорожные сети и расставляет десятки тысяч процедурных и пользовательских зданий.
+  bookgen:
+    description: Бесплатный аддон для генерации книг на полках и в интерьерных сценах в Blender.
+  bricker:
+    description: Преобразует 3D-меши и симуляции в фотореалистичные модели из кубиков Lego и Minecraft.
+  sprytile:
+    description: Создаёт тайловые low-poly сцены в Blender с помощью инструментов рисования и редактора карт. [[подробнее]](https://jeiel.itch.io/sprytile)
+  mesh-maze:
+    description: Генерирует процедурные узоры лабиринтов на поверхности любого меша.
+  blender-data-visualisation:
+    description: Загружает данные в Blender и генерирует 3D-диаграммы и визуализации.
+  geo-scatter:
+    description: Профессиональная система скаттеринга биомов и инстансов для Blender.
+  bagapie-modifier:
+    description: Набор пресетов модификаторов и Geometry Nodes, включая булевы операции, скаттеринг, массивы и архитектурные инструменты.
+  higgsas-geometry-nodes:
+    description: Обширная коллекция вспомогательных нод-групп и деформаторов для Geometry Nodes, а также [Mesh Tension Map](https://higgsas.gumroad.com/l/tnqal).
+  b3dsdf:
+    description: Более 170 знаковых функций расстояния (SDF), векторных операций и процедурных вспомогательных нод-групп для Shader Editor и Geometry Nodes в Blender.
+  textools:
+    description: TexTools — бесплатный аддон для Blender 3D с набором профессиональных инструментов для UV-развёртки и текстурирования.
+  magic-uv:
+    description: Magic UV — аддон для Blender с множеством функций работы с UV-развёрткой, которых не хватает в стандартном Blender. [[документация]](https://nutti.github.io/Magic-UV/)
+  dreamuv:
+    description: Набор инструментов для работы с UV-развёрткой прямо в 3D-вьюпорте.
+  uv-packer:
+    description: Бесплатный аддон для автоматической упаковки UV-развёртки в Blender.
+  uvgami:
+    description: Аддон для автоматической UV-развёртки в Blender с минимальными искажениями.
+  texel-density-checker:
+    description: Инструменты для расчёта, настройки и копирования плотности текселей (texel density).
+  bake-wrangler:
+    description: Нодовое расширение и замена встроенной системы запекания текстур.
+  bystedts-blender-baker:
+    description: Упрощает настройку запекания текстур с high-poly на low-poly, создание кейджа и пакетный экспорт карт в Blender.
+  ucupaint:
+    description: Послойное рисование текстур и менеджер процедурных каналов для EEVEE и Cycles.
+  grungit:
+    description: Добавляет настраиваемые процедурные потёртости на рёбрах, грязь и повреждения поверхности на модели в один клик.
+  sanctus-library:
+    description: Постоянно пополняемая библиотека процедурных материалов для Blender.
+  poliigon-blender-addon:
+    description: Поиск, загрузка и импорт текстур, моделей и HDRI с Poliigon прямо в Blender с поддержкой Asset Browser.
+  lily-surface-scraper:
+    description: Импортирует PBR-шейдеры и текстуры напрямую в Blender по одной ссылке на сайт.
+  gaffer:
+    description: Менеджер освещения, собирающий все настройки света и HDRI сцены в удобные панели для быстрых экспериментов.
+  extra-lights:
+    description: Добавляет физически корректные фотометрические пресеты освещения в меню Add.
+  hdri-sun-aligner:
+    description: Автоматически поворачивает источник Sun или объект по направлению к самой яркой точке на HDRI-карте окружения.
+  leomoon-lightstudio:
+    description: Интерактивная система студийного освещения для Blender.
+  physical-starlight-and-atmosphere:
+    description: Полноценный процедурный симулятор неба, солнечного света и атмосферы для визуальной согласованности сцен.
+  sun-position:
+    description: Точно позиционирует источник Sun и текстуру Sky по географическим координатам, дате и времени.
+  projectors:
+    description: Создаёт физически достоверные оптические проекторы с gobo-текстурами в Cycles и EEVEE.
+  photographer-2:
+    description: Физическое управление экспозицией, балансом белого и автофокусом камеры (версия v2 доступна бесплатно).
+  camera-shakify:
+    description: Добавляет камерам в Blender реалистичную тряску на основе данных захвата движения.
+  loom:
+    description: Упрощает рендеринг отдельных диапазонов кадров, пакетный рендеринг и фоновое кодирование видео.
+  power-sequencer:
+    description: Бесплатный набор инструментов с открытым исходным кодом для ускорения монтажа в Video Sequence Editor (VSE) Blender.
+  vseqf:
+    description: Переработка быстрых функций для Blender VSE с фокусом на отклик в реальном времени и монтаж с помощью мыши и клавиатуры.
+  push-to-talk:
+    description: Запись черновой озвучки напрямую на таймлайн VSE.
+  lut-exporter:
+    description: Экспортирует LUT-файлы `.cube` из корректирующих слоёв VSE.
+  pixars-renderman:
+    description: Физически корректный продакшн-рендерер от Pixar с мостом для Blender с открытым исходным кодом (есть бесплатный некоммерческий тариф; на сам рендерер действует проприетарная лицензия). [[документация]](https://rmanwiki-27.pixar.com/display/RFB27)
+  octanerender-prime-for-blender:
+    description: Полностью интегрированный Octane Render, бесплатная версия. [(руководство по плагину для Blender)](https://docs.otoy.com/BlenderH/BlenderPluginManual.htm)
+  redshift-blender-integration:
+    description: Redshift от Maxon — рендерер с GPU-ускорением, созданный под требования современного высококлассного продакшн-рендеринга.
+  luxcore:
+    description: LuxCoreRender — физически корректный unbiased-движок рендеринга. Предлагает продвинутые возможности, такие как ускоренный расчёт непрямого освещения и эффективный рендеринг каустик. [(аддон для Blender)](https://github.com/LuxCoreRender/BlendLuxCore)
+  malt:
+    description: Malt — фреймворк для нефотореалистичного рендеринга (NPR), предоставляющий полностью настраиваемую среду рендеринга в реальном времени для анимации и иллюстраций.
+  mitsuba-renderer:
+    description: Mitsuba 3 — исследовательская ретаргетируемая система рендеринга для прямого и обратного моделирования переноса света. [(аддон для Blender)](https://github.com/mitsuba-renderer/mitsuba-blender)
+  k-cycles:
+    description: 'Оптимизированная кастомная сборка Blender с Cycles: более быстрый GPU-рендеринг, эффекты постобработки и пресеты производительности.'
+  pseudorenderingfarm:
+    description: Аддон для Blender, ускоряющий рендеринг анимаций в EEVEE в 1,3–2,4× на одном ПК за счёт параллельного запуска нескольких инстансов рендера и повышения загрузки GPU. Поддерживает Multi-GPU через Vulkan.
+  commotion:
+    description: Набор инструментов для моушн-графики со смещением анимаций и управлением таймингом множества объектов в Blender.
+  animax:
+    description: Система процедурной анимации для работы с большими массивами объектов и эффектами.
+  coa-tools:
+    description: Набор инструментов для 2D-анимации вырезкой (cutout), реализующий рабочий процесс риггинга спрайтов в стиле Spine/Spriter внутри Blender.
+  stop-mo:
+    description: Придаёт анимациям вид ручной покадровой съёмки (stop-motion) с управлением ступенчатым таймингом.
+  blender-nla-midi-copier:
+    description: Создаёт анимации на основе MIDI прямо в редакторе нелинейной анимации (NLA) Blender.
+  cloudrig:
+    description: Официальный набор функций Rigify и генератор ригов киноуровня от Blender Studio.
+  blenrig:
+    description: Система авто-риггинга и скиннинга для создания ригов персонажей киноуровня, включая продвинутую лицевую систему.
+  rig-on-the-fly:
+    description: Rig on the Fly — инструмент динамического риггинга для Blender, упрощающий и ускоряющий работу с анимацией.
+  auto-rig-pro:
+    description: Auto-Rig Pro — аддон для Blender для риггинга персонажей, ретаргетинга анимаций и экспорта в FBX с пресетами для Unity и Unreal Engine.
+  rigacar:
+    description: Максимально быстрая генерация полного рига для стандартных моделей автомобилей.
+  wiggle-bones:
+    description: Реализация костей с инерцией (jiggle bones) для Blender с реалистичной вторичной физикой.
+  spring-bones:
+    description: Аддон для Blender, добавляющий костям физику пружин и динамику отскока.
+  bone-widget:
+    description: Аддон для Blender для создания кастомных форм костей.
+  flip-fluids:
+    description: Мощный плагин для симуляции жидкостей, позволяющий создавать высококачественные эффекты текучих сред прямо в бесплатном 3D-редакторе с открытым исходным кодом Blender.
+  molecularnodes:
+    description: Импорт, анимация и симуляция данных молекулярной и структурной биологии в Blender с помощью Geometry Nodes.
+  molecular:
+    description: Обновлённое продолжение аддона [Molecular Script](https://github.com/scorpion81/Blender-Molecular-Script) для столкновений, связывания и физических симуляций частиц в Blender 4.x.
+  cell-fracture:
+    description: Разбивает меши на фрагменты Вороного с физикой твёрдых тел (rigid body) для симуляций разрушения в Blender.
+  phobos:
+    description: Аддон для моделирования робототехники и создания описаний роботов в форматах URDF, SDF и SMURF в Blender.
+  blender-optics-simulator:
+    description: Превращает Blender в физически точный оптический стенд с трассировкой лучей в реальном времени, поляризацией, распространением гауссовых пучков, оптомеханическими креплениями и headless Python API.
+  stop-motion-obj:
+    description: Импорт последовательностей файлов мешей `.obj`, `.ply` или `.stl` (например, из внешних симуляций жидкостей или частиц) как анимированных меш-секвенций в Blender.
+  meshsync:
+    description: Плагин Live-Link-синхронизации для передачи мешей, камер и анимаций из Blender в Unity в реальном времени.
+  mr-mannequins-tools:
+    description: Экспортирует анимации и меши персонажей с весами, напрямую совместимые со стандартным манекеном Unreal Engine без ретаргетинга.
+  blender-for-unreal-engine:
+    description: Автоматизирует экспорт мешей, ригов, анимаций, коллизий и LOD из Blender в Unreal Engine.
+  v-hacd:
+    description: Разбивает сложные 3D-меши на приближённые к выпуклым оболочки коллизий для игровой физики в реальном времени.
+  blenvy:
+    description: Пайплайн и редактор компонентов на базе Blender для игрового движка Bevy на Rust.
+  asset-creation-toolset:
+    description: 'Набор утилит для подготовки игровых ассетов: настройка origin, пакетный экспорт, переименование UV-развёрток и инструменты для работы с текстурами.'
+  sourceio:
+    description: Импортирует текстуры, модели и карты движков Valve Source и Source 2 напрямую в Blender.
+  cc-iclone-blender-tools:
+    description: Импортирует и автоматически настраивает персонажей Reallusion Character Creator и iClone с материалами и ригами в Blender.
+  anvil-level-design:
+    description: Набор инструментов для левел-дизайна в духе TrenchBroom для Blender с автоматическим назначением материалов и управлением UV-развёрткой.
+  armory3d:
+    description: 3D-игровой движок с открытым исходным кодом и полной интеграцией с вьюпортом Blender и нодами логики.
+  vrm-add-on-for-blender:
+    description: Добавляет в Blender поддержку импорта, экспорта, шейдинга и риггинга гуманоидных аватаров VRM.
+  sketchfab-blender-addon:
+    description: Просмотр, импорт и загрузка 3D-моделей напрямую между Sketchfab и Blender.
+  substance-3d-add-on-for-blender-by-adobe:
+    description: Загрузка и настройка параметрических материалов Substance `.sbsar` прямо внутри Blender.
+  daz-to-blender-bridge:
+    description: Переносит персонажей Genesis и их риги из Daz Studio напрямую в Blender.
+  libsm64-blender:
+    description: Интегрирует физику `libsm64` и инструменты работы с персонажем Mario 64 в Blender.
+  openskp-import-export:
+    description: Импортирует и экспортирует файлы SketchUp `.skp` без установленного SketchUp или SDK Trimble, размещая повторяющиеся компоненты как инстансы коллекций.
+  export-paper-model-from-blender:
+    description: Разворачивает 3D-меши в готовые к печати выкройки SVG/PDF для паперкрафта. [[документация]](https://addam.github.io/Export-Paper-Model-from-Blender/)
+  batex:
+    description: Пакетный экспорт выделенных объектов в FBX с учётом системы координат и масштаба Unity.
+  export-object-dimensions:
+    description: Экспортирует ширину, высоту, глубину и объём выделенных объектов в TXT, CSV или JSON с конвертацией единиц измерения.
+  3dgs-render-by-kiri-engine:
+    description: Аддон с открытым исходным кодом для импорта, редактирования, деформации и рендеринга сцен 3D Gaussian Splatting (`.ply`) прямо в Blender.
+  gauss-cannon:
+    description: Утилиты для генерации и управления 3D Gaussian Splats прямо из сцен Blender.
+  gaussian-splat-to-nodes:
+    description: Набор инструментов для реконструкции 3D Gaussian Splats в редактируемые меши Geometry Nodes и шейдерные связки в Blender.
+  photogrammetry-importer:
+    description: Импортирует результаты реконструкции из COLMAP, Meshroom, OpenMVG и VisualSFM в Blender.
+  blenderkitti:
+    description: Рендерит крупные облака точек LiDAR и воксельные сетки в Blender.
+  blendergis:
+    description: Связывает Blender с геоданными (shapefile, карты высот DEM, спутниковые снимки и OpenStreetMap).
+  maps-models-importer:
+    description: Импортирует захваченную 3D-геометрию городов из Google Maps в Blender. [[подробнее]](https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps)
+  blender-osm:
+    description: Загрузка и импорт зданий и рельефа из OpenStreetMap в Blender в один клик.
+  ogc-3d-tiles-streaming:
+    description: 'Потоковая загрузка OGC 3D Tiles в Blender с поддержкой LOD для вьюпорта и рендера: Google Photorealistic 3D Tiles, Cesium ion, фотограмметрические меши, облака точек и Gaussian splats.'
+  needle-engine:
+    description: Создаёт интерактивные легковесные веб-приложения на базе Three.js / WebXR прямо в Blender.
+  verge3d:
+    description: Инструментарий для создания интерактивных 3D-веб-приложений и конфигураторов продуктов из сцен Blender.
+  multi-user:
+    description: Обеспечивает совместное редактирование сцены несколькими пользователями в реальном времени внутри Blender. [[тема]](https://blenderartists.org/t/multi-user/1187118)
+  blenderkit:
+    description: Загрузка 3D-моделей, PBR-материалов, HDRI и кистей напрямую в Blender.
+  fontselector:
+    description: Визуальный просмотр и управление шрифтами внутри Blender.
+  simple-renaming-panel:
+    description: Пакетное переименование объектов, костей, материалов и блоков данных с префиксами, суффиксами и регулярными выражениями (regex).
+  lodify:
+    description: Система управления уровнями детализации (LOD) и прокси-мешами для Blender.
+  powersave:
+    description: Удобное инкрементальное сохранение и управление автосохранениями для художников Blender.
+  modifier-list:
+    description: Улучшенный компактный интерфейс, вкладка боковой панели и всплывающее меню для управления стеком модификаторов. [[тема]](https://blenderartists.org/t/modifier-list-for-blender-4-2-addon-fork/1512291)
+  copy-attributes-menu:
+    description: Добавляет всплывающее меню по `Ctrl+C` для копирования трансформаций, модификаторов, ограничителей (constraints) и свойств между объектами.
+  amaranth:
+    description: Набор улучшений продуктивности, утилит для рендера и шорткатов интерфейса от Blender Studio.
+  screencast-keys:
+    description: Отображает нажатия клавиш и клики мыши на экране для туториалов и демонстраций.
+  node-pie:
+    description: Быстрое круговое меню (pie menu) для поиска и добавления нод в редакторах Shader Nodes и Geometry Nodes.
+  nodetopython:
+    description: Преобразует деревья нодов Geometry, Shader и Compositing в чистые переиспользуемые Python-скрипты и аддоны.
+  blendermcp:
+    description: Подключает Blender к Claude AI и другим MCP-клиентам через протокол Model Context Protocol для 3D-моделирования, создания сцен и управления ими с помощью промптов.
+  fastmcp-for-blender:
+    description: Headless-сервер автоматизации Blender на базе FastMCP с 41 инструментом для работы с мешами, VSE, Grease Pencil и VRM.
+  blender-kiln:
+    description: Плагин для Claude Code, управляющий Blender через MCP-сервер для создания, текстурирования, оптимизации и экспорта game-ready ассетов по текстовому описанию или фото.
+  blender-agent-skills:
+    description: Профессиональные пайплайны Blender в виде Agent Skills для Claude Code, Cursor, Copilot и Gemini CLI.
+  designos-3d-blender:
+    description: Набор инструментов для ИИ-агентов, позволяющий создавать модели в Blender с базой знаний `bpy`, контрактом выполнения и проверкой готовности к 3D-печати.
+  anyscene:
+    description: 'Мультиагентный пайплайн для генерации полноценных фотореалистичных 3D-сцен Blender по текстовому промпту: создание пропсов, расстановка в помещении, настройка атмосферы и кинематографичный рендеринг. [[видеодемо]](https://x.com/apekshik/status/2116638903923073290)'
+  anymachine:
+    description: Агентный пайплайн для Blender, создающий по референсам рабочие шарнирные механические риги (петли, гидравлику, опоры и многодетальные hard-surface сборки) с нормализованными контроллерами 0–1 и экспортом в GLB.
+  ai-art-engine:
+    description: Нодовая студия для создания игровых ассетов со встроенным TCP-мостом для Blender и 24 специализированными MCP-инструментами для моделирования мешей, риггинга арматуры, запекания PBR и экспорта glTF/FBX в Unity, Godot и Cocos.
+  construct-for-blender:
+    description: Импортирует созданные ИИ-агентами конструкции (JSON-сцены, миры или glTF) с именованными деталями, сочленениями и сборкой, добавляя в боковую панель управление сборкой, раскрытием, переходом от голограммы к твёрдому телу, финишной отделкой и ключевыми кадрами появления.
+  mixar:
+    description: 3D-пакет с ИИ на базе кастомного форка Blender со встроенным чат-агентом (Mixie), послойным рисованием текстур и генеративными 3D-инструментами.
+  blender-agent-studio:
+    description: Open-source ИИ-плагин и набор навыков для Blender в Claude Code и Codex, локально создающий редактируемые сцены `.blend`, Python-скрипты и рендеры с визуальной проверкой.
+  blender-mcp-bridge:
+    description: MCP-мост с 93 инструментами для моделирования, скульптинга, архитектуры/MEP, материалов и подготовки к 3D-печати в Blender, а также визуальным редактором записи и воспроизведения сессий.
+  bpy-dev-blender-mcp:
+    description: Расширенный дистрибутив Blender MCP с автономным выполнением `bpy`, поиском по документации API в рантайме и инструментами бенчмаркинга.
+  blender-assembly-skill:
+    description: Навык планирования геометрии для агентов в пайплайнах Blender MCP, который проверяет стыковки, масштаб примитивов, повороты и пересечения объектов для предотвращения типичных ошибок ИИ-моделирования.
+  dcc-mcp-blender:
+    description: Типизированный MCP-аддон для Blender в мульти-DCC экосистеме `dcc-mcp`, позволяющий ИИ-агентам моделировать, редактировать UV-развёртку, делать риггинг, настраивать материалы и рендерить сцены.
+  sculta:
+    description: Лёгкий headless B-rep движок 3D-моделирования на чистом Rust, CLI и MCP-сервер для ИИ-агентов, созданный как независимая альтернатива или дополнение к headless Blender.
+  wrongsystems:
+    description: Open-source 3D-стек для агентов с единым MCP-сервером и `llms.txt` для управления шестью лёгкими движками на Rust/WASM (CAD, лечение мешей/UV, риггинг, трассировка путей, ландшафты, 2D-вектор).
+  comfyui-blenderai-node:
+    description: Популярная нодовая интеграция ComfyUI внутри Blender для ИИ-генерации моделей, улучшения текстур и рендеринга с помощью ИИ.
+  blenderaistudio:
+    description: Аддон нового поколения для работы с ИИ-пайплайнами в Blender на базе фреймворка Addon UI-Forge от AIGODLIKE.
+  comfyui-blender:
+    description: 'Аддон для запуска пайплайнов ComfyUI прямо внутри Blender: ИИ-генерация текстур, изображений и 3D-ассетов.'
+  scenario-for-blender:
+    description: Генерация изображений, видео, 3D и PBR-материалов с помощью ИИ прямо во вьюпорте, а также локальный MCP-сервер для агентов.
+  falai-for-blender:
+    description: Официальное расширение для Blender 4.2+ от fal.ai, интегрирующее Text/Image-to-3D (Meshy, Hunyuan3D, Tripo, Rodin), синтез PBR-материалов, ИИ-рендеринг, видео и аудио во вьюпорт 3D и VSE (требуется API-ключ fal.ai).
+  unirig:
+    description: Универсальный ИИ-фреймворк для автоматического скелетного риггинга и скиннинга (SIGGRAPH 2025) от Tsinghua и VAST с пайплайном для Blender и интеграцией VRM-аддона.
+  tripo-3d-for-blender:
+    description: Официальное open-source расширение Blender для Tripo AI с генерацией Text/Image-to-3D и импортом текстурированных, готовых к риггингу ассетов прямо на боковой панели вьюпорта.
+  meshy-for-blender:
+    description: Официальный локальный плагин-мост от Meshy AI для прямой отправки статичных или риггированных/анимированных 3D-ассетов в Blender, дополненный инструментами очистки мешей и подготовки к 3D-печати.
+  trellisblender:
+    description: Интеграция моделей [TRELLIS](https://github.com/microsoft/TRELLIS) и [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) от Microsoft в боковую панель Blender с поддержкой локальной генерации Text-to-3D и Image-to-3D.
+  hunyuan3d-2:
+    description: Open-source система создания 3D-ассетов высокого разрешения (генерация геометрии и PBR-текстур по тексту или изображению) с официальным аддоном для Blender.
+  comfyui-hunyuan3d-2-1:
+    description: Обёртка ComfyUI для [Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1), добавляющая полностью open-source пайплайны синтеза PBR-текстур в связку Blender + ComfyUI.
+  comfyui-lato2:
+    description: Нод для ремешинга в low-poly для ComfyUI, преобразующий плотные ИИ-меши (`TRELLIS.2`, `Hunyuan3D`, 3D-сканы) в чистую квадовую/low-poly топологию.
+  assetfurnace:
+    description: Полный open-source пайплайн Image-to-3D для локальной генерации текстурированных, риггированных и анимированных игровых персонажей на базе TRELLIS.2 и Hunyuan3D.
+  anymove:
+    description: ИИ-пайплайн захвата движений для любых риггированных существ (крылья, хвосты, многоногие риги) с использованием двухвидового ИИ-видео, трекинга суставов DINOv2 и Blender 5.x для покадровой подгонки рига и экспорта в GLB.
+  trompe:
+    description: 'Текстурирует целые игровые уровни `.glb` с UV-развёрткой из серого блокаута: планирует проходные камеры, дорисовывает виды с помощью моделей генерации изображений, проецирует их на геометрию и запекает карты альбедо.'
+  potemkin-3d:
+    description: Расширяет [trompe](https://github.com/patch-gg/trompe) автоматической UV-развёрткой `xatlas`, проверкой швов и геометрии через SAM/MoGe, рельефом поверхности, экспортом в KTX2 GLB, MCP-сервером и синхронизацией `dcc-sync` с Blender.
+  dream-textures:
+    description: Stable Diffusion, встроенный в редактор шейдеров, редактор изображений и композитор Blender.
+  ai-render:
+    description: Stable Diffusion в Blender. Аддон рендерит изображение, сгенерированное ИИ на основе текстового промпта и вашей сцены.
+  pallaidium:
+    description: Генеративная ИИ-киностудия, встроенная в видеоредактор Blender (VSE) для генерации текста, изображений, аудио и видео.
+  blenderproc:
+    description: Процедурный пайплайн на базе Blender для генерации фотореалистичных изображений для обучения моделей.
+  blendersynth:
+    description: Скриптинг в Blender для масштабной генерации синтетических датасетов.
+  kubric:
+    description: Пайплайн генерации данных от Google Research для создания полуреалистичных синтетических видео со множеством объектов и разметкой ground-truth на базе Blender и PyBullet.
+  sceneweaver:
+    description: Расширяемый агентный фреймворк с саморефлексией (NeurIPS 2025) для комплексного синтеза 3D-сцен на базе Infinigen и Blender.
+  blenderworld:
+    description: Визуальный бенчмарк для агентов от QwenLM (223 задачи и 2651 критерий), оценивающий создание редактируемых 3D-сцен в Blender по реальным референсам.
+  blendergym:
+    description: Бенчмарк CVPR для VLM-моделей, оценивающий программное редактирование 3D-графики в Blender на 245 сценах (процедурная геометрия, освещение, материалы, блендшейпы и расстановка).
+  blenderalchemy:
+    description: Исследовательский фреймворк Стэнфорда (ECCV 2024), представляющий редактирование 3D-сцен Blender с помощью VLM как итеративные визуальные программы.
+  blender-ai-arena:
+    description: Бенчмарк сообщества, наборы промптов и слепой рейтинг Elo/Glicko-2 для сравнения генеративных 3D ИИ-моделей и агентов в Blender.
+  awesome-astra-prompts:
+    description: Курируемая подборка 3D-промптов и примеров для генеративных ИИ-моделей, игр и сцен Blender.
+  awesome-3d-prompts:
+    description: Промпты для сцен и анимаций Blender с превью рендеров и ссылками на авторов.
+  poly-haven-models:
+    description: Библиотека бесплатных высококачественных 3D-ассетов для всех. Все модели распространяются по лицензии CC0.
+  thebasemeshcom:
+    description: Открытая библиотека из более чем 600 базовых мешей. Все ассеты выполнены в реальном масштабе и имеют UV-развёртку.
+  kenney-3d-assets:
+    description: Сотни аккуратных CC0 low-poly и game-ready 3D-моделей, готовых к работе в Blender и игровых движках.
+  blender-boom:
+    description: Репозиторий 3D-моделей. Бесплатные модели, готовые к использованию.
+  chocofur-free:
+    description: 3D-модели и сцены премиум-качества.
+  greeble-town:
+    description: Бесплатные качественные sci-fi китбаш-ассеты и гриблы для hard-surface моделирования.
+  poly-pizza:
+    description: Бесплатные low-poly 3D-модели по лицензиям CC0 и Creative Commons для Blender, игр и быстрого прототипирования.
+  rigmodels:
+    description: Бесплатные low-poly модели с ригом и анимацией
+  nasa-3d-resources:
+    description: Пополняемая коллекция бесплатных 3D-моделей, космических аппаратов, сканов рельефа и текстур от NASA.
+  patch-toolbox:
+    description: Библиотека с поиском из 50 000+ бесплатных open-source game-ready 3D-моделей, текстур и персонажей с ригом, доступная через веб, CLI и MCP.
+  polyfork:
+    description: Библиотека из 3 600+ бесплатных параметрических low-poly 3D-моделей и тематических наборов (для коммерческого использования, без указания авторства) с перекраской и изменением формы в браузере, экспортом в GLB/FBX/USDZ и MCP-сервером.
+  grab3d:
+    description: 3 000+ 3D-моделей под лицензией CC0 в форматах .blend, GLB, FBX, OBJ и USDZ, включая тематические наборы в едином стиле и масштабе и 90 персонажей с ригом. Часть высокодетализированных моделей сгенерирована 3D ИИ-моделью и доработана в Blender.
+  mint-free-3d-models:
+    description: Библиотека из 8 500+ бесплатных CC0 3D-моделей в формате GLB по 38 категориям с предпросмотром в браузере, количеством треугольников, прямой загрузкой без регистрации и открытым каталогом на GitHub.
+  fab-quixel-megascans:
+    description: Единый 3D-маркетплейс от Epic Games с полной бессрочно бесплатной библиотекой Quixel Megascans, а также бесплатными и коммерческими ассетами для Blender и других DCC-пакетов.
+  sofa3d-furniture-models:
+    description: Модели мебели и декора в реальном масштабе в форматах GLB или OBJ. На страницах моделей указаны условия лицензий CC0 или CC BY 4.0 и требования к атрибуции.
+  sketchfab:
+    description: Бесплатные модели для скачивания со Sketchfab.
+  cgtrader:
+    description: Бесплатные 3D-модели с CGTrader.
+  turbosquid-free:
+    description: Бесплатные модели с Turbosquid.
+  free3d:
+    description: Платформа сообщества для поиска и скачивания бесплатных 3D-ассетов в форматах `.blend`, `.obj` и `.fbx`.
+  jaderealms:
+    description: Бесплатные GLB-модели и исходники для Blender (где доступны) с предпросмотром в браузере. Созданные с помощью ИИ ассеты JadeRealms используют отдельные коммерческие условия; остальные коллекции сохраняют лицензии CC0 или CC BY. [Лицензии](https://3dmodelhub.io/license/)
+  3d-warehouse:
+    description: Скачивание моделей SketchUp.
+  renderhub-free:
+    description: Контент для Daz, 3D-модели, текстуры и материалы.
+  flyingarchitecture:
+    description: Студия архитектурной визуализации и онлайн-магазин, посвящённый 3D-моделям, сценам, материалам и урокам.
+  kitbash3d:
+    description: 'Создаёт премиальные 3D-ассеты для VFX, концепт-арта и дизайна. Их наборы 3D-моделей востребованы ведущими художниками и студиями индустрии. _Получите [Mini Kit: Neo City](https://kitbash3d.com/collections/kits/products/mini-kit-neo-city)_ бесплатно.'
+  3d-digitization-smithsonian:
+    description: Библиотека фотосканов по лицензии CC0 от Смитсоновского института. [(Коллекции)](https://3d.si.edu/collections)
+  three-d-scans:
+    description: Бесплатные 3D-сканы в формате .stl без ограничений авторского права.
+  scan-the-world:
+    description: Масштабная инициатива сообщества по распространению скульптур и культурных артефактов для 3D-печати с помощью доступных технологий 3D-сканирования, формирующая обширную бесплатную библиотеку цифрового культурного наследия. [[смешанная лицензия]](https://www.myminifactory.com/scantheworld/faq/#licensing)
+  artec-3d:
+    description: Бесплатная загрузка 3D-сканов высокого разрешения.
+  common-3d-test-models:
+    description: Известные эталонные и исследовательские 3D-меши.
+  free-vdb-simulations-by-jangafx:
+    description: Бесплатные VDB-последовательности огня, дыма и взрывов из EmberGen, готовые к импорту в Blender.
+  openvdb-sample-models:
+    description: Официальные эталонные волюметрические меши и наборы данных симуляций OpenVDB.
+  disney-animation-clouds:
+    description: Продакшн-наборы VDB-облаков, опубликованные Walt Disney Animation Studios.
+  mixamo:
+    description: Бесплатный авто-риггинг и тысячи анимаций персонажей для игр, кино и работы в Blender.
+  quaternius-universal-animation-library:
+    description: Бесплатный game-ready набор анимаций гуманоидов в чистых форматах `FBX` и `GLB`.
+  cmu-motion-capture-database:
+    description: 2 500+ бесплатных мокап-анимаций человека в формате `.bvh` от Университета Карнеги — Меллона.
+  accad-open-motion-project:
+    description: Открытый архив захвата движений (`.bvh` / `.c3d`) от Университета штата Огайо, включающий локомоцию, боевые искусства и повседневные движения.
+  bandai-namco-research-motiondataset:
+    description: Крупный датасет стилизованного захвата движений человека от Bandai Namco Research для личного и академического использования.
+  amass:
+    description: Крупный архив, объединяющий 15+ датасетов оптического захвата движений (включая CMU) в едином стандарте скелета человека SMPL.
+  rokoko-studio:
+    description: Включает 150+ бесплатных анимаций из библиотеки Rokoko Motion Library и инструменты для ретаргетинга в Blender.
+  actorcore:
+    description: Библиотека мокап-анимаций от Reallusion с бесплатными стартовыми наборами и коммерческими ассетами.
+  freemocap:
+    description: Бесплатная open-source студия безмаркерного 3D-захвата движений на обычные камеры и вебкамеры со встроенным экспортом сцен и рига в Blender.
+  gvhmr:
+    description: ИИ-реконструкция 3D-движений человека с учётом гравитации по монокулярному видео с одной камеры для анимации и пайплайнов SMPL/Blender.
+  deepmotion:
+    description: Облачный ИИ-инструмент video-to-mocap для захвата движений тела, кистей и лица с экспортом в `FBX`, `BVH` и `GLB` для Blender.
+  moveai:
+    description: Безмаркерный ИИ-захват движений с одной или нескольких камер с продакшн-экспортом в `FBX`.
+  plask:
+    description: Браузерная ИИ-платформа video-to-mocap с очисткой ключевых кадров и экспортом анимаций в `FBX` и `BVH`.
+  poly-haven-textures:
+    description: Poly Haven/Textures — сайт с бесплатными сканированными текстурами высокого качества.
+  ambientcg:
+    description: Сотни бесплатных PBR-материалов и текстур по лицензии Public Domain.
+  cgbookcase:
+    description: Библиотека качественных PBR-текстур. Бесплатно для любых задач навсегда. Также есть уроки по Blender.
+  3dassetsone:
+    description: Поисковик по крупнейшим сайтам с бесплатными CC0 PBR-текстурами, моделями и HDRI одновременно.
+  3dtexturesme:
+    description: Бесплатные бесшовные PBR-текстуры.
+  cc0-materials:
+    description: Бесплатные PBR-материалы в разрешении до 4K с картами нормалей OpenGL и DirectX и 3D-предпросмотром.
+  freepbrcom:
+    description: Бесплатные PBR-материалы и файлы текстур.
+  twirl:
+    description: Бесплатная библиотека качественных PBR-материалов. Неограниченное скачивание без регистрации.
+  sharetextures:
+    description: Бесплатный архив высококачественных материалов для всех.
+  texturecan:
+    description: Бесплатные CC0 PBR-текстуры и карты материалов для 3D-рендеринга и разработки игр.
+  textureninja:
+    description: Фототекстуры, референсные изображения и вырезки в общественном достоянии.
+  3dtexel:
+    description: Более 1000 бесшовных PBR-материалов ручной работы в 4K (некоторые до 8K), включая стилизованные и нарисованные вручную. Требуется бесплатный аккаунт.
+  texture-box:
+    description: Бесплатные текстуры для 3D-художников со всего мира, а также услуги по созданию текстур на заказ.
+  matcaps:
+    description: Огромная библиотека маткап-текстур (matcap) в PNG, сгруппированных по цветам.
+  texturescom:
+    description: Сайт с цифровыми фотографиями всевозможных материалов. Бесплатная регистрация даёт возможность скачивать по 15 изображений в день.
+  lotpixel:
+    description: Бесплатные отсканированные текстуры материалов для интерьеров и экстерьеров в разрешении до 8K. Подходят для коммерческого использования.
+  ies-library:
+    description: Бесплатные файлы освещения IES. IES-профили описывают, как свет от источника распределяется в помещении.
+  adobe-substance-3d-assets:
+    description: Официальная библиотека PBR-материалов от Adobe Substance 3D, а также бесплатные [ассеты сообщества](https://substance3d.adobe.com/community-assets/).
+  scanslibrary:
+    description: Цифровой маркетплейс с тысячами сканов реального мира.
+  poliigon-freebies:
+    description: Библиотека материалов и HDRI (включая бесплатные текстуры) для художников, стремящихся к фотореализму.
+  texturingxyz:
+    description: Текстуры, используемые крупнейшими и ведущими VFX-студиями для ускорения работы над проектами.
+  solar-textures:
+    description: Реальные карты планет в равнопрямоугольной проекции на основе данных высот и снимков NASA.
+  blender-demo-files:
+    description: Официальные демонстрационные `.blend`-сцены для бенчмарков, сплеш-скринов, Cycles, EEVEE и симуляций.
+  blender-studio-open-movies:
+    description: Официальные продакшен-файлы `.blend`, риги и сцены разборов открытых фильмов от Blender Studio.
+  blender-open-data:
+    description: Официальные `.blend`-сцены бенчмарка Cycles для оценки производительности оборудования и открытая база тестов.
+  nvidia-orca:
+    description: Открытый исследовательский архив контента (Open Research Content Archive) с масштабными PBR-сценами и бенчмарками трассировки лучей, такими как Amazon Lumberyard Bistro.
+  disney-moana-island-scene:
+    description: Продакшен-набор данных острова Мотунуи в формате OpenUSD от Walt Disney Animation Studios для тестов масштабного инстансинга и освещения.
+  blendernation-free-models:
+    description: Подборка лучших бесплатных `.blend`-моделей и сцен от сообщества.
+  mantissa-resources:
+    description: Бесплатные процедурные `.blend`-сцены и ресурсы для создания окружения.
+  agora-community-assets:
+    description: Бесплатные риги персонажей студийного уровня для обучения анимации в Blender (требуется бесплатный аккаунт).
+  p2design-academy:
+    description: Бесплатные риги персонажей и практики механики тела для Blender от Pierrick Picaut (требуется бесплатный аккаунт).
+  poly-haven-hdris:
+    description: 'Сотни бесплатных CC0 HDRI-карт высокого разрешения: небо, студийный свет и окружения до 16K+.'
+  openhdri:
+    description: Библиотека CC0 HDRI-карт окружения сверхвысокого разрешения до 29K без рекламы и регистрации.
+  ambientcg-hdris:
+    description: Бесплатные CC0 HDRI-карты окружения в общественном достоянии в различных разрешениях до 16K+.
+  pixar-hdri:
+    description: Бесплатные готовые к продакшену HDRI-окружения из ресурсов Pixar RenderMan.
+  hdrmaps-freebies:
+    description: Бесплатные панорамы с широким динамическим диапазоном (HDR) и фоны на основе фотограмметрии.
+  dezoomify:
+    description: Скачивание масштабируемых изображений из [Google Arts & Culture](https://artsandculture.google.com/), [The National Gallery](https://www.nationalgallery.org.uk/), [Gallica](https://gallica.bnf.fr/), [Van Gogh Museum](https://www.vangoghmuseum.nl/en/collection) и [других источников](https://github.com/lovasoa/dezoomify#supported-zoomable-image-formats).
+  the-metropolitan-museum-of-art:
+    description: Более 406 000 изображений произведений в общественном достоянии из коллекции Метрополитен-музея (The Met) в высоком разрешении для свободного скачивания, распространения и переработки.
+  smithsonian-open-access:
+    description: Миллионы изображений Смитсоновского института (Smithsonian), доступные для мгновенного скачивания, распространения и повторного использования без ограничений.
+  rijksmuseum:
+    description: Один из крупнейших музеев искусства и истории в Европе с сотнями тысяч работ, доступных для бесплатного онлайн-просмотра и скачивания.
+  wikimedia-commons-art:
+    description: Коллекция свободно распространяемых медиафайлов, которую может пополнять каждый.
+  anatomy-360-free-reference:
+    description: Референсные изображения 3D-сканов тела человека.
+  wildlife-reference-photos:
+    description: Референсные фотографии дикой природы для художников.
+  biodiversity-heritage-library:
+    description: Более 300 000 иллюстраций растений и животных, доступных для бесплатного скачивания.
+  natural-history-museum-data-portal:
+    description: 'Открытый доступ к исследовательским данным и коллекциям музея: описания экспонатов, изображения, звуки, видео, результаты исследований и 3D-сканы.'
+  mindat-mineral-database:
+    description: Крупнейшая в мире открытая база данных минералов, горных пород, метеоритов и мест их происхождения.
+  the-empire-university-weapons-library:
+    description: Бесплатный референсный каталог различных видов оружия.
+  old-maps-online:
+    description: Удобный поисковый портал по историческим картам из библиотек со всего мира.
+  flickr-creative-commons:
+    description: Раздел Flickr с фотографиями пользователей, опубликованными по лицензиям Creative Commons.
+  freesoundorg:
+    description: Совместная база звуков под лицензиями Creative Commons для музыкантов и саунд-дизайнеров.
+  gameaudiogdc:
+    description: Ежегодный бесплатный архив звуковых эффектов, приуроченный к конференции Game Developers Conference. Всё содержимое без роялти (royalty-free) и подходит для коммерческих проектов.
+  kenney-audio:
+    description: Чистые наборы CC0-звуков и UI-эффектов интерфейса, готовые для игр и анимации.
+  pixabay-sound-effects:
+    description: Звуковые эффекты и эмбиент-треки без роялти (royalty-free) для коммерческих проектов без указания авторства.
+  sfxmint:
+    description: Библиотека CC0 из более чем 10 300 звуковых эффектов для игр и видео (синтезированных или сгенерированных ИИ).
+  99soundsorg:
+    description: Сайт с бесплатными звуками без роялти (royalty-free), созданными пользователями сообщества.
+  opengameartorg-sound:
+    description: Звуковые эффекты с OpenGameArt.
+  bbc-sound-effects:
+    description: Архив из более чем 33 000 записей реальных звуковых эффектов (бесплатно для личного, образовательного и исследовательского использования по лицензии RemArc).
+  free-music-archive:
+    description: Культовый ресурс бесплатной музыки без роялти (royalty-free) для видео и подкастов.
+  incompetech:
+    description: Классическая библиотека музыки без роялти от Кевина Маклауда, широко используемая в короткометражках, анимациях и видео на YouTube.
+  pixabay-music:
+    description: Музыка без роялти с Pixabay.
+  mixkit:
+    description: Бесплатная стоковая музыка, звуковые эффекты и видеофутажи без указания авторства.
+  musopenorg:
+    description: Онлайн-библиотека классической музыки без авторских прав (общественное достояние).
+  ccmixterorg:
+    description: Сайт сообщества ремиксов под управлением ArtisTech Media, созданный Creative Commons.
+  mmaudio:
+    description: Мультимодальная модель синтеза Video-to-Audio (CVPR 2025) с открытым исходным кодом, генерирующая синхронизированный по кадрам фоли-звук и эмбиент из беззвучных 3D-рендеров и видео.
+  hunyuanvideo-foley:
+    description: Фреймворк Text-and-Video-to-Audio с открытым исходным кодом для синтеза кинематографичного фоли-звука 48 кГц, синхронизированного с движением на видео.
+  audiocraft:
+    description: Набор open-source инструментов глубокого обучения для работы со звуком от Meta, включающий MusicGen и AudioGen для генерации музыки и SFX по тексту.
+  jsfxr:
+    description: Браузерный процедурный синтезатор звуковых эффектов с открытым исходным кодом — идеален для ретро-, UI- и игровых SFX.
+  elevenlabs-sound-effects:
+    description: ИИ-генератор звуковых эффектов по тексту для кастомных фоли, эмбиентов и ударов (есть бесплатный стартовый тариф).
+  3d-resources:
+    description: 'Курируемый CC0-каталог ресурсов для 3D, VFX и разработки игр: более 3400 инструментов, ассетов и туториалов.'
+  awesome-3d-printing:
+    description: Курируемый список инструментов, слайсеров, оборудования и ресурсов для 3D-печати.
+  3d-machine-learning:
+    description: Репозиторий ресурсов по машинному обучению в 3D и нейросетевой 3D-реконструкции.
+  photogrammetry-guide:
+    description: Руководство по программам, библиотекам и пайплайнам фотограмметрии и 3D-сканирования.
+  awesome-gamedev:
+    description: Курируемый список инструментов, движков и ресурсов для разработки игр.
+  gamedev-resources:
+    description: Курируемая подборка ассетов, движков и обучающих материалов по разработке игр.
+  awesome-stock-resources:
+    description: Подборка сайтов с бесплатными стоковыми фотографиями, видео, аудио и иллюстрациями.
+  usage-in-science-academia-and-industry:
+    description: Курируемый обзор применения Blender в науке, академической среде и индустрии.
+  plasticity:
+    description: CAD-инструмент NURBS-моделирования для концепт-художников и hard-surface пайплайнов в связке с Blender.
+  freecad:
+    description: Параметрический 3D CAD-моделлер с открытым исходным кодом для точных механических деталей и 3D-печати с экспортом в Blender.
+  blockbench:
+    description: Редактор low-poly и пиксельных 3D-моделей с открытым исходным кодом и нативным экспортом в glTF/OBJ для Blender и игровых движков.
+  trenchbroom:
+    description: Браш-редактор 3D-уровней с открытым исходным кодом, широко используемый для быстрого архитектурного блокаута и окружения инди-игр с экспортом в Blender.
+  sweet-home-3d:
+    description: 'Бесплатное приложение для дизайна интерьера: черчение планов этажей, расстановка мебели и экспорт 3D-моделей комнат.'
+  meshlab:
+    description: Open-source система для обработки, очистки и конвертации треугольных 3D-сеток.
+  cloudcompare:
+    description: 'Пакет с открытым исходным кодом для обработки 3D-облаков точек и треугольных сеток: выравнивание сканов, инспекция и децимация.'
+  instant-meshes:
+    description: Интерактивный инструмент ремешинга с выравниванием квадов и треугольников по векторным полям.
+  magicavoxel:
+    description: Бесплатный лёгкий 8-битный воксельный редактор и интерактивный GPU path-tracing рендерер.
+  goxel:
+    description: 3D воксельный редактор с открытым исходным кодом и поддержкой экспорта в `.obj`, `.ply`, `.gltf` и формат MagicaVoxel.
+  nomad-sculpt:
+    description: Популярное портативное приложение для скульптинга и vertex-painting на iPad, Android и десктопе с чистым экспортом в Blender.
+  cascadeur:
+    description: Автономная программа для 3D-анимации по ключевым кадрам с поддержкой физики для гуманоидов и существ (есть бесплатный некоммерческий тариф и платные планы Pro).
+  vroid-studio:
+    description: Бесплатный редактор 3D-персонажей для создания аниме-аватаров с прямым экспортом `.vrm` в Blender.
+  accurig:
+    description: Бесплатное автономное приложение для авто-риггинга гуманоидных персонажей с пресетами экспорта для FBX/Blender.
+  embergen:
+    description: 'Симулятор объёмного огня, дыма и взрывов в реальном времени с экспортом `.vdb`-объёмов и флипбуков для Blender (сопутствующий симулятор жидкостей в реальном времени: [LiquiGen](https://jangafx.com/software/liquigen)).'
+  fspy:
+    description: Автономное open-source приложение для camera matching по статичному изображению — калибровка перспективы и фокусного расстояния перед импортом в Blender.
+  hdr-light-studio:
+    description: Интерактивное ПО для создания HDRI и источников света (area lights) с поддержкой live-подключения к Blender.
+  spline:
+    description: Браузерный инструмент для 3D-дизайна и создания интерактивного веб-контента.
+  pureref:
+    description: Простой инструмент для просмотра и организации референсных изображений.
+  allusion:
+    description: Органайзер для всей вашей коллекции референсов, вдохновения и любых других изображений.
+  connecter:
+    description: 'Визуальное десктоп-приложение для управления цифровыми ассетами (DAM): 3D-моделями, материалами и AEC-библиотеками.'
+  djv:
+    description: Профессиональный просмотрщик секвенций изображений и медиафайлов для VFX, анимации и кинопроизводства.
+  exr-io:
+    description: Надёжное и точное решение для работы с многослойными EXR-изображениями, включая поддержку Cryptomatte.
+  gametextureviewer:
+    description: Быстрый, надёжный и простой инструмент для мгновенного предпросмотра текстур и анимации спрайт-листов.
+  shadered:
+    description: Лёгкий инструмент для создания и тестирования HLSL- и GLSL-шейдеров.
+  cineshader:
+    description: CineShader — визуализатор 3D-шейдеров в реальном времени, использующий API _Shadertoy_ для переноса тысяч шейдерных работ в кинематографичную 3D-среду.
+  glsl-studies:
+    description: Коллекция из 454 процедурных графических этюдов на GLSL ES 3.00 / WebGL2 (ткань, мех, ландшафт, объёмы, оптика и износ поверхностей) с исходным кодом шейдеров и превью рендеров.
+  light-tracer-render:
+    description: Всё необходимое для интерактивного фотореалистичного рендеринга в десктопных веб-браузерах и приложении для Windows.
+  effekseer:
+    description: Инструмент с открытым исходным кодом для создания эффектов частиц.
+  particle-illusion:
+    description: Бесплатный генератор 2D-частиц с GPU-ускорением.
+  f3d:
+    description: Быстрый и минималистичный кроссплатформенный 3D-вьювер с открытым исходным кодом, поддерживающий множество форматов файлов и стилей рендеринга.
+  processing:
+    description: Гибкий программный скетчбук и язык для изучения программирования в контексте визуальных искусств.
+  goo-engine:
+    description: Специализированная сборка Blender с открытым исходным кодом от DillonGoo Studios для 3D-аниме и нефотореалистичного рендеринга (NPR).
+  upbge:
+    description: Автономный 3D-игровой движок с открытым исходным кодом на базе форка Blender, распространяемый в виде отдельной сборки.
+  bforartists:
+    description: Форк Blender с открытым исходным кодом, ориентированный на упрощённую эргономику интерфейса, меню и наглядные рабочие процессы.
+  blenderupdater:
+    description: Загрузка и установка ночных сборок в один клик.
+  blenderupdatercli:
+    description: Консольная версия BlenderUpdater.
+  blender-launcher-v2:
+    description: Автономный клиент для управления официальными сборками Blender.
+  blender-manager:
+    description: Автообновление, управление проектами и учёт времени, контроль аддонов, работа с версиями, управление рендерингом и многое другое.
+  sheep-it-render-farm:
+    description: Бесплатная распределённая рендер-ферма для Blender.
+  meshroom:
+    description: Бесплатное ПО для 3D-фотограмметрии с открытым исходным кодом.
+  colmap:
+    description: Автоматическая реконструкция 3D-моделей из упорядоченных и неупорядоченных наборов изображений.
+  3df-zephyr-free:
+    description: Бесплатная версия программы для фотограмметрии 3DF Zephyr для личного использования с рядом ограничений.
+  micmac:
+    description: Бесплатный фотограмметрический пакет с открытым исходным кодом для различных сценариев 3D-реконструкции.
+  realityscan:
+    description: Единый пакет для фотограмметрии на ПК и мобильных устройствах от Epic Games (ранее RealityCapture), бесплатный при доходе ниже порога для инди и малых студий.
+  agisoft-metashape:
+    description: Автономное ПО для фотограмметрической обработки цифровых изображений и генерации 3D-пространственных данных.
+  postshot:
+    description: Автономное десктопное приложение для обучения и редактирования сцен 3D Gaussian Splatting (`.ply`) и полей излучения, готовых для импорта в Blender.
+  nerfstudio:
+    description: Студия с открытым исходным кодом для обучения, редактирования и экспорта сцен NeRF и 3D Gaussian Splatting.
+  supersplat:
+    description: Бесплатный браузерный редактор 3D Gaussian Splatting для просмотра, обрезки, очистки и экспорта splat-сцен.
+  brush:
+    description: Кроссплатформенный движок для 3D-реконструкции и обучения Gaussian Splatting с поддержкой рендеринга в реальном времени.
+  gsplat:
+    description: Библиотека растеризации с открытым исходным кодом и ускорением на CUDA для обучения и рендеринга 3D Gaussian Splats.
+  material-maker:
+    description: Приложение с открытым исходным кодом на движке Godot для нодового создания процедурных PBR-материалов и рисования текстур на 3D-моделях.
+  armorpaint:
+    description: Приложение с открытым исходным кодом для рисования PBR-текстур по 3D-моделям с нодовыми кистями и GPU-запеканием карт.
+  instamat:
+    description: Пакет для нодовой разработки материалов, послойного 3D-текстурирования и GPU-запекания мешей (бесплатная лицензия Pioneer для физлиц и инди с доходом до $100k).
+  materialize:
+    description: Инструмент с открытым исходным кодом для генерации бесшовных PBR-карт (diffuse, height, normal, AO, metallic) из одного изображения.
+  normal-map-bench:
+    description: Бесплатный браузерный генератор карт нормалей из изображений с интерактивной настройкой силы, сглаживания, краёв и освещения; экспорт в OpenGL/DirectX.
+  agisoft-de-lighter:
+    description: Бесплатная автономная утилита для удаления запечённых теней и рассеянного освещения с фотограмметрических текстур. [[скачать]](https://www.agisoft.com/downloads/installer/)
+  architextures:
+    description: Браузерный генератор бесшовных архитектурных текстур, карт рельефа (bump) и штриховок для CAD.
+  nvidia-texture-tools-exporter:
+    description: Автономный компрессор и генератор мипмапов с ускорением на CUDA для экспорта текстур `.dds` и `.ktx2`.
+  agama-materials:
+    description: Бесплатная десктопная программа для создания процедурных PBR-материалов и рисования непосредственно по 3D-моделям.
+  terresculptor:
+    description: Бесплатное ПО для генерации ландшафтов, редактирования карт высот и симуляции эрозии.
+  world-machine:
+    description: Процедурный генератор ландшафтов, эрозии, карт высот и мешей для игр и 3D-сцен (доступна бесплатная версия Basic Edition).
+  terragen:
+    description: Генератор ландшафтов и атмосферы с трассировкой лучей (доступна бесплатная некоммерческая версия).
+  world-creator:
+    description: Генератор ландшафтов и террейнов в реальном времени с GPU-ускорением.
+  gaea:
+    description: Нодовый пакет для создания ландшафтов и окружения для VFX и игр (доступна бесплатная версия Community Edition).
+  instant-terra:
+    description: Нодовый инструмент для генерации ландшафтов в реальном времени для больших миров, игр и симуляций.
+  tangram-heightmapper:
+    description: Интерактивный браузер глобальных карт высот в градациях серого для экспорта рельефа в 3D-приложения.
+  opentopography:
+    description: Совместный портал наук о Земле, предоставляющий облака точек LiDAR высокого разрешения и наборы данных ЦМР (DEM).
+  copernicus-dem-esa:
+    description: Глобальная цифровая модель поверхности (DSM) от Европейского космического агентства, охватывающая рельеф, здания и растительность.
+  noaa-data-access-viewer:
+    description: Поиск и загрузка прибрежных данных LiDAR, аэрофотоснимков и карт растительного покрова.
+  usgs-national-map-lidar:
+    description: Загрузчик данных высот и LiDAR Геологической службы США (USGS), наряду с [Earth Explorer](https://earthexplorer.usgs.gov/) и браузерным просмотрщиком [USGS Entwine Point Cloud Viewer](https://usgs.entwine.io/).
+  artcraft:
+    description: Набор из 17 нативных творческих приложений на Rust с открытым исходным кодом — бесплатная альтернатива Adobe Creative Cloud и Substance (`PhotoCraft`, `VectorCraft`, `FilmCraft`, `EffectCraft`, `TextureCraft`, `MaterialCraft`, `SoundCraft`, `CADCraft`).
+  davinci-resolve:
+    description: Отраслевой стандарт нелинейного монтажа, цветокоррекции (ACES/AgX) и нодового композитинга Fusion для работы с EXR-секвенциями из Blender (бесплатная версия и Studio).
+  natron:
+    description: ПО с открытым исходным кодом для нодового композитинга в задачах VFX и моушн-дизайна с многопроходным рендерингом.
+  krita:
+    description: Профессиональное бесплатное приложение с открытым исходным кодом для цифровой живописи и редактирования текстур.
+  inkscape:
+    description: Векторный редактор с открытым исходным кодом, идеально подходящий для подготовки `.svg`-профилей, кривых, декалей и трим-листов (trim sheets) для Blender.
+  audacity:
+    description: Бесплатный кроссплатформенный многодорожечный аудиоредактор и рекордер с открытым исходным кодом.
+  pixar-in-a-box:
+    description: Совместный цикл обучающих уроков от Pixar и Академии Хана (Khan Academy), показывающий, как математика, наука и искусство лежат в основе создания фильмов Pixar.
+  skilly-blender-fundamentals-curriculum:
+    description: 'Учебный план в формате Markdown с открытым исходным кодом на основе официальной документации Blender: Object и Edit Mode, навигация во вьюпорте, редактор свойств (Properties Editor), базовые модификаторы, материалы, освещение и рендеринг.'
+  computer-graphics-from-scratch:
+    description: Объясняет принципы работы трассировки лучей и растеризации с нуля без опоры на OpenGL или DirectX.
+  tinyraytracer:
+    description: Понятная реализация трассировки лучей в 256 строках чистого C++.
+  tinyrenderer:
+    description: 'Как OpenGL работает «под капотом»: программный рендеринг в 500 строках C++.'
+  blender-python-api-documentation:
+    description: Официальный справочник Blender Python API (`bpy`) ([Быстрый старт](https://docs.blender.org/api/current/info_quickstart.html)).
+  creating-extensions-blender-42:
+    description: Официальное руководство по упаковке аддонов и тем с `blender_manifest.toml` для платформы Blender Extensions ([аргументы CLI](https://docs.blender.org/manual/en/latest/advanced/command_line/extension_arguments.html)).
+  fake-bpy-module:
+    description: Типизированные стаб-модули Blender Python API (`bpy`) для автодополнения, статического анализа и ИИ-агентов в VS Code, PyCharm и Cursor.
+  bpy-on-pypi:
+    description: Официальный пакет Blender в виде Python-модуля для headless-пайплайнов и автоматизации скриптов внутри Python-окружений.
+  blender-development-in-vs-code:
+    description: Расширение для VS Code для сборки, запуска и горячей перезагрузки аддонов и расширений Blender.
+  blender-addon-tester:
+    description: Набор инструментов на базе Pytest для автоматического тестирования аддонов и расширений в CI под нужными версиями Blender.
+  blender-artists:
+    description: 'Главный форум сообщества Blender: работы, WIP-проекты, аддоны и техническая поддержка.'
+  blendernation:
+    description: Ежедневные новости о Blender, подборки работ, обзоры аддонов и уроки.
+  blender-chat:
+    description: Официальный чат в реальном времени для 3D-художников и разработчиков Blender.
+  blender-discord:
+    description: Discord-сервер сообщества для взаимопомощи, фидбека и показа работ.
+  blender-stack-exchange:
+    description: Форум вопросов и ответов по моделированию, шейдингу, риггингу и скриптингу на Python в Blender.
+  blender-facebook-group:
+    description: Группа сообщества в Facebook для публикации рендеров в Blender и обсуждения вопросов.
+  blender:
+    description: 'Официальный канал Blender: обзоры релизов, стримы Blender Today и доклады с конференций.'
+  blender-guru:
+    description: Флагманская серия уроков с пончиком (Donut) для новичков, фотореалистичный свет и туториалы по окружению.
+  cg-cookie:
+    description: Структурированные курсы по основам, полигональному моделированию, скульптингу и риггингу от [CG Cookie](https://cgcookie.com/).
+  cg-boost:
+    description: Гайды для новичков, советы по 3D, пайплайны создания окружения и уроки скульптинга.
+  grant-abbitt:
+    description: Доступные курсы по Blender 5 для начинающих, Grease Pencil, скульптинг и low-poly игровые ассеты.
+  ryan-king-art:
+    description: Ежедневные уроки для начинающих, процедурные материалы, композитинг и гайды по Geometry Nodes.
+  blendervitals:
+    description: Краткие советы по пайплайну, приёмы моделирования и разбор частых проблем новичков в Blender.
+  cg-geek:
+    description: Масштабные VFX-сцены, природные окружения, симуляции физики и обзоры возможностей Blender.
+  kaizen:
+    description: Моделирование, шейдинг, композитинг, интервью с художниками и разборы пайплайнов.
+  crossmind-studio:
+    description: Подробные основы Blender, процедурная генерация, постановка света и анимация.
+  3dgreenhorn:
+    description: Изометрические комнаты для новичков, стилизованные сцены и пошаговые уроки по Blender 4/5.
+  cg-fast-track:
+    description: Структурированная серия уроков для новичков (меч, окружение) и базовое обучение Blender.
+  steven-scott:
+    description: Обзоры аддонов, гайды по OctaneRender для Blender и разборы ресурсов сообщества.
+  josh-blender-bros:
+    description: Hard-surface моделирование, недеструктивные булевые операции, рендеринг и чистая топология.
+  polygon-runway:
+    description: Стилизованное low-poly моделирование, изометрические иллюстрации и курсы по созданию сцен.
+  gleb-alexandrov:
+    description: Кинематографичный свет, арт окружения, hard-surface моделирование и разборы от Creative Shrimp.
+  flippednormals:
+    description: Скульптинг персонажей, ретопология, анатомия и аналитика 3D-индустрии.
+  noggi:
+    description: Стилизованный скульптинг голов и персонажей, NPR-шейдеры и таймлапсы.
+  flycat:
+    description: Аниме и стилизованный скульптинг 3D-персонажей, моделирование волос и подготовка к 3D-печати.
+  danny-mac-3d:
+    description: Стилизованный скульптинг персонажей, создание волос кривыми, ретопология и советы по риггингу.
+  jayanam:
+    description: Пайплайны hard-surface моделирования, разработка аддонов и создание игровых ассетов.
+  cdric-lepiller:
+    description: Hard-surface скульптинг, работа с декалями и разработка аддонов.
+  cg-masters:
+    description: Курсы по моделированию автомобилей, точной hard-surface топологии и текстурированию.
+  derekelliott:
+    description: Предметная визуализация, моделирование промышленного дизайна и схемы студийного света.
+  imphenzia:
+    description: Быстрое low-poly моделирование, риггинг и пайплайны ассетов для инди-игр.
+  kevandram:
+    description: Стилизованные 3D-пропсы, миниатюры и подготовка к многоцветной 3D-печати из Blender.
+  erindale:
+    description: Продвинутые Geometry Nodes, Simulation Nodes, процедурный шейдинг и разборы Nodevember.
+  cartesian-caramel:
+    description: Сложные системы в Geometry Nodes, процедурная физика и эксперименты в техническом арте.
+  joey-carlino:
+    description: Риги стилизованных персонажей, сетапы на Geometry Nodes и практические уроки по моделированию.
+  default-cube:
+    description: Глубокий разбор процедурного шейдинга, инструменты на Geometry Nodes и кастомные нодовые пайплайны.
+  ducky-3d:
+    description: Моушн-графика в реальном времени, абстрактные циклы, Geometry Nodes и шейдинг в EEVEE.
+  bad-normals:
+    description: Процедурные системы, эксперименты с Geometry Nodes, ткани и приёмы стилизованного рендеринга.
+  sharpwind:
+    description: Основы Geometry Nodes, процедурные материалы, запекание текстур и обзоры аддонов.
+  curtis-holt:
+    description: Процедурные системы частиц, архитектура аддонов Blender и креативное программирование.
+  chris-p:
+    description: Geometry Nodes, Simulation Nodes и системы процедурной анимации.
+  cg-python:
+    description: Скриптинг на Blender Python (`bpy`), упаковка расширений и разработка аддонов с ИИ-агентами.
+  brady-johnston:
+    description: MolecularNodes, научная визуализация и парсеры данных на Geometry Nodes.
+  midge-sinnaeve:
+    description: Моушн-графика в реальном времени на EEVEE (`RTMG`), модификаторы и стримы с экспериментальным 3D-артом.
+  cgdive:
+    description: Риггинг, модульные пайплайны на Rigify, констрейнты и обзоры нововведений анимации в Blender 5.x.
+  the-blenderender:
+    description: Механический риггинг, hard-surface констрейнты и разборы анимации в стиле Pixar.
+  polyfjord:
+    description: Механический и персонажный риггинг, зацикленные анимации и 3D-трекинг камеры в COLMAP.
+  dillongoo:
+    description: Производство 3D-аниме, кастомный NPR-рендеринг и разработка Goo Engine.
+  southernshotty:
+    description: Стилизованные персонажи, новости о функциях Blender (DLSS, Gaussian Splats) и моушн-графика.
+  cgmatter:
+    description: Трекинг камеры, VFX-инструментарий, советы по Geometry Nodes и быстрые разборы.
+  ianhubert:
+    description: Киберпанк-ворлдбилдинг, «ленивые» туториалы по фотосканам, VFX-композитинг и _Dynamo Dream_.
+  max-hay:
+    description: Фотореалистичные 3D-окружения в стиле тёмного фэнтези, освещение и разборы сцен.
+  martin-klekner:
+    description: Исторические CGI-окружения, пайплайны создания персонажей и брони, а также VFX-короткометражки.
+  peter-france:
+    description: Фотореалистичные VFX-короткометражки, анимация персонажей и разборы создания сцен.
+  cbaileyfilm:
+    description: Основы анимации, научно-фантастические VFX-проекты и пошаговые серии по моделированию для начинающих.
+  royal-skies-llc:
+    description: Короткие архивные туториалы по Blender, а также локальные пайплайны в ComfyUI и генерация ИИ-видео.
+  blender-developers-blog:
+    description: Официальный инженерный блог об архитектуре ядра Blender, планах релизов и разработке Geometry Nodes, EEVEE и Cycles.
+  blender-studio-blog:
+    description: Дневники производства, бэкстейдж-разборы открытых фильмов и заметки о пайплайне от команды Blender Studio.
+  80-level-blender:
+    description: Интервью с профессионалами индустрии и пошаговые разборы окружений, шейдеров и Geometry Nodes от 3D-художников, работающих в Blender.
+  creative-shrimp:
+    description: Качественные статьи о CG, разборы цифрового арта и уроки по освещению от Глеба Александрова и Эйди Берроуза.
+  interplanety:
+    description: Регулярно обновляемые технические статьи, заметки по Python-скриптингу на `bpy` и руководства по работе с нодами.
+  blender-3d-architect:
+    description: Новости, уроки и обучение, посвящённые архитектурной визуализации и открытым AEC-инструментам в Blender.
+  blenderaddonsorg:
+    description: Курируемый блог и каталог бесплатных и платных аддонов для Blender с сортировкой по категориям и тегам.
+  blender-conference:
+    description: Ежегодная конференция Blender в Амстердаме с докладами, воркшопами и встречами сообщества ([Bcon26](https://www.youtube.com/playlist?list=PLa1F2ddGya_-I9y1nXALrBqrZNdlUE012), [Bcon25](https://www.youtube.com/playlist?list=PLa1F2ddGya_8u-HEvmfCVuS_OImW8HaLd), [Bcon24](https://www.youtube.com/playlist?list=PLa1F2ddGya_-Ymw4YlOjqrdQxiRMJql5x), [Все плейлисты](https://www.youtube.com/@blenderofficial/playlists)).
+  blender-artists-contests:
+    description: Регулярные конкурсы выходного дня (Weekend Challenges) и тематические соревнования сообщества на Blender Artists.
+  cg-boost-challenges:
+    description: Регулярные тематические 3D-челленджи с призами от CG Boost для художников Blender.
+  pwnisher:
+    description: YouTube-канал Клинтона Джонса (Clinton Jones), где проводятся масштабные 3D-челленджи для сообщества.
+  render-challenge:
+    description: Еженедельно обновляемый курируемый агрегатор актуальных 3D-конкурсов и рендер-челленджей.
+  the-rookies-contests:
+    description: Международные конкурсы по 3D, VFX и игровой графике для начинающих художников и студентов.
+  artstation-challenges:
+    description: Крупные тематические производственные челленджи для художников окружения, персонажей и пропсов.
+  nodevember:
+    description: Ежегодный ноябрьский челлендж длительностью в месяц, посвящённый созданию процедурного 3D-арта и нодовых сетапов и обмену ими.
+  sculptjanuary:
+    description: Ежегодный 31-дневный январский челлендж по скульптингу с ежедневными темами для развития скорости и знания анатомии.

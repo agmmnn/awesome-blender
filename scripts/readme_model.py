@@ -24,8 +24,13 @@ SECTIONS_DIR = DATA_DIR / "sections"
 I18N_DIR = DATA_DIR / "i18n"
 TEMPLATES_DIR = ROOT_DIR / "scripts" / "templates"
 
-LANGS = ("en", "zh")
-README_PATHS = {"en": ROOT_DIR / "README.md", "zh": ROOT_DIR / "docs" / "README.zh.md"}
+LANGS = ("en", "zh", "ru", "ja")
+README_PATHS = {
+    "en": ROOT_DIR / "README.md",
+    "zh": ROOT_DIR / "docs" / "README.zh.md",
+    "ru": ROOT_DIR / "docs" / "README.ru.md",
+    "ja": ROOT_DIR / "docs" / "README.ja.md",
+}
 
 MEDIA_SYMBOLS = {"video": "▷", "playlist": "☰", "channel": "☷", "doc": "🧾", "course": "📦"}
 LICENSES = ("gpl", "mit", "zero", "cc", "by", "nc")
@@ -33,6 +38,8 @@ LICENSES = ("gpl", "mit", "zero", "cc", "by", "nc")
 BACK_TO_TOP = {
     "en": '<p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>',
     "zh": '<p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>',
+    "ru": '<p align="right"><sub><a href="#table">↑ Наверх</a></sub></p>',
+    "ja": '<p align="right"><sub><a href="#table">↑ トップへ戻る</a></sub></p>',
 }
 RECENT_START = "<!-- RECENT:START -->"
 RECENT_END = "<!-- RECENT:END -->"
@@ -41,6 +48,8 @@ RECENT_END = "<!-- RECENT:END -->"
 DEFAULTS = {
     "en": {"sep": " : ", "group_sep": ":", "gap": " ", "also": " & ", "end": ".", "list_sep": ", "},
     "zh": {"sep": "：", "group_sep": "：", "gap": "", "also": " 与 ", "end": "。", "list_sep": ", "},
+    "ru": {"sep": " : ", "group_sep": ":", "gap": " ", "also": " и ", "end": ".", "list_sep": ", "},
+    "ja": {"sep": "：", "group_sep": "：", "gap": " ", "also": "・", "end": "。", "list_sep": "、"},
 }
 
 

@@ -1,0 +1,1285 @@
+sections:
+  add-ons:
+    title: アドオン
+  resources:
+    title: リソース
+  standalone:
+    title: スタンドアロン
+  tutorials:
+    title: チュートリアル
+    intro: '> _`▷` 動画、`☰` プレイリスト、`☷` チャンネル、`🧾` ドキュメント_'
+  social:
+    title: ソーシャル
+categories:
+  add-ons/modeling:
+    title: モデリング
+  add-ons/generator-builder:
+    title: ジェネレーター/ビルダー
+  add-ons/texture-uv:
+    title: テクスチャ/UV
+  add-ons/lighting-camera-video:
+    title: ライティング・カメラ・動画
+  add-ons/render-engine:
+    title: レンダーエンジン
+  add-ons/animation:
+    title: アニメーション
+  add-ons/simulation-physics:
+    title: シミュレーション/物理演算
+  add-ons/gamedev:
+    title: ゲーム開発
+  add-ons/pipeline-i-o-3d-scanning:
+    title: パイプライン・I/O・3Dスキャン
+  add-ons/workflow-ui-utilities:
+    title: ワークフロー・UI・ユーティリティ
+  ai-mcp/mcp-agents-skills:
+    title: MCP・エージェント・スキル
+  ai-mcp/generative-3d-comfyui:
+    title: 生成AI 3D・ComfyUI
+  ai-mcp/synthetic-data-benchmarks:
+    title: 合成データ・ベンチマーク
+  resources/3d-models:
+    title: 3Dモデル
+  resources/mocap-animation:
+    title: モーションキャプチャ/アニメーション
+  resources/textures:
+    title: テクスチャ
+  resources/blender-scenes-files:
+    title: Blender シーン/ファイル
+  resources/hdris:
+    title: HDRI
+  resources/art-reference:
+    title: アート・リファレンス
+  resources/sound-music:
+    title: サウンド・音楽
+  resources/related-awesome-lists:
+    title: 関連Awesomeリスト
+  standalone/3d-tools:
+    title: 3Dツール
+  standalone/various-tools:
+    title: 各種ツール
+  standalone/photogrammetry:
+    title: フォトグラメトリ
+  standalone/texture-material:
+    title: テクスチャ・マテリアル
+  standalone/terrain-gis-lidar:
+    title: 地形・GIS・LiDAR
+  standalone/painting-audio-post-production:
+    title: ペイント・オーディオ・ポストプロダクション
+  tutorials/beginning:
+    title: 入門
+  tutorials/modeling:
+    title: モデリング
+  tutorials/shader-nodes:
+    title: シェーダーノード
+  tutorials/animation:
+    title: アニメーション
+  tutorials/uv-mapping:
+    title: UV展開
+  tutorials/texture-painting:
+    title: テクスチャペイント
+  tutorials/compositing:
+    title: コンポジット
+  tutorials/motion-tracking-capture:
+    title: モーショントラッキング・モーションキャプチャ
+  tutorials/fundamentals-cg:
+    title: 基礎・CG
+  tutorials/scripting-extensions:
+    title: スクリプティング・エクステンション
+  social/explore-artworks:
+    title: アートワーク探索
+  social/communities:
+    title: コミュニティ
+  social/accounts:
+    title: アカウント
+    intro: _Blender関連のさまざまなコンテンツが見つかるアカウント集_
+  social/youtube-channels:
+    title: YouTubeチャンネル
+  social/blogs:
+    title: ブログ
+  social/challenges-events:
+    title: チャレンジ・イベント
+groups:
+  add-ons/modeling/all-in-one-toolkits-interactive-creation: オールインワンツールキット・インタラクティブ制作
+  add-ons/modeling/edit-mode-curves-modifiers: 編集モード・カーブ・モディファイアー
+  add-ons/modeling/3d-printing-manufacturing-cam: 3Dプリント・製造/CAM
+  add-ons/modeling/retopology-sculpt: リトポロジー・スカルプト
+  add-ons/modeling/hard-surface: ハードサーフェス
+  add-ons/generator-builder/characters-faces: キャラクター・顔
+  add-ons/generator-builder/environment-terrain-vegetation: 環境・地形・植生
+  add-ons/generator-builder/architecture-props-data: 建築・プロップ・データ
+  add-ons/generator-builder/scatter: スキャッター
+  add-ons/generator-builder/geometry-nodes-packs-presets: Geometry Nodes パック・プリセット
+  add-ons/texture-uv/uv-unwrapping-packing-texel-density: UV展開・パッキング・テクセル密度
+  add-ons/texture-uv/texture-baking: テクスチャベイク
+  add-ons/texture-uv/material-libraries-layer-painting-bridges: マテリアルライブラリ・レイヤーペイント・連携ブリッジ
+  add-ons/lighting-camera-video/lighting-environment: ライティング・環境
+  add-ons/lighting-camera-video/camera-batch-rendering: カメラ・バッチレンダリング
+  add-ons/lighting-camera-video/video-sequence-editor-vse-audio: 動画シーケンスエディター (VSE)・オーディオ
+  add-ons/animation/animation-motion: アニメーション・モーション
+  add-ons/animation/rigging: リギング
+  add-ons/pipeline-i-o-3d-scanning/import-software-bridges: インポート・ソフトウェア連携
+  add-ons/pipeline-i-o-3d-scanning/export-format-converters: エクスポート・形式変換
+  add-ons/pipeline-i-o-3d-scanning/photogrammetry-gaussian-splatting: フォトグラメトリ・Gaussian Splatting
+  add-ons/pipeline-i-o-3d-scanning/geographic-maps: 地理空間・マップ
+  add-ons/pipeline-i-o-3d-scanning/web-xr-collaboration: Web・XR・コラボレーション
+  add-ons/workflow-ui-utilities/asset-scene-management: アセット・シーン管理
+  add-ons/workflow-ui-utilities/viewport-nodes-ui: ビューポート・ノード・UI
+  ai-mcp/synthetic-data-benchmarks/synthetic-data-vision-ai: 合成データ・Vision AI
+  ai-mcp/synthetic-data-benchmarks/benchmarks-prompts: ベンチマーク・プロンプト
+  resources/3d-models/free-cc0-3d-asset-libraries: 無料・CC0 3Dアセットライブラリ
+  resources/3d-models/marketplaces-mixed-license-hubs: マーケットプレイス・複合ライセンスハブ
+  resources/3d-models/scanned-models: スキャンモデル
+  resources/3d-models/various-models-test-meshes: 各種モデル・テスト用メッシュ
+  resources/3d-models/other-sites: その他のサイト
+  resources/3d-models/cad-models: CADモデル
+  resources/3d-models/kitbash-models: キットバッシュモデル
+  resources/3d-models/vdb-models: VDBモデル
+  resources/mocap-animation/free-mocap-animation-libraries: 無料モーションキャプチャ・アニメーションライブラリ
+  resources/mocap-animation/ai-video-to-mocap-markerless-capture: AI動画モーション変換・マーカーレスキャプチャ
+  resources/textures/cc0-open-pbr-texture-libraries: CC0・オープンPBRテクスチャライブラリ
+  resources/textures/freemium-commercial-specialized-libraries: フリーミアム・商用・特化型ライブラリ
+  resources/textures/other-collections: その他のコレクション
+  resources/blender-scenes-files/official-scenes-production-benchmarks: 公式シーン・制作ベンチマーク
+  resources/blender-scenes-files/community-blend-libraries: コミュニティ `.blend` ライブラリ
+  resources/blender-scenes-files/free-character-rigs: 無料キャラクターリグ
+  resources/hdris/cc0-production-hdri-libraries: CC0・プロダクションHDRIライブラリ
+  resources/art-reference/open-access-museums-art-archives: オープンアクセス美術館・アートアーカイブ
+  resources/art-reference/anatomy-nature-historical-concept-references: 解剖学・自然・歴史・コンセプト資料
+  resources/sound-music/sound-effects-sfx: 効果音 (SFX)
+  resources/sound-music/royalty-free-creative-commons-music: ロイヤリティフリー・Creative Commons音楽
+  resources/sound-music/ai-foley-video-to-audio-synth-generators: AIフォーリー・動画音声生成・シンセ生成
+  standalone/3d-tools/cad-modeling-blockout: CAD・モデリング・ブロックアウト
+  standalone/3d-tools/mesh-processing-retopology-voxels: メッシュ処理・リトポロジー・ボクセル
+  standalone/3d-tools/characters-sculpting-rigging-animation: キャラクター・スカルプト・リギング・アニメーション
+  standalone/3d-tools/simulation-camera-lighting-web-3d: シミュレーション・カメラ・ライティング・Web 3D
+  standalone/various-tools/reference-boards-media-review: リファレンスボード・メディアレビュー
+  standalone/various-tools/shaders-particles-3d-viewers: シェーダー・パーティクル・3Dビューワー
+  standalone/various-tools/blender-tools-custom-builds: Blenderツール・カスタムビルド
+  standalone/terrain-gis-lidar/terrain-generators: 地形ジェネレーター
+  standalone/terrain-gis-lidar/real-world-dem-lidar-data: 実世界DEM・LiDARデータ
+  tutorials/modeling/sculpting: スカルプト
+  tutorials/modeling/character-modeling: キャラクターモデリング
+  tutorials/modeling/hard-surface: ハードサーフェス
+  tutorials/scripting-extensions/documentation: ドキュメント
+  tutorials/scripting-extensions/ai-assisted-extension-tutorials: AI支援・エクステンション開発チュートリアル
+  tutorials/scripting-extensions/core-developer-verification-tools: コア開発者・検証ツール
+  social/youtube-channels/general-official-beginners: 総合・公式・初心者向け
+  social/youtube-channels/modeling-hard-surface-sculpting-3d-printing: モデリング・ハードサーフェス・スカルプト・3Dプリント
+  social/youtube-channels/geometry-nodes-shading-technical-art: Geometry Nodes・シェーディング・テクニカルアート
+  social/youtube-channels/animation-rigging-vfx-stylized: アニメーション・リギング・VFX・スタイライズド
+entries:
+  format-importers:
+    label: フォーマットインポーター
+  format-exporters:
+    label: フォーマットエクスポーター
+  featured-free-scan-collections:
+    label: 注目の無料スキャンコレクション
+  community-vdb-clouds:
+    label: コミュニティ製 VDB クラウド
+  planetary-space-maps:
+    label: 惑星・宇宙マップ
+  creator-gumroad-libraries:
+    label: クリエイターの Gumroad ライブラリ
+  other-free-hdri-libraries:
+    label: その他の無料 HDRI ライブラリ
+  nasa-space-imagery:
+    label: NASA 宇宙画像
+  simulation-nodes-manual:
+    title: Simulation Nodes マニュアル
+    after: 。
+  item:
+    note: MCP サーバー、コーディングエージェント向けスキル（`DESIGN:OS`、`Blender Agent Skills`）、ヘッドレスブリッジについては、[AI & MCP セクション](#-ai--mcp)も参照してください。
+  blender-developers:
+    label: Blender 開発者
+  blender-user-manual:
+    title: Blender ユーザーマニュアル
+  blender-donut-tutorial-2025-by-blender-guru:
+    title: Blender ドーナツチュートリアル (2025)（Blender Guru）
+  learn-blender-5-by-grant-abbitt:
+    title: Blender 5 入門（Grant Abbitt）
+  blender-concepts-explained-core-52-lts-by-cg-coo:
+    title: Blender 基本概念の解説 (CORE 5.2 LTS)（CG Cookie）
+  the-right-way-to-learn-blender-in-2026-by-grant-:
+    title: 2026年版 Blender の正しい学び方（Grant Abbitt）
+  5-blender-mistakes-id-never-make-if-i-started-in:
+    title: 2026年に始めるなら絶対に避けたい Blender の5つの失敗（BlenderVitals）
+  blender-fundamentals-by-dev-null-productions:
+    title: Blender 基礎講座（Dev Null Productions）
+  modeling-manual:
+    title: モデリングマニュアル
+  blender-mesh-modeling-fundamentals-by-cg-cookie:
+    title: Blender メッシュモデリングの基礎（CG Cookie）
+  get-good-blender-modeling-exercises-by-grant-abb:
+    title: Blender 上達ドリル - モデリング演習（Grant Abbitt）
+  all-50-modifiers-in-blender-explained-in-30-minu:
+    title: Blender の50以上のモディファイアーを30分で総解説（Daniel Krafft）
+  yansculpts-channel:
+    title: YanSculpts チャンネル
+  julien-kaspars-channel:
+    title: Julien Kaspar チャンネル
+  introduction-to-sculpting-in-blender-sculpting-e:
+    title: Blender スカルプト入門 - スカルプトの基本（FlippedNormals）
+  the-speed-sculpting-guide-learn-from-limitation-:
+    title: スピードスカルプトガイド - 制約から学ぶ（Blender）
+  sculpting-in-blender-beginners-detailed-guide-ev:
+    title: Blender スカルプト - 初心者向け詳細ガイド・全ブラシ解説（Grant Abbitt）
+  stylized-character-workflow-with-blender:
+    title: Blender スタイライズドキャラクター制作ワークフロー
+  modeling-a-character-basemesh-in-blender:
+    title: Blender キャラクターベースメッシュのモデリング
+  hard-surface-modeling-in-blender-by-gleb-alexand:
+    title: Blender ハードサーフェスモデリング（Gleb Alexandrov）
+  geometry-nodes-manual:
+    title: Geometry Nodes マニュアル
+  geometry-nodes-simulation-playlists-by-erindale:
+    title: Geometry Nodes & シミュレーション再生リスト（Erindale）
+  geometry-nodes-for-beginners-complete-course-by-:
+    title: 初心者向け Geometry Nodes 完全講座（Ryan King Art）
+  the-only-geometry-nodes-tutorial-youll-ever-need:
+    title: これだけで完結する Geometry Nodes チュートリアル（SharpWind）
+  poppin-heads-with-geometry-nodes-blender-52-by-j:
+    title: Geometry Nodes で作る Poppin' Heads (Blender 5.2)（Joey Carlino）
+  rigging-with-nodes-changes-everything-bcon-2025-:
+    title: ノードによるリギングがすべてを変える (BCon 2025)（Blender）
+  geometry-nodes-technical-breakdowns-by-johnny-ma:
+    title: Geometry Nodes と技術解説（Johnny Matthews）
+  intro-to-simulation-nodes-by-erindale:
+    title: Simulation Nodes 入門（Erindale）
+  blender-simulation-nodes-beginner-tutorial-by-ba:
+    title: Blender Simulation Nodes 初心者向けチュートリアル（Bad Normals）
+  geometry-nodes-design-patterns-by-dev-null-produ:
+    title: Geometry Nodes デザインパターン（Dev Null Productions）
+  shader-nodes-list:
+    title: シェーダーノード一覧
+  blender-material-shader-design-patterns-by-dev-n:
+    title: Blender マテリアル・シェーダー設計パターン（Dev Null Productions）
+  every-shader-node-you-need-to-know-in-blender-by:
+    title: Blender で押さえておくべき全シェーダーノード（SouthernShotty）
+  how-to-create-pro-materials-in-blender-by-kaizen:
+    title: Blender プロ品質マテリアルの作り方（Kaizen）
+  real-time-motion-graphics-eevee-shading-by-midge:
+    title: リアルタイムモーショングラフィックス (EEVEE & シェーディング)（Midge Sinnaeve）
+  blender-procedural-nodes-playlist-by-default-cub:
+    title: Blender プロシージャルノード再生リスト（Default Cube）
+  node-school-playlist-by-grant-abbitt:
+    title: Node School 再生リスト（Grant Abbitt）
+  all-80-blender-material-nodes-explained-in-under:
+    title: Blender の80以上のマテリアルノードを30分未満で総解説（Daniel Krafft）
+  animation-rigging-manual:
+    title: アニメーション & リギングマニュアル
+  grease-pencil-manual:
+    title: Grease Pencil マニュアル
+  rigging-isnt-scary-complete-series-by-cgdive:
+    title: 怖くないリギング入門（全シリーズ）（CGDive）
+  blender-50-new-rigging-and-animation-features-by:
+    title: Blender 5.0：リギングとアニメーションの新機能（CGDive）
+  blender-52-new-rigging-and-animation-features-by:
+    title: Blender 5.2：リギングとアニメーションの新機能（CGDive）
+  grease-pencil-beginners-guide-blender-44-by-gran:
+    title: Grease Pencil 初心者ガイド (Blender 4.4+)（Grant Abbitt）
+  2d-blender-grease-pencil-basics-start-animating-:
+    title: Blender 2D Grease Pencil の基礎：10分で始めるアニメーション（Micah Buzan）
+  blender-character-animation-shape-keys-by-southe:
+    title: Blender キャラクターアニメーション：シェイプキー（SouthernShotty）
+  quick-smooth-camera-movements-by-polyfjord:
+    title: 素早く滑らかなカメラワーク（Polyfjord）
+  uv-editor-manual:
+    title: UV エディターマニュアル
+  blender-5-uv-unwrapping-just-got-way-easier-by-g:
+    title: Blender 5 - 大幅に簡単になった UV展開（Grant Abbitt）
+  how-to-uv-unwrap-anything-in-blender-by-ice-guy:
+    title: Blender でどんな形状でも UV展開する方法（Ice Guy）
+  uv-unwrap-and-add-product-labelling-in-blender-b:
+    title: BlenderでのUV展開と製品ラベルの追加（Blender Express）
+  texture-paint-manual:
+    title: テクスチャペイント マニュアル
+  texture-painting-quick-start-guide-for-beginners:
+    title: 初心者向けテクスチャペイント クイックスタートガイド（Ryan King Art）
+  how-to-texture-anything-in-5-minutes-by-on-mars-:
+    title: 5分で何でもテクスチャリングする方法（On Mars 3D）
+  compositing-nodes-list:
+    title: コンポジットノード一覧
+  blender-compositing-tutorials-by-ryan-king-art:
+    title: Blenderコンポジット チュートリアル（Ryan King Art）
+  new-compositor-and-effects-tab-in-blender-53-by-:
+    title: Blender 5.3の新コンポジターとエフェクトタブ（Ryan King Art）
+  start-compositing-in-blender-50-in-16-minutes-by:
+    title: 16分で始めるBlender 5.0のコンポジット（Pau the Hueman）
+  compositing-for-complete-beginners-in-blender-by:
+    title: 完全初心者向けBlenderコンポジット入門（Kaizen）
+  motion-tracking-manual:
+    title: モーショントラッキング マニュアル
+  3d-tracking-with-colmap-blender-by-polyfjord:
+    title: COLMAPとBlenderを使った3Dトラッキング（Polyfjord）
+  how-to-animate-in-blender-with-free-ai-mocap-too:
+    title: 無料AIモーキャップツールでBlenderアニメーションを作成する方法（ProductionCrate）
+  blender-motion-tracking-series-by-cgmatter:
+    title: Blenderモーショントラッキング シリーズ（CGMatter）
+  add-vfx-to-cinematic-raw-and-log-footage-by-inli:
+    title: シネマティックなRAW/LOG映像へのVFX追加（InLightVFX）
+  blender-42-extensions-vs-add-ons-explained-by-cg:
+    title: Blender 4.2のエクステンションとアドオンの違いを解説（CG Python）
+  i-built-a-blender-add-on-using-a-100-free-ai-age:
+    title: 完全無料のAIエージェントでBlenderアドオンを作成（CG Python）
+  ai-driven-blender-scripting-by-cg-python:
+    title: AI駆動のBlenderスクリプティング（CG Python）
+  how-to-setup-blender-mcp-with-claude-codex-gemin:
+    title: Claude・Codex・Gemini CLIでBlender MCPをセットアップする方法（Building Aeon）
+  machin3tools:
+    description: カスタマイズ可能な単一パッケージにまとめられた、進化し続けるBlender用ツール＆パイメニュー集。
+  kekit:
+    description: CAD風のスナップ、選択、モデリング、パイメニューなどの機能を追加する多機能なプロダクション向けツールキット。
+  maxivzs-interactive-tools:
+    description: スマート選択、トランスフォーム、Drop Itによるサーフェス整列などを備えたコンテキスト依存型モデリングツールキット。
+  polyquilt:
+    description: メニューやショートカットを使わず、左クリックのジェスチャーだけで面張り、ナイフカット、エッジループ、ファンなどを素早く作成できる編集モード用モデリング＆リトポロジーツール。[[詳細]](https://www.youtube.com/watch?v=VKLPHh3CYCU)
+  fspy-blender:
+    description: リファレンス画像からのモデリング向けに、fSpyのカメラマッチングプロジェクトをBlenderへ読み込む公式インポーター。
+  looptools:
+    description: ブリッジ、ロフト、円（Circle）、平坦化（Flatten）、リラックス、均等配置（Space）などを備えた、編集モード必須のメッシュユーティリティ。
+  f2:
+    description: 編集モードでの単一頂点や辺からの面作成機能を拡張し、四角ポリゴン（クワッド）のリトポロジーとモデリングを高速化するアドオン。
+  tinycad-mesh-tools:
+    description: 編集モード向けに、CAD風の辺の交点生成、二等分線、XALL、点からの円作成などの機能を提供するユーティリティ。
+  auto-mirror:
+    description: メッシュの二等分とクリッピング有効のミラーモディファイア設定を自動化するアドオン。[[スレッド]](https://blenderartists.org/t/auto-mirror-ex/1151539)
+  mesh-align-plus:
+    description: 3Dシーン内のオブジェクトやメッシュパーツを精密に整列・移動・計測し、位置合わせを行うツール。
+  bezierutility:
+    description: Blenderでベジェ曲線の編集、分割、オフセット、計測を精密に行うツールキット。
+  tissue:
+    description: プロシージャルなメッシュパターンを生成するためのコンピュテーショナルデザイン＆テッセレーション用ツールキット。
+  by-gen:
+    description: モディファイアを用いた非破壊・プロシージャル・ジェネレーティブモデリングのスタイル作成を簡素化するツール。
+  modeling-cloth:
+    description: Blender内でリアルタイムに布のようなメッシュ変形を行えるツール。
+  jewelcraft:
+    description: 宝石の配置、重量計算、計測ツールを備えたジュエリーデザイン用ツールキット。
+  bonsai-formerly-blenderbim:
+    description: Blender上で建築・構造データを作成するためのネイティブOpenBIMオーサリングおよびIFC管理スイート。[[ウェブサイト]](https://bonsaibim.org)
+  archipack:
+    description: 壁・屋根・階段・窓などを扱うパラメトリックな建築ビジュアライゼーション（ArchViz）用プリミティブおよびリアルタイム画面編集ツール。
+  building-tools:
+    description: プロシージャルに建物やファサードを生成するBlender用アドオン。
+  sverchok:
+    description: コンピュテーショナル建築およびジオメトリ向けのノードベース・パラメトリック・ビジュアルプログラミングシステム。
+  cad-sketcher:
+    description: Blender内で拘束ベースの2D CADスケッチと精密モデリングを実現するツールキット。[[ウェブサイト]](https://www.cadsketcher.com)
+  cad-transform:
+    description: オブジェクトモードおよび編集モードで、拘束付きの高精度なCAD風の移動・回転・拡大縮小スナップを提供するツール。
+  measureit-arch:
+    description: MeasureItをベースに構築された、建築製図・寸法記入・ベクターCAD図面作成用の拡張機能。
+  3d-print-toolbox:
+    description: 3Dプリント向けに多様体（マニホールド）モデルのチェック、クリーンアップ、エクスポートを行うユーティリティ。
+  snapsplit:
+    description: 大型の3Dプリントモデルを接着剤不要の精密なスナップフィット式コネクタ付きで自動分割するツール。
+  click-joints:
+    description: ミリメートル単位のクリアランス設定と干渉角度プレビュー付きで、造形可能なボールジョイントやピンジョイントをカットするツール。
+  blendercam:
+    description: Blender内でオープンソースのCNCおよびCAMツールパス生成を行うツール。
+  retopoflow:
+    description: コンター、ストローク、ポリストリップ描画などのツールを備えたBlender用インタラクティブ・ビューポート・リトポロジースイート。
+  qremeshify:
+    description: クリーンな四角ポリゴン（クワッド）トポロジーを出力する使いやすい自動リメッシャー。
+  gob:
+    description: ZBrushとBlender間のスカルプトデータをシームレスにやり取りするGoZ互換ブリッジ。
+  bool-tool:
+    description: ビューポートのショートカットで非破壊・破壊的ブーリアンワークフローを効率化するアドオン。
+  kit-ops:
+    description: インダストリアルやハードサーフェスシーン向けの高速キットバッシング＆ブーリアンインサートシステム。
+  nd:
+    description: スマートモディファイアとブーリアンを備えた、無料の非破壊・インタラクティブ・ハードサーフェス用ツールキット。
+  hardops-boxcutter:
+    description: 業界標準のハードサーフェスモデリング支援ツール（`HardOps`）およびインタラクティブ・ブーリアンカッティングスイート（`Boxcutter`）。
+  edgeflow:
+    description: 周辺のメッシュトポロジーに自然に沿うよう、エッジループの曲率と間隔を調整するツール。
+  charmorph:
+    description: MB-Labをモダンに書き直して構築された、オープンソースのBlender用キャラクター作成ツール。
+  mpfb:
+    description: MakeHumanをネイティブアドオンとして完全に書き直した、オープンソースのBlender用人体ジェネレーター。[[ドキュメント]](https://static.makehumancommunity.org/mpfb.html)
+  facebuilder:
+    description: 数枚の参照写真からフォトリアルな人物の顔・頭部の3Dモデルを作成するツール。[[Medium]](https://medium.com/keentools/facebuilder-for-blender-guide-cbb10c717f7c)
+  infinigen:
+    description: コンピュータビジョンおよび3D学習データ向けに最適化された、実ジオメトリによるフォトリアルな3D世界・自然・屋内シーンのプロシージャルジェネレーター。
+  the-grove-3d:
+    description: ビジュアライゼーションや映像制作向けに、樹木の自然な成長・枝分かれ・剪定・季節変化をシミュレートするツール。
+  modular-tree:
+    description: Blender用のノードベース・プロシージャル樹木＆植生ジェネレーター。
+  sapling-tree-gen:
+    description: 葉・剪定・アーマチュアリグ・風アニメーションを備えたパラメトリックなWeber-Penn樹木ジェネレーター。
+  ivygen:
+    description: Blender内のメッシュ表面に沿ってリアルなツタや蔓性植物をプロシージャルに成長させるツール。
+  archimesh:
+    description: 部屋、ドア、窓、階段、屋根などのパラメトリックな建築要素を生成するアドオン。
+  buildify:
+    description: モジュラー式プロシージャル建築物を作成するためのGeometry Nodesライブラリ。
+  scenecity:
+    description: 大規模な道路網を生成し、数万棟ものプロシージャルおよびカスタム建築物を配置するツール。
+  bookgen:
+    description: Blenderの本棚やインテリアシーン向けに本を自動生成する無料アドオン。
+  bricker:
+    description: 3DメッシュやシミュレーションをフォトリアルなLegoやMinecraft風のブロックモデルに変換するツール。
+  sprytile:
+    description: ペイントツールとマップエディター機能により、Blenderでタイルベースのローポリシーンを構築するツール。[[詳細]](https://jeiel.itch.io/sprytile)
+  mesh-maze:
+    description: あらゆるメッシュ表面上にプロシージャルな迷路パターンを生成するツール。
+  blender-data-visualisation:
+    description: Blenderにデータを読み込み、3Dグラフやビジュアライゼーションを生成するツール。
+  geo-scatter:
+    description: Blender向けのプロ仕様バイオーム＆インスタンス・スキャタリングシステム。
+  bagapie-modifier:
+    description: ブーリアン、スキャタリング、配列、建築ツールなどを含むモディファイアー＆Geometry Nodesプリセットツールキット。
+  higgsas-geometry-nodes:
+    description: Geometry Nodes用の豊富なユーティリティ＆デフォーマーノードグループ集（[Mesh Tension Map](https://higgsas.gumroad.com/l/tnqal) を含む）。
+  b3dsdf:
+    description: BlenderのシェーダーエディターとGeometry Nodes向けに、170種類以上の符号付き距離関数（SDF）、ベクトル演算、プロシージャルユーティリティノードグループを収録。
+  textools:
+    description: プロ仕様のUV展開およびテクスチャリングツールを備えた無料のBlender 3Dアドオン。
+  magic-uv:
+    description: Blenderに不足している多彩なUV操作機能を備えたアドオン「Magic UV」。[[docs]](https://nutti.github.io/Magic-UV/)
+  dreamuv:
+    description: 3Dビューポート上でUVを直接操作できるツールコレクション。
+  uv-packer:
+    description: Blender向けの無料・自動UVパッキングアドオン。
+  uvgami:
+    description: 歪みを最小限に抑えたBlender用の自動UV展開アドオン。
+  texel-density-checker:
+    description: テクセル密度の計算・設定・コピーを行うツール。
+  bake-wrangler:
+    description: Blender標準ベイク機能を置き換え・拡張するノードベースのベイクシステム。
+  bystedts-blender-baker:
+    description: Blenderでのハイポリからローポリへのテクスチャベイク設定、ケージ作成、一括マップ書き出しを効率化。
+  ucupaint:
+    description: EEVEEおよびCycles向けのレイヤーベース・テクスチャペイント＆プロシージャルチャンネル管理アドオン。
+  grungit:
+    description: ワンクリックで調整可能なプロシージャルなエッジ摩耗、汚れ、表面のダメージをモデルに追加。
+  sanctus-library:
+    description: 拡充し続けるBlender向けプロシージャルマテリアルライブラリ。
+  poliigon-blender-addon:
+    description: アセットブラウザー対応で、Blender内からPoliigonのテクスチャ、モデル、HDRIを閲覧・ダウンロード・インポート可能。
+  lily-surface-scraper:
+    description: WebサイトのURL1つからPBRシェーダーとテクスチャをBlenderに直接インポート。
+  gaffer:
+    description: シーン内のすべてのライトとHDRI設定を整理されたパネルにまとめ、素早く試行錯誤できるライトマネージャー。
+  extra-lights:
+    description: 物理ベースかつ測光データに基づいたライティングプリセットを追加メニューに統合。
+  hdri-sun-aligner:
+    description: HDRI環境テクスチャ内の最も明るい点に合わせてサンライトやオブジェクトを自動回転。
+  leomoon-lightstudio:
+    description: Blender向けのインタラクティブなスタジオライティングシステム。
+  physical-starlight-and-atmosphere:
+    description: シーン間で視覚的な一貫性を保つ、完全プロシージャルな空・太陽光・大気シミュレーター。
+  sun-position:
+    description: 緯度・経度、日付、時刻に基づいてサンライトと空テクスチャを正確に配置。
+  projectors:
+    description: CyclesおよびEEVEEでゴボテクスチャを用いた物理的に妥当な光学プロジェクターを作成。
+  photographer-2:
+    description: 物理カメラの露出、ホワイトバランス、オートフォーカス制御機能（v2は無料で利用可能）。
+  camera-shakify:
+    description: モーションキャプチャ由来のリアルなカメラシェイクをBlenderカメラに追加。
+  loom:
+    description: 特定フレーム範囲のレンダリング、バッチレンダリング、バックグラウンドでの動画エンコードを簡素化。
+  power-sequencer:
+    description: Blenderのビデオシーケンスエディター（VSE）での編集を高速化する無料・オープンソースの生産性向上ツール群。
+  vseqf:
+    description: リアルタイムフィードバックとマウス・キーボード操作による編集に重点を置いた、Blender VSE向けクイック機能の全面刷新アドオン。
+  push-to-talk:
+    description: 仮のセリフや音声をVSEタイムラインに直接録音。
+  lut-exporter:
+    description: VSEの調整レイヤーから `.cube` LUTファイルを書き出し。
+  pixars-renderman:
+    description: オープンソースのBlenderブリッジを備えたPixar製物理ベース・プロダクションレンダラー（非商用無料枠あり、レンダラー本体にはプロプライエタリライセンスが適用）。[[docs]](https://rmanwiki-27.pixar.com/display/RFB27)
+  octanerender-prime-for-blender:
+    description: Blenderに完全統合されたOctane Render（無料プラン）。[(Blenderプラグインマニュアル)](https://docs.otoy.com/BlenderH/BlenderPluginManual.htm)
+  redshift-blender-integration:
+    description: Maxon製のGPUアクセラレーション対応レンダラーRedshiftのBlender統合機能。現代のハイエンド・プロダクションレンダリングの要件に対応。
+  luxcore:
+    description: 間接光の高速レンダリングや効率的なコースティクス表現などの高度な機能を備えた、物理ベース・アンバイアスレンダリングエンジン「LuxCoreRender」。[(Blenderアドオン)](https://github.com/LuxCoreRender/BlendLuxCore)
+  malt:
+    description: アニメーションやイラスト向けに完全カスタマイズ可能なリアルタイム描画を提供する、ノンフォトリアリスティックレンダリング（NPR）フレームワーク。
+  mitsuba-renderer:
+    description: 順方向および逆方向の光輸送シミュレーションに対応した、研究向けリターゲタブルレンダリングシステム「Mitsuba 3」。[(Blenderアドオン)](https://github.com/mitsuba-renderer/mitsuba-blender)
+  k-cycles:
+    description: 高速なGPUレンダリング、ポストプロセス効果、パフォーマンスプリセットを備えた最適化カスタムCyclesビルド。
+  pseudorenderingfarm:
+    description: 複数のレンダーインスタンスを並列実行してGPU使用率を高め、1台のPCでEEVEEアニメーションを1.3〜2.4倍高速にレンダリングするBlenderアドオン。Vulkan経由のマルチGPUに対応。
+  commotion:
+    description: Blenderでのオフセットアニメーションや複数オブジェクトのタイミング制御向けモーショングラフィックスツールセット。
+  animax:
+    description: 大規模なオブジェクト配列やエフェクトをアニメーション化するプロシージャルアニメーションシステム。
+  coa-tools:
+    description: Blender内でSpine/Spriterスタイルのリグ付きスプライトワークフローを提供する2Dカットアウトアニメーションスイート。
+  stop-mo:
+    description: ステップタイミング制御により、アニメーションをハンドメイドのストップモーション風ルックに変換。
+  blender-nla-midi-copier:
+    description: Blenderのノンリニアアニメーション（NLA）エディター内でMIDI駆動のアニメーションを直接生成。
+  cloudrig:
+    description: 長編映画品質を実現するBlender Studio公式のRigify機能セットおよびリグジェネレーター。
+  blenrig:
+    description: 高度なフェイシャルシステムを含む、長編映画品質のキャラクターリグを提供する自動リギング＆スキニングシステム。
+  rig-on-the-fly:
+    description: アニメーションワークフローを簡素化・高速化するBlender向けダイナミックリギングツール。
+  auto-rig-pro:
+    description: キャラクターのリギング、アニメーションのリターゲット、UnityやUnreal Engine向けプリセット付きFBXエクスポート機能を備えたBlenderアドオン。
+  rigacar:
+    description: 標準的な自動車モデル向けに完全なリグを素早く生成。
+  wiggle-bones:
+    description: リアルなセカンダリ物理演算を備えたBlender向け揺れボーン（ジグルボーン）実装アドオン。
+  spring-bones:
+    description: ボーンにスプリング／バウンスのダイナミクス効果を追加するBlenderアドオン。
+  bone-widget:
+    description: カスタムボーンシェイプの作成を支援するBlenderアドオン。
+  flip-fluids:
+    description: オープンソースの3D制作スイートであるBlender内で高品質な流体エフェクトを作成できる高機能な液体シミュレーションプラグイン。
+  molecularnodes:
+    description: Geometry Nodesを使用してBlender内で分子生物学および構造データのインポート、アニメーション、シミュレーションを実行。
+  molecular:
+    description: Blender 4.xにおけるパーティクル衝突、リンク、物理シミュレーション向けの、[Molecular Script](https://github.com/scorpion81/Blender-Molecular-Script)アドオンを現代的に継承したツール。
+  cell-fracture:
+    description: Blenderでの破壊シミュレーション向けに、メッシュをボロノイベースの剛体破片に分割。
+  phobos:
+    description: Blender内でURDF、SDF、SMURFのロボット記述を作成するためのロボティクスモデリングアドオン。
+  blender-optics-simulator:
+    description: リアルタイムビームトレーシング、偏光、ガウシアンビーム伝播、光学機械マウント、ヘッドレスPython APIを備えた物理検証済み光学ベンチをBlender上に実現。
+  stop-motion-obj:
+    description: '`.obj`、`.ply`、`.stl`の連番メッシュファイル（外部の流体やパーティクルシミュレーションなど）をBlenderにアニメーションメッシュシーケンスとしてインポート。'
+  meshsync:
+    description: Blenderのメッシュ、カメラ、アニメーションをUnityへリアルタイム同期するライブリンクプラグイン。
+  mr-mannequins-tools:
+    description: リターゲティング不要でUnreal Engineのデフォルトマネキンと直接互換性のあるアニメーションやウェイト付きキャラクターメッシュをエクスポート。
+  blender-for-unreal-engine:
+    description: BlenderからUnreal Engineへのメッシュ、リグ、アニメーション、コリジョン、LODのエクスポートを自動化。
+  v-hacd:
+    description: リアルタイムゲーム物理向けに、複雑な3Dメッシュを近似凸包コリジョンハルに分解。
+  blenvy:
+    description: RustベースのBevyゲームエンジン向けのBlender中心ワークフローおよびコンポーネントエディタ。
+  asset-creation-toolset:
+    description: 原点配置、一括エクスポート、UVリネーム、テクスチャツールを備えたゲームアセット準備ユーティリティ。
+  sourceio:
+    description: Valve SourceおよびSource 2エンジンのテクスチャ、モデル、マップをBlenderに直接インポート。
+  cc-iclone-blender-tools:
+    description: Reallusion Character CreatorおよびiCloneのキャラクターをマテリアルとリグ付きでBlenderにインポートし自動設定。
+  anvil-level-design:
+    description: 自動マテリアル割り当てとUV管理を備えた、TrenchBroomに着想を得たBlender向けレベルデザインツールセット。
+  armory3d:
+    description: Blenderビューポートおよびロジックノードと完全統合されたオープンソースの3Dゲームエンジン。
+  vrm-add-on-for-blender:
+    description: VRMヒューマノイドアバターのインポート、エクスポート、シェーディング、リギング機能をBlenderに追加。
+  sketchfab-blender-addon:
+    description: SketchfabとBlender間で3Dモデルを直接ブラウズ、インポート、アップロード。
+  substance-3d-add-on-for-blender-by-adobe:
+    description: パラメトリックなSubstance `.sbsar`マテリアルをBlender内で直接読み込み、調整。
+  daz-to-blender-bridge:
+    description: Daz StudioのGenesisキャラクターとリグをBlenderへ直接転送。
+  libsm64-blender:
+    description: '`libsm64`の物理挙動とマリオ64のキャラクターワークフローをBlenderに統合。'
+  openskp-import-export:
+    description: SketchUpやTrimble SDKなしでSketchUpの`.skp`ファイルをインポート・エクスポートし、繰り返しコンポーネントをコレクションインスタンスとして配置。
+  export-paper-model-from-blender:
+    description: 3Dメッシュを印刷可能なSVG/PDFペーパークラフト展開図に展開。[[ドキュメント]](https://addam.github.io/Export-Paper-Model-from-Blender/)
+  batex:
+    description: 選択オブジェクトをUnityの座標系とスケール仕様に対応したFBXとして一括エクスポート。
+  export-object-dimensions:
+    description: 選択オブジェクトの幅、高さ、奥行き、体積を単位変換付きでTXT、CSV、またはJSONにエクスポート。
+  3dgs-render-by-kiri-engine:
+    description: Blender内で3D Gaussian Splatting（`.ply`）シーンを直接インポート、編集、変形、レンダリングできるオープンソースアドオン。
+  gauss-cannon:
+    description: Blenderシーンから3D Gaussian Splatsを直接生成・管理するためのユーティリティ。
+  gaussian-splat-to-nodes:
+    description: 3D Gaussian Splatsを編集可能なGeometry NodesメッシュとシェーダーセットアップとしてBlender内に再構築するツールキット。
+  photogrammetry-importer:
+    description: COLMAP、Meshroom、OpenMVG、VisualSFMの再構築結果をBlenderにインポート。
+  blenderkitti:
+    description: 大規模なLiDAR点群やボクセルグリッドをBlenderでレンダリング。
+  blendergis:
+    description: Blenderと地理データ（シェープファイル、DEM標高データ、衛星画像、OpenStreetMap）を連携。
+  maps-models-importer:
+    description: Google Mapsの3D都市キャプチャをBlenderにインポート。[[詳細]](https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps)
+  blender-osm:
+    description: OpenStreetMapの建物や地形データをワンクリックでダウンロードしてBlenderにインポート。
+  ogc-3d-tiles-streaming:
+    description: Google Photorealistic 3D Tiles、Cesium ion、フォトグラメトリメッシュ、点群、Gaussian splatsなどのOGC 3D Tilesをビューポートおよびレンダリング向けにLOD付きでBlenderへストリーミング。
+  needle-engine:
+    description: インタラクティブで軽量なThree.js / WebXR WebアプリケーションをBlender内で直接作成。
+  verge3d:
+    description: Blenderシーンからインタラクティブな3D Web体験や製品コンフィギュレーターを作成するツールキット。
+  multi-user:
+    description: Blender内でリアルタイムのマルチユーザー共同シーン編集を実現。[[スレッド]](https://blenderartists.org/t/multi-user/1187118)
+  blenderkit:
+    description: 3Dモデル、PBRマテリアル、HDRI、ブラシをBlenderに直接ダウンロード。
+  fontselector:
+    description: Blender内でフォントを視覚的にブラウズ・管理。
+  simple-renaming-panel:
+    description: 接頭辞・接尾辞や正規表現ルールを用いてオブジェクト、ボーン、マテリアル、データブロックを一括リネーム。
+  lodify:
+    description: Blender向けのLevel of Detail（LOD）およびプロキシメッシュ管理システム。
+  powersave:
+    description: Blenderアーティスト向けの効率化されたインクリメンタル保存および自動保存管理ツール。
+  modifier-list:
+    description: モディファイアスタック管理用の改良されたコンパクトUIレイアウト、サイドバータブ、ポップアップメニュー。[[スレッド]](https://blenderartists.org/t/modifier-list-for-blender-4-2-addon-fork/1512291)
+  copy-attributes-menu:
+    description: オブジェクト間でトランスフォーム、モディファイア、コンストレイント、プロパティをコピーする`Ctrl+C`ポップアップメニューを追加。
+  amaranth:
+    description: Blender Studioが保守する制作効率化ツール、レンダリング補助、UIショートカット集。
+  screencast-keys:
+    description: チュートリアルやデモ用にキーボードとマウスの入力を画面上に表示。
+  node-pie:
+    description: シェーダーエディターおよびGeometry Nodeエディターで新しいノードを素早く検索・追加できるパイメニュー。
+  nodetopython:
+    description: Geometry Nodes・シェーダー・コンポジティングのノードツリーをクリーンで再利用可能なPythonスクリプトやアドオンに変換。
+  blendermcp:
+    description: Model Context Protocol経由でBlenderをClaude AIなどのMCPクライアントに接続し、プロンプト支援による3Dモデリング・シーン制作・操作を実現。
+  fastmcp-for-blender:
+    description: メッシュ・VSE・Grease Pencil・VRMワークフローを網羅する41種のツールを備えたFastMCPベースのヘッドレスBlender自動化サーバー。
+  blender-kiln:
+    description: テキストブリーフや写真から、MCPサーバー経由でBlenderを駆動しゲーム向けアセットの制作・テクスチャリング・最適化・エクスポートを行うClaude Codeプラグイン。
+  blender-agent-skills:
+    description: Claude Code・Cursor・Copilot・Gemini CLI向けのAgent Skillsとしてパッケージ化されたプロ仕様のBlenderワークフロー集。
+  designos-3d-blender:
+    description: '`bpy` ナレッジベース・実行規約・3Dプリント制作ゲートを備え、AIコーディングエージェントによるBlenderでのモデリングを可能にするエージェントツールキット。'
+  anyscene:
+    description: テキストプロンプトから小道具生成・部屋のレイアウト・雰囲気作り・シネマティックレンダリングまでをこなし、フォトリアルな3D Blenderシーン一式を生成するマルチエージェントパイプライン。[[動画デモ]](https://x.com/apekshik/status/2116638903923073290)
+  anymachine:
+    description: リファレンスから正規化0–1コントロール付きの可動メカニカルリグ（ヒンジ、油圧、脚部、複数パーツのハードサーフェス機構）を構築し、GLBエクスポートまで行うエージェント駆動Blenderパイプライン。
+  ai-art-engine:
+    description: 内蔵Blender TCPブリッジと24種の専用MCPツールを備え、3Dメッシュモデリング・アーマチュアリギング・PBRベイク・Unity/Godot/Cocos向けglTF/FBXエクスポートを行えるノードベースのゲームアセットスタジオ。
+  construct-for-blender:
+    description: AIエージェントが生成したコンストラクト（シーンJSON・ワールド・glTF）を名前付きパーツ・ジョイント・アセンブリごとインポートし、ビルド・展開・ホログラムからソリッド化・仕上げ・キーフレームリビールをサイドバーから操作。
+  mixar:
+    description: 統合チャットエージェント（Mixie）、レイヤーベースのテクスチャペイント、生成3Dツールを備えた、Blenderカスタムフォーク製のAI搭載3Dスイート。
+  blender-agent-studio:
+    description: ローカル環境で編集可能な `.blend` シーン・Pythonスクリプト・視覚レビュー済みレンダーを生成する、Claude CodeおよびCodex向けのオープンソースBlender AIプラグイン＆スキルスイート。
+  blender-mcp-bridge:
+    description: Blenderのモデリング・スカルプト・建築/MEP・マテリアル・3Dプリント準備向けの93種のツールと、ビジュアルな記録/再生セッションエディターを備えたMCPブリッジ。
+  bpy-dev-blender-mcp:
+    description: スタンドアロンの `bpy` 実行、ランタイムAPIドキュメント参照、ベンチマークツールを提供する拡張Blender MCPディストリビューション。
+  blender-assembly-skill:
+    description: 接続箇所・プリミティブのスケール・回転・オブジェクトの重なりを検証し、AIモデリング特有のエラーを防ぐBlender MCPワークフロー向けジオメトリ設計エージェントスキル。
+  dcc-mcp-blender:
+    description: AIエージェントによるモデリング・UV編集・リギング・マテリアル構築・シーンレンダリングを可能にする、マルチDCC `dcc-mcp` エコシステム向けの型付きBlender MCPアドオン。
+  sculta:
+    description: ヘッドレスBlenderの独立した代替・補完ツールとして開発された、純Rust製の軽量ヘッドレスB-rep 3Dモデリングエンジン、CLI、およびAIエージェント向けMCPサーバー。
+  wrongsystems:
+    description: 統合MCPサーバーと `llms.txt` を備え、6つの軽量Rust/WASMエンジン（CAD、メッシュ修復/UV、リギング、パストレーシング、地形、2Dベクター）を駆動するエージェント対応オープンソース3Dスタック。
+  comfyui-blenderai-node:
+    description: AIモデル生成・テクスチャ強化・AI支援レンダリングをBlender内で実行できる人気のノードベースComfyUI統合アドオン。
+  blenderaistudio:
+    description: AIGODLIKEによるAddon UI-Forgeフレームワーク上に構築された、Blender向けの次世代AIワークフロースタジオアドオン。
+  comfyui-blender:
+    description: AIテクスチャ・画像・3Dアセット生成のためにComfyUIワークフローをBlender内で直接実行できるアドオン。
+  scenario-for-blender:
+    description: ビューポート上でのAI画像・動画・3D・PBRマテリアル生成に加え、エージェント向けローカルMCPサーバーを提供。
+  falai-for-blender:
+    description: Text/Image-to-3D（Meshy・Hunyuan3D・Tripo・Rodin）、PBRマテリアル合成、AIレンダリング、動画・音声ワークフローを3DビューポートとVSEに統合するfal.ai公式Blender 4.2+エクステンション（要fal.ai APIキー）。
+  unirig:
+    description: 清華大学＆VASTによる汎用AI自動スケルタルリギング＆スキニングフレームワーク（SIGGRAPH 2025）。BlenderワークフローおよびVRMアドオン連携に対応。
+  tripo-3d-for-blender:
+    description: ビューポートサイドバーからText/Image-to-3D生成やテクスチャ付き・リグ対応アセットのインポートが可能なTripo AI公式オープンソースBlenderエクステンション。
+  meshy-for-blender:
+    description: 静的およびリグ/アニメーション付き3DアセットをBlenderへ直接送信でき、メッシュクリーンアップや3Dプリントツールも備えたMeshy AI公式ローカルブリッジプラグイン。
+  trellisblender:
+    description: Microsoftの [TRELLIS](https://github.com/microsoft/TRELLIS) および [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) モデルをBlenderサイドバーに統合し、ローカルでのText-to-3D・Image-to-3D生成に対応。
+  hunyuan3d-2:
+    description: 高解像度オープンソース3Dアセット生成システム（Text/Image-to-3DジオメトリおよびPBRテクスチャ生成）。公式Blenderアドオン付属。
+  comfyui-hunyuan3d-2-1:
+    description: '[Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) 用のComfyUIラッパー。完全オープンソースのPBRテクスチャ合成ワークフローをBlender + ComfyUIパイプラインに導入。'
+  comfyui-lato2:
+    description: AI生成による高密度メッシュ（`TRELLIS.2`、`Hunyuan3D`、3Dスキャン等）をクリーンな四角ポリゴン・ローポリトポロジーに変換するComfyUIリメッシュノード。
+  assetfurnace:
+    description: TRELLIS.2とHunyuan3Dを用いて、テクスチャ・リグ・アニメーション付きのゲームキャラクターをローカルで生成するオープンソースImage-to-3D完全パイプライン。
+  anymove:
+    description: デュアルビューAI動画・DINOv2関節トラッキング・Blender 5.xを用いて、翼・尾・多脚などあらゆるリグ付きクリーチャーに対しフレーム単位でリグをフィッティングしGLBエクスポートするAIモーションキャプチャパイプライン。
+  trompe:
+    description: グレーブロックアウトから歩行可能カメラを計画し、画像生成モデルでビューを描画してジオメトリに投影・アルベドマップをベイクすることで、UV展開済み `.glb` ゲームレベル全体をテクスチャリング。
+  potemkin-3d:
+    description: '[trompe](https://github.com/patch-gg/trompe) を拡張し、`xatlas` による自動UV展開、SAM/MoGeシーム・ジオメトリ検証、表面レリーフ、KTX2 GLBエクスポート、MCPサーバー、Blender `dcc-sync` を追加。'
+  dream-textures:
+    description: Blenderのシェーダーエディター、画像エディター、コンポジターにStable Diffusionを内蔵。
+  ai-render:
+    description: BlenderでStable Diffusionを実行。テキストプロンプトとシーンをもとにAI生成画像をレンダリングするアドオン。
+  pallaidium:
+    description: BlenderのVideo Sequence Editor（VSE）に統合された、テキスト・画像・音声・動画生成対応の生成AIムービースタジオ。
+  blenderproc:
+    description: フォトリアルな学習用画像を生成するためのプロシージャルBlenderパイプライン。
+  blendersynth:
+    description: 大規模な合成データセットを生成するためのBlenderスクリプティング。
+  kubric:
+    description: BlenderとPyBulletを用いて豊富な正解アノテーション付きの半写実的な合成マルチオブジェクト動画を生成するGoogle Researchのデータ生成パイプライン。
+  sceneweaver:
+    description: InfinigenとBlender上に構築された、オールインワン3Dシーン合成のための拡張可能・自己反省型エージェントフレームワーク（NeurIPS 2025）。
+  blenderworld:
+    description: 実写リファレンスからの編集可能な3D Blenderシーン制作を評価する、223タスク・2,651評価基準を含むQwenLMのビジュアルエージェントベンチマーク。
+  blendergym:
+    description: 245シーン（プロシージャルジオメトリ、ライティング、マテリアル、ブレンドシェイプ、配置）を通じてBlenderでのコードベース3Dグラフィックス編集を評価するCVPR VLMベンチマーク。
+  blenderalchemy:
+    description: VLM駆動の3D Blenderシーン編集を反復的なビジュアルプログラムとして扱うスタンフォード大学の研究フレームワーク（ECCV 2024）。
+  blender-ai-arena:
+    description: Blenderにおける3D生成AIモデルとエージェントを比較するコミュニティ主導のベンチマーク、プロンプト集、およびブラインドElo/Glicko-2リーダーボード。
+  awesome-astra-prompts:
+    description: 生成AIモデル・ゲーム・Blenderシーン向けの厳選3Dプロンプト集と作例。
+  awesome-3d-prompts:
+    description: Blenderシーンやアニメーションのプロンプトを、レンダープレビューおよび制作者へのリンクとセットで収録。
+  poly-haven-models:
+    description: 誰でも利用できる無料・高品質3Dアセットのリソース。全モデルがCC0ライセンス。
+  thebasemeshcom:
+    description: 600点以上のベースメッシュを収録した公開ライブラリ。全アセットが実寸スケールかつUV展開済み。
+  kenney-3d-assets:
+    description: Blenderやゲームエンジンですぐに使える、数百点のクリーンなCC0ローポリ＆ゲーム向け3Dモデル。
+  blender-boom:
+    description: すぐ使える無料モデルの3Dモデルリポジトリ。
+  chocofur-free:
+    description: 高品質な3Dモデル＆シーン。
+  greeble-town:
+    description: 無料・高品質なSF系グリーブル／ハードサーフェス用キットバッシュ3Dアセット。
+  poly-pizza:
+    description: Blender、ゲーム制作、ラピッドプロトタイピングにすぐ使えるCC0およびCreative Commonsの無料ローポリ3Dモデル集。
+  rigmodels:
+    description: 無料のリグ済み・アニメーション付きローポリモデル集。
+  nasa-3d-resources:
+    description: NASAによる無料の3Dモデル、宇宙船、地形スキャン、テクスチャの拡充中コレクション。
+  patch-toolbox:
+    description: Web・CLI・MCPからアクセスできる、50,000点以上の無料オープンソースなゲーム向け3Dモデル、テクスチャ、リグ済みキャラクターの検索可能ライブラリ。
+  polyfork:
+    description: 商用利用可・クレジット不要の無料パラメトリック・ローポリ3Dモデル＆テーマ別キット3,600点以上のライブラリ。ブラウザ上での色・形状調整、GLB/FBX/USDZエクスポート、MCPサーバーに対応。
+  grab3d:
+    description: .blend・GLB・FBX・OBJ・USDZ形式でダウンロードできるCC0の3Dモデル3,000点以上（統一スタイル・スケールのテーマ別キットや90体のリグ済みキャラクターを含む）。一部の高精細モデルは3D AIモデルで生成し、Blenderでクリーンアップ済み。
+  mint-free-3d-models:
+    description: 38カテゴリにわたる8,500点以上の無料CC0 GLB形式3Dモデルライブラリ。ブラウザプレビュー、三角形ポリゴン数表示、アカウント不要の直接ダウンロード、公開GitHubカタログを提供。
+  fab-quixel-megascans:
+    description: 恒久的に無料化されたQuixel Megascans全ライブラリと、BlenderほかDCCツール向けの無料・商用アセットを収録したEpic Gamesの統合3Dマーケットプレイス。
+  sofa3d-furniture-models:
+    description: 実寸スケールの家具・インテリアモデルをGLBまたはOBJ形式でダウンロード可能。各モデルページにCC0またはCC BY 4.0の利用条件とクレジット表記を明記。
+  sketchfab:
+    description: Sketchfabで公開されている無料ダウンロード可能モデル。
+  cgtrader:
+    description: CGTraderの無料3Dモデル。
+  turbosquid-free:
+    description: Turbosquidの無料モデル。
+  free3d:
+    description: '`.blend`・`.obj`・`.fbx`形式の無料3Dアセットを閲覧・ダウンロードできるコミュニティプラットフォーム。'
+  jaderealms:
+    description: ブラウザプレビュー付きの無料GLBモデルおよび提供元のBlenderソースファイル集。AI支援のJadeRealmsアセットは独自の商用利用規約を採用し、その他のコレクションはCC0またはCC BYライセンスを保持。[ライセンス](https://3dmodelhub.io/license/)
+  3d-warehouse:
+    description: SketchUpモデルのダウンロードサイト。
+  renderhub-free:
+    description: Dazコンテンツ、3Dモデル、テクスチャ、マテリアル集。
+  flyingarchitecture:
+    description: 建築ビジュアライゼーションスタジオ兼、3Dモデル・シーン・マテリアル・チュートリアルを扱うオンラインストア。
+  kitbash3d:
+    description: 'VFX、コンセプトアート、デザイン向けの高品質3Dアセットを提供。トップアーティストやスタジオで即戦力として採用されている3Dモデルキット。_[Mini Kit: Neo City](https://kitbash3d.com/collections/kits/products/mini-kit-neo-city)_ を無料で入手可能。'
+  3d-digitization-smithsonian:
+    description: SmithsonianによるCC0フォトスキャンライブラリ。[(コレクション)](https://3d.si.edu/collections)
+  three-d-scans:
+    description: 著作権制限なしで使える無料の.stl形式3Dスキャンデータ。
+  scan-the-world:
+    description: 一般化された3Dスキャン技術を用いて3Dプリント可能な彫刻や文化財を共有し、無料でダウンロードできるデジタル文化遺産の広大なエコシステムを構築するコミュニティ主導のプロジェクト。[[複合ライセンス]](https://www.myminifactory.com/scantheworld/faq/#licensing)
+  artec-3d:
+    description: 高解像度3Dスキャンデータの無料ダウンロード。
+  common-3d-test-models:
+    description: ベンチマークや研究で広く使われる定番3Dテストメッシュ集。
+  free-vdb-simulations-by-jangafx:
+    description: BlenderにそのままインポートできるEmberGen製の無料VDB炎・煙・爆発シーケンス。
+  openvdb-sample-models:
+    description: OpenVDB公式のリファレンス用ボリュメトリックメッシュおよびシミュレーションデータセット。
+  disney-animation-clouds:
+    description: Walt Disney Animation Studiosが公開したプロダクション品質のボリュメトリック雲VDBデータセット。
+  mixamo:
+    description: ゲーム、映像、Blenderワークフロー向けの無料自動リギングおよび数千点のダウンロード可能なキャラクターアニメーション。
+  quaternius-universal-animation-library:
+    description: クリーンな`FBX`および`GLB`形式で配布されている、ゲーム向けの無料ヒューマノイドアニメーションパック。
+  cmu-motion-capture-database:
+    description: Carnegie Mellon Universityによる`.bvh`形式の無料人体モーションキャプチャアニメーション2,500点以上。
+  accad-open-motion-project:
+    description: Ohio State Universityによる移動・武道・日常動作などを網羅したオープンモーションキャプチャアーカイブ（`.bvh` / `.c3d`）。
+  bandai-namco-research-motiondataset:
+    description: Bandai Namco Researchが個人・学術利用向けに公開した大規模なスタイライズド人体モーションキャプチャデータセット。
+  amass:
+    description: CMUを含む15以上の光学式モーションキャプチャデータセットを標準SMPL人体スケルトン表現に統合した大規模アーカイブ。
+  rokoko-studio:
+    description: RokokoのMotion Libraryに含まれる150点以上の無料アニメーションとBlender向けリターゲットワークフローを提供。
+  actorcore:
+    description: 無料スターターパックと商用アセットを備えたReallusionのモーションキャプチャアニメーションライブラリ。
+  freemocap:
+    description: 一般的なカメラやWebカメラを使う無料オープンソースのマーカーレス3Dモーションキャプチャスタジオ。Blenderシーンおよびリグのエクスポート機能を内蔵。
+  gvhmr:
+    description: 単眼カメラ映像から重力を考慮して3D人体モーションを復元するAIツール。アニメーションおよびSMPL/Blenderパイプライン向け。
+  deepmotion:
+    description: 動画から全身・手・顔のモーションをキャプチャし、Blender向けに`FBX`・`BVH`・`GLB`でエクスポートできるクラウドAIモーションキャプチャツール。
+  moveai:
+    description: 単一およびマルチカメラ対応のマーカーレスAIモーションキャプチャ。プロダクション品質の`FBX`エクスポートに対応。
+  plask:
+    description: '`FBX`および`BVH`アニメーションのエクスポートに対応した、ブラウザベースのAI動画モーションキャプチャ＆キーフレームクリーンアッププラットフォーム。'
+  poly-haven-textures:
+    description: 高品質なスキャンテクスチャを無料で入手できるPoly Havenのテクスチャライブラリ。
+  ambientcg:
+    description: パブリックドメインライセンスで数百点ものPBRマテリアルやテクスチャを無料で入手可能。
+  cgbookcase:
+    description: あらゆる用途で永続的に無料利用できる高品質PBRテクスチャライブラリ。Blenderチュートリアルも一部掲載。
+  3dassetsone:
+    description: 主要な無料CC0 PBRテクスチャ・3Dモデル・HDRIサイトを一括検索できる検索エンジン。
+  3dtexturesme:
+    description: 無料のシームレスPBRテクスチャ集。
+  cc0-materials:
+    description: OpenGL・DirectX両対応のノーマルマップと3Dプレビューを備えた、最大4Kの無料PBRマテリアル。
+  freepbrcom:
+    description: 無料のPBRマテリアル＆テクスチャファイル集。
+  twirl:
+    description: 高品質PBRマテリアルの無料ライブラリ。登録不要でダウンロード無制限。
+  sharetextures:
+    description: 誰でも利用できる無料の高品質マテリアルアーカイブ。
+  texturecan:
+    description: 3Dレンダリングやゲーム開発向けの無料CC0 PBRテクスチャ・マテリアルマップ集。
+  textureninja:
+    description: パブリックドメインの写真テクスチャ、リファレンス画像、切り抜き素材。
+  3dtexel:
+    description: スタイライズドや手描き風も含む1,000点以上の手作りシームレス4K PBRマテリアル（一部最大8K）。無料アカウント登録が必要。
+  texture-box:
+    description: 世界中の3Dアーティスト向けに無料テクスチャを提供。カスタムテクスチャ制作にも対応。
+  matcaps:
+    description: カラー別に整理された膨大なMatCap PNGテクスチャライブラリ。
+  texturescom:
+    description: あらゆる素材のデジタル写真を提供するサイト。無料登録で毎日15枚の画像をダウンロード可能。
+  lotpixel:
+    description: 商用利用可能な、最大8K解像度の屋内外向け無料スキャンベーステクスチャ。
+  ies-library:
+    description: 照明器具の配光分布を記述する無料IESライティングファイルのダウンロードサイト。
+  adobe-substance-3d-assets:
+    description: Adobe Substance 3D公式PBRマテリアルライブラリおよび無料の[Community Assets](https://substance3d.adobe.com/community-assets/)。
+  scanslibrary:
+    description: 数千点の実写スキャンアセットを扱うデジタルマーケットプレイス。
+  poliigon-freebies:
+    description: フォトリアル表現を求めるアーティスト向けの無料テクスチャを含むマテリアル・HDRIライブラリ。
+  texturingxyz:
+    description: 大手VFXスタジオで採用されている高品質スキャンテクスチャ。制作ワークフローを大幅に効率化。
+  solar-textures:
+    description: NASAの標高・画像データに基づく、正距円筒図法（Equirectangular）の実在惑星マップ。
+  blender-demo-files:
+    description: 公式のベンチマーク、スプラッシュスクリーン、Cycles、EEVEE、シミュレーション用 `.blend` デモシーン集。
+  blender-studio-open-movies:
+    description: Blender Studio公式の本番 `.blend` ファイル、リグ、オープンムービーのブレイクダウンシーン。
+  blender-open-data:
+    description: 公式のCycles・ハードウェア性能ベンチマーク用 `.blend` シーンおよびオープンテストデータベース。
+  nvidia-orca:
+    description: Amazon Lumberyard Bistroなどの大規模PBR・レイトレーシング用ベンチマークシーンを公開するOpen Research Content Archive。
+  disney-moana-island-scene:
+    description: Walt Disney Animation Studiosが大規模インスタンス化およびライティング検証用に公開したOpenUSD版モトゥヌイ島データセット。
+  blendernation-free-models:
+    description: コミュニティによる厳選された無料 `.blend` モデル・シーンのハイライト集。
+  mantissa-resources:
+    description: 無料のプロシージャル `.blend` シーンおよび環境アセットリソース。
+  blender-studio-official-rigs:
+    description: '[Rain v2](https://studio.blender.org/characters/rain/v2/)、[Snow v2](https://studio.blender.org/characters/snow/v2/)。'
+  agora-community-assets:
+    description: アニメーション学習向けのスタジオ品質な無料Blenderキャラクターリグ（無料アカウント登録が必要）。
+  p2design-academy:
+    description: Pierrick Picaut制作のBlender用キャラクター・ボディメカニクス練習用無料リグ（無料アカウント登録が必要）。
+  poly-haven-hdris:
+    description: 最大16K+の高解像度な無料CC0 HDRI空・屋内スタジオ・環境マップを数百点収録。
+  openhdri:
+    description: 広告なし・登録不要で利用できる、最大29Kの超高解像度CC0 HDRI環境マップライブラリ。
+  ambientcg-hdris:
+    description: 最大16K+の複数解像度に対応した無料CC0パブリックドメインHDRI環境マップ集。
+  pixar-hdri:
+    description: Pixar RenderMan公式リソースによる、実制作向け無料HDRI環境マップ。
+  hdrmaps-freebies:
+    description: 無料のHDRパノラマおよびフォトグラメトリ背景素材。
+  dezoomify:
+    description: '[Google Arts & Culture](https://artsandculture.google.com/)、[The National Gallery](https://www.nationalgallery.org.uk/)、[Gallica](https://gallica.bnf.fr/)、[Van Gogh Museum](https://www.vangoghmuseum.nl/en/collection)や[その他の対応サイト](https://github.com/lovasoa/dezoomify#supported-zoomable-image-formats)から高解像度ズーム画像をダウンロードできるツール。'
+  the-metropolitan-museum-of-art:
+    description: メトロポリタン美術館（The Met）所蔵のパブリックドメイン作品の高解像度画像406,000点以上を閲覧でき、ダウンロード・共有・リミックスを制限なく利用可能。
+  smithsonian-open-access:
+    description: スミソニアン協会の数百万点もの画像を許可不要ですぐにダウンロード・共有・再利用可能。
+  rijksmuseum:
+    description: ヨーロッパ最大級の美術・歴史博物館。数十万点におよぶ所蔵作品をオンラインで無料閲覧・ダウンロード可能。
+  wikimedia-commons-art:
+    description: 誰でも投稿でき、自由に利用できるメディアファイルのコレクション。
+  anatomy-360-free-reference:
+    description: 3Dスキャンによる人体リファレンス画像集。
+  wildlife-reference-photos:
+    description: アーティスト向けの野生動物リファレンス写真集。
+  biodiversity-heritage-library:
+    description: 無料ダウンロード可能な300,000点以上の植物・動物イラスト資料。
+  natural-history-museum-data-portal:
+    description: 自然史博物館の研究・所蔵データの検索・ダウンロードが可能（標本情報、画像、音声、動画、研究成果、3Dスキャンなど）。
+  mindat-mineral-database:
+    description: 鉱物、岩石、隕石およびその産地に関する世界最大のオープンデータベース。
+  the-empire-university-weapons-library:
+    description: 多様な武器の無料リファレンス資料集。
+  old-maps-online:
+    description: 世界中の図書館が所蔵する古地図を手軽に検索できるオンラインゲートウェイ。
+  flickr-creative-commons:
+    description: 多くのFlickrユーザーがCreative Commonsライセンスで公開している写真・作品集。
+  freesoundorg:
+    description: クリエイティブ・コモンズ・ライセンスの音声素材を共有するコラボレーティブデータベース。
+  gameaudiogdc:
+    description: GDC（Game Developers Conference）に合わせて毎年無償公開される効果音アーカイブ。すべてロイヤリティフリーかつ商用利用可能。
+  kenney-audio:
+    description: ゲームやアニメーションにすぐ使えるクリアなCC0ゲーム・UI・インターフェース効果音パック。
+  pixabay-sound-effects:
+    description: クレジット表記不要で商用プロジェクトに使えるロイヤリティフリーの効果音・環境音トラック。
+  sfxmint:
+    description: ゲーム・動画向けの10,300点以上のCC0効果音ライブラリ（AI生成およびシンセサイズ音源）。
+  99soundsorg:
+    description: ユーザー制作によるロイヤリティフリーの効果音・サウンド素材を無料ダウンロードできるサイト。
+  opengameartorg-sound:
+    description: OpenGameArt提供の効果音集。
+  bbc-sound-effects:
+    description: 33,000点以上の実録効果音アーカイブ（RemArcライセンスのもと個人・教育・研究用途で無料利用可能）。
+  free-music-archive:
+    description: 動画制作向けのロイヤリティフリー楽曲やポッドキャストでも利用可能な無料音楽が集まる定番リソース。
+  incompetech:
+    description: 短編映画、アニメーション、YouTube動画などで広く使われているKevin MacLeod氏による定番ロイヤリティフリー音楽ライブラリ。
+  pixabay-music:
+    description: Pixabay提供のロイヤリティフリー音楽ライブラリ。
+  mixkit:
+    description: クレジット表記不要でダウンロードできる無料のストック音楽・効果音・動画素材サイト。
+  musopenorg:
+    description: 著作権フリー・パブリックドメインのクラシック音楽を収録したオンライン音楽ライブラリ。
+  ccmixterorg:
+    description: Creative Commonsが創設し、ArtisTech Mediaが運営するコミュニティ型リミックス音楽サイト。
+  mmaudio:
+    description: 無音の3Dレンダーや動画からフレーム同期したフォーリー音・環境音を生成するオープンソースのCVPR 2025マルチモーダルVideo-to-Audio合成モデル。
+  hunyuanvideo-foley:
+    description: 映像の動きに同期した48kHz高音質のシネマティック・フォーリーを合成するオープンソースのText-and-Video-to-Audioフレームワーク。
+  audiocraft:
+    description: テキストからの音楽生成（MusicGen）や効果音生成（AudioGen）を含む、Meta製のオープンソース深層学習オーディオスイート。
+  jsfxr:
+    description: レトロ系やUI・ゲーム向けSFXの制作に最適なブラウザベースのオープンソース・プロシージャル効果音シンセサイザー。
+  elevenlabs-sound-effects:
+    description: カスタムのフォーリー音、環境音、インパクト音を生成できるAIテキスト効果音ジェネレーター（無料スタータープランあり）。
+  3d-resources:
+    description: 3,400以上のツール、アセット、チュートリアルを網羅した3D・VFX・ゲーム開発向けCC0リファレンス集。
+  awesome-3d-printing:
+    description: 3Dプリント用ツール、スライサー、ハードウェア、関連リソースのキュレーションリスト。
+  3d-machine-learning:
+    description: 3D機械学習およびニューラル3D再構成に関するリソース集。
+  photogrammetry-guide:
+    description: フォトグラメトリ用アプリケーション、ライブラリ、3Dキャプチャワークフローをまとめたガイド。
+  awesome-gamedev:
+    description: ゲーム開発向けツール、エンジン、リソースのキュレーションリスト。
+  gamedev-resources:
+    description: ゲーム開発向けのアセット、エンジン、学習リソースをまとめたリンク集。
+  awesome-stock-resources:
+    description: 無料のストック写真、動画、音声、イラスト素材サイトのリンク集。
+  usage-in-science-academia-and-industry:
+    description: 科学・学術・産業分野におけるBlenderの活用事例をまとめた調査リスト。
+  plasticity:
+    description: コンセプトアーティストやBlenderと併用するハードサーフェスモデリング向けに設計されたNURBSモデリングCADツール。
+  freecad:
+    description: 精密な機械部品やBlenderへ書き出す3Dプリント用データの作成に適したオープンソースのパラメトリック3D CADモデラー。
+  blockbench:
+    description: Blenderやゲームエンジン向けのネイティブなglTF/OBJワークフローを備えたオープンソースのローポリ・ピクセルテクスチャ3Dモデルエディター。
+  trenchbroom:
+    description: Blenderへの書き出しを前提とした高速な建築ブロックアウトやインディーゲーム背景制作に広く使われるオープンソースのブラシベース3Dレベルエディター。
+  sweet-home-3d:
+    description: 間取り図の作成、家具の配置、3Dルームレイアウトの書き出しに対応した無料のインテリアデザインアプリ。
+  meshlab:
+    description: 3D三角形メッシュの処理、クリーンアップ、変換を行うオープンソースシステム。
+  cloudcompare:
+    description: スキャンデータの位置合わせ、検査、デシメーションに対応したオープンソースの3D点群・三角形メッシュ処理スイート。
+  instant-meshes:
+    description: インタラクティブなフィールド整列型の四角形/三角形リメッシュツール。
+  magicavoxel:
+    description: 軽快に動作する無料の8ビット・ボクセルアートエディター兼GPUパストレーシングレンダラー。
+  goxel:
+    description: '`.obj`、`.ply`、`.gltf`、MagicaVoxel形式へのエクスポートに対応したオープンソースの3Dボクセルエディター。'
+  nomad-sculpt:
+    description: Blenderへクリーンに書き出せる、iPad・Android・デスクトップ向けの人気ポータブルスカルプト＆頂点ペイントアプリ。
+  cascadeur:
+    description: 人型やクリーチャーキャラクター向けの物理演算アシスト付きスタンドアロン3Dキーフレームアニメーションソフト（非商用無料プラン・有料Proプランあり）。
+  vroid-studio:
+    description: Blenderへの直接的な`.vrm`エクスポートに対応したアニメ調アバター特化型の無料3Dキャラクター制作ツール。
+  accurig:
+    description: FBXおよびBlender用エクスポートプリセットを備えた人型キャラクター向けの無料スタンドアロン自動リギングアプリ。
+  embergen:
+    description: Blender向けに`.vdb`ボリュームやフリップブックを書き出せるリアルタイムの炎・煙・爆発ボリュームシミュレーター（姉妹ツールのリアルタイム液体シミュレーター：[LiquiGen](https://jangafx.com/software/liquigen)）。
+  fspy:
+    description: Blenderへインポートする前に静止画からパースと焦点距離をキャリブレーションできるオープンソースのスタンドアロン・カメラマッチングアプリ。
+  hdr-light-studio:
+    description: Blenderとのライブ接続に対応したインタラクティブなHDRI・エリアライト制作ソフトウェア。
+  spline:
+    description: ブラウザベースで動作する3DデザインおよびインタラクティブWeb体験制作ツール。
+  pureref:
+    description: リファレンス画像をシンプルに表示・整理できるビューア。
+  allusion:
+    description: リファレンスやインスピレーション画像などのコレクションを一括管理できる画像オーガナイザー。
+  connecter:
+    description: 3Dモデル、マテリアル、AECライブラリ向けのビジュアルなデジタルアセット管理（DAM）デスクトップアプリ。
+  djv:
+    description: VFX・アニメーション・映像制作向けのプロフェッショナル連番画像＆メディアレビューソフトウェア。
+  exr-io:
+    description: マルチレイヤーEXR画像を正確かつ安定して扱えるソリューション（Cryptomatte対応）。
+  gametextureviewer:
+    description: アーティストがテクスチャやスプライトシートアニメーションを即座にプレビューできる高速・確実でシンプルなツール。
+  shadered:
+    description: HLSLおよびGLSLシェーダーを作成・テストできる軽量ツール。
+  cineshader:
+    description: _Shadertoy_ APIを活用し、数千もの既存シェーダー作品をシネマティックな3D空間上で表示するリアルタイム3Dシェーダービジュアライザー。
+  glsl-studies:
+    description: 布、ファー、地形、ボリューム、光学現象、表面の経年劣化などを網羅したGLSL ES 3.00 / WebGL2による454種のプロシージャルグラフィックス習作集（シェーダーソース・レンダリングプレビュー付き）。
+  light-tracer-render:
+    description: デスクトップWebブラウザおよびWindowsアプリの両方でインタラクティブにフォトリアルなレンダリングを行えるツール。
+  effekseer:
+    description: オープンソースのパーティクルエフェクト制作ツール。
+  particle-illusion:
+    description: GPUアクセラレーション対応の無料2Dパーティクルジェネレーター。
+  f3d:
+    description: 多数のファイル形式とレンダリングスタイルに対応した、高速・ミニマルなオープンソースのクロスプラットフォーム3Dビューア。
+  processing:
+    description: ビジュアルアーツの文脈でプログラミングを学ぶための、柔軟なソフトウェアスケッチブックと言語。
+  goo-engine:
+    description: DillonGoo Studiosによる、3Dアニメおよびノンフォトリアリスティックレンダリング（NPR）向けに特化したオープンソースのBlenderカスタムビルド。
+  upbge:
+    description: Blenderからフォークされ、カスタムBlenderビルドとして配布されているオープンソースのスタンドアロン3Dゲームエンジン。
+  bforartists:
+    description: 洗練されたUIの操作性、メニュー構成、直感的なワークフローに重点を置いたオープンソースのBlenderフォーク。
+  blenderupdater:
+    description: ナイトリービルドをワンクリックでダウンロード・インストールできるツール。
+  blenderupdatercli:
+    description: BlenderUpdaterのコマンドライン版。
+  blender-launcher-v2:
+    description: Blender公式ビルドを管理するためのスタンドアロンクライアント。
+  blender-manager:
+    description: 自動アップデート、プロジェクト管理・時間計測、アドオン管理、バージョン管理、レンダー管理などを備えた統合ツール。
+  sheep-it-render-farm:
+    description: Blender向けの無料分散レンダーファーム。
+  meshroom:
+    description: 無料のオープンソース3Dフォトグラメトリソフトウェア。
+  colmap:
+    description: 連続・非連続の画像群から3Dモデルを自動再構築するツール。
+  3df-zephyr-free:
+    description: フォトグラメトリソフト3DF Zephyrの個人利用向け無料版（一部機能制限あり）。
+  micmac:
+    description: さまざまな3D再構築用途に利用できる無料のオープンソースフォトグラメトリスイート。
+  realityscan:
+    description: Epic Games製の統合デスクトップ・モバイルフォトグラメトリスイート（旧RealityCapture）。インディーや小規模収益の範囲内であれば無料で利用可能。
+  agisoft-metashape:
+    description: デジタル画像のフォトグラメトリ処理を行い、3D空間データを生成するスタンドアロンソフトウェア。
+  postshot:
+    description: Blender向け3D Gaussian Splatting（`.ply`）および放射輝度場シーンの学習・編集用スタンドアロンデスクトップアプリ。
+  nerfstudio:
+    description: NeRFおよび3D Gaussian Splattingシーンの学習・編集・エクスポートを行うオープンソーススタジオ。
+  supersplat:
+    description: スプラットシーンの検査、クロップ、クリーンアップ、エクスポートが可能な無料のブラウザベース3D Gaussian Splatエディタ。
+  brush:
+    description: リアルタイムレンダリングに対応したクロスプラットフォームの3D再構築・Gaussian Splatting学習エンジン。
+  gsplat:
+    description: 3D Gaussian Splatの学習・レンダリング向けオープンソースCUDA高速化ラスタライズライブラリ。
+  material-maker:
+    description: Godotで構築された、オープンソースのノードベースプロシージャルPBRマテリアル作成・3Dテクスチャペイントアプリ。
+  armorpaint:
+    description: ノードベースブラシとGPUマップベイクを備えたオープンソースの3D PBRテクスチャペイントアプリ。
+  instamat:
+    description: ノードベースのマテリアル作成、レイヤー式3Dテクスチャリング、GPUメッシュベイクの統合スイート（年商10万ドル未満の個人・インディー向け無料Pioneerライセンスあり）。
+  materialize:
+    description: 1枚の画像からタイル可能なディフューズ、ハイト、ノーマル、AO、メタリック等のPBRテクスチャマップを生成するオープンソースツール。
+  normal-map-bench:
+    description: 強度・スムージング・エッジ・ライティングをリアルタイム調整しながら画像からノーマルマップを生成できる無料ブラウザツール（OpenGL/DirectX形式で出力可能）。
+  agisoft-de-lighter:
+    description: フォトグラメトリのテクスチャから焼き付いた影や環境光を除去する無料スタンドアロンユーティリティ。[[download]](https://www.agisoft.com/downloads/installer/)
+  architextures:
+    description: シームレスな建築テクスチャ、バンプマップ、CADハッチングパターンを生成するブラウザベースのツール。
+  nvidia-texture-tools-exporter:
+    description: '`.dds`および`.ktx2`テクスチャを出力できるCUDA高速化対応のスタンドアロン圧縮・ミップマップ生成ツール。'
+  agama-materials:
+    description: プロシージャルPBRマテリアルの作成や3Dモデルへの直接ペイントができるフリーウェアのデスクトップツール。
+  terresculptor:
+    description: フリーウェアの地形生成、ハイトマップ編集、侵食処理ソフトウェア。
+  world-machine:
+    description: ゲームや3Dシーン向けのプロシージャル地形・侵食・ハイトマップ・メッシュ生成ツール（無料のBasic Editionあり）。
+  terragen:
+    description: レイトレーシング対応の地形・大気ジェネレーター（無料の非商用版あり）。
+  world-creator:
+    description: GPU高速化によるリアルタイム地形・ランドスケープジェネレーター。
+  gaea:
+    description: VFX・ゲーム向けのノードベース地形・環境デザインスイート（無料のCommunity Editionあり）。
+  instant-terra:
+    description: 大規模ワールド、ゲーム、シミュレーション向けのリアルタイム・ノードベース地形生成ツール。
+  tangram-heightmapper:
+    description: 3Dアプリ向けに標高マップをエクスポートできるインタラクティブな全世界グレースケールハイトマップブラウザ。
+  opentopography:
+    description: 高解像度のLiDAR点群やDEM地形データセットを提供する地球科学共同ポータル。
+  copernicus-dem-esa:
+    description: 欧州宇宙機関（ESA）による、地形・建物・植生を網羅した全球数値表層モデル（DSM）。
+  noaa-data-access-viewer:
+    description: 沿岸部のLiDAR、航空写真、土地被覆データセットの検索・ダウンロードポータル。
+  usgs-national-map-lidar:
+    description: 米国地質調査所（USGS）の標高・LiDARデータダウンローダー。あわせて[Earth Explorer](https://earthexplorer.usgs.gov/)やブラウザベースの[USGS Entwine Point Cloud Viewer](https://usgs.entwine.io/)も利用可能。
+  artcraft:
+    description: Adobe Creative CloudやSubstanceの無料代替となる、Rust製のオープンソース・ネイティブクリエイティブアプリ17種スイート（`PhotoCraft`、`VectorCraft`、`FilmCraft`、`EffectCraft`、`TextureCraft`、`MaterialCraft`、`SoundCraft`、`CADCraft`）。
+  davinci-resolve:
+    description: BlenderのEXR連番処理と相性の良い業界標準NLE・カラーグレーディング（ACES/AgX）・Fusionノードコンポジットソフト（無料版およびStudio版あり）。
+  natron:
+    description: VFXやモーショングラフィックスのマルチパスレンダリングワークフロー向けオープンソース・ノードベースコンポジットソフト。
+  krita:
+    description: プロ仕様の無料オープンソース・デジタルペイントおよびテクスチャ編集アプリ。
+  inkscape:
+    description: Blender向けの`.svg`プロファイル、カーブ、デカール、トリムシートの作成に最適なオープンソースのベクターグラフィックエディタ。
+  audacity:
+    description: 無料でオープンソースのクロスプラットフォーム対応マルチトラック音声編集・録音ソフト。
+  pixar-in-a-box:
+    description: PixarとKhan Academyの提携により制作された、数学・科学・芸術がPixarの映画制作をどう支えているかを解説する学習チュートリアルシリーズ。
+  skilly-blender-fundamentals-curriculum:
+    description: Blender公式マニュアルを基にしたオープンソースのMarkdownカリキュラム。オブジェクトモードと編集モードの違い、ビューポート操作、プロパティエディター、主要モディファイアー、マテリアル、ライティング、レンダリングを網羅。
+  computer-graphics-from-scratch:
+    description: OpenGLやDirectXに依存せず、レイトレーシングとラスタライズの仕組みを基礎原理から解説する教材。
+  tinyraytracer:
+    description: 素のC++わずか256行で書かれた分かりやすいレイトレーシング実装。
+  tinyrenderer:
+    description: 500行のC++によるソフトウェアレンダリングで学ぶOpenGLの内部構造。
+  blender-python-api-documentation:
+    description: Blender Python（`bpy`）公式APIリファレンス（[クイックスタート](https://docs.blender.org/api/current/info_quickstart.html)）。
+  creating-extensions-blender-42:
+    description: Blender Extensions Platform向けに `blender_manifest.toml` を用いてアドオンやテーマをパッケージ化する公式マニュアル（[CLI引数](https://docs.blender.org/manual/en/latest/advanced/command_line/extension_arguments.html)）。
+  fake-bpy-module:
+    description: VS Code、PyCharm、Cursorでの自動補完、静的解析、AIコーディングエージェント向けの型チェック済みBlender Python API（`bpy`）スタブモジュール。
+  bpy-on-pypi:
+    description: Python環境内でのヘッドレスパイプラインや自動化スクリプト向け公式Blender Pythonモジュールパッケージ。
+  blender-development-in-vs-code:
+    description: Blenderアドオンおよびエクステンションのビルド、実行、ホットリロードを行うVS Code拡張機能。
+  blender-addon-tester:
+    description: 指定したBlenderバージョンに対し、CIでアドオンやエクステンションの自動テストを実行するpytestハーネス。
+  blender-artists:
+    description: 作品発表、制作途中のWIP共有、アドオン、技術サポートが集まるBlenderコミュニティの公式フォーラム。
+  blendernation:
+    description: Blender関連の最新ニュース、作品ショーケース、アドオン紹介、チュートリアルを毎日発信する情報サイト。
+  blender-chat:
+    description: Blenderアーティストおよび開発者向けの公式リアルタイムチャットサーバー。
+  blender-discord:
+    description: 質問、フィードバック、作品紹介のためのコミュニティ運営Discordサーバー。
+  blender-stack-exchange:
+    description: Blenderのモデリング、シェーディング、リギング、Pythonスクリプティング向けQ&Aフォーラム。
+  blender-facebook-group:
+    description: Blenderのレンダリング作品共有や質問を行うコミュニティFacebookグループ。
+  blender:
+    description: リリース概要、Blender Todayライブ配信、カンファレンス講演などを発信するBlender公式チャンネル。
+  blender-guru:
+    description: 定番の初心者向けドーナツシリーズや、フォトリアルなライティング・背景制作チュートリアル。
+  cg-cookie:
+    description: '[CG Cookie](https://cgcookie.com/) による体系的な基礎、メッシュモデリング、スカルプト、リギング講座。'
+  cg-boost:
+    description: 初心者向けガイド、3DのTips、背景制作ワークフロー、スカルプトレッスン。
+  grant-abbitt:
+    description: 初心者向けのBlender 5講座、Grease Pencil、スカルプト、ローポリゲームアセット制作。
+  ryan-king-art:
+    description: 毎日の初心者向けチュートリアル、プロシージャルマテリアル、コンポジット、Geometry Nodesガイド。
+  blendervitals:
+    description: Blenderの簡潔なワークフローTips、モデリングテクニック、初心者向けトラブルシューティング。
+  cg-geek:
+    description: 大規模VFXシーン、自然環境、物理シミュレーション、Blender機能解説。
+  kaizen:
+    description: モデリング、シェーディング、コンポジット、アーティストインタビュー、ワークフロー解説。
+  crossmind-studio:
+    description: Blenderの基礎からプロシージャル表現、ライティング、アニメーションまで網羅した解説。
+  3dgreenhorn:
+    description: 初心者向けのアイソメトリックな部屋、スタイライズドシーン、ステップバイステップのBlender 4/5チュートリアル。
+  cg-fast-track:
+    description: 初心者向けの剣・背景制作シリーズと体系的なBlender基礎トレーニング。
+  steven-scott:
+    description: アドオン紹介、OctaneRender for Blenderガイド、コミュニティリソースのレビュー。
+  josh-blender-bros:
+    description: ハードサーフェスモデリング、非破壊ブーリアン、レンダリング、クリーンなトポロジー構築ワークフロー。
+  polygon-runway:
+    description: スタイライズドなローポリモデリング、アイソメトリックイラスト、シーン制作講座。
+  gleb-alexandrov:
+    description: シネマティックライティング、背景アート、ハードサーフェスモデリング、Creative Shrimpの制作解説。
+  flippednormals:
+    description: キャラクタースカルプト、リトポロジー、アナトミー、3D業界に関する解説。
+  noggi:
+    description: スタイライズドな頭部・キャラクタースカルプト、NPRシェーダー、制作タイムラプス。
+  flycat:
+    description: アニメ調・スタイライズド3Dキャラクタースカルプト、ヘアモデリング、3Dプリント用データ作成。
+  danny-mac-3d:
+    description: スタイライズドなキャラクタースカルプト、ヘアカーブ、リトポロジー、リギングのTips。
+  jayanam:
+    description: ハードサーフェスモデリングパイプライン、アドオン開発、ゲームアセット制作。
+  cdric-lepiller:
+    description: ハードサーフェススカルプト、デカールワークフロー、アドオン開発。
+  cg-masters:
+    description: 車両モデリング、精密なハードサーフェストポロジー、テクスチャリング講座。
+  derekelliott:
+    description: プロダクトビジュアライゼーション、工業デザインモデリング、スタジオライティング設定。
+  imphenzia:
+    description: 高速ローポリモデリング、リギング、インディーゲーム向けアセット制作ワークフロー。
+  kevandram:
+    description: Blenderによるスタイライズド3Dプロップ、ミニチュア、マルチカラー3Dプリントワークフロー。
+  erindale:
+    description: 高度なGeometry Nodes、Simulation Nodes、プロシージャルシェーディング、Nodevember作品解説。
+  cartesian-caramel:
+    description: 複雑なGeometry Nodesシステム、プロシージャル物理演算、テクニカルアート実験。
+  joey-carlino:
+    description: スタイライズドなキャラクターリグ、Geometry Nodesセットアップ、実践的モデリングチュートリアル。
+  default-cube:
+    description: プロシージャルシェーディング、Geometry Nodesツール、カスタムノードワークフローの深掘り解説。
+  ducky-3d:
+    description: リアルタイムモーショングラフィックス、アブストラクトなループ表現、Geometry Nodes、EEVEEシェーディング。
+  bad-normals:
+    description: プロシージャルシステム、Geometry Nodes実験、クロス表現、スタイライズドレンダリング手法。
+  sharpwind:
+    description: Geometry Nodesの基礎、プロシージャルマテリアル、テクスチャベイク、アドオンレビュー。
+  curtis-holt:
+    description: プロシージャルパーティクルシステム、Blenderアドオン設計、クリエイティブコーディング。
+  chris-p:
+    description: Geometry Nodes、Simulation Nodes、プロシージャルアニメーションシステム。
+  cg-python:
+    description: Blender Python（`bpy`）スクリプティング、エクステンションのパッケージ化、AIエージェント活用アドオンワークフロー。
+  brady-johnston:
+    description: MolecularNodes、科学ビジュアライゼーション、Geometry Nodesデータパーサー。
+  midge-sinnaeve:
+    description: リアルタイムEEVEEモーショングラフィックス（`RTMG`）、モディファイアー、実験的な3Dアート配信。
+  cgdive:
+    description: リギング、Rigifyのモジュラーワークフロー、コンストレイント、Blender 5.xのアニメーション最新情報。
+  the-blenderender:
+    description: メカニカルリギング、ハードサーフェス向けコンストレイント、Pixar風のアニメーション解説。
+  polyfjord:
+    description: メカ・キャラクターのリギング、ループアニメーション、COLMAPによる3Dカメラトラッキング。
+  dillongoo:
+    description: 3Dアニメ制作、カスタムNPRレンダリング、Goo Engineの開発。
+  southernshotty:
+    description: スタイライズドキャラクターアート、Blenderの新機能ニュース（DLSS、Gaussian Splats）、モーショングラフィックス。
+  cgmatter:
+    description: カメラトラッキング、VFXツールキット、Geometry NodesのTips、スピーディな解説。
+  ianhubert:
+    description: サイバーパンクの世界観構築、フォトスキャンを活用したLazy Tutorials、VFXコンポジット、および_Dynamo Dream_。
+  max-hay:
+    description: フォトリアルなダークファンタジー3D環境、ライティング、シーン解説。
+  martin-klekner:
+    description: 歴史的CGI環境、キャラクターや鎧のワークフロー、VFXショートフィルム。
+  peter-france:
+    description: フォトリアルなVFXショートフィルム、キャラクターアニメーション、制作舞台裏の解説。
+  cbaileyfilm:
+    description: アニメーションの基礎、SF VFXプロジェクト、初心者向けのステップバイステップ・モデリング講座。
+  royal-skies-llc:
+    description: 従来のBlender高速チュートリアルと、ローカル環境でのComfyUI・AI動画ワークフロー。
+  blender-developers-blog:
+    description: Blenderのコアアーキテクチャ、リリースロードマップ、Geometry Nodes、EEVEE、Cyclesの開発を扱う公式エンジニアリングブログ。
+  blender-studio-blog:
+    description: Blender Studioチームによる制作ログ、オープンムービーの舞台裏解説、パイプラインノート。
+  80-level-blender:
+    description: Blenderを使用する3Dアーティストへの業界インタビューおよび環境・シェーダー・Geometry Nodesのステップバイステップ解説。
+  creative-shrimp:
+    description: Gleb AlexandrovとAidy Burrowsによる高品質なCG記事、デジタルアート解説、ライティングチュートリアル。
+  interplanety:
+    description: 頻繁に更新される技術記事、`bpy` Pythonスクリプティングの解説、ノードワークフローガイド。
+  blender-3d-architect:
+    description: Blenderによる建築ビジュアライゼーションとオープンソースAECツールに特化したニュース、チュートリアル、トレーニング。
+  blenderaddonsorg:
+    description: 無料・有料のBlenderアドオンをカテゴリとタグ別に整理したキュレーションブログ・ディレクトリ。
+  blender-conference:
+    description: アムステルダムで毎年開催されるBlender Conferenceの講演、ワークショップ、コミュニティミートアップ（[Bcon26](https://www.youtube.com/playlist?list=PLa1F2ddGya_-I9y1nXALrBqrZNdlUE012)、[Bcon25](https://www.youtube.com/playlist?list=PLa1F2ddGya_8u-HEvmfCVuS_OImW8HaLd)、[Bcon24](https://www.youtube.com/playlist?list=PLa1F2ddGya_-Ymw4YlOjqrdQxiRMJql5x)、[全プレイリスト](https://www.youtube.com/@blenderofficial/playlists)）。
+  blender-artists-contests:
+    description: Blender Artistsで継続開催されているコミュニティ運営のWeekend Challengesとテーマ別Blenderコンテスト。
+  cg-boost-challenges:
+    description: CG BoostがBlenderアーティスト向けに定期開催するテーマ別3Dアートチャレンジと賞品企画。
+  pwnisher:
+    description: 大規模なコミュニティ3Dレンダーチャレンジを主催するClinton JonesのYouTubeチャンネル。
+  render-challenge:
+    description: 開催中の3Dアートコンペティションやレンダーチャレンジを毎週まとめて紹介するキュレーションサイト。
+  the-rookies-contests:
+    description: 若手および学生アーティストを対象とした国際的な3D・VFX・ゲームアートコンテスト。
+  artstation-challenges:
+    description: 環境、キャラクター、プロップアーティスト向けの大規模なテーマ別制作チャレンジ。
+  nodevember:
+    description: 毎年11月に1か月間開催される、プロシージャル3Dアートとノード構成の制作・共有チャレンジ。
+  sculptjanuary:
+    description: 毎年1月に31日間開催され、日替わりのお題で造形スピードと解剖学スキルを鍛えるスカルプトチャレンジ。
