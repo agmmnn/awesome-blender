@@ -3,7 +3,7 @@
  * tag vocabulary (data/vocabulary.yaml) and the synonym lexicon (data/synonyms.yaml), so Turkish
  * and loosely worded English requests reach the English catalog.
  *
- * Shared by the MCP server and the eval runner (evals/run.ts). Pure functions, no I/O: callers
+ * Shared by the MCP server and the eval runner (scripts/evals/run.ts). Pure functions, no I/O: callers
  * pass in web/src/data/catalog.json and web/src/data/search_lexicon.json.
  */
 

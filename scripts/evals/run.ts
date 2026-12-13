@@ -1,10 +1,10 @@
 /**
  * Run the retrieval eval set against the catalog search.
  *
- *   bun evals/run.ts                 # dev split (use while tuning)
- *   bun evals/run.ts --split holdout # report only; do not tune against it
- *   bun evals/run.ts --split all --verbose
- *   bun evals/run.ts --min-hit5 0.8  # exit 1 below this hit@5 (CI)
+ *   bun scripts/evals/run.ts                 # dev split (use while tuning)
+ *   bun scripts/evals/run.ts --split holdout # report only; do not tune against it
+ *   bun scripts/evals/run.ts --split all --verbose
+ *   bun scripts/evals/run.ts --min-hit5 0.8  # exit 1 below this hit@5 (CI)
  *
  * Metrics, over positive scenarios:
  *   hit@1 / hit@5  a relevant entry is ranked first / in the top 5
@@ -23,7 +23,7 @@ import {
     type CatalogLike,
     type Lexicon,
     type SearchFilters,
-} from "../web/src/lib/search/index.ts";
+} from "../../web/src/lib/search/index.ts";
 
 interface Scenario {
     id: string;
@@ -35,7 +35,7 @@ interface Scenario {
     negative?: boolean;
 }
 
-const root = join(import.meta.dir, "..");
+const root = join(import.meta.dir, "..", "..");
 const args = process.argv.slice(2);
 const opt = (name: string) => {
     const i = args.indexOf(name);
@@ -53,7 +53,7 @@ const lexicon = JSON.parse(
 ) as Lexicon;
 const scenarios = (
     Bun.YAML.parse(
-        readFileSync(join(root, "evals/scenarios.yaml"), "utf8")
+        readFileSync(join(root, "scripts/evals/scenarios.yaml"), "utf8")
     ) as { scenarios: Scenario[] }
 ).scenarios.filter((s) => split === "all" || s.split === split);
 

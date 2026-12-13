@@ -1,11 +1,11 @@
 /**
  * Protocol and tool tests for the MCP server in web/src/lib/mcp/server.ts.
  *
- *   bun test evals
+ *   bun test scripts/evals
  */
 
 import { describe, expect, test } from "bun:test";
-import { handleMcpRequest } from "../web/src/lib/mcp/server.ts";
+import { handleMcpRequest } from "../../web/src/lib/mcp/server.ts";
 
 const post = (body: unknown) =>
     handleMcpRequest(

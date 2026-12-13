@@ -24,7 +24,7 @@ OUTPUT_FEED_XML = WEB_DIR / "public" / "feed.xml"
 OUTPUT_LLMS_TXT = WEB_DIR / "public" / "llms.txt"
 OUTPUT_LLMS_FULL_TXT = WEB_DIR / "public" / "llms-full.txt"
 OUTPUT_LLMS_DIR = WEB_DIR / "public" / "llms"
-OUTPUT_RECENT_MD = ROOT_DIR / "RECENT.md"
+OUTPUT_RECENT_MD = ROOT_DIR / "docs" / "RECENT.md"
 RECENT_MD_LIMIT = 100
 README_RECENT_LIMIT = 5
 FEED_LIMIT = 50
@@ -312,8 +312,8 @@ def build_llms_txt(catalog: dict[str, Any], site_url: str) -> str:
             "## Optional",
             "",
             "- [Canonical Markdown Source (English)](https://github.com/agmmnn/awesome-blender/blob/master/README.md): Upstream curated README list.",
-            "- [Canonical Markdown Source (Chinese)](https://github.com/agmmnn/awesome-blender/blob/master/README_ZH.md): Synchronized Simplified Chinese edition.",
-            "- [Contributing Guidelines](https://github.com/agmmnn/awesome-blender/blob/master/CONTRIBUTING.md): Submission rules and formatting standards.",
+            "- [Canonical Markdown Source (Chinese)](https://github.com/agmmnn/awesome-blender/blob/master/docs/README.zh.md): Synchronized Simplified Chinese edition.",
+            "- [Contributing Guidelines](https://github.com/agmmnn/awesome-blender/blob/master/.github/CONTRIBUTING.md): Submission rules and formatting standards.",
             f"- [XML Sitemap]({base}/sitemap.xml): Bilingual `hreflang` sitemap for indexable directory views.",
             "",
         ]
@@ -427,7 +427,7 @@ def build_recent_md(
         "# ✨ Recently Added to Awesome Blender",
         "",
         (
-            f"> Latest {len(recent)} curated additions to [Awesome Blender](README.md) "
+            f"> Latest {len(recent)} curated additions to [Awesome Blender](../README.md) "
             f"(auto-generated, capped at {limit} entries). "
             f"Browse interactively at [Web Directory]({base}/?sort=added) · "
             f"[RSS Feed]({base}/feed.xml)"
@@ -459,7 +459,7 @@ def build_recent_md(
             desc = item["description"].strip()
             desc_clean = re.sub(r"\s+", " ", desc)
             detail_url = f"{base}/#{item['slug']}"
-            bullet = f"- **[{item['title']}]({item['url']})** ([`{cat_label}`](README.md{anchor}))"
+            bullet = f"- **[{item['title']}]({item['url']})** ([`{cat_label}`](../README.md{anchor}))"
             if desc_clean:
                 bullet += f" — {desc_clean}"
             bullet += f" · [Details]({detail_url})"
@@ -655,12 +655,12 @@ def build_readme_recent_block(
     lang: str = "en",
     limit: int = README_RECENT_LIMIT,
 ) -> str:
-    """Build the compact auto-updated Recently Added section for README.md / README_ZH.md."""
+    """Build the compact auto-updated Recently Added section for README.md / docs/README.zh.md."""
     recent = _collect_recent_items(catalog, limit=limit)
     header = (
         "### [✨ 最近新增](RECENT.md)"
         if lang == "zh"
-        else "### [✨ Recently Added](RECENT.md)"
+        else "### [✨ Recently Added](docs/RECENT.md)"
     )
 
     anchors = _extract_toc_anchors(readme_text)

@@ -2,7 +2,7 @@
 """
 Build everything from the YAML source of truth in `data/`.
 
-    data/**/*.yaml ──► README.md, README_ZH.md            (scripts/readme_model.py)
+    data/**/*.yaml ──► README.md, docs/README.zh.md         (scripts/readme_model.py)
                   └──► web catalog JSON                    (scripts/catalog.py)
                        └──► sitemap, feed, RECENT.md, llms.txt bundle  (scripts/outputs.py)
 

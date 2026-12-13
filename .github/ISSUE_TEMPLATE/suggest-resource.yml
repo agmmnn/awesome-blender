@@ -6,7 +6,7 @@ body:
     - type: markdown
       attributes:
           value: |
-              Before suggesting, please read the [Contributing Guidelines](https://github.com/agmmnn/awesome-blender/blob/master/CONTRIBUTING.md#-scope--quality-standards).
+              Before suggesting, please read the [Contributing Guidelines](https://github.com/agmmnn/awesome-blender/blob/master/.github/CONTRIBUTING.md#-scope--quality-standards).
               Day-0 repositories, promotional SaaS links, and tools incompatible with modern Blender will not be accepted.
               Comfortable with Markdown? Opening a pull request directly is even faster!
     - type: input
