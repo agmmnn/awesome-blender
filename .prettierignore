@@ -1,5 +1,5 @@
 web/
 # Canonical form is enforced by `python3 scripts/build.py --check` instead.
 data/sections/
-templates/
+scripts/templates/
 data/evidence/

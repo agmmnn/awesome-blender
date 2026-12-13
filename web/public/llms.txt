@@ -66,6 +66,6 @@ Use the section Markdown indexes or JSON catalog below to retrieve verified URLs
 ## Optional
 
 - [Canonical Markdown Source (English)](https://github.com/agmmnn/awesome-blender/blob/master/README.md): Upstream curated README list.
-- [Canonical Markdown Source (Chinese)](https://github.com/agmmnn/awesome-blender/blob/master/README_ZH.md): Synchronized Simplified Chinese edition.
-- [Contributing Guidelines](https://github.com/agmmnn/awesome-blender/blob/master/CONTRIBUTING.md): Submission rules and formatting standards.
+- [Canonical Markdown Source (Chinese)](https://github.com/agmmnn/awesome-blender/blob/master/docs/README.zh.md): Synchronized Simplified Chinese edition.
+- [Contributing Guidelines](https://github.com/agmmnn/awesome-blender/blob/master/.github/CONTRIBUTING.md): Submission rules and formatting standards.
 - [XML Sitemap](https://awesome-blender.vercel.app/sitemap.xml): Bilingual `hreflang` sitemap for indexable directory views.

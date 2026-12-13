@@ -2,7 +2,7 @@
     "$schema": "https://json-schema.org/draft/2020-12/schema",
     "$id": "https://awesome-blender.vercel.app/schema.json",
     "title": "Awesome Blender data files",
-    "description": "Schema for data/sections/<section>/_section.yaml and data/sections/<section>/<category>.yaml. README.md and README_ZH.md are generated from these files.",
+    "description": "Schema for data/sections/<section>/_section.yaml and data/sections/<section>/<category>.yaml. README.md and docs/README.zh.md are generated from these files.",
     "oneOf": [
         { "$ref": "#/$defs/sectionFile" },
         { "$ref": "#/$defs/categoryFile" }
@@ -85,7 +85,7 @@
                 "title_zh": {
                     "type": "string",
                     "minLength": 1,
-                    "description": "Link text in README_ZH.md when it differs."
+                    "description": "Link text in docs/README.zh.md when it differs."
                 },
                 "url": { "$ref": "#/$defs/url" },
                 "also": {

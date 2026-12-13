@@ -6,7 +6,7 @@
 # en: English words -> extra English terms that mean the same thing in a 3D context.
 #
 # This is a general glossary of 3D and Blender vocabulary. Do not add entries just to make one
-# eval scenario pass (see evals/scenarios.yaml): that hides real search problems.
+# eval scenario pass (see scripts/evals/scenarios.yaml): that hides real search problems.
 
 tr:
     # general 3D

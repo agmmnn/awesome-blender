@@ -5,10 +5,9 @@ on:
         branches: [master, main]
         paths:
             - "data/**"
-            - "templates/**"
             - "scripts/**"
             - "README.md"
-            - "README_ZH.md"
+            - "docs/**"
     schedule:
         - cron: "0 2 * * 0" # Refresh GitHub stars & dates every Sunday at 02:00 UTC
     workflow_dispatch:
@@ -43,9 +42,9 @@ jobs:
                   BEFORE: ${{ github.event.before }}
               run: |
                   changed=$(git diff --name-only "$BEFORE" HEAD)
-                  if echo "$changed" | grep -qxE 'README(_ZH)?\.md' && ! echo "$changed" | grep -q '^data/'; then
+                  if echo "$changed" | grep -qxE 'README\.md|docs/README\..*\.md' && ! echo "$changed" | grep -q '^data/'; then
                       if ! python3 scripts/build.py --check; then
-                          echo "::error::README.md / README_ZH.md were edited directly. They are generated from data/**/*.yaml; move the change into data/ (see CONTRIBUTING.md) so it is not overwritten."
+                          echo "::error::README.md or docs/ were edited directly. They are generated from data/**/*.yaml; move the change into data/ (see .github/CONTRIBUTING.md) so it is not overwritten."
                           exit 1
                       fi
                   fi
@@ -67,7 +66,7 @@ jobs:
               run: |
                   git config user.name "github-actions[bot]"
                   git config user.email "41898982+github-actions[bot]@users.noreply.github.com"
-                  git add data/ README.md README_ZH.md RECENT.md web/src/data/ web/public/
+                  git add data/ README.md docs/ web/src/data/ web/public/
                   if git diff --cached --quiet; then
                       echo "No catalog changes to commit."
                       exit 0

@@ -1,12 +1,12 @@
 """
 Shared data model for Awesome Blender: load the YAML source of truth in `data/`,
-dump it in canonical form, and render README.md / README_ZH.md from it.
+dump it in canonical form, and render README.md / docs/README.zh.md from it.
 
 Layout:
     data/sections/_index.yaml              ordered list of section ids
     data/sections/<section>/_section.yaml  section heading, intro and category order
     data/sections/<section>/<category>.yaml category heading, intro and entries
-    templates/README.<lang>.md             static header/footer with {{NAV}}, {{TOC}}, {{RECENT}}, {{BODY}}
+    scripts/templates/README.<lang>.md             static header/footer with {{NAV}}, {{TOC}}, {{RECENT}}, {{BODY}}
 """
 
 from __future__ import annotations
@@ -21,10 +21,10 @@ import yaml
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
 SECTIONS_DIR = DATA_DIR / "sections"
-TEMPLATES_DIR = ROOT_DIR / "templates"
+TEMPLATES_DIR = ROOT_DIR / "scripts" / "templates"
 
 LANGS = ("en", "zh")
-README_PATHS = {"en": ROOT_DIR / "README.md", "zh": ROOT_DIR / "README_ZH.md"}
+README_PATHS = {"en": ROOT_DIR / "README.md", "zh": ROOT_DIR / "docs" / "README.zh.md"}
 
 MEDIA_SYMBOLS = {"video": "▷", "playlist": "☰", "channel": "☷", "doc": "🧾", "course": "📦"}
 LICENSES = ("gpl", "mit", "zero", "cc", "by", "nc")

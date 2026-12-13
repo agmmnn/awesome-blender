@@ -25,7 +25,7 @@ The purpose of this list is to curate the best add-ons, extensions, standalone t
 
 ## 📐 Where Entries Live
 
-`README.md` and `README_ZH.md` are **generated**. Every entry lives in a YAML file under [`data/sections/`](data/sections), one file per category, in the same order as the README:
+`README.md` and `docs/README.zh.md` are **generated**. Every entry lives in a YAML file under [`data/sections/`](../data/sections), one file per category, in the same order as the README:
 
 ```
 data/sections/<section>/_section.yaml     section heading, intro and category order
@@ -71,7 +71,7 @@ CI validates every PR. To check locally:
 ```bash
 pip install -r scripts/requirements.txt
 python3 scripts/build.py --validate   # schema, unique ids, YAML formatting
-python3 scripts/build.py              # regenerate README.md, README_ZH.md and the web catalog
+python3 scripts/build.py              # regenerate README.md, docs/README.zh.md and the web catalog
 ```
 
 Indentation and key order do not need to be perfect: the build rewrites `data/` into its canonical YAML layout.
@@ -94,18 +94,18 @@ agent: { mcp: true, headless: true } # what an AI agent can drive: mcp, cli, pyt
 tags: [retopology, game-assets] # task tags from data/vocabulary.yaml
 ```
 
-`tags` must come from [`data/vocabulary.yaml`](data/vocabulary.yaml). Every other field (and a `license` added this way) needs evidence in `data/evidence/<section>/<category>.yaml`: the source URL, a short verbatim quote and a confidence of `high` or `medium`. The build rejects values without matching evidence. [`scripts/enrich.py`](scripts/enrich.py) lists the entries to research (`todo`) and applies researched proposals together with their evidence (`apply`).
+`tags` must come from [`data/vocabulary.yaml`](../data/vocabulary.yaml). Every other field (and a `license` added this way) needs evidence in `data/evidence/<section>/<category>.yaml`: the source URL, a short verbatim quote and a confidence of `high` or `medium`. The build rejects values without matching evidence. [`scripts/enrich.py`](../scripts/enrich.py) lists the entries to research (`todo`) and applies researched proposals together with their evidence (`apply`).
 
 ---
 
 ## 🔄 Pull Request Checklist
 
 - **One resource per PR:** Submit a separate pull request for each resource so it can be reviewed independently.
-- **Edit `data/` only:** Add your entry to the right file under [`data/sections/`](data/sections). Do **not** edit [`README.md`](README.md), [`README_ZH.md`](README_ZH.md), [`RECENT.md`](RECENT.md) or files under `web/` by hand — they are generated from `data/` and rebuilt automatically after merge.
+- **Edit `data/` only:** Add your entry to the right file under [`data/sections/`](../data/sections). Do **not** edit [`README.md`](../README.md), [`docs/README.zh.md`](../docs/README.zh.md), [`RECENT.md`](../docs/RECENT.md) or files under `web/` by hand — they are generated from `data/` and rebuilt automatically after merge.
 - **Verify links:** Every PR is automatically checked by `scripts/build.py --validate` (schema and unique ids; YAML layout is normalized automatically after merge) and **Lychee** (broken-link checker). Ensure all URLs return `200 OK` without unnecessary tracking parameters.
 
 ---
 
 ## 📄 License
 
-By contributing to **Awesome Blender**, you agree that your contributions will be licensed under [**CC0 1.0 Universal**](LICENSE).
+By contributing to **Awesome Blender**, you agree that your contributions will be licensed under [**CC0 1.0 Universal**](../LICENSE).

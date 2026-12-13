@@ -42,9 +42,9 @@ jobs:
                   BASE_REF: ${{ github.base_ref }}
               run: |
                   changed=$(git diff --name-only "origin/$BASE_REF...HEAD")
-                  if echo "$changed" | grep -qxE 'README(_ZH)?\.md|RECENT\.md|web/src/data/.*|web/public/.*'; then
+                  if echo "$changed" | grep -qxE 'README\.md|docs/.*|web/src/data/.*|web/public/.*'; then
                       if ! python3 scripts/build.py --check; then
-                          echo "::error::README.md, README_ZH.md and the web catalog are generated from data/**/*.yaml. Add or edit entries in data/ (see CONTRIBUTING.md; scripts/add_entry.py converts a README line) instead of the README, or run \`python3 scripts/build.py\` and commit the result."
+                          echo "::error::README.md, docs/ and the web catalog are generated from data/**/*.yaml. Add or edit entries in data/ (see .github/CONTRIBUTING.md; scripts/add_entry.py converts a README line) instead of the README, or run \`python3 scripts/build.py\` and commit the result."
                           exit 1
                       fi
                   else
@@ -58,9 +58,9 @@ jobs:
             - uses: actions/checkout@v4
             - uses: oven-sh/setup-bun@v2
             - name: Catalog search must still find the expected entries
-              run: bun evals/run.ts --split all --min-hit5 0.85
+              run: bun scripts/evals/run.ts --split all --min-hit5 0.85
             - name: MCP server protocol and tool tests
-              run: bun test evals
+              run: bun test scripts/evals
 
     pr-link-check:
         if: github.event_name == 'pull_request'
@@ -131,7 +131,7 @@ jobs:
                   failIfEmpty: false
                   jobSummary: true
                   args: >-
-                      --config lychee.toml
+                      --config .github/lychee.toml
                       --no-progress
                       -- "${{ runner.temp }}/pr_added_links.md"
 
@@ -146,6 +146,6 @@ jobs:
               with:
                   jobSummary: true
                   args: >-
-                      --config lychee.toml
+                      --config .github/lychee.toml
                       --no-progress
                       -- '*.md' '**/*.md'

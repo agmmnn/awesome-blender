@@ -1361,7 +1361,7 @@ function DirectoryPage() {
                 Blender Extensions
               </a>
               <a
-                href="https://github.com/agmmnn/awesome-blender/blob/master/RECENT.md"
+                href="https://github.com/agmmnn/awesome-blender/blob/master/docs/RECENT.md"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-foreground underline-offset-4 hover:underline"
