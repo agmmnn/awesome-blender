@@ -33,6 +33,9 @@ accept = [
 
 # Exclude URLs matching substrings or regular expressions
 exclude = [
+    # The catalog's MCP endpoint accepts only POST (a GET answers 405)
+    "awesome-blender.vercel.app/api/mcp",
+
     # Video & streaming platforms (YouTube actively drops Azure/GitHub Actions IP connections)
     "youtube.com",
     "youtu.be",

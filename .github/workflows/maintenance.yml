@@ -3,8 +3,7 @@ name: Maintenance
 on:
     schedule:
         - cron: "0 0 * * 0" # Run every Sunday at midnight UTC
-    pull_request:
-        branches: [main, master]
+    pull_request: # every base, so stacked pull requests are checked too
     workflow_dispatch:
 
 permissions:
@@ -60,6 +59,8 @@ jobs:
             - uses: oven-sh/setup-bun@v2
             - name: Catalog search must still find the expected entries
               run: bun evals/run.ts --split all --min-hit5 0.85
+            - name: MCP server protocol and tool tests
+              run: bun test evals
 
     pr-link-check:
         if: github.event_name == 'pull_request'

@@ -1,0 +1,11 @@
+{
+    "name": "awesome-blender",
+    "owner": { "name": "agmmnn" },
+    "plugins": [
+        {
+            "name": "awesome-blender",
+            "source": "./",
+            "description": "Blender tool recommendations and pipeline planning from the curated Awesome Blender catalog (skill + remote MCP server)."
+        }
+    ]
+}
