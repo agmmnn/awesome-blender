@@ -19,6 +19,39 @@ jobs:
             - name: Check Formatting with Prettier
               run: npx --yes prettier@3 . --check
 
+    data-check:
+        if: github.event_name == 'pull_request'
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v4
+              with:
+                  fetch-depth: 0
+
+            - name: Set up Python
+              uses: actions/setup-python@v5
+              with:
+                  python-version: "3.12"
+
+            - name: Install Python dependencies
+              run: pip install -r scripts/requirements.txt
+
+            - name: Validate data/ (schema, unique ids, canonical YAML)
+              run: python3 scripts/build.py --validate
+
+            - name: Generated files must match data/ when they are part of the PR
+              env:
+                  BASE_REF: ${{ github.base_ref }}
+              run: |
+                  changed=$(git diff --name-only "origin/$BASE_REF...HEAD")
+                  if echo "$changed" | grep -qxE 'README(_ZH)?\.md|RECENT\.md|web/src/data/.*|web/public/.*'; then
+                      if ! python3 scripts/build.py --check; then
+                          echo "::error::README.md, README_ZH.md and the web catalog are generated from data/**/*.yaml. Add or edit entries in data/ (see CONTRIBUTING.md) instead of the README, or run \`python3 scripts/build.py\` and commit the result."
+                          exit 1
+                      fi
+                  else
+                      echo "Only source files changed; generated files are rebuilt on master after merge."
+                  fi
+
     pr-link-check:
         if: github.event_name == 'pull_request'
         runs-on: ubuntu-latest
@@ -41,6 +74,8 @@ jobs:
                   def extract_urls(text: str) -> set[str]:
                       urls = set()
                       md_link = re.compile(r"\]\((https?://[^\s()]+(?:\([^\s()]*\)[^\s()]*)*)\)")
+                      for m in re.finditer(r"^\s*-?\s*(?:url|repo|market|license_url):\s*['\"]?(https?://\S+?)['\"]?\s*$", text, re.M):
+                          urls.add(m.group(1))
                       for m in md_link.finditer(text):
                           urls.add(m.group(1))
                       rem = md_link.sub("]()", text)
@@ -53,14 +88,14 @@ jobs:
                   ).splitlines()
                   base_urls = set()
                   for path in files_out:
-                      if path.endswith(".md"):
+                      if path.endswith(".md") or (path.startswith("data/") and path.endswith(".yaml")):
                           blob = subprocess.check_output(
                               ["git", "show", f"{base_ref}:{path}"], text=True, errors="ignore"
                           )
                           base_urls |= extract_urls(blob)
 
                   diff = subprocess.check_output(
-                      ["git", "diff", "--unified=0", f"{base_ref}...HEAD", "--", "*.md", "**/*.md"],
+                      ["git", "diff", "--unified=0", f"{base_ref}...HEAD", "--", "*.md", "**/*.md", "data/**/*.yaml"],
                       text=True,
                       errors="ignore",
                   )
