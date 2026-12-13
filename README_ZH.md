@@ -281,15 +281,15 @@
 ### 🎮 游戏开发
 
 - [MeshSync](https://github.com/unity3d-jp/MeshSync)：用于将 Blender 网格、摄像机与动画实时同步到 Unity 的官方桥接插件。
-- [Mr Mannequins Tools](https://github.com/Jim-Kroovy/mr_mannequins_tools)：导出直接兼容虚幻引擎第三人称人体模型的骨骼动画与权重网格，无需二次重定向。
-- [Blender For Unreal Engine](https://github.com/xavier150/Blender-For-UnrealEngine-Addons)：自动将模型、骨架、动画、碰撞体与 LOD 从 Blender 导出至 Unreal Engine。
-- [V-HACD](https://blenderartists.org/t/v-hacd-tool-for-creating-accurate-convex-collision-meshes-for-real-time-physics-in-games-etc/1156822)：将复杂 3D 网格分解为近似凸包碰撞体，服务于游戏实时物理运算。[![][repo]](https://github.com/andyp123/blender_vhacd)
+- [Mr Mannequins Tools](https://github.com/Jim-Kroovy/mr_mannequins_tools)：导出直接兼容虚幻引擎第三人称人体模型的骨骼动画与权重网格，无需二次重定向。![][gpl]
+- [Blender For Unreal Engine](https://github.com/xavier150/Blender-For-UnrealEngine-Addons)：自动将模型、骨架、动画、碰撞体与 LOD 从 Blender 导出至 Unreal Engine。![][gpl]
+- [V-HACD](https://blenderartists.org/t/v-hacd-tool-for-creating-accurate-convex-collision-meshes-for-real-time-physics-in-games-etc/1156822)：将复杂 3D 网格分解为近似凸包碰撞体，服务于游戏实时物理运算。[![][repo]](https://github.com/andyp123/blender_vhacd) ![][gpl]
 - [Blenvy](https://github.com/kaosat-dev/Blenvy)：面向 Rust 游戏引擎 Bevy 的以 Blender 为中心的工作流与组件编辑器。![][mit]
-- [Asset Creation Toolset](https://extensions.blender.org/add-ons/act-game-asset-creation-toolset/)：游戏资产制作工具集，包含原点对齐、批量导出、UV 重命名与贴图处理功能。[![][repo]](https://github.com/mrven/Blender-Asset-Creation-Toolset)
+- [Asset Creation Toolset](https://extensions.blender.org/add-ons/act-game-asset-creation-toolset/)：游戏资产制作工具集，包含原点对齐、批量导出、UV 重命名与贴图处理功能。[![][repo]](https://github.com/mrven/Blender-Asset-Creation-Toolset) ![][gpl]
 - [SourceIO](https://github.com/REDxEYE/SourceIO)：将 Valve Source 与 Source 2 引擎纹理、模型和地图直接导入 Blender 的插件。![][mit]
 - [CC/iClone Blender Tools](https://github.com/soupday/cc_blender_tools)：在 Blender 中导入并自动配置 Reallusion Character Creator 与 iClone 角色材质和骨骼的工具。![][gpl]
 - [Anvil Level Design](https://github.com/alexjhetherington/anvil-level-design)：灵感来自 TrenchBroom 的 Blender 关卡设计工具集，支持自动材质分配与 UV 管理。![][gpl]
-- [Armory3D](https://armory3d.org/)：与 Blender 视口及逻辑节点深度集成的开源 3D 游戏引擎。[![][repo]](https://github.com/armory3d/armory)
+- [Armory3D](https://armory3d.com/blend)：与 Blender 视口及逻辑节点深度集成的开源 3D 游戏引擎。[![][repo]](https://github.com/armory3d/armorblend)
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
 
@@ -350,7 +350,7 @@
 
 ### 🔌 MCP、智能体与技能
 
-- [BlenderMCP](https://github.com/ahujasid/mcp-for-blender)：通过模型上下文协议 (MCP) 将 Blender 连接到 Claude AI 及其他 MCP 客户端，实现提示词辅助的 3D 建模、场景创建与操控。![][mit]
+- [BlenderMCP](https://github.com/ahujasid/mcp-for-blender)：通过模型上下文协议 (MCP) 将 Blender 连接到 Claude AI 及其他 MCP 客户端，实现提示词辅助的 3D 建模、场景创建与操控。![][gpl]
 - [FastMCP for Blender](https://github.com/sandraschi/blender-mcp)：基于 FastMCP 的无头 Blender 自动化服务器，提供覆盖网格、VSE、蜡笔与 VRM 的 41 个工具。![][mit]
 - [blender-kiln](https://github.com/elithril/blender-kiln)：通过 MCP 服务器驱动 Blender 的 Claude Code 插件，可根据文本简述或照片构建、贴图、优化并导出游戏级资产。![][mit]
 - [Blender Agent Skills](https://github.com/EL4CTEO/blender-skills)：面向 Claude Code、Cursor、Copilot 与 Gemini CLI 打包的专业 Blender 智能体技能集。![][mit]
@@ -358,7 +358,7 @@
 - [AnyScene](https://github.com/apekshik/anyscene)：通过多智能体协作从文本提示词生成完整、逼真的 Blender 3D 场景，涵盖道具生成、房间布局、环境氛围与电影级渲染。[[演示视频]](https://x.com/apekshik/status/2116638903923073290)![][mit]
 - [AnyMachine](https://github.com/apekshik/anymachine)：基于智能体的 Blender 管线，从参考图逐部件构建可动机械绑定（铰链、液压、多足与硬表面装配体），提供 0–1 参数化控制与 GLB 导出。![][mit]
 - [AI Art Engine](https://github.com/Justin-sky/ai-art-engine)：基于节点的游戏资产工作室，内置 Blender TCP 桥接与 24 个专用 MCP 工具，支持 3D 网格建模、骨骼绑定、PBR 烘焙以及面向 Unity、Godot 和 Cocos 的 glTF/FBX 导出。![][gpl]
-- [Construct for Blender](https://github.com/rtmandreyev/construct/tree/main/hosts/blender)：导入由 AI 智能体编写的构建体（场景 JSON、世界或 glTF）及其命名部件、关节与装配结构，并提供侧边栏控件以实现构建、展开、全息到实体完成切换及关键帧展示。[![][repo]](https://github.com/rtmandreyev/construct)
+- [Construct for Blender](https://github.com/rtmandreyev/construct/tree/main/hosts/blender)：导入由 AI 智能体编写的构建体（场景 JSON、世界或 glTF）及其命名部件、关节与装配结构，并提供侧边栏控件以实现构建、展开、全息到实体完成切换及关键帧展示。[![][repo]](https://github.com/rtmandreyev/construct) ![][gpl]
 - [Mixar](https://www.mixar.app/)：基于 Blender 定制开发的 AI 3D 创作套件，内置交互式聊天智能体 (Mixie)、图层化纹理绘制与生成式 3D 工具。[![][repo]](https://github.com/Mixar-AI/mixar-app) ![][gpl]
 - [Blender Agent Studio](https://github.com/ifBars/blender-agent-studio)：面向 Claude Code 与 Codex 的开源 Blender AI 插件与技能套件，可在本地运行并生成可编辑的 `.blend` 场景、Python 脚本和经视觉审查的渲染图。![][mit]
 - [blender-mcp-bridge](https://github.com/seehiong/blender-mcp-bridge)：提供 93 个 Blender 建模、雕刻、建筑/MEP、材质与 3D 打印准备工具的 MCP 桥接插件，并内置可视化录制/回放会话编辑器。![][mit]

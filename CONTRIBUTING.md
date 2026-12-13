@@ -82,6 +82,20 @@ Already have a README-style line? `scripts/add_entry.py` converts it into a YAML
 python3 scripts/add_entry.py add-ons/gamedev "- [Tool Name](https://example.com) : Concise description. ![][mit]"
 ```
 
+### 4. Agent Metadata (optional)
+
+Entries can carry extra fields that the README does not show but that the web directory and AI agents use to recommend tools:
+
+```yaml
+install: extensions # builtin | extensions | github-release | zip | pip | marketplace | standalone | web | other
+blender: { min: "4.2" } # add `max` only if it is known to break on newer versions
+engines: [godot] # game engines it targets
+agent: { mcp: true, headless: true } # what an AI agent can drive: mcp, cli, python_api, headless
+tags: [retopology, game-assets] # task tags from data/vocabulary.yaml
+```
+
+`tags` must come from [`data/vocabulary.yaml`](data/vocabulary.yaml). Every other field (and a `license` added this way) needs evidence in `data/evidence/<section>/<category>.yaml`: the source URL, a short verbatim quote and a confidence of `high` or `medium`. The build rejects values without matching evidence. [`scripts/enrich.py`](scripts/enrich.py) lists the entries to research (`todo`) and applies researched proposals together with their evidence (`apply`).
+
 ---
 
 ## 🔄 Pull Request Checklist

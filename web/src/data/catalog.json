@@ -18,8 +18,8 @@
     "uniqueGithubRepos": 208,
     "uniqueBlenderExtensions": 54,
     "licenseCounts": {
-      "gpl": 66,
-      "mit": 28,
+      "gpl": 72,
+      "mit": 27,
       "zero": 25,
       "cc": 7,
       "by": 3
@@ -5358,6 +5358,18 @@
               ],
               "githubRepo": "unity3d-jp/MeshSync",
               "blenderExtensionId": null,
+              "install": "other",
+              "blender": {
+                "min": "2.90"
+              },
+              "tags": [
+                "import-export",
+                "live-link",
+                "game-assets"
+              ],
+              "engines": [
+                "unity"
+              ],
               "addedAt": "2020-01-20"
             },
             {
@@ -5387,7 +5399,9 @@
               ],
               "isPaid": false,
               "isFree": true,
-              "licenses": [],
+              "licenses": [
+                "gpl"
+              ],
               "mediaType": null,
               "platforms": [
                 "github",
@@ -5395,6 +5409,20 @@
               ],
               "githubRepo": "Jim-Kroovy/mr_mannequins_tools",
               "blenderExtensionId": null,
+              "install": "github-release",
+              "blender": {
+                "min": "5.0"
+              },
+              "tags": [
+                "rigging",
+                "animation",
+                "retargeting",
+                "import-export",
+                "game-assets"
+              ],
+              "engines": [
+                "unreal"
+              ],
               "addedAt": "2020-01-20"
             },
             {
@@ -5424,7 +5452,9 @@
               ],
               "isPaid": false,
               "isFree": true,
-              "licenses": [],
+              "licenses": [
+                "gpl"
+              ],
               "mediaType": null,
               "platforms": [
                 "github",
@@ -5432,6 +5462,22 @@
               ],
               "githubRepo": "xavier150/Blender-For-UnrealEngine-Addons",
               "blenderExtensionId": null,
+              "install": "github-release",
+              "blender": {
+                "min": "2.80"
+              },
+              "tags": [
+                "import-export",
+                "batch-processing",
+                "collision",
+                "game-assets"
+              ],
+              "engines": [
+                "unreal"
+              ],
+              "agent": {
+                "python_api": true
+              },
               "addedAt": "2020-04-13"
             },
             {
@@ -5471,7 +5517,9 @@
               ],
               "isPaid": false,
               "isFree": true,
-              "licenses": [],
+              "licenses": [
+                "gpl"
+              ],
               "mediaType": null,
               "platforms": [
                 "github",
@@ -5479,6 +5527,15 @@
               ],
               "githubRepo": "andyp123/blender_vhacd",
               "blenderExtensionId": null,
+              "install": "github-release",
+              "blender": {
+                "min": "2.80"
+              },
+              "tags": [
+                "physics",
+                "collision",
+                "game-assets"
+              ],
               "addedAt": "2020-01-20"
             },
             {
@@ -5518,6 +5575,19 @@
               ],
               "githubRepo": "kaosat-dev/Blenvy",
               "blenderExtensionId": null,
+              "install": "github-release",
+              "blender": {
+                "min": "4.2"
+              },
+              "tags": [
+                "level-design",
+                "import-export",
+                "game-assets",
+                "game-engine"
+              ],
+              "engines": [
+                "bevy"
+              ],
               "addedAt": "2026-11-01"
             },
             {
@@ -5557,7 +5627,9 @@
               ],
               "isPaid": false,
               "isFree": true,
-              "licenses": [],
+              "licenses": [
+                "gpl"
+              ],
               "mediaType": null,
               "platforms": [
                 "extensions",
@@ -5566,6 +5638,20 @@
               ],
               "githubRepo": "mrven/Blender-Asset-Creation-Toolset",
               "blenderExtensionId": "act-game-asset-creation-toolset",
+              "install": "extensions",
+              "blender": {
+                "min": "4.2"
+              },
+              "tags": [
+                "uv-unwrapping",
+                "import-export",
+                "batch-processing",
+                "game-assets"
+              ],
+              "engines": [
+                "unity",
+                "unreal"
+              ],
               "addedAt": "2020-11-13"
             },
             {
@@ -5605,6 +5691,18 @@
               ],
               "githubRepo": "REDxEYE/SourceIO",
               "blenderExtensionId": null,
+              "install": "github-release",
+              "blender": {
+                "min": "4.5"
+              },
+              "tags": [
+                "materials",
+                "import-export",
+                "game-assets"
+              ],
+              "engines": [
+                "source"
+              ],
               "addedAt": "2026-11-01"
             },
             {
@@ -5644,6 +5742,17 @@
               ],
               "githubRepo": "soupday/cc_blender_tools",
               "blenderExtensionId": null,
+              "install": "github-release",
+              "blender": {
+                "min": "4.5"
+              },
+              "tags": [
+                "character-creation",
+                "materials",
+                "rigging",
+                "import-export",
+                "live-link"
+              ],
               "addedAt": "2026-11-01"
             },
             {
@@ -5683,6 +5792,16 @@
               ],
               "githubRepo": "alexjhetherington/anvil-level-design",
               "blenderExtensionId": null,
+              "install": "zip",
+              "blender": {
+                "min": "5.1"
+              },
+              "tags": [
+                "modeling",
+                "level-design",
+                "uv-unwrapping",
+                "texturing"
+              ],
               "addedAt": "2026-11-01"
             },
             {
@@ -5697,7 +5816,7 @@
                 "en": "Armory3D",
                 "zh": "Armory3D"
               },
-              "url": "https://armory3d.org/",
+              "url": "https://armory3d.com/blend",
               "description": {
                 "en": "Open-source 3D game engine with full Blender viewport and logic-node integration.",
                 "zh": "与 Blender 视口及逻辑节点深度集成的开源 3D 游戏引擎。"
@@ -5712,13 +5831,13 @@
                     "en": "Repository",
                     "zh": "源码仓库"
                   },
-                  "url": "https://github.com/armory3d/armory",
+                  "url": "https://github.com/armory3d/armorblend",
                   "type": "repo"
                 }
               ],
               "allUrls": [
-                "https://armory3d.org/",
-                "https://github.com/armory3d/armory"
+                "https://armory3d.com/blend",
+                "https://github.com/armory3d/armorblend"
               ],
               "isPaid": false,
               "isFree": true,
@@ -5728,8 +5847,16 @@
                 "github",
                 "open-source"
               ],
-              "githubRepo": "armory3d/armory",
+              "githubRepo": "armory3d/armorblend",
               "blenderExtensionId": null,
+              "install": "zip",
+              "blender": {
+                "min": "5.3"
+              },
+              "tags": [
+                "game-engine",
+                "web-3d"
+              ],
               "addedAt": "2020-01-20"
             }
           ]
@@ -7467,7 +7594,7 @@
               "isPaid": false,
               "isFree": true,
               "licenses": [
-                "mit"
+                "gpl"
               ],
               "mediaType": null,
               "platforms": [
@@ -7476,6 +7603,19 @@
               ],
               "githubRepo": "ahujasid/mcp-for-blender",
               "blenderExtensionId": null,
+              "install": "pip",
+              "blender": {
+                "min": "3.0"
+              },
+              "tags": [
+                "ai-generation",
+                "text-to-3d",
+                "mcp-server",
+                "llm-agent"
+              ],
+              "agent": {
+                "mcp": true
+              },
               "addedAt": "2026-10-31"
             },
             {
@@ -7515,6 +7655,20 @@
               ],
               "githubRepo": "sandraschi/blender-mcp",
               "blenderExtensionId": null,
+              "install": "github-release",
+              "blender": {
+                "min": "3.0"
+              },
+              "tags": [
+                "import-export",
+                "batch-processing",
+                "mcp-server",
+                "llm-agent"
+              ],
+              "agent": {
+                "mcp": true,
+                "headless": true
+              },
               "addedAt": "2026-11-01"
             },
             {
@@ -7554,6 +7708,21 @@
               ],
               "githubRepo": "elithril/blender-kiln",
               "blenderExtensionId": null,
+              "install": "other",
+              "blender": {
+                "min": "4.4"
+              },
+              "tags": [
+                "optimization",
+                "3d-printing",
+                "game-assets",
+                "image-to-3d",
+                "agent-skill"
+              ],
+              "agent": {
+                "mcp": true,
+                "headless": true
+              },
               "addedAt": "2026-10-31"
             },
             {
@@ -7593,6 +7762,20 @@
               ],
               "githubRepo": "EL4CTEO/blender-skills",
               "blenderExtensionId": null,
+              "install": "other",
+              "blender": {
+                "min": "5.2"
+              },
+              "tags": [
+                "scripting",
+                "workflow",
+                "game-assets",
+                "agent-skill"
+              ],
+              "agent": {
+                "cli": true,
+                "headless": true
+              },
               "addedAt": "2026-11-01"
             },
             {
@@ -7630,6 +7813,21 @@
               ],
               "githubRepo": "jangtrinh/design-os-3d-blender",
               "blenderExtensionId": null,
+              "install": "other",
+              "blender": {
+                "min": "5.2"
+              },
+              "tags": [
+                "hard-surface",
+                "cad",
+                "3d-printing",
+                "mcp-server",
+                "agent-skill"
+              ],
+              "agent": {
+                "mcp": true,
+                "headless": true
+              },
               "addedAt": "2026-10-31"
             },
             {
@@ -7670,6 +7868,20 @@
               ],
               "githubRepo": "apekshik/anyscene",
               "blenderExtensionId": null,
+              "install": "other",
+              "blender": {
+                "min": "5.0"
+              },
+              "tags": [
+                "rendering",
+                "ai-generation",
+                "image-to-3d",
+                "llm-agent",
+                "agent-skill"
+              ],
+              "agent": {
+                "headless": true
+              },
               "addedAt": "2026-11-01"
             },
             {
@@ -7709,6 +7921,21 @@
               ],
               "githubRepo": "apekshik/anymachine",
               "blenderExtensionId": null,
+              "install": "other",
+              "blender": {
+                "min": "5.2"
+              },
+              "tags": [
+                "hard-surface",
+                "rigging",
+                "animation",
+                "game-assets",
+                "llm-agent"
+              ],
+              "agent": {
+                "headless": true,
+                "python_api": true
+              },
               "addedAt": "2026-11-22"
             },
             {
@@ -7748,6 +7975,20 @@
               ],
               "githubRepo": "Justin-sky/ai-art-engine",
               "blenderExtensionId": null,
+              "install": "standalone",
+              "tags": [
+                "game-assets",
+                "ai-generation",
+                "mcp-server",
+                "llm-agent"
+              ],
+              "engines": [
+                "unity",
+                "godot"
+              ],
+              "agent": {
+                "mcp": true
+              },
               "addedAt": "2026-11-13"
             },
             {
@@ -7787,7 +8028,9 @@
               ],
               "isPaid": false,
               "isFree": true,
-              "licenses": [],
+              "licenses": [
+                "gpl"
+              ],
               "mediaType": null,
               "platforms": [
                 "github",
@@ -7795,6 +8038,21 @@
               ],
               "githubRepo": "rtmandreyev/construct",
               "blenderExtensionId": null,
+              "install": "github-release",
+              "blender": {
+                "min": "4.2"
+              },
+              "tags": [
+                "materials",
+                "animation",
+                "import-export",
+                "llm-agent"
+              ],
+              "agent": {
+                "mcp": true,
+                "cli": true,
+                "headless": true
+              },
               "addedAt": "2026-11-16"
             },
             {
@@ -7844,6 +8102,18 @@
               ],
               "githubRepo": "Mixar-AI/mixar-app",
               "blenderExtensionId": null,
+              "install": "standalone",
+              "tags": [
+                "texturing",
+                "text-to-3d",
+                "image-to-3d",
+                "mcp-server",
+                "llm-agent"
+              ],
+              "agent": {
+                "mcp": true,
+                "headless": true
+              },
               "addedAt": "2026-11-01"
             },
             {
@@ -7883,6 +8153,18 @@
               ],
               "githubRepo": "ifBars/blender-agent-studio",
               "blenderExtensionId": null,
+              "install": "other",
+              "tags": [
+                "modeling",
+                "rendering",
+                "mcp-server",
+                "llm-agent",
+                "agent-skill"
+              ],
+              "agent": {
+                "mcp": true,
+                "headless": true
+              },
               "addedAt": "2026-11-18"
             },
             {
@@ -7922,6 +8204,20 @@
               ],
               "githubRepo": "seehiong/blender-mcp-bridge",
               "blenderExtensionId": null,
+              "install": "pip",
+              "blender": {
+                "min": "4.0"
+              },
+              "tags": [
+                "modeling",
+                "sculpting",
+                "architecture",
+                "3d-printing",
+                "mcp-server"
+              ],
+              "agent": {
+                "mcp": true
+              },
               "addedAt": "2026-11-18"
             },
             {
@@ -7961,6 +8257,19 @@
               ],
               "githubRepo": "bpy-dev/blender-mcp",
               "blenderExtensionId": null,
+              "install": "other",
+              "blender": {
+                "min": "5.1"
+              },
+              "tags": [
+                "scripting",
+                "mcp-server",
+                "benchmark"
+              ],
+              "agent": {
+                "mcp": true,
+                "headless": true
+              },
               "addedAt": "2026-11-18"
             },
             {
@@ -7998,6 +8307,11 @@
               ],
               "githubRepo": "ProfRino/Blender-MCP-Assembly-Skill",
               "blenderExtensionId": null,
+              "install": "other",
+              "tags": [
+                "modeling",
+                "agent-skill"
+              ],
               "addedAt": "2026-11-18"
             },
             {
@@ -8037,6 +8351,23 @@
               ],
               "githubRepo": "dcc-mcp/dcc-mcp-blender",
               "blenderExtensionId": null,
+              "install": "github-release",
+              "blender": {
+                "min": "4.5"
+              },
+              "tags": [
+                "modeling",
+                "uv-unwrapping",
+                "materials",
+                "rigging",
+                "mcp-server"
+              ],
+              "agent": {
+                "mcp": true,
+                "cli": true,
+                "python_api": true,
+                "headless": true
+              },
               "addedAt": "2026-11-18"
             },
             {
@@ -8076,6 +8407,17 @@
               ],
               "githubRepo": "wrong-nebula/sculta",
               "blenderExtensionId": null,
+              "install": "standalone",
+              "tags": [
+                "modeling",
+                "cad",
+                "mcp-server"
+              ],
+              "agent": {
+                "mcp": true,
+                "cli": true,
+                "headless": true
+              },
               "addedAt": "2026-12-09"
             },
             {
@@ -8110,6 +8452,19 @@
               "platforms": [],
               "githubRepo": null,
               "blenderExtensionId": null,
+              "install": "standalone",
+              "tags": [
+                "cad",
+                "terrain",
+                "rigging",
+                "rendering",
+                "mcp-server"
+              ],
+              "agent": {
+                "mcp": true,
+                "cli": true,
+                "headless": true
+              },
               "addedAt": "2026-12-09"
             }
           ]

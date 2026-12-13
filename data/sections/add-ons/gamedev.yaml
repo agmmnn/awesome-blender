@@ -10,6 +10,15 @@ entries:
   description:
     en: Live-link synchronization plugin bridging Blender meshes, cameras, and animations into Unity.
     zh: 用于将 Blender 网格、摄像机与动画实时同步到 Unity 的官方桥接插件。
+  install: other
+  blender:
+    min: '2.90'
+  tags:
+  - import-export
+  - live-link
+  - game-assets
+  engines:
+  - unity
   added: '2020-01-20'
 - id: mr-mannequins-tools
   title: Mr Mannequins Tools
@@ -17,6 +26,18 @@ entries:
   description:
     en: Exports animations and weighted character meshes directly compatible with Unreal Engine's default mannequin without retargeting.
     zh: 导出直接兼容虚幻引擎第三人称人体模型的骨骼动画与权重网格，无需二次重定向。
+  license: gpl
+  install: github-release
+  blender:
+    min: '5.0'
+  tags:
+  - rigging
+  - animation
+  - retargeting
+  - import-export
+  - game-assets
+  engines:
+  - unreal
   added: '2020-01-20'
 - id: blender-for-unreal-engine
   title: Blender For Unreal Engine
@@ -24,6 +45,19 @@ entries:
   description:
     en: Automates exporting meshes, rigs, animations, collisions, and LODs from Blender to Unreal Engine.
     zh: 自动将模型、骨架、动画、碰撞体与 LOD 从 Blender 导出至 Unreal Engine。
+  license: gpl
+  install: github-release
+  blender:
+    min: '2.80'
+  tags:
+  - import-export
+  - batch-processing
+  - collision
+  - game-assets
+  engines:
+  - unreal
+  agent:
+    python_api: true
   added: '2020-04-13'
 - id: v-hacd
   title: V-HACD
@@ -32,6 +66,14 @@ entries:
     en: Decomposes complex 3D meshes into near-convex collision hulls for real-time game physics.
     zh: 将复杂 3D 网格分解为近似凸包碰撞体，服务于游戏实时物理运算。
   repo: https://github.com/andyp123/blender_vhacd
+  license: gpl
+  install: github-release
+  blender:
+    min: '2.80'
+  tags:
+  - physics
+  - collision
+  - game-assets
   added: '2020-01-20'
 - id: blenvy
   title: Blenvy
@@ -40,6 +82,16 @@ entries:
     en: Blender-centric workflow and component editor for the Rust-based Bevy game engine.
     zh: 面向 Rust 游戏引擎 Bevy 的以 Blender 为中心的工作流与组件编辑器。
   license: mit
+  install: github-release
+  blender:
+    min: '4.2'
+  tags:
+  - level-design
+  - import-export
+  - game-assets
+  - game-engine
+  engines:
+  - bevy
   added: '2026-11-01'
 - id: asset-creation-toolset
   title: Asset Creation Toolset
@@ -48,6 +100,18 @@ entries:
     en: Game asset preparation utilities for origin placement, batch export, UV renaming, and texture tools.
     zh: 游戏资产制作工具集，包含原点对齐、批量导出、UV 重命名与贴图处理功能。
   repo: https://github.com/mrven/Blender-Asset-Creation-Toolset
+  license: gpl
+  install: extensions
+  blender:
+    min: '4.2'
+  tags:
+  - uv-unwrapping
+  - import-export
+  - batch-processing
+  - game-assets
+  engines:
+  - unity
+  - unreal
   added: '2020-11-13'
 - id: sourceio
   title: SourceIO
@@ -56,6 +120,15 @@ entries:
     en: Imports Valve Source and Source 2 engine textures, models, and maps directly into Blender.
     zh: 将 Valve Source 与 Source 2 引擎纹理、模型和地图直接导入 Blender 的插件。
   license: mit
+  install: github-release
+  blender:
+    min: '4.5'
+  tags:
+  - materials
+  - import-export
+  - game-assets
+  engines:
+  - source
   added: '2026-11-01'
 - id: cc-iclone-blender-tools
   title: CC/iClone Blender Tools
@@ -64,6 +137,15 @@ entries:
     en: Imports and auto-configures Reallusion Character Creator and iClone characters with materials and rigs in Blender.
     zh: 在 Blender 中导入并自动配置 Reallusion Character Creator 与 iClone 角色材质和骨骼的工具。
   license: gpl
+  install: github-release
+  blender:
+    min: '4.5'
+  tags:
+  - character-creation
+  - materials
+  - rigging
+  - import-export
+  - live-link
   added: '2026-11-01'
 - id: anvil-level-design
   title: Anvil Level Design
@@ -72,12 +154,26 @@ entries:
     en: TrenchBroom-inspired level design toolset for Blender with automated material assignment and UV management.
     zh: 灵感来自 TrenchBroom 的 Blender 关卡设计工具集，支持自动材质分配与 UV 管理。
   license: gpl
+  install: zip
+  blender:
+    min: '5.1'
+  tags:
+  - modeling
+  - level-design
+  - uv-unwrapping
+  - texturing
   added: '2026-11-01'
 - id: armory3d
   title: Armory3D
-  url: https://armory3d.org/
+  url: https://armory3d.com/blend
   description:
     en: Open-source 3D game engine with full Blender viewport and logic-node integration.
     zh: 与 Blender 视口及逻辑节点深度集成的开源 3D 游戏引擎。
-  repo: https://github.com/armory3d/armory
+  repo: https://github.com/armory3d/armorblend
+  install: zip
+  blender:
+    min: '5.3'
+  tags:
+  - game-engine
+  - web-3d
   added: '2020-01-20'

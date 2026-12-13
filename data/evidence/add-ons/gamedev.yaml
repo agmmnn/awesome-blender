@@ -1,0 +1,214 @@
+anvil-level-design:
+  blender:
+    value:
+      min: '5.1'
+    source: https://anvilleveldesign.com/docs/installation/
+    quote: Requires Blender 5.1 or newer.
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: zip
+    source: https://anvilleveldesign.com/docs/installation/
+    quote: click Code, then Download ZIP
+    checked: '2026-12-13'
+    confidence: high
+armory3d:
+  blender:
+    value:
+      min: '5.3'
+    source: https://github.com/armory3d/armorblend/blob/HEAD/armory.py
+    quote: '"blender": (5, 3, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: zip
+    source: https://armory3d.com/blend/download
+    quote: ArmorBlend-2026-12.zip
+    checked: '2026-12-13'
+    confidence: high
+asset-creation-toolset:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/add-ons/act-game-asset-creation-toolset/
+    quote: Compatibility Blender 4.2 LTS and newer
+    checked: '2026-12-13'
+    confidence: high
+  engines:
+    value:
+    - unity
+    - unreal
+    source: https://github.com/mrven/Blender-Asset-Creation-Toolset/blob/HEAD/act_2025_2_1/common/constants.py
+    quote: EXPORT_TARGET_ENGINE_ITEMS = (("UNITY", "Unity", ""), ("UNREAL", "Unreal", ""),
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://github.com/mrven/Blender-Asset-Creation-Toolset/blob/HEAD/README.md
+    quote: (2025.2) Blender 4.2+ (from Blender Extensions)
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://github.com/mrven/Blender-Asset-Creation-Toolset/blob/HEAD/act_2025_2_1/blender_manifest.toml
+    quote: '"SPDX:GPL-3.0-or-later",'
+    checked: '2026-12-13'
+    confidence: high
+blender-for-unreal-engine:
+  agent:
+    value:
+      python_api: true
+    source: https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/API
+    quote: You can use python scripts to set up and export.
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '2.80'
+    source: https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/HEAD/README.md
+    quote: It is compatible from Blender 2.8 to the latest version.
+    checked: '2026-12-13'
+    confidence: high
+  engines:
+    value:
+    - unreal
+    source: https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/HEAD/README.md
+    quote: And works with Unreal Engine 4 and 5!
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/xavier150/Blender-For-UnrealEngine-Addons/wiki/Download-And-Installation
+    quote: Click Install from File. Then navigate to the addon .zip file and select it.
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://github.com/xavier150/Blender-For-UnrealEngine-Addons/blob/HEAD/LICENSE
+    quote: GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007
+    checked: '2026-12-13'
+    confidence: high
+blenvy:
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/kaosat-dev/Blenvy/blob/HEAD/tools/blenvy/blender_manifest.toml
+    quote: blender_version_min = "4.2.0"
+    checked: '2026-12-13'
+    confidence: medium
+  engines:
+    value:
+    - bevy
+    source: https://github.com/kaosat-dev/Blenvy/blob/HEAD/README.md
+    quote: 'BLENVY: a friendly Blender <=> Bevy workflow'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/kaosat-dev/Blenvy/blob/HEAD/docs/quickstart/README.md
+    quote: Download blenvy.zip from the release page
+    checked: '2026-12-13'
+    confidence: high
+cc-iclone-blender-tools:
+  blender:
+    value:
+      min: '4.5'
+    source: https://github.com/soupday/cc_blender_tools/blob/HEAD/README.md
+    quote: Minimum Blender version 4.5.
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/soupday/cc_blender_tools/blob/HEAD/README.md
+    quote: Download the [latest release](https://github.com/soupday/cc_blender_tools/releases).
+    checked: '2026-12-13'
+    confidence: high
+meshsync:
+  blender:
+    value:
+      min: '2.90'
+    source: https://github.com/unity3d-jp/MeshSync/blob/HEAD/Documentation~/Preferences.md
+    quote: 3. Blender 2.90, 2.91, 2.92, 2.93, 3.0, 3.1, 3.2, 3.3, 3.4
+    checked: '2026-12-13'
+    confidence: high
+  engines:
+    value:
+    - unity
+    source: https://github.com/unity3d-jp/MeshSync/blob/HEAD/Readme.md
+    quote: synchronizing meshes/models editing in DCC tools into Unity in real time
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: other
+    source: https://github.com/unity3d-jp/MeshSync/blob/HEAD/Documentation~/Installation.md
+    quote: Click the **+** button, and choose **Add package from git URL**
+    checked: '2026-12-13'
+    confidence: high
+mr-mannequins-tools:
+  blender:
+    value:
+      min: '5.0'
+    source: https://github.com/Jim-Kroovy/mr_mannequins_tools/blob/HEAD/blender_manifest.toml
+    quote: blender_version_min = "5.0.0"
+    checked: '2026-12-13'
+    confidence: high
+  engines:
+    value:
+    - unreal
+    source: https://github.com/Jim-Kroovy/mr_mannequins_tools/blob/HEAD/README.md
+    quote: The Ultimate Blender Toolkit for Unreal Engine Characters
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/Jim-Kroovy/mr_mannequins_tools/releases
+    quote: mr_mannequins_tools.zip
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://github.com/Jim-Kroovy/mr_mannequins_tools/blob/HEAD/blender_manifest.toml
+    quote: license = ["SPDX:GPL-3.0-or-later"]
+    checked: '2026-12-13'
+    confidence: high
+sourceio:
+  blender:
+    value:
+      min: '4.5'
+    source: https://github.com/REDxEYE/SourceIO/releases/tag/6.1.0
+    quote: Requires Blender 4.5 LTS or newer.
+    checked: '2026-12-13'
+    confidence: high
+  engines:
+    value:
+    - source
+    source: https://github.com/REDxEYE/SourceIO/blob/HEAD/README.md
+    quote: SourceIO is a Blender(4.5+) addon for importing source engine textures/models/maps
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/REDxEYE/SourceIO/releases/tag/6.1.0
+    quote: Download **SourceIO.zip** below to install the add-on.
+    checked: '2026-12-13'
+    confidence: high
+v-hacd:
+  blender:
+    value:
+      min: '2.80'
+    source: https://github.com/andyp123/blender_vhacd/blob/v0.35/object_vhacd.py
+    quote: '''blender'': (2, 80, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/andyp123/blender_vhacd/blob/HEAD/README.md
+    quote: 1. Download the add-on [here](https://github.com/andyp123/blender_vhacd/releases).
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://github.com/andyp123/blender_vhacd/blob/HEAD/LICENSE
+    quote: GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007
+    checked: '2026-12-13'
+    confidence: high

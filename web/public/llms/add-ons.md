@@ -191,15 +191,15 @@
 ## GameDev
 
 - [MeshSync](https://github.com/unity3d-jp/MeshSync): Live-link synchronization plugin bridging Blender meshes, cameras, and animations into Unity. `[open-source]`
-- [Mr Mannequins Tools](https://github.com/Jim-Kroovy/mr_mannequins_tools): Exports animations and weighted character meshes directly compatible with Unreal Engine's default mannequin without retargeting. `[open-source]`
-- [Blender For Unreal Engine](https://github.com/xavier150/Blender-For-UnrealEngine-Addons): Automates exporting meshes, rigs, animations, collisions, and LODs from Blender to Unreal Engine. `[open-source]`
-- [V-HACD](https://blenderartists.org/t/v-hacd-tool-for-creating-accurate-convex-collision-meshes-for-real-time-physics-in-games-etc/1156822): Decomposes complex 3D meshes into near-convex collision hulls for real-time game physics. `[open-source]` ([Repository](https://github.com/andyp123/blender_vhacd))
+- [Mr Mannequins Tools](https://github.com/Jim-Kroovy/mr_mannequins_tools): Exports animations and weighted character meshes directly compatible with Unreal Engine's default mannequin without retargeting. `[GPL]`
+- [Blender For Unreal Engine](https://github.com/xavier150/Blender-For-UnrealEngine-Addons): Automates exporting meshes, rigs, animations, collisions, and LODs from Blender to Unreal Engine. `[GPL]`
+- [V-HACD](https://blenderartists.org/t/v-hacd-tool-for-creating-accurate-convex-collision-meshes-for-real-time-physics-in-games-etc/1156822): Decomposes complex 3D meshes into near-convex collision hulls for real-time game physics. `[GPL]` ([Repository](https://github.com/andyp123/blender_vhacd))
 - [Blenvy](https://github.com/kaosat-dev/Blenvy): Blender-centric workflow and component editor for the Rust-based Bevy game engine. `[MIT]`
-- [Asset Creation Toolset](https://extensions.blender.org/add-ons/act-game-asset-creation-toolset/): Game asset preparation utilities for origin placement, batch export, UV renaming, and texture tools. `[ext:act-game-asset-creation-toolset]` ([Repository](https://github.com/mrven/Blender-Asset-Creation-Toolset))
+- [Asset Creation Toolset](https://extensions.blender.org/add-ons/act-game-asset-creation-toolset/): Game asset preparation utilities for origin placement, batch export, UV renaming, and texture tools. `[GPL · ext:act-game-asset-creation-toolset]` ([Repository](https://github.com/mrven/Blender-Asset-Creation-Toolset))
 - [SourceIO](https://github.com/REDxEYE/SourceIO): Imports Valve Source and Source 2 engine textures, models, and maps directly into Blender. `[MIT]`
 - [CC/iClone Blender Tools](https://github.com/soupday/cc_blender_tools): Imports and auto-configures Reallusion Character Creator and iClone characters with materials and rigs in Blender. `[GPL]`
 - [Anvil Level Design](https://github.com/alexjhetherington/anvil-level-design): TrenchBroom-inspired level design toolset for Blender with automated material assignment and UV management. `[GPL]`
-- [Armory3D](https://armory3d.org/): Open-source 3D game engine with full Blender viewport and logic-node integration. `[open-source]` ([Repository](https://github.com/armory3d/armory))
+- [Armory3D](https://armory3d.com/blend): Open-source 3D game engine with full Blender viewport and logic-node integration. `[open-source]` ([Repository](https://github.com/armory3d/armorblend))
 
 ## Pipeline, I/O & 3D Scanning
 
