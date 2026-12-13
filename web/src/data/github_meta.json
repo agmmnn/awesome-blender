@@ -18,7 +18,7 @@
     "isArchived": false
   },
   "ahujasid/mcp-for-blender": {
-    "stars": 38723,
+    "stars": 38722,
     "pushedAt": "2026-12-08",
     "customOgImage": null,
     "isArchived": false
@@ -125,6 +125,12 @@
     "customOgImage": null,
     "isArchived": false
   },
+  "BeatAPI/awesome-3d-prompts": {
+    "stars": 59,
+    "pushedAt": "2026-12-13",
+    "customOgImage": null,
+    "isArchived": false
+  },
   "BenjaminSauder/EdgeFlow": {
     "stars": 1585,
     "pushedAt": "2025-05-11",
@@ -156,7 +162,7 @@
     "isArchived": false
   },
   "bnpr/Malt": {
-    "stars": 1159,
+    "stars": 1160,
     "pushedAt": "2026-11-16",
     "customOgImage": null,
     "isArchived": false
@@ -216,7 +222,7 @@
     "isArchived": false
   },
   "CloudCompare/CloudCompare": {
-    "stars": 4932,
+    "stars": 4933,
     "pushedAt": "2026-12-12",
     "customOgImage": null,
     "isArchived": false
@@ -522,7 +528,7 @@
     "isArchived": false
   },
   "IfcOpenShell/IfcOpenShell": {
-    "stars": 3061,
+    "stars": 3062,
     "pushedAt": "2026-12-13",
     "customOgImage": null,
     "isArchived": false
@@ -1230,7 +1236,7 @@
     "isArchived": false
   },
   "wrong-nebula/sculta": {
-    "stars": 22205,
+    "stars": 22235,
     "pushedAt": "2026-12-13",
     "customOgImage": null,
     "isArchived": false

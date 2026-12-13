@@ -95,11 +95,11 @@
 
 ### [✨ 最近新增](RECENT.md)
 
+- **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`合成数据与评测基准`](#-%E5%90%88%E6%88%90%E6%95%B0%E6%8D%AE%E4%B8%8E%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86) — Pairs Blender scene and animation prompts… _(12月13日)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向 AI 智能体的轻量级纯 Rust 无头 B-rep 3D 建模引擎、CLI… _(12月9日)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向 AI 智能体的开源 3D 技术栈，提供统一 MCP 服务器… _(12月9日)_
 - **[Grab3D](https://grab3d.com)** [`3D模型`](#-3d模型) — 3,000+ CC0 3D 模型，提供 .blend、GLB、FBX、OBJ 与 USDZ 下载，包含统一… _(12月8日)_
 - **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`3D模型`](#-3d模型) — 涵盖 38 个类别的 8,500+ 免费 CC0 GLB 3D 模型库，提供浏览… _(12月8日)_
-- **[Sofa3D Furniture Models](https://www.sofa3d.com/3d-models)** [`3D模型`](#-3d模型) — 按真实世界尺寸提供 GLB 或 OBJ 格式的家具与装饰 3D 模… _(12月3日)_
 
 <!-- RECENT:END -->
 
@@ -405,6 +405,7 @@
     - [BlenderAlchemy](https://github.com/ianhuang0630/BlenderAlchemyOfficial)：斯坦福大学 ECCV 2024 研究框架，将 VLM 驱动的 Blender 3D 场景编辑建模为迭代式视觉程序。
     - [Blender AI Arena](https://blenderai.org/)：社区驱动的 3D 生成式 AI 模型与智能体评测基准、提示词集与双盲 Glicko-2 排行榜。
     - [Awesome Astra Prompts](https://github.com/TripoGrowthLab/awesome-astra-prompts)：精选面向生成式 AI 模型、游戏与 Blender 场景的 3D 提示词与示例集合。
+    - [Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts) : Pairs Blender scene and animation prompts with render previews and links to the original creators. ![][mit]
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
 

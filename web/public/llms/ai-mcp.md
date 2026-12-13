@@ -1,6 +1,6 @@
 # AI & MCP
 
-> 45 curated entries across 3 categories. Index: https://awesome-blender.vercel.app/llms.txt
+> 46 curated entries across 3 categories. Index: https://awesome-blender.vercel.app/llms.txt
 
 ## MCP, Agents & Skills
 
@@ -60,3 +60,4 @@
 - [BlenderAlchemy](https://github.com/ianhuang0630/BlenderAlchemyOfficial): ECCV 2024 Stanford research framework treating VLM-driven 3D Blender scene edits as iterative visual programs. `[open-source]`
 - [Blender AI Arena](https://blenderai.org/): Community-driven benchmark, prompt sets, and blind Elo/Glicko-2 leaderboard comparing 3D generative AI models and agents in Blender.
 - [Awesome Astra Prompts](https://github.com/TripoGrowthLab/awesome-astra-prompts): Curated 3D prompt collection and examples for generative AI models, games, and Blender scenes. `[open-source]`
+- [Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts): Pairs Blender scene and animation prompts with render previews and links to the original creators. `[MIT]`
