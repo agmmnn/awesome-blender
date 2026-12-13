@@ -1,6 +1,6 @@
 # Resources
 
-> 135 curated entries across 8 categories. Index: https://awesome-blender.vercel.app/llms.txt
+> 134 curated entries across 8 categories. Index: https://awesome-blender.vercel.app/llms.txt
 
 ## 3D Models
 
@@ -111,7 +111,6 @@
 
 - [Textures.com](https://www.textures.com/): Website that offers digital pictures of all sorts of materials. Sign up for free and download 15 free images every day! `[paid]`
 - [LotPixel](https://www.lotpixel.com/texture-library?credit=free): Free scan-based textures of interior and exterior materials at up to 8K resolution. For commercial use.
-- [MaterialX Library](https://matlib.gpuopen.com/main/materials/all): AMD launched a free MaterialX-based Material Library. It allows users to download the materials and encourages them to upload their own.
 - [IES Library](https://ieslibrary.com/browse): Download free IES lighting files. IES files describe how light from a lamp is distributed in a room.
 - [Adobe Substance 3D Assets](https://substance3d.adobe.com/assets/): Official PBR material library from Adobe Substance 3D, alongside free [Community Assets](https://substance3d.adobe.com/community-assets/). `[paid]` ([Community Assets](https://substance3d.adobe.com/community-assets/))
 - [ScansLibrary](https://www.scanslibrary.com/library?credit=0): Digital marketplace with thousands of Real-World scans. `[paid]`

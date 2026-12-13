@@ -16,7 +16,7 @@ max_retries = 3
 retry_wait_time = 2
 
 # Website timeout from connect to response finished (in seconds)
-timeout = 15
+timeout = 25
 
 # Maximum number of allowed redirects
 max_redirects = 10
@@ -90,6 +90,7 @@ exclude = [
     "shadedrelief.com",
     "bobgroothuis.com",
     "oldmapsonline.org",
+    "demenzunmedia.com",
 
     # Museum and institutional archives with strict rate limits / geo-blocking
     "artic.edu",

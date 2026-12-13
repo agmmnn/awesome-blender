@@ -504,7 +504,6 @@
 - 商业免费专区与专项贴图库：
     - [Textures.com](https://www.textures.com/) 💰：提供各种数字图片的网站。注册后，每天可以免费下载15张免费图片！
     - [LotPixel](https://www.lotpixel.com/texture-library?credit=free)：免费扫描基础纹理的内部和外部材料，高达8K分辨率。商业使用。
-    - [MaterialX Library](https://matlib.gpuopen.com/main/materials/all)：AMD推出了一个基于MaterialX的免费材质库。它允许用户下载材质，并鼓励他们上传自己的材质。
     - [IES Library](https://ieslibrary.com/browse)：免费下载IES照明文件。IES文件描述了灯具在房间中的分布。
     - [Adobe Substance 3D Assets](https://substance3d.adobe.com/assets/) 💰：Adobe 官方 PBR 材质库，同时提供免费的[社区资产](https://substance3d.adobe.com/community-assets/)。
     - [ScansLibrary](https://www.scanslibrary.com/library?credit=0) 💰：数字市场，拥有数千个现实世界扫描。
