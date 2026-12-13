@@ -9,7 +9,8 @@ Build everything from the YAML source of truth in `data/`.
 Steps:
   1. Stamp `added: <today>` on new entries that have a URL but no date.
   2. Validate every data file against data/schema.json, plus cross-file rules
-     (unique ids, category files match `_section.yaml`, canonical formatting).
+     (unique ids, category files match `_section.yaml`, canonical formatting, tags from
+     data/vocabulary.yaml, evidence for enrichment fields in data/evidence/).
   3. Render the READMEs, build the catalog from data/, and derive every other output.
 
 Usage:
@@ -34,6 +35,7 @@ from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import catalog as cat  # noqa: E402
+import enrich  # noqa: E402
 import outputs as out  # noqa: E402
 import readme_model as rm  # noqa: E402
 
@@ -136,6 +138,17 @@ def validate(fix: bool = False, strict_format: bool = True) -> list[str]:
             for acc in cat.get("accounts", []) or []:
                 ids[acc.get("id")] += 1
 
+    # Tags come from the controlled vocabulary; enrichment values need evidence.
+    errors += enrich.vocabulary_errors()
+    if not errors:
+        sections = rm.load_data()
+        errors += enrich.evidence_errors(sections, enrich.load_vocabulary())
+        for sec in sections:
+            for c in sec["categories"]:
+                ev_path = enrich.evidence_path(sec["id"], c["id"])
+                if ev_path.exists():
+                    files.append((ev_path, rm.load_yaml(ev_path), "evidence"))
+
     for entry_id, n in ids.items():
         if n > 1:
             errors.append(f"duplicate entry id {entry_id!r} ({n}×)")
@@ -145,7 +158,10 @@ def validate(fix: bool = False, strict_format: bool = True) -> list[str]:
 
     # Canonical formatting: files must equal their own canonical dump.
     for path, data, kind in files:
-        canonical = rm.dump_yaml(rm.canonical_section(data) if kind == "section" else rm.canonical_category(data))
+        if kind == "evidence":
+            canonical = enrich.dump_evidence(data or {})
+        else:
+            canonical = rm.dump_yaml(rm.canonical_section(data) if kind == "section" else rm.canonical_category(data))
         if path.read_text(encoding="utf-8") != canonical:
             if fix:
                 path.write_text(canonical, encoding="utf-8")

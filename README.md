@@ -281,15 +281,15 @@
 ### 🎮 GameDev
 
 - [MeshSync](https://github.com/unity3d-jp/MeshSync) : Live-link synchronization plugin bridging Blender meshes, cameras, and animations into Unity.
-- [Mr Mannequins Tools](https://github.com/Jim-Kroovy/mr_mannequins_tools) : Exports animations and weighted character meshes directly compatible with Unreal Engine's default mannequin without retargeting.
-- [Blender For Unreal Engine](https://github.com/xavier150/Blender-For-UnrealEngine-Addons) : Automates exporting meshes, rigs, animations, collisions, and LODs from Blender to Unreal Engine.
-- [V-HACD](https://blenderartists.org/t/v-hacd-tool-for-creating-accurate-convex-collision-meshes-for-real-time-physics-in-games-etc/1156822) : Decomposes complex 3D meshes into near-convex collision hulls for real-time game physics. [![][repo]](https://github.com/andyp123/blender_vhacd)
+- [Mr Mannequins Tools](https://github.com/Jim-Kroovy/mr_mannequins_tools) : Exports animations and weighted character meshes directly compatible with Unreal Engine's default mannequin without retargeting. ![][gpl]
+- [Blender For Unreal Engine](https://github.com/xavier150/Blender-For-UnrealEngine-Addons) : Automates exporting meshes, rigs, animations, collisions, and LODs from Blender to Unreal Engine. ![][gpl]
+- [V-HACD](https://blenderartists.org/t/v-hacd-tool-for-creating-accurate-convex-collision-meshes-for-real-time-physics-in-games-etc/1156822) : Decomposes complex 3D meshes into near-convex collision hulls for real-time game physics. [![][repo]](https://github.com/andyp123/blender_vhacd) ![][gpl]
 - [Blenvy](https://github.com/kaosat-dev/Blenvy) : Blender-centric workflow and component editor for the Rust-based Bevy game engine. ![][mit]
-- [Asset Creation Toolset](https://extensions.blender.org/add-ons/act-game-asset-creation-toolset/) : Game asset preparation utilities for origin placement, batch export, UV renaming, and texture tools. [![][repo]](https://github.com/mrven/Blender-Asset-Creation-Toolset)
+- [Asset Creation Toolset](https://extensions.blender.org/add-ons/act-game-asset-creation-toolset/) : Game asset preparation utilities for origin placement, batch export, UV renaming, and texture tools. [![][repo]](https://github.com/mrven/Blender-Asset-Creation-Toolset) ![][gpl]
 - [SourceIO](https://github.com/REDxEYE/SourceIO) : Imports Valve Source and Source 2 engine textures, models, and maps directly into Blender. ![][mit]
 - [CC/iClone Blender Tools](https://github.com/soupday/cc_blender_tools) : Imports and auto-configures Reallusion Character Creator and iClone characters with materials and rigs in Blender. ![][gpl]
 - [Anvil Level Design](https://github.com/alexjhetherington/anvil-level-design) : TrenchBroom-inspired level design toolset for Blender with automated material assignment and UV management. ![][gpl]
-- [Armory3D](https://armory3d.org/) : Open-source 3D game engine with full Blender viewport and logic-node integration. [![][repo]](https://github.com/armory3d/armory)
+- [Armory3D](https://armory3d.com/blend) : Open-source 3D game engine with full Blender viewport and logic-node integration. [![][repo]](https://github.com/armory3d/armorblend)
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
@@ -350,7 +350,7 @@
 
 ### 🔌 MCP, Agents & Skills
 
-- [BlenderMCP](https://github.com/ahujasid/mcp-for-blender) : Connects Blender to Claude AI and other MCP clients through the Model Context Protocol for prompt-assisted 3D modeling, scene creation, and manipulation. ![][mit]
+- [BlenderMCP](https://github.com/ahujasid/mcp-for-blender) : Connects Blender to Claude AI and other MCP clients through the Model Context Protocol for prompt-assisted 3D modeling, scene creation, and manipulation. ![][gpl]
 - [FastMCP for Blender](https://github.com/sandraschi/blender-mcp) : Headless Blender automation server via FastMCP with 41 tools covering mesh, VSE, Grease Pencil, and VRM workflows. ![][mit]
 - [blender-kiln](https://github.com/elithril/blender-kiln) : A Claude Code plugin that drives Blender through an MCP server to build, texture, optimize, and export game-ready assets from a text brief or a photo. ![][mit]
 - [Blender Agent Skills](https://github.com/EL4CTEO/blender-skills) : Professional Blender workflows packaged as Agent Skills for Claude Code, Cursor, Copilot, and Gemini CLI. ![][mit]
@@ -358,7 +358,7 @@
 - [AnyScene](https://github.com/apekshik/anyscene) : Multi-agent pipeline that generates complete, photorealistic 3D Blender scenes from a text prompt, handling prop generation, room layout, atmosphere, and cinematic rendering. [[video demo]](https://x.com/apekshik/status/2116638903923073290) ![][mit]
 - [AnyMachine](https://github.com/apekshik/anymachine) : Agent-driven Blender pipeline that builds articulated, working mechanical rigs (hinges, hydraulics, legs, and multi-part hard-surface assemblies) from references with normalized 0–1 controls and GLB export. ![][mit]
 - [AI Art Engine](https://github.com/Justin-sky/ai-art-engine) : Node-based game asset studio with a built-in Blender TCP bridge and 24 dedicated MCP tools for 3D mesh modeling, armature rigging, PBR baking, and glTF/FBX export to Unity, Godot, and Cocos. ![][gpl]
-- [Construct for Blender](https://github.com/rtmandreyev/construct/tree/main/hosts/blender) : Imports constructs written by AI agents (scene JSON, worlds or glTF) with their named parts, joints and assembly, with sidebar controls for build, opening, hologram to solid and finish, and keyframed reveals. [![][repo]](https://github.com/rtmandreyev/construct)
+- [Construct for Blender](https://github.com/rtmandreyev/construct/tree/main/hosts/blender) : Imports constructs written by AI agents (scene JSON, worlds or glTF) with their named parts, joints and assembly, with sidebar controls for build, opening, hologram to solid and finish, and keyframed reveals. [![][repo]](https://github.com/rtmandreyev/construct) ![][gpl]
 - [Mixar](https://www.mixar.app/) : AI-powered 3D suite built as a custom fork of Blender with an integrated chat agent (Mixie), layer-based texture painting, and generative 3D tools. [![][repo]](https://github.com/Mixar-AI/mixar-app) ![][gpl]
 - [Blender Agent Studio](https://github.com/ifBars/blender-agent-studio) : Open-source Blender AI plugin and skill suite for Claude Code and Codex that produces editable `.blend` scenes, Python scripts, and visually reviewed renders locally. ![][mit]
 - [blender-mcp-bridge](https://github.com/seehiong/blender-mcp-bridge) : MCP bridge with 93 tools for Blender modeling, sculpting, architecture/MEP, materials, and 3D-print prep, plus a visual record/replay session editor. ![][mit]
