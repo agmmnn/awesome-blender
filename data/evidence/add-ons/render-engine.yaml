@@ -1,0 +1,70 @@
+luxcore:
+  blender:
+    value:
+      min: '4.5'
+    source: https://github.com/LuxCoreRender/BlendLuxCore/blob/HEAD/blender_manifest.toml
+    quote: blender_version_min = "4.5.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/LuxCoreRender/BlendLuxCore/releases
+    quote: BlendLuxCore-2.11.1.zip
+    checked: '2026-12-13'
+    confidence: medium
+malt:
+  blender:
+    value:
+      min: '5.1'
+    source: https://github.com/bnpr/Malt/blob/HEAD/BlenderMalt/__init__.py
+    quote: '"blender" : (5, 1, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/bnpr/Malt/blob/HEAD/README.md
+    quote: Go to [the latest Release page]
+    checked: '2026-12-13'
+    confidence: high
+mitsuba-renderer:
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/mitsuba-renderer/mitsuba-blender/blob/HEAD/mitsuba_blender/blender_manifest.toml
+    quote: blender_version_min = "4.2.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/mitsuba-renderer/mitsuba-blender/blob/HEAD/README.md
+    quote: Download the zip matching your platform from the
+    checked: '2026-12-13'
+    confidence: high
+pixars-renderman:
+  blender:
+    value:
+      min: '4.5'
+    source: https://github.com/prman-pixar/RenderManForBlender/blob/HEAD/__init__.py
+    quote: '"blender": (4, 5, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/prman-pixar/RenderManForBlender/blob/HEAD/README.md
+    quote: download [the latest release](https://github.com/prman-pixar/RenderManForBlender/releases)
+    checked: '2026-12-13'
+    confidence: high
+pseudorenderingfarm:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/pseudo-rendering-farm/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/pseudo-rendering-farm/"'
+    checked: '2026-12-13'
+    confidence: high

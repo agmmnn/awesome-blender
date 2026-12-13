@@ -1,0 +1,282 @@
+ai-render:
+  blender:
+    value:
+      min: '3.0'
+    source: https://github.com/benrugg/AI-Render/blob/HEAD/__init__.py
+    quote: '"blender": (3, 0, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/benrugg/AI-Render#installation
+    quote: download for free on the [releases page](https://github.com/benrugg/AI-Render/releases)
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: mit
+    source: https://api.github.com/repos/benrugg/AI-Render
+    quote: '"spdx_id":"MIT"'
+    checked: '2026-12-13'
+    confidence: high
+anymove:
+  agent:
+    value:
+      cli: true
+      headless: true
+    source: https://github.com/patch-gg/anymove#readme
+    quote: Every `tools/*.sh` finds the venv and handles Blender's paths
+    checked: '2026-12-13'
+    confidence: medium
+  blender:
+    value:
+      min: '5.0'
+    source: https://github.com/patch-gg/anymove#readme
+    quote: Blender 5.x on your `PATH`
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: other
+    source: https://github.com/patch-gg/anymove#readme
+    quote: '`.venv/bin/pip install -r requirements.txt`'
+    checked: '2026-12-13'
+    confidence: medium
+assetfurnace:
+  agent:
+    value:
+      mcp: true
+      cli: true
+    source: https://github.com/Bingeljell/image-to-3dlab/blob/HEAD/README.md
+    quote: claude mcp add assetfurnace -- ~/image-to-3dlab/lab mcp
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: standalone
+    source: https://github.com/Bingeljell/image-to-3dlab/blob/HEAD/README.md
+    quote: curl -fsSL https://assetfurnace.com/install.sh | bash
+    checked: '2026-12-13'
+    confidence: high
+blenderaistudio:
+  blender:
+    value:
+      min: '4.0'
+    source: https://github.com/AIGODLIKE/BlenderAIStudio/blob/HEAD/__init__.py
+    quote: '"blender": (4, 0, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/AIGODLIKE/BlenderAIStudio/blob/HEAD/README.md
+    quote: Download the latest `.zip` from [Releases]
+    checked: '2026-12-13'
+    confidence: high
+comfyui-blender:
+  blender:
+    value:
+      min: '5.0'
+    source: https://github.com/alexisrolland/ComfyUI-Blender/blob/HEAD/comfyui_blender/__init__.py
+    quote: '"blender": (5, 0, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/alexisrolland/ComfyUI-Blender/blob/HEAD/README.md
+    quote: Download the add-on package `comfyui_blender_[...].zip` from the
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://api.github.com/repos/alexisrolland/ComfyUI-Blender
+    quote: '"spdx_id":"GPL-3.0"'
+    checked: '2026-12-13'
+    confidence: high
+comfyui-blenderai-node:
+  blender:
+    value:
+      min: '3.0'
+    source: https://github.com/AIGODLIKE/ComfyUI-BlenderAI-node/blob/HEAD/__init__.py
+    quote: '''blender'': (3, 0, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/AIGODLIKE/ComfyUI-BlenderAI-node/blob/HEAD/README.md
+    quote: you can install an addon by selecting the addon's zip file
+    checked: '2026-12-13'
+    confidence: medium
+comfyui-hunyuan3d-2-1:
+  install:
+    value: other
+    source: https://github.com/visualbruno/ComfyUI-Hunyuan3d-2-1#readme
+    quote: '## ⚙️ Installation Guide'
+    checked: '2026-12-13'
+    confidence: medium
+comfyui-lato2:
+  install:
+    value: other
+    source: https://github.com/sakalond/ComfyUI-LATO2/blob/HEAD/README.md
+    quote: In ComfyUI Manager, search for *LATO2* and install *ComfyUI-LATO2*
+    checked: '2026-12-13'
+    confidence: high
+dream-textures:
+  blender:
+    value:
+      min: '3.1'
+    source: https://github.com/carson-katri/dream-textures/blob/HEAD/__init__.py
+    quote: '"blender": (3, 1, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/carson-katri/dream-textures#installation
+    quote: Download the [latest release](https://github.com/carson-katri/dream-textures/releases/latest)
+    checked: '2026-12-13'
+    confidence: high
+falai-for-blender:
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/fal-ai/fal-blender-extension/blob/HEAD/blender_manifest.toml.template
+    quote: blender_version_min = "4.2.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/fal-ai/fal-blender-extension/blob/HEAD/README.md
+    quote: Download the latest `.zip` from [Releases]
+    checked: '2026-12-13'
+    confidence: high
+hunyuan3d-2:
+  blender:
+    value:
+      min: '3.0'
+    source: https://github.com/Tencent-Hunyuan/Hunyuan3D-2/blob/HEAD/blender_addon.py
+    quote: '"blender": (3, 0, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: other
+    source: https://github.com/Tencent-Hunyuan/Hunyuan3D-2#blender-addon
+    quote: With an API server launched, you could also directly use Hunyuan3D 2.0 in your blender
+    checked: '2026-12-13'
+    confidence: medium
+meshy-for-blender:
+  blender:
+    value:
+      min: '4.2'
+    source: https://docs.meshy.ai/en/webapp/plugins/blender/introduction
+    quote: You need Blender 4.2 or later.
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: zip
+    source: https://docs.meshy.ai/en/webapp/plugins/blender/introduction
+    quote: Download the plugin, a .zip file, from the Meshy for Blender integration page
+    checked: '2026-12-13'
+    confidence: high
+pallaidium:
+  blender:
+    value:
+      min: '3.4'
+    source: https://github.com/tin2tin/Pallaidium/blob/HEAD/blender_manifest.toml
+    quote: blender_version_min = "3.4.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: zip
+    source: https://github.com/tin2tin/Pallaidium#how-to-install
+    quote: 'Download the add-on: https://github.com/tin2tin/Pallaidium/archive/refs/heads/main.zip'
+    checked: '2026-12-13'
+    confidence: high
+potemkin-3d:
+  agent:
+    value:
+      mcp: true
+      cli: true
+      headless: true
+    source: https://github.com/wrong-nebula/potemkin3D#readme
+    quote: a JSON/ANSI CLI (`--json`, `--ansi`, `--markdown`) and a stdio MCP server for agents
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: other
+    source: https://github.com/wrong-nebula/potemkin3D#readme
+    quote: npx playwright install chromium
+    checked: '2026-12-13'
+    confidence: medium
+scenario-for-blender:
+  agent:
+    value:
+      mcp: true
+    source: https://github.com/scenario-labs/blender-plugin/blob/HEAD/docs/MCP.md
+    quote: The local server accepts MCP JSON-RPC over HTTP
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '5.0'
+    source: https://github.com/scenario-labs/blender-plugin/blob/HEAD/scenario/blender_manifest.toml
+    quote: blender_version_min = "5.0.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://github.com/scenario-labs/blender-plugin/blob/HEAD/README.md
+    quote: Install from the official extension repository so that Blender can offer updates
+    checked: '2026-12-13'
+    confidence: high
+trellisblender:
+  agent:
+    value:
+      mcp: true
+    source: https://github.com/FishWoWater/trellis_blender/blob/HEAD/README.md
+    quote: click `Start MCP Server`
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '3.6'
+    source: https://github.com/FishWoWater/trellis_blender/blob/HEAD/README.md
+    quote: Blender 3.6.0 or higher
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: zip
+    source: https://github.com/FishWoWater/trellis_blender/blob/HEAD/README.md
+    quote: select the `trellis_for_blender.py` file
+    checked: '2026-12-13'
+    confidence: medium
+tripo-3d-for-blender:
+  blender:
+    value:
+      min: '3.0'
+    source: https://github.com/Tripo-Developer/tripo-3d-for-blender/blob/HEAD/__init__.py
+    quote: '"blender": (3, 0, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/Tripo-Developer/tripo-3d-for-blender/blob/HEAD/README.md
+    quote: Download the zip file
+    checked: '2026-12-13'
+    confidence: medium
+trompe:
+  install:
+    value: other
+    source: https://github.com/patch-gg/trompe#readme
+    quote: npm install
+    checked: '2026-12-13'
+    confidence: medium
+unirig:
+  agent:
+    value:
+      cli: true
+    source: https://github.com/VAST-AI-Research/UniRig/blob/HEAD/README.md
+    quote: bash launch/inference/generate_skeleton.sh --input examples/giraffe.glb
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: other
+    source: https://github.com/VAST-AI-Research/UniRig/blob/HEAD/README.md
+    quote: conda create -n UniRig python=3.11
+    checked: '2026-12-13'
+    confidence: medium

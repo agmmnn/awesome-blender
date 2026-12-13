@@ -1,0 +1,243 @@
+camera-shakify:
+  blender:
+    value:
+      min: '4.4'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.4.0","website":"https://extensions.blender.org/add-ons/camera-shakify/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/camera-shakify/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"Eat the Future","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+extra-lights:
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/jlampel/extra_lights/blob/HEAD/blender_manifest.toml
+    quote: blender_version_min = "4.2.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: marketplace
+    source: https://jlampel.github.io/extra_lights/
+    quote: You can purchase Extra Lights, which comes with 60+ presets, from the Blender Market.
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://github.com/jlampel/extra_lights/blob/HEAD/blender_manifest.toml
+    quote: '"SPDX:GPL-2.0-or-later",'
+    checked: '2026-12-13'
+    confidence: high
+gaffer:
+  blender:
+    value:
+      min: '3.4'
+    source: https://github.com/gregzaal/Gaffer/blob/HEAD/__init__.py
+    quote: '"blender": (3, 4, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: marketplace
+    source: https://github.com/gregzaal/Gaffer/blob/HEAD/README.md
+    quote: please consider [purchasing it from the Blender Market]
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://github.com/gregzaal/Gaffer/blob/HEAD/__init__.py
+    quote: under the terms of the GNU General Public License
+    checked: '2026-12-13'
+    confidence: high
+hdri-sun-aligner:
+  blender:
+    value:
+      min: '2.80'
+    source: https://github.com/akej74/hdri-sun-aligner/blob/HEAD/__init__.py
+    quote: '"blender": (2, 80, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/akej74/hdri-sun-aligner/blob/HEAD/README.md
+    quote: Download latest release from https://github.com/akej74/hdri-sun-aligner/releases
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://github.com/akej74/hdri-sun-aligner/blob/HEAD/LICENSE
+    quote: GNU GENERAL PUBLIC LICENSE Version 3, 29 June 2007
+    checked: '2026-12-13'
+    confidence: high
+leomoon-lightstudio:
+  blender:
+    value:
+      min: '3.2'
+    source: https://superhivemarket.com/products/leomoon-lightstudio
+    quote: Version 3.2 - 5.2
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: marketplace
+    source: https://superhivemarket.com/products/leomoon-lightstudio
+    quote: Version 3.2 - 5.2 Extension Type Add-on
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://superhivemarket.com/products/leomoon-lightstudio
+    quote: Render Engine Used Cycles, Eevee License GPL
+    checked: '2026-12-13'
+    confidence: high
+loom:
+  blender:
+    value:
+      min: '3.6'
+    source: https://github.com/p2or/blender-loom/blob/HEAD/loom.py
+    quote: '"blender": (3, 6, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/p2or/blender-loom
+    quote: Download the latest release
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://github.com/p2or/blender-loom/blob/HEAD/loom.py
+    quote: '# ##### BEGIN GPL LICENSE BLOCK #####'
+    checked: '2026-12-13'
+    confidence: high
+lut-exporter:
+  blender:
+    value:
+      min: '5.0'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"5.0.0","website":"https://extensions.blender.org/add-ons/blender-lut-exporter/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/blender-lut-exporter/"'
+    checked: '2026-12-13'
+    confidence: high
+photographer-2:
+  install:
+    value: zip
+    source: https://chafouin.gumroad.com/
+    quote: Photographer 2 - Blender Add-on (Free)
+    checked: '2026-12-13'
+    confidence: medium
+physical-starlight-and-atmosphere:
+  blender:
+    value:
+      min: '2.81'
+    source: https://superhivemarket.com/products/physical-starlight-and-atmosphere
+    quote: Version 2.81 - 5.3
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: marketplace
+    source: https://superhivemarket.com/products/physical-starlight-and-atmosphere
+    quote: Basic License 70 USD for single user with lifetime free updates
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://superhivemarket.com/products/physical-starlight-and-atmosphere
+    quote: Extension Type Add-on Render Engine Used Cycles, Eevee License GPL
+    checked: '2026-12-13'
+    confidence: high
+power-sequencer:
+  blender:
+    value:
+      min: '4.4'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.4.0","website":"https://extensions.blender.org/add-ons/power-sequencer/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/power-sequencer/"'
+    checked: '2026-12-13'
+    confidence: high
+projectors:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/eevee-projectors/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/eevee-projectors/"'
+    checked: '2026-12-13'
+    confidence: high
+push-to-talk:
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/britalmeida/push_to_talk/blob/HEAD/blender_manifest.toml
+    quote: blender_version_min = "4.2.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/britalmeida/push_to_talk
+    quote: Download the latest extension release from GitHub
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://api.github.com/repos/britalmeida/push_to_talk
+    quote: '"spdx_id":"GPL-3.0"'
+    checked: '2026-12-13'
+    confidence: high
+sun-position:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/sun-position/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/sun-position/"'
+    checked: '2026-12-13'
+    confidence: high
+vseqf:
+  blender:
+    value:
+      min: '5.1'
+    source: https://github.com/snuq/VSEQF/blob/HEAD/__init__.py
+    quote: '"blender": (5, 1, 0),'
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: github-release
+    source: https://github.com/snuq/VSEQF
+    quote: Click the release labeled 'Latest', then click 'Source code (zip)'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://github.com/snuq/VSEQF/blob/HEAD/__init__.py
+    quote: '# ##### BEGIN GPL LICENSE BLOCK #####'
+    checked: '2026-12-13'
+    confidence: high

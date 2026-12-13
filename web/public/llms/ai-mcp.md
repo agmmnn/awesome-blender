@@ -26,7 +26,7 @@
 
 - [ComfyUI-BlenderAI-node](https://github.com/AIGODLIKE/ComfyUI-BlenderAI-node): Popular node-based ComfyUI integration inside Blender for AI model generation, texture enhancement, and AI-assisted rendering. `[GPL]`
 - [BlenderAIStudio](https://github.com/AIGODLIKE/BlenderAIStudio): Next-generation AI workflow studio add-on for Blender built on the Addon UI-Forge framework by AIGODLIKE. `[GPL]`
-- [ComfyUI-Blender](https://github.com/alexisrolland/ComfyUI-Blender): Blender add-on to run ComfyUI workflows directly inside Blender for AI texture, image, and 3D asset generation. `[open-source]`
+- [ComfyUI-Blender](https://github.com/alexisrolland/ComfyUI-Blender): Blender add-on to run ComfyUI workflows directly inside Blender for AI texture, image, and 3D asset generation. `[GPL]`
 - [Scenario for Blender](https://github.com/scenario-labs/blender-plugin): AI image, video, 3D, and PBR material generation in the viewport, plus a local MCP server for agents. `[GPL]`
 - [fal.ai for Blender](https://github.com/fal-ai/fal-blender-extension): Official Blender 4.2+ extension from fal.ai integrating Text/Image-to-3D (Meshy, Hunyuan3D, Tripo, Rodin), PBR material synthesis, AI rendering, video, and audio workflows into the 3D Viewport and VSE (requires fal.ai API key). `[GPL]`
 - [UniRig](https://github.com/VAST-AI-Research/UniRig): Universal AI automatic skeletal rigging and skinning framework (SIGGRAPH 2025) by Tsinghua & VAST with Blender workflow and VRM add-on integration. `[MIT]`
@@ -41,7 +41,7 @@
 - [trompe](https://github.com/patch-gg/trompe): Textures entire UV-mapped `.glb` game levels from a gray blockout by planning walkable cameras, painting views with image models, projecting back onto geometry, and baking albedo maps. `[open-source]`
 - [Potemkin 3D](https://github.com/wrong-nebula/potemkin3D): Extends [trompe](https://github.com/patch-gg/trompe) with automatic `xatlas` UV unwrapping, SAM/MoGe seam and geometry checks, surface relief, KTX2 GLB export, an MCP server, and Blender `dcc-sync`. `[open-source]` ([trompe](https://github.com/patch-gg/trompe))
 - [Dream Textures](https://github.com/carson-katri/dream-textures): Stable Diffusion built-in to the Blender shader editor, image editor, and compositor. `[GPL]`
-- [AI Render](https://github.com/benrugg/AI-Render): Stable Diffusion in Blender. This add-on renders an AI generated image based on a text prompt and your scene. `[open-source]`
+- [AI Render](https://github.com/benrugg/AI-Render): Stable Diffusion in Blender. This add-on renders an AI generated image based on a text prompt and your scene. `[MIT]`
 - [Pallaidium](https://github.com/tin2tin/Pallaidium): Generative AI movie studio integrated into the Blender Video Sequence Editor (VSE) for text, image, audio, and video generation. `[GPL]`
 
 ## Synthetic Data & Benchmarks
@@ -49,7 +49,7 @@
 ### Synthetic Data & Vision AI
 
 - [BlenderProc](https://github.com/DLR-RM/BlenderProc): A procedural Blender pipeline for photorealistic training image generation. `[GPL]`
-- [BlenderSynth](https://github.com/OllieBoyne/BlenderSynth): Blender scripting for generating synthetic datasets at scale. `[open-source]`
+- [BlenderSynth](https://github.com/OllieBoyne/BlenderSynth): Blender scripting for generating synthetic datasets at scale. `[MIT]`
 - [Kubric](https://github.com/google-research/kubric): Data generation pipeline by Google Research for creating semi-realistic synthetic multi-object videos with rich ground-truth annotations using Blender and PyBullet. `[open-source]`
 - [SceneWeaver](https://github.com/Scene-Weaver/SceneWeaver): NeurIPS 2025 extensible, self-reflective agent framework for all-in-one 3D scene synthesis built on Infinigen and Blender. `[open-source]`
 
@@ -59,5 +59,5 @@
 - [BlenderGym](https://github.com/richard-guyunqi/BlenderGym-Open): CVPR VLM benchmark evaluating code-based 3D graphics editing in Blender across 245 scenes (procedural geometry, lighting, materials, blend shapes, and placement). `[open-source]`
 - [BlenderAlchemy](https://github.com/ianhuang0630/BlenderAlchemyOfficial): ECCV 2024 Stanford research framework treating VLM-driven 3D Blender scene edits as iterative visual programs. `[open-source]`
 - [Blender AI Arena](https://blenderai.org/): Community-driven benchmark, prompt sets, and blind Elo/Glicko-2 leaderboard comparing 3D generative AI models and agents in Blender.
-- [Awesome Astra Prompts](https://github.com/TripoGrowthLab/awesome-astra-prompts): Curated 3D prompt collection and examples for generative AI models, games, and Blender scenes. `[open-source]`
+- [Awesome Astra Prompts](https://github.com/TripoGrowthLab/awesome-astra-prompts): Curated 3D prompt collection and examples for generative AI models, games, and Blender scenes. `[MIT]`
 - [Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts): Pairs Blender scene and animation prompts with render previews and links to the original creators. `[MIT]`

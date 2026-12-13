@@ -119,57 +119,57 @@
 
 - All-in-One Toolkits & Interactive Creation:
     - [MACHIN3tools](https://gumroad.com/l/MACHIN3tools) 💰 : Continuously evolving collection of Blender tools and pie menus in a single customizable package. [![market]](https://superhivemarket.com/products/MACHIN3tools)
-    - [KeKit](https://ke-code.xyz/scripts/kekit) : Extensive production toolkit adding CAD-like snapping, selection, modeling, and pie menu utilities to Blender.
-    - [Maxivz’s Interactive Tools](https://gumroad.com/l/ynJmIV) : Context-sensitive modeling toolkit including smart selection, transformation, and Drop It surface alignment. [![][repo]](https://github.com/maxivz/interactivetoolsblender)
-    - [PolyQuilt](https://extensions.blender.org/add-ons/polyquilt-fork/) : Fast Edit Mode modeling and retopology tool using left-mouse gestures for creating faces, knife cuts, edge loops, and fans without menus or shortcuts. [[more info]](https://www.youtube.com/watch?v=VKLPHh3CYCU) [![][repo]](https://github.com/Dangry98/PolyQuilt-for-Blender-4.0)
-    - [fSpy-Blender](https://github.com/perarnia/fSpy-Blender) : Official importer bringing fSpy camera-matching projects into Blender for modeling from reference images.
+    - [KeKit](https://ke-code.xyz/scripts/kekit) : Extensive production toolkit adding CAD-like snapping, selection, modeling, and pie menu utilities to Blender. ![][gpl]
+    - [Maxivz’s Interactive Tools](https://gumroad.com/l/ynJmIV) : Context-sensitive modeling toolkit including smart selection, transformation, and Drop It surface alignment. [![][repo]](https://github.com/maxivz/interactivetoolsblender) ![][gpl]
+    - [PolyQuilt](https://extensions.blender.org/add-ons/polyquilt-fork/) : Fast Edit Mode modeling and retopology tool using left-mouse gestures for creating faces, knife cuts, edge loops, and fans without menus or shortcuts. [[more info]](https://www.youtube.com/watch?v=VKLPHh3CYCU) [![][repo]](https://github.com/Dangry98/PolyQuilt-for-Blender-4.0) ![][gpl]
+    - [fSpy-Blender](https://github.com/perarnia/fSpy-Blender) : Official importer bringing fSpy camera-matching projects into Blender for modeling from reference images. ![][gpl]
 - Edit Mode, Curves & Modifiers:
     - [LoopTools](https://extensions.blender.org/add-ons/looptools/) : Essential Edit Mode mesh utilities including bridge, loft, circle, flatten, relax, and space tools. ![][gpl]
     - [F2](https://extensions.blender.org/add-ons/f2/) : Extends single-vertex and edge face creation in Edit Mode for faster quad retopology and modeling. ![][gpl]
     - [tinyCAD Mesh tools](https://extensions.blender.org/add-ons/tinycad-mesh-tools/) : CAD-style edge intersection, bisector, XALL, and circle-from-points utilities for Edit Mode. ![][gpl]
-    - [Auto Mirror](https://extensions.blender.org/add-ons/auto-mirror/) : Automates mesh bisection and Mirror modifier setup with clipping enabled. [[thread]](https://blenderartists.org/t/auto-mirror-ex/1151539)
-    - [Mesh Align Plus](https://extensions.blender.org/add-ons/mesh-mesh-align-plus/) : Precisely align, move, and measure+match objects and mesh parts in 3D scenes. [![][repo]](https://github.com/egtwobits/mesh_mesh_align_plus)
-    - [BezierUtility](https://github.com/Shriinivas/blenderbezierutils) : Precision toolkit for editing, splitting, offsetting, and measuring Bezier curves in Blender.
-    - [Tissue](https://extensions.blender.org/add-ons/tissue/) : Computational design and tessellation toolkit for generating procedural mesh patterns. [![][repo]](https://github.com/alessandro-zomparelli/tissue)
+    - [Auto Mirror](https://extensions.blender.org/add-ons/auto-mirror/) : Automates mesh bisection and Mirror modifier setup with clipping enabled. [[thread]](https://blenderartists.org/t/auto-mirror-ex/1151539) ![][gpl]
+    - [Mesh Align Plus](https://extensions.blender.org/add-ons/mesh-mesh-align-plus/) : Precisely align, move, and measure+match objects and mesh parts in 3D scenes. [![][repo]](https://github.com/egtwobits/mesh_mesh_align_plus) ![][gpl]
+    - [BezierUtility](https://github.com/Shriinivas/blenderbezierutils) : Precision toolkit for editing, splitting, offsetting, and measuring Bezier curves in Blender. ![][gpl]
+    - [Tissue](https://extensions.blender.org/add-ons/tissue/) : Computational design and tessellation toolkit for generating procedural mesh patterns. [![][repo]](https://github.com/alessandro-zomparelli/tissue) ![][gpl]
     - [BY-GEN](https://gumroad.com/l/BY-GEN) : Simplifies creating non-destructive, procedural, and generative modeling styles with modifiers in Blender. [![][repo]](https://github.com/curtisjamesholt/BY-GEN-public)
-    - [Modeling Cloth](https://github.com/the3dadvantage/Modeling-Cloth) : Real-time cloth-like mesh deformation directly inside Blender.
-    - [JewelCraft](https://github.com/mrachinskiy/jewelcraft) : Jewelry design toolkit with gem placement, weights, and measurement tools.
+    - [Modeling Cloth](https://github.com/the3dadvantage/Modeling-Cloth) : Real-time cloth-like mesh deformation directly inside Blender. ![][mit]
+    - [JewelCraft](https://github.com/mrachinskiy/jewelcraft) : Jewelry design toolkit with gem placement, weights, and measurement tools. ![][gpl]
 - CAD:
     - [Bonsai (formerly BlenderBIM)](https://extensions.blender.org/add-ons/bonsai/) : Native OpenBIM authoring and IFC management suite for creating architectural and structural data in Blender. [[website]](https://bonsaibim.org) [![][repo]](https://github.com/IfcOpenShell/IfcOpenShell) ![][gpl]
     - [Archipack](https://gumroad.com/l/ZRMyP) 💰 : Parametric ArchViz primitives and real-time on-screen editing tools for walls, roofs, stairs, and windows.
-    - [Building Tools](https://github.com/ranjian0/building_tools) : Procedural building and facade generation add-on for Blender.
+    - [Building Tools](https://github.com/ranjian0/building_tools) : Procedural building and facade generation add-on for Blender. ![][mit]
     - [Sverchok](https://nortikin.github.io/sverchok/) : Node-based parametric visual programming system for computational architecture and geometry. [![][repo]](https://github.com/nortikin/sverchok) ![][gpl]
     - [CAD Sketcher](https://extensions.blender.org/add-ons/cad-sketcher/) : Constraint-based 2D CAD sketching and precision modeling toolkit inside Blender. [[website]](https://www.cadsketcher.com) [![][repo]](https://github.com/hlorus/CAD_Sketcher) ![][gpl]
     - [CAD Transform](https://blenderartists.org/t/cad-like-transform/1226197) : Precise CAD-style move, rotate, and scale snapping with constraints in Object and Edit modes. [![][repo]](https://github.com/s-leger/blender_cad_transforms) ![][gpl]
-    - [MeasureIt-ARCH](https://github.com/kevancress/MeasureIt_ARCH) : Architectural drafting, dimensioning, and vector CAD drawing extension built on MeasureIt.
+    - [MeasureIt-ARCH](https://github.com/kevancress/MeasureIt_ARCH) : Architectural drafting, dimensioning, and vector CAD drawing extension built on MeasureIt. ![][gpl]
 - 3D Printing & Manufacturing/CAM:
     - [3D Print Toolbox](https://extensions.blender.org/add-ons/print3d-toolbox/) : Utilities to check, clean, and export manifold models for 3D printing in Blender. ![][gpl]
-    - [Snapsplit](https://extensions.blender.org/add-ons/snapsplit/) : Automates splitting oversized 3D prints with glue-free precision snap-fit connectors. [![][repo]](https://github.com/Betakontext/snapsplit)
+    - [Snapsplit](https://extensions.blender.org/add-ons/snapsplit/) : Automates splitting oversized 3D prints with glue-free precision snap-fit connectors. [![][repo]](https://github.com/Betakontext/snapsplit) ![][gpl]
     - [Click Joints](https://extensions.blender.org/add-ons/click-joints/) : Cuts printable ball-and-socket or pin joints with millimeter clearance and collision-angle previews. [![][repo]](https://github.com/thijsduinhouwer2002-coder/click-joints) ![][gpl]
     - [BlenderCAM](https://blendercam.com) : Open-source CNC and CAM toolpath generation inside Blender. [![][repo]](https://github.com/vilemduha/blendercam) ![][gpl]
 - Retopology & Sculpt:
-    - [RetopoFlow](https://github.com/CGCookie/retopoflow) : Interactive viewport retopology suite with contour, stroke, and poly-strip drawing tools for Blender. [![market]](https://superhivemarket.com/products/retopoflow)
+    - [RetopoFlow](https://github.com/CGCookie/retopoflow) : Interactive viewport retopology suite with contour, stroke, and poly-strip drawing tools for Blender. [![market]](https://superhivemarket.com/products/retopoflow) ![][gpl]
     - [QRemeshify](https://github.com/ksami/QRemeshify) : Easy-to-use auto-remesher outputting clean quad topology. ![][gpl]
-    - [GoB](https://github.com/JoseConseco/GoB) : GoZ-compatible bridge for seamless ZBrush and Blender sculpting interchange.
+    - [GoB](https://github.com/JoseConseco/GoB) : GoZ-compatible bridge for seamless ZBrush and Blender sculpting interchange. ![][gpl]
 - Hard Surface:
     - [Bool Tool](https://extensions.blender.org/add-ons/bool-tool/) : Streamlines non-destructive and destructive Boolean workflows with viewport shortcuts. ![][gpl]
     - [KIT OPS](https://gumroad.com/l/kitops) : Fast kitbashing and Boolean insert system for industrial and hard-surface scenes.
-    - [ND](https://extensions.blender.org/add-ons/nd/) : Free non-destructive and interactive hard-surface toolkit with smart modifiers and Booleans. [![][repo]](https://github.com/hugemenace/nd) [![market]](https://superhivemarket.com/products/nd-addon)
+    - [ND](https://extensions.blender.org/add-ons/nd/) : Free non-destructive and interactive hard-surface toolkit with smart modifiers and Booleans. [![][repo]](https://github.com/hugemenace/nd) [![market]](https://superhivemarket.com/products/nd-addon) ![][gpl]
     - [HardOps/Boxcutter](https://superhivemarket.com/products/hard-ops--boxcutter-ultimate-bundle) 💰 : Industry-standard hard-surface modeling assistant (`HardOps`) and interactive Boolean cutting suite (`Boxcutter`).
-    - [EdgeFlow](https://extensions.blender.org/add-ons/edgeflow/) : Adjusts edge loop curvature and spacing to align cleanly with surrounding mesh topology. [![][repo]](https://github.com/BenjaminSauder/EdgeFlow)
+    - [EdgeFlow](https://extensions.blender.org/add-ons/edgeflow/) : Adjusts edge loop curvature and spacing to align cleanly with surrounding mesh topology. [![][repo]](https://github.com/BenjaminSauder/EdgeFlow) ![][gpl]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
 ### 🦑 Generator/Builder
 
 - Characters & Faces:
-    - [CharMorph](https://blenderartists.org/t/charmorph-character-creation-tool-mb-lab-based/1252543) : Open-source character creation tool for Blender, built as a modern rewrite of MB-Lab. [![][repo]](https://github.com/Upliner/CharMorph)
-    - [MPFB](https://extensions.blender.org/add-ons/mpfb/) : Open-source human generator for Blender and complete rewrite of MakeHuman as a native add-on. [[docs]](https://static.makehumancommunity.org/mpfb.html) [![][repo]](https://github.com/makehumancommunity/mpfb2)
+    - [CharMorph](https://blenderartists.org/t/charmorph-character-creation-tool-mb-lab-based/1252543) : Open-source character creation tool for Blender, built as a modern rewrite of MB-Lab. [![][repo]](https://github.com/Upliner/CharMorph) ![][gpl]
+    - [MPFB](https://extensions.blender.org/add-ons/mpfb/) : Open-source human generator for Blender and complete rewrite of MakeHuman as a native add-on. [[docs]](https://static.makehumancommunity.org/mpfb.html) [![][repo]](https://github.com/makehumancommunity/mpfb2) ![][gpl]
     - [FaceBuilder](https://keentools.io/download/facebuilder-for-blender) 💰 : Creates photorealistic 3D models of human faces and heads from a few reference photographs. [[medium]](https://medium.com/keentools/facebuilder-for-blender-guide-cbb10c717f7c)
 - Environment, Terrain & Vegetation:
     - [Infinigen](https://infinigen.org) : Procedural generator of photorealistic 3D worlds, nature, and indoor scenes using real geometry, optimized for computer vision and 3D training data. [![][repo]](https://github.com/princeton-vl/infinigen)
     - [The Grove 3D](https://www.thegrove3d.com/) 💰 : Simulates natural tree growth, branching, pruning, and seasonal changes for visualization and film.
-    - [Modular Tree](https://extensions.blender.org/add-ons/modular-tree/) : Node-based procedural tree and vegetation generator for Blender. [![][repo]](https://github.com/GoodPie/modular_tree)
+    - [Modular Tree](https://extensions.blender.org/add-ons/modular-tree/) : Node-based procedural tree and vegetation generator for Blender. [![][repo]](https://github.com/GoodPie/modular_tree) ![][gpl]
     - [Sapling Tree Gen](https://extensions.blender.org/add-ons/sapling-tree-gen/) : Parametric Weber-Penn trees with leaves, pruning, armature rigs, and wind animation. ![][gpl]
     - [IvyGen](https://extensions.blender.org/add-ons/ivygen/) : Procedurally grows realistic ivy and climbing vegetation across mesh surfaces in Blender. ![][gpl]
 - Architecture, Props & Data:
@@ -177,12 +177,12 @@
     - [Buildify](https://paveloliva.gumroad.com/l/buildify) : Geometry Nodes library for modular procedural building creation.
     - [SceneCity](https://superhivemarket.com/products/scenecity) 💰 : Generates large-scale road networks and places tens of thousands of procedural and custom buildings.
     - [BookGen](https://www.oweissbarth.de/software/book-gen-blender-addon/) : Free book-generation add-on for shelves and interior scenes in Blender.
-    - [Bricker](https://superhivemarket.com/products/bricker) 💰 : Converts 3D meshes and simulations into photorealistic Lego and Minecraft brick models.
-    - [Sprytile](https://github.com/Sprytile/Sprytile) : Builds tile-based low-poly scenes in Blender with paint and map-editor tools. [[more info]](https://jeiel.itch.io/sprytile)
-    - [Mesh Maze](https://extensions.blender.org/add-ons/mesh-maze/) : Generates procedural maze patterns over any mesh surface. [![][repo]](https://github.com/elfnor/mesh_maze)
-    - [Blender Data Visualisation](https://github.com/Griperis/BlenderDataVis) : Loads data into Blender and generates 3D charts and visualizations.
+    - [Bricker](https://superhivemarket.com/products/bricker) 💰 : Converts 3D meshes and simulations into photorealistic Lego and Minecraft brick models. ![][gpl]
+    - [Sprytile](https://github.com/Sprytile/Sprytile) : Builds tile-based low-poly scenes in Blender with paint and map-editor tools. [[more info]](https://jeiel.itch.io/sprytile) ![][mit]
+    - [Mesh Maze](https://extensions.blender.org/add-ons/mesh-maze/) : Generates procedural maze patterns over any mesh surface. [![][repo]](https://github.com/elfnor/mesh_maze) ![][gpl]
+    - [Blender Data Visualisation](https://github.com/Griperis/BlenderDataVis) : Loads data into Blender and generates 3D charts and visualizations. ![][gpl]
 - Scatter:
-    - [Geo-Scatter](https://superhivemarket.com/products/scatter) 💰 : Professional biome and instancing scattering system for Blender.
+    - [Geo-Scatter](https://superhivemarket.com/products/scatter) 💰 : Professional biome and instancing scattering system for Blender. ![][gpl]
     - [BagaPie Modifier](https://extensions.blender.org/add-ons/bagapie/) : Modifier and Geometry Nodes preset toolkit including booleans, scattering, arrays, and architecture tools. ![][gpl]
 - Geometry Nodes Packs & Presets:
     - [Higgsas Geometry Nodes](https://higgsas.gumroad.com/l/wrusot) : Extensive collection of utility and deformer node groups for Geometry Nodes, plus [Mesh Tension Map](https://higgsas.gumroad.com/l/tnqal).
@@ -193,8 +193,8 @@
 ### 🗺️ Texture/UV
 
 - UV Unwrapping, Packing & Texel Density:
-    - [TexTools](https://blenderartists.org/t/textools-for-blender/700811) : TexTools is a Free addon for Blender 3D with a set of professional UV and Texturing tools. [![][repo]](https://github.com/franMarz/TexTools-Blender)
-    - [Magic UV](https://extensions.blender.org/add-ons/magic-uv/) : This is a blender add-on Magic UV consisted of many UV manipulation features which Blender lack of. [[docs]](https://nutti.github.io/Magic-UV/) [![][repo]](https://github.com/nutti/Magic-UV)
+    - [TexTools](https://blenderartists.org/t/textools-for-blender/700811) : TexTools is a Free addon for Blender 3D with a set of professional UV and Texturing tools. [![][repo]](https://github.com/franMarz/TexTools-Blender) ![][gpl]
+    - [Magic UV](https://extensions.blender.org/add-ons/magic-uv/) : This is a blender add-on Magic UV consisted of many UV manipulation features which Blender lack of. [[docs]](https://nutti.github.io/Magic-UV/) [![][repo]](https://github.com/nutti/Magic-UV) ![][gpl]
     - [DreamUV](https://github.com/leukbaars/DreamUV) : Collection of tools that allow you to manipulate UVs in the 3D viewport.
     - [UV-Packer](https://www.uv-packer.com/blender/) : Automatic and free UV-Packer Add-on for Blender.
     - [UVgami](https://extensions.blender.org/add-ons/uvgami/) : Automatic UV unwrapping add-on for Blender with minimal distortion. [![][repo]](https://github.com/danielboxer/UVgami) ![][gpl]
@@ -207,28 +207,28 @@
     - [Grungit](https://abdoubouam.gumroad.com/l/grungit) : Adds controllable procedural edge wear, dirt, and surface damage to models with one click. ![][gpl]
     - [Sanctus Library](https://superhivemarket.com/products/sanctus-library-addon---procedural-shaders-collection-for-blender/) 💰 : Ever-growing procedural material library for Blender.
     - [Poliigon Blender Addon](https://help.poliigon.com/en/articles/6342599-poliigon-blender-addon) : Browse, download, and import Poliigon textures, models, and HDRIs inside Blender with Asset Browser support.
-    - [Lily Surface Scraper](https://github.com/eliemichel/LilySurfaceScraper) : Imports PBR shaders and textures directly into Blender from a single website URL.
+    - [Lily Surface Scraper](https://github.com/eliemichel/LilySurfaceScraper) : Imports PBR shaders and textures directly into Blender from a single website URL. ![][gpl]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
 ### 🎬 Lighting, Camera & Video
 
 - Lighting & Environment:
-    - [Gaffer](https://github.com/gregzaal/Gaffer) : Light manager that presents all scene lighting and HDRI settings in streamlined panels for quick experimentation. [![market]](https://superhivemarket.com/products/gaffer-light-manager/)
-    - [Extra Lights](https://github.com/jlampel/extra_lights) : Adds physically based, photometric lighting presets to the Add menu. [![market]](https://superhivemarket.com/products/extra-lights)
-    - [HDRI Sun Aligner](https://github.com/akej74/hdri-sun-aligner) : Automatically rotates a sun lamp or object to match the brightest point in an HDRI environment texture.
-    - [LeoMoon LightStudio](https://leomoon.com/store/plugins/leomoon-lightstudio/) : Interactive studio lighting system for Blender. [![market]](https://superhivemarket.com/products/leomoon-lightstudio)
-    - [Physical Starlight and Atmosphere](https://superhivemarket.com/products/physical-starlight-and-atmosphere) 💰 : Full procedural sky, sunlight, and atmosphere simulator for visual consistency across scenes.
+    - [Gaffer](https://github.com/gregzaal/Gaffer) : Light manager that presents all scene lighting and HDRI settings in streamlined panels for quick experimentation. [![market]](https://superhivemarket.com/products/gaffer-light-manager/) ![][gpl]
+    - [Extra Lights](https://github.com/jlampel/extra_lights) : Adds physically based, photometric lighting presets to the Add menu. [![market]](https://superhivemarket.com/products/extra-lights) ![][gpl]
+    - [HDRI Sun Aligner](https://github.com/akej74/hdri-sun-aligner) : Automatically rotates a sun lamp or object to match the brightest point in an HDRI environment texture. ![][gpl]
+    - [LeoMoon LightStudio](https://leomoon.com/store/plugins/leomoon-lightstudio/) : Interactive studio lighting system for Blender. [![market]](https://superhivemarket.com/products/leomoon-lightstudio) ![][gpl]
+    - [Physical Starlight and Atmosphere](https://superhivemarket.com/products/physical-starlight-and-atmosphere) 💰 : Full procedural sky, sunlight, and atmosphere simulator for visual consistency across scenes. ![][gpl]
     - [Sun Position](https://extensions.blender.org/add-ons/sun-position/) : Positions the sun lamp and Sky texture accurately by geographic coordinates, date, and time. ![][gpl]
     - [Projectors](https://extensions.blender.org/add-ons/eevee-projectors/) : Creates physically plausible optical projectors with gobo textures in Cycles and EEVEE. [![][repo]](https://github.com/Ocupe/Projectors) ![][gpl]
 - Camera & Batch Rendering:
     - [Photographer 2](https://gumroad.com/chafouin#FWQf) : Physical camera exposure, white balance, and autofocus controls (v2 available for free).
-    - [Camera Shakify](https://extensions.blender.org/add-ons/camera-shakify/) : Adds realistic, motion-captured camera shake to Blender cameras. [![][repo]](https://github.com/EatTheFuture/camera_shakify)
-    - [Loom](https://github.com/p2or/blender-loom) : Simplifies rendering specific frame ranges, batch rendering, and background video encoding.
+    - [Camera Shakify](https://extensions.blender.org/add-ons/camera-shakify/) : Adds realistic, motion-captured camera shake to Blender cameras. [![][repo]](https://github.com/EatTheFuture/camera_shakify) ![][gpl]
+    - [Loom](https://github.com/p2or/blender-loom) : Simplifies rendering specific frame ranges, batch rendering, and background video encoding. ![][gpl]
 - Video Sequence Editor (VSE) & Audio:
     - [Power Sequencer](https://extensions.blender.org/add-ons/power-sequencer/) : Free and open-source productivity tools for faster editing in Blender's Video Sequence Editor. [![][repo]](https://github.com/GDQuest/blender-power-sequencer) ![][gpl]
-    - [VSEQF](https://github.com/snuq/VSEQF) : Quick Functions overhaul for Blender VSE focused on real-time feedback and mouse/keyboard editing.
-    - [Push to Talk](https://github.com/britalmeida/push_to_talk) : Record scratch dialogue directly into the VSE timeline.
+    - [VSEQF](https://github.com/snuq/VSEQF) : Quick Functions overhaul for Blender VSE focused on real-time feedback and mouse/keyboard editing. ![][gpl]
+    - [Push to Talk](https://github.com/britalmeida/push_to_talk) : Record scratch dialogue directly into the VSE timeline. ![][gpl]
     - [LUT Exporter](https://extensions.blender.org/add-ons/blender-lut-exporter/) : Exports `.cube` LUT files from VSE adjustment layers. [![][repo]](https://github.com/ichlubna/BlenderLUTExporter) ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
@@ -249,26 +249,26 @@
 ### 🌠 Animation
 
 - Animation & Motion:
-    - [Commotion](https://extensions.blender.org/add-ons/commotion/) : Motion-graphics toolset for offset animations and multi-object timing in Blender. [![][repo]](https://github.com/mrachinskiy/commotion)
-    - [Animax](https://superhivemarket.com/products/animax---procedural-animation-system-) 💰 : Procedural animation system for animating large object arrays and effects.
-    - [COA Tools](https://github.com/ndee85/coa_tools) : 2D cutout animation suite offering a Spine/Spriter-style rigged sprite workflow inside Blender.
-    - [Stop-Mo](https://superhivemarket.com/products/stop-mo) : Transforms animations into a hand-crafted stop-motion look with stepped timing controls.
-    - [Blender NLA Midi Copier](https://extensions.blender.org/add-ons/nla-midi-copier/) : Creates MIDI-driven animations directly inside Blender's Nonlinear Animation (NLA) editor. [![][repo]](https://github.com/Cornerback24/Blender-NLA-Midi-Copier)
+    - [Commotion](https://extensions.blender.org/add-ons/commotion/) : Motion-graphics toolset for offset animations and multi-object timing in Blender. [![][repo]](https://github.com/mrachinskiy/commotion) ![][gpl]
+    - [Animax](https://superhivemarket.com/products/animax---procedural-animation-system-) 💰 : Procedural animation system for animating large object arrays and effects. ![][gpl]
+    - [COA Tools](https://github.com/ndee85/coa_tools) : 2D cutout animation suite offering a Spine/Spriter-style rigged sprite workflow inside Blender. ![][gpl]
+    - [Stop-Mo](https://superhivemarket.com/products/stop-mo) : Transforms animations into a hand-crafted stop-motion look with stepped timing controls. ![][gpl]
+    - [Blender NLA Midi Copier](https://extensions.blender.org/add-ons/nla-midi-copier/) : Creates MIDI-driven animations directly inside Blender's Nonlinear Animation (NLA) editor. [![][repo]](https://github.com/Cornerback24/Blender-NLA-Midi-Copier) ![][gpl]
 - Rigging:
     - [CloudRig](https://extensions.blender.org/add-ons/cloudrig/) : Blender Studio's official feature-film quality Rigify feature set and rig generator for Blender. [![][repo]](https://projects.blender.org/extensions/cloudrig) ![][gpl]
     - [BlenRig](https://github.com/jpbouza/BlenRig) : Auto-rigging and skinning system delivering feature-film character rigs, including an advanced facial system. [![market]](https://superhivemarket.com/products/blenrig) ![][gpl]
-    - [Rig on the Fly](https://gitlab.com/dypsloom/rigonthefly) : Rig on the Fly is a Blender dynamic rigging tool used to simplify and speed up animation workflow.
-    - [Auto-Rig Pro](https://superhivemarket.com/products/auto-rig-pro) 💰 : Auto-Rig Pro is an addon for Blender to rig characters, retarget animations, and provide Fbx export, with presets for Unity and Unreal Engine.
+    - [Rig on the Fly](https://gitlab.com/dypsloom/rigonthefly) : Rig on the Fly is a Blender dynamic rigging tool used to simplify and speed up animation workflow. ![][mit]
+    - [Auto-Rig Pro](https://superhivemarket.com/products/auto-rig-pro) 💰 : Auto-Rig Pro is an addon for Blender to rig characters, retarget animations, and provide Fbx export, with presets for Unity and Unreal Engine. ![][gpl]
     - [Rigacar](https://digicreatures.net/articles/rigacar.html) : Generate a complete rig as quickly as possible for standard car models. [![][repo]](https://github.com/digicreatures/rigacar) ![][gpl]
-    - [Wiggle Bones](https://extensions.blender.org/add-ons/wiggle-bones/) : Jiggle bone implementation for Blender with realistic secondary physics. [![][repo]](https://github.com/shteeve3d/blender-wiggle-2) ![][gpl]
+    - [Wiggle Bones](https://extensions.blender.org/add-ons/wiggle-bones/) : Jiggle bone implementation for Blender with realistic secondary physics. [![][repo]](https://github.com/Hans-xwh/wiggle-bones) ![][gpl]
     - [Spring Bones](https://github.com/artellblender/springbones) : Blender addon to add spring/bouncy dynamic effect to bones.
-    - [Bone Widget](https://extensions.blender.org/add-ons/bone-widget/) : Blender addon to assist with making custom bone shapes. [![][repo]](https://github.com/waylow/boneWidget)
+    - [Bone Widget](https://extensions.blender.org/add-ons/bone-widget/) : Blender addon to assist with making custom bone shapes. [![][repo]](https://github.com/waylow/boneWidget) ![][gpl]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
 ### 🌊 Simulation/Physics
 
-- [FLIP Fluids](https://github.com/rlguy/Blender-FLIP-Fluids) : Powerful liquid simulation plugin that gives you the ability to create high quality fluid effects all within Blender, the free and open source 3D creation suite. [![market]](https://superhivemarket.com/products/flipfluids)
+- [FLIP Fluids](https://github.com/rlguy/Blender-FLIP-Fluids) : Powerful liquid simulation plugin that gives you the ability to create high quality fluid effects all within Blender, the free and open source 3D creation suite. [![market]](https://superhivemarket.com/products/flipfluids) ![][gpl]
 - [MolecularNodes](https://extensions.blender.org/add-ons/molecularnodes/) : Import, animate, and simulate molecular biology and structural data inside Blender using Geometry Nodes. [![][repo]](https://github.com/BradyAJohnston/MolecularNodes) ![][gpl]
 - [Molecular+](https://github.com/u3dreal/molecular-plus) : Modernized continuation of the [Molecular Script](https://github.com/scorpion81/Blender-Molecular-Script) add-on for particle collisions, linking, and physics simulations in Blender 4.x. ![][gpl]
 - [Cell Fracture](https://extensions.blender.org/add-ons/cell-fracture/) : Shatters meshes into Voronoi-based rigid-body fragments for destruction simulations in Blender. ![][gpl]
@@ -304,42 +304,42 @@
     - [OpenSKP Import/Export](https://extensions.blender.org/add-ons/openskp-import-export/) : Imports and exports SketchUp `.skp` files without SketchUp or Trimble's SDK, placing repeated components as collection instances. [![][repo]](https://github.com/iamahsanmehmood/blender-openskp) ![][gpl]
     - Format Importers : [Daz Importer](https://bitbucket.org/Diffeomorphic/import_daz), [Rhinoceros 3D (`.3dm`)](https://blenderartists.org/t/import-rhinoceros-3d-files-into-blender/1136070), [XPS/XNALara](https://github.com/johnzero7/XNALaraMesh).
 - Export & Format Converters:
-    - [Export Paper Model from Blender](https://extensions.blender.org/add-ons/export-paper-model/) : Unfolds 3D meshes into printable SVG/PDF papercraft patterns. [[docs]](https://addam.github.io/Export-Paper-Model-from-Blender/) [![][repo]](https://github.com/addam/Export-Paper-Model-from-Blender)
-    - [Batex](https://github.com/jayanam/batex) : Batch-exports selected objects as FBX compatible with Unity's coordinate and scaling system.
+    - [Export Paper Model from Blender](https://extensions.blender.org/add-ons/export-paper-model/) : Unfolds 3D meshes into printable SVG/PDF papercraft patterns. [[docs]](https://addam.github.io/Export-Paper-Model-from-Blender/) [![][repo]](https://github.com/addam/Export-Paper-Model-from-Blender) ![][gpl]
+    - [Batex](https://github.com/jayanam/batex) : Batch-exports selected objects as FBX compatible with Unity's coordinate and scaling system. ![][gpl]
     - [Export Object Dimensions](https://extensions.blender.org/add-ons/export-object-dimensions/) : Exports width, height, depth, and volume of selected objects to TXT, CSV, or JSON with unit conversion. [![][repo]](https://github.com/rafaeloliveiraz/blender-dimexport) ![][gpl]
     - Format Exporters : [Bezier2SVG](https://leomoon.com/store/plugins/leomoon-bezier2svg/), [Panda3D (`blend2bam`)](https://github.com/Moguri/blend2bam), [X-Ray Engine](https://github.com/PavelBlend/blender-xray).
 - Photogrammetry & Gaussian Splatting:
     - [3DGS Render by KIRI Engine](https://github.com/Kiri-Innovation/3dgs-render-blender-addon) : Open-source add-on for importing, editing, deforming, and rendering 3D Gaussian Splatting (`.ply`) scenes directly inside Blender. ![][gpl]
     - [Gauss Cannon](https://github.com/warpgatelabs/gauss-cannon) : Utilities for generating and managing 3D Gaussian Splats directly from Blender scenes. ![][gpl]
     - [Gaussian Splat to Nodes](https://github.com/gokayfem/gaussian-splat-to-blender-nodes) : Toolkit for reconstructing 3D Gaussian Splats as editable Geometry Nodes meshes and shader setups in Blender. ![][mit]
-    - [Photogrammetry Importer](https://github.com/SBCV/Blender-Addon-Photogrammetry-Importer) : Imports reconstruction outputs from COLMAP, Meshroom, OpenMVG, and VisualSFM into Blender.
+    - [Photogrammetry Importer](https://github.com/SBCV/Blender-Addon-Photogrammetry-Importer) : Imports reconstruction outputs from COLMAP, Meshroom, OpenMVG, and VisualSFM into Blender. ![][mit]
     - [blender_kitti](https://github.com/risteon/blender_kitti) : Renders large LiDAR point clouds and voxel grids in Blender.
 - Geographic & Maps:
-    - [BlenderGIS](https://github.com/domlysz/BlenderGIS) : Bridges Blender with geographic data (shapefiles, DEM elevation, satellite imagery, and OpenStreetMap).
-    - [Maps Models Importer](https://github.com/eliemichel/MapsModelsImporter) : Imports 3D city captures from Google Maps into Blender. [[more info]](https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps)
+    - [BlenderGIS](https://github.com/domlysz/BlenderGIS) : Bridges Blender with geographic data (shapefiles, DEM elevation, satellite imagery, and OpenStreetMap). ![][gpl]
+    - [Maps Models Importer](https://github.com/eliemichel/MapsModelsImporter) : Imports 3D city captures from Google Maps into Blender. [[more info]](https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps) ![][gpl]
     - [blender-osm](https://gumroad.com/l/blender-osm) : One-click download and import of OpenStreetMap buildings and terrain for Blender.
     - [OGC 3D Tiles Streaming](https://blender-3dtiles.iconem.com/) : Streams OGC 3D Tiles into Blender with level of detail, for the viewport and renders: Google Photorealistic 3D Tiles, Cesium ion, photogrammetry meshes, point clouds and Gaussian splats. [![][repo]](https://github.com/Iconem/blender_ogc3dtiles) ![][mit]
 - Web, XR & Collaboration:
     - [Needle Engine](https://engine.needle.tools/docs/blender/) : Creates interactive, lightweight Three.js / WebXR web applications directly inside Blender.
     - [Verge3D](https://www.soft8soft.com/get-verge3d/) : Toolkit for creating interactive 3D web experiences and product configurators from Blender scenes.
-    - [Multi-user](https://extensions.blender.org/add-ons/multi-user/) : Enables real-time multi-user collaborative scene editing inside Blender. [[thread]](https://blenderartists.org/t/multi-user/1187118) [![][repo]](https://gitlab.com/slumber/multi-user)
+    - [Multi-user](https://extensions.blender.org/add-ons/multi-user/) : Enables real-time multi-user collaborative scene editing inside Blender. [[thread]](https://blenderartists.org/t/multi-user/1187118) [![][repo]](https://gitlab.com/slumber/multi-user) ![][gpl]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
 ### ⚡ Workflow, UI & Utilities
 
 - Asset & Scene Management:
-    - [BlenderKit](https://www.blendkit.com/) : Download 3D models, PBR materials, HDRIs, and brushes directly into Blender.
-    - [FontSelector](https://extensions.blender.org/add-ons/font-selector/) : Visual font browsing and management inside Blender. [![][repo]](https://github.com/samytichadou/FontSelector_blender_addon/)
-    - [Simple Renaming Panel](https://extensions.blender.org/add-ons/simple-renaming-panel/) : Batch-rename objects, bones, materials, and data-blocks with prefix/suffix and regex rules. [![][repo]](https://github.com/Weisl/simple_renaming)
+    - [BlenderKit](https://www.blendkit.com/) : Download 3D models, PBR materials, HDRIs, and brushes directly into Blender. ![][gpl]
+    - [FontSelector](https://extensions.blender.org/add-ons/font-selector/) : Visual font browsing and management inside Blender. [![][repo]](https://github.com/samytichadou/FontSelector_blender_addon/) ![][gpl]
+    - [Simple Renaming Panel](https://extensions.blender.org/add-ons/simple-renaming-panel/) : Batch-rename objects, bones, materials, and data-blocks with prefix/suffix and regex rules. [![][repo]](https://github.com/Weisl/simple_renaming) ![][gpl]
     - [Lodify](https://extensions.blender.org/add-ons/lodify-optimizer/) : Level of Detail (LOD) and proxy mesh management system for Blender. [![][repo]](https://github.com/DB3D/Lodify) ![][gpl]
     - [PowerSave](https://gumroad.com/l/powersave) : Streamlined incremental saving and autosave management for Blender artists.
 - Viewport, Nodes & UI:
-    - [Modifier List](https://extensions.blender.org/add-ons/modifier-list-fork/) : Enhanced compact UI layout, sidebar tab, and popup menu for managing modifier stacks. [[thread]](https://blenderartists.org/t/modifier-list-for-blender-4-2-addon-fork/1512291) [![][repo]](https://github.com/Symstract/modifier_list)
+    - [Modifier List](https://extensions.blender.org/add-ons/modifier-list-fork/) : Enhanced compact UI layout, sidebar tab, and popup menu for managing modifier stacks. [[thread]](https://blenderartists.org/t/modifier-list-for-blender-4-2-addon-fork/1512291) [![][repo]](https://github.com/Symstract/modifier_list) ![][gpl]
     - [Copy Attributes Menu](https://extensions.blender.org/add-ons/copy-attributes-menu/) : Adds a `Ctrl+C` popup menu to copy transforms, modifiers, constraints, and properties between objects. ![][gpl]
     - [Amaranth](https://extensions.blender.org/add-ons/amaranth/) : Studio productivity tweaks, render helpers, and UI shortcuts maintained by Blender Studio. ![][gpl]
-    - [Screencast-Keys](https://extensions.blender.org/add-ons/screencast-keys/) : Displays keyboard and mouse inputs on-screen for tutorials and demos. [![][repo]](https://github.com/nutti/Screencast-Keys)
-    - [Node Pie](https://extensions.blender.org/add-ons/nodepie/) : Fast pie menu for searching and adding new nodes in the Shader and Geometry Node editors. [![][repo]](https://github.com/strike-digital/node_pie)
+    - [Screencast-Keys](https://extensions.blender.org/add-ons/screencast-keys/) : Displays keyboard and mouse inputs on-screen for tutorials and demos. [![][repo]](https://github.com/nutti/Screencast-Keys) ![][gpl]
+    - [Node Pie](https://extensions.blender.org/add-ons/nodepie/) : Fast pie menu for searching and adding new nodes in the Shader and Geometry Node editors. [![][repo]](https://github.com/strike-digital/node_pie) ![][gpl]
     - [NodeToPython](https://extensions.blender.org/add-ons/node-to-python/) : Converts Geometry, Shader, and Compositing node trees into clean, reusable Python scripts and add-ons. [![][repo]](https://github.com/BrendanParmer/NodeToPython) [![][mit]](https://github.com/BrendanParmer/NodeToPython/blob/main/LICENSE)
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
@@ -374,7 +374,7 @@
 
 - [ComfyUI-BlenderAI-node](https://github.com/AIGODLIKE/ComfyUI-BlenderAI-node) : Popular node-based ComfyUI integration inside Blender for AI model generation, texture enhancement, and AI-assisted rendering. ![][gpl]
 - [BlenderAIStudio](https://github.com/AIGODLIKE/BlenderAIStudio) : Next-generation AI workflow studio add-on for Blender built on the Addon UI-Forge framework by AIGODLIKE. ![][gpl]
-- [ComfyUI-Blender](https://github.com/alexisrolland/ComfyUI-Blender) : Blender add-on to run ComfyUI workflows directly inside Blender for AI texture, image, and 3D asset generation.
+- [ComfyUI-Blender](https://github.com/alexisrolland/ComfyUI-Blender) : Blender add-on to run ComfyUI workflows directly inside Blender for AI texture, image, and 3D asset generation. ![][gpl]
 - [Scenario for Blender](https://github.com/scenario-labs/blender-plugin) : AI image, video, 3D, and PBR material generation in the viewport, plus a local MCP server for agents. ![][gpl]
 - [fal.ai for Blender](https://github.com/fal-ai/fal-blender-extension) : Official Blender 4.2+ extension from fal.ai integrating Text/Image-to-3D (Meshy, Hunyuan3D, Tripo, Rodin), PBR material synthesis, AI rendering, video, and audio workflows into the 3D Viewport and VSE (requires fal.ai API key). ![][gpl]
 - [UniRig](https://github.com/VAST-AI-Research/UniRig) : Universal AI automatic skeletal rigging and skinning framework (SIGGRAPH 2025) by Tsinghua & VAST with Blender workflow and VRM add-on integration. ![][mit]
@@ -389,7 +389,7 @@
 - [trompe](https://github.com/patch-gg/trompe) : Textures entire UV-mapped `.glb` game levels from a gray blockout by planning walkable cameras, painting views with image models, projecting back onto geometry, and baking albedo maps.
 - [Potemkin 3D](https://github.com/wrong-nebula/potemkin3D) : Extends [trompe](https://github.com/patch-gg/trompe) with automatic `xatlas` UV unwrapping, SAM/MoGe seam and geometry checks, surface relief, KTX2 GLB export, an MCP server, and Blender `dcc-sync`.
 - [Dream Textures](https://github.com/carson-katri/dream-textures) : Stable Diffusion built-in to the Blender shader editor, image editor, and compositor. ![][gpl]
-- [AI Render](https://github.com/benrugg/AI-Render) : Stable Diffusion in Blender. This add-on renders an AI generated image based on a text prompt and your scene.
+- [AI Render](https://github.com/benrugg/AI-Render) : Stable Diffusion in Blender. This add-on renders an AI generated image based on a text prompt and your scene. ![][mit]
 - [Pallaidium](https://github.com/tin2tin/Pallaidium) : Generative AI movie studio integrated into the Blender Video Sequence Editor (VSE) for text, image, audio, and video generation. ![][gpl]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
@@ -398,7 +398,7 @@
 
 - Synthetic Data & Vision AI:
     - [BlenderProc](https://github.com/DLR-RM/BlenderProc) : A procedural Blender pipeline for photorealistic training image generation. ![][gpl]
-    - [BlenderSynth](https://github.com/OllieBoyne/BlenderSynth) : Blender scripting for generating synthetic datasets at scale.
+    - [BlenderSynth](https://github.com/OllieBoyne/BlenderSynth) : Blender scripting for generating synthetic datasets at scale. ![][mit]
     - [Kubric](https://github.com/google-research/kubric) : Data generation pipeline by Google Research for creating semi-realistic synthetic multi-object videos with rich ground-truth annotations using Blender and PyBullet.
     - [SceneWeaver](https://github.com/Scene-Weaver/SceneWeaver) : NeurIPS 2025 extensible, self-reflective agent framework for all-in-one 3D scene synthesis built on Infinigen and Blender.
 - Benchmarks & Prompts:
@@ -406,7 +406,7 @@
     - [BlenderGym](https://github.com/richard-guyunqi/BlenderGym-Open) : CVPR VLM benchmark evaluating code-based 3D graphics editing in Blender across 245 scenes (procedural geometry, lighting, materials, blend shapes, and placement).
     - [BlenderAlchemy](https://github.com/ianhuang0630/BlenderAlchemyOfficial) : ECCV 2024 Stanford research framework treating VLM-driven 3D Blender scene edits as iterative visual programs.
     - [Blender AI Arena](https://blenderai.org/) : Community-driven benchmark, prompt sets, and blind Elo/Glicko-2 leaderboard comparing 3D generative AI models and agents in Blender.
-    - [Awesome Astra Prompts](https://github.com/TripoGrowthLab/awesome-astra-prompts) : Curated 3D prompt collection and examples for generative AI models, games, and Blender scenes.
+    - [Awesome Astra Prompts](https://github.com/TripoGrowthLab/awesome-astra-prompts) : Curated 3D prompt collection and examples for generative AI models, games, and Blender scenes. ![][mit]
     - [Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts) : Pairs Blender scene and animation prompts with render previews and links to the original creators. ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
@@ -622,12 +622,12 @@
 
 - CAD, Modeling & Blockout:
     - [Plasticity](https://www.plasticity.xyz/) 💰 : NURBS modeling CAD tool built for concept artists and hard-surface workflows alongside Blender. [![][repo]](https://github.com/nkallen/plasticity)
-    - [FreeCAD](https://www.freecad.org/) : Open-source parametric 3D CAD modeler suitable for precision mechanical parts and 3D printing exported to Blender. [![][repo]](https://github.com/FreeCAD/FreeCAD)
+    - [FreeCAD](https://www.freecad.org/) : Open-source parametric 3D CAD modeler suitable for precision mechanical parts and 3D printing exported to Blender. [![][repo]](https://github.com/FreeCAD/FreeCAD) ![][gpl]
     - [Blockbench](https://blockbench.net/) : Open-source low-poly and pixel-textured 3D model editor with native glTF/OBJ workflows for Blender and game engines. [![][repo]](https://github.com/JannisX11/blockbench) ![][gpl]
     - [TrenchBroom](https://trenchbroom.github.io/) : Open-source brush-based 3D level editor widely used for fast architectural blockouts and indie game environments exported to Blender. [![][repo]](https://github.com/TrenchBroom/TrenchBroom) ![][gpl]
     - [Sweet Home 3D](https://www.sweethome3d.com/) : Free interior design application for drawing floor plans, arranging furniture, and exporting 3D room layouts. [![][repo]](https://sourceforge.net/projects/sweethome3d/files/)
 - Mesh Processing, Retopology & Voxels:
-    - [MeshLab](https://www.meshlab.net/) : Open-source system for processing, cleaning, and converting 3D triangular meshes. [![][repo]](https://github.com/cnr-isti-vclab/meshlab)
+    - [MeshLab](https://www.meshlab.net/) : Open-source system for processing, cleaning, and converting 3D triangular meshes. [![][repo]](https://github.com/cnr-isti-vclab/meshlab) ![][gpl]
     - [CloudCompare](https://www.cloudcompare.org/) : Open-source 3D point-cloud and triangular mesh processing suite for scan alignment, inspection, and decimation. [![][repo]](https://github.com/CloudCompare/CloudCompare) ![][gpl]
     - [Instant Meshes](https://github.com/wjakob/instant-meshes) : Interactive field-aligned quad/triangle remeshing tool.
     - [MagicaVoxel](https://ephtracy.github.io/index.html?page=mv_main) : Free lightweight 8-bit voxel art editor and GPU-based interactive path-tracing renderer.
@@ -649,28 +649,28 @@
 
 - Reference Boards & Media Review:
     - [PureRef](https://www.pureref.com/) : Simple way to view and organize your reference images.
-    - [Allusion](https://allusion-app.github.io/) : Organizer for your entire collection of references, inspiration and any other kinds of images. [![][repo]](https://github.com/allusion-app/Allusion)
-    - [Connecter](https://connecterapp.com/) : Free visual digital asset management (DAM) desktop application for 3D models, materials, and AEC libraries.
+    - [Allusion](https://allusion-app.github.io/) : Organizer for your entire collection of references, inspiration and any other kinds of images. [![][repo]](https://github.com/allusion-app/Allusion) ![][gpl]
+    - [Connecter](https://connecterapp.com/) 💰 : Visual digital asset management (DAM) desktop application for 3D models, materials, and AEC libraries.
     - [DJV](https://grizzlypeak3d.github.io/DJV/) : Professional image sequence, media review software for VFX, animation, and film production. [![][repo]](https://github.com/grizzlypeak3d/DJV)
     - [Exr-IO](https://www.exr-io.com/) : Robust and exact solution for dealing with multi-layer EXR pictures. It supports Cryptomatte.
     - [GameTextureViewer](https://jangafx.com/software/gametextureviewer/) : Fast, reliable, and simple tool for artists to preview textures and sprite sheet animations on the fly.
 - Shaders, Particles & 3D Viewers:
-    - [SHADERed](https://github.com/dfranx/SHADERed) : Lightweight tool for creating and testing HLSL and GLSL shaders.
+    - [SHADERed](https://github.com/dfranx/SHADERed) : Lightweight tool for creating and testing HLSL and GLSL shaders. ![][mit]
     - [CineShader](https://cineshader.com/editor) : CineShader is a real-time 3D shader visualiser. It leverages the _Shadertoy_ API to bring thousands of existing shader artworks into a cinematic 3D environment.
     - [GLSL Studies](https://github.com/gokayfem/glsl-studies) : Collection of 454 procedural graphics studies in GLSL ES 3.00 / WebGL2 covering cloth, fur, terrain, volumes, optics, and surface wear with shader source and rendered previews. ![][mit]
     - [Light Tracer Render](https://lighttracer.org/) : Provides you with everything you need to create photorealistic renderings interactively, in both desktop Web browsers and Windows application.
-    - [Effekseer](https://effekseer.github.io/en/) : Open source particle effect creating tool.
+    - [Effekseer](https://effekseer.github.io/en/) : Open source particle effect creating tool. ![][mit]
     - [Particle Illusion](https://borisfx.com/products/particle-illusion/) : Free GPU-accelerated 2D particle generator.
     - [F3D](https://f3d.app) : Fast and minimalist open source cross-platform 3D viewer. Support many fileformats and rendering style. [![][repo]](https://github.com/f3d-app/f3d)
-    - [Processing](https://processing.org/) : Flexible software sketchbook and a language for learning how to code within the context of the visual arts. [![][repo]](https://github.com/processing/processing)
+    - [Processing](https://processing.org/) : Flexible software sketchbook and a language for learning how to code within the context of the visual arts. [![][repo]](https://github.com/processing/processing) ![][gpl]
 - Blender Tools & Custom Builds:
     - [Goo Engine](https://github.com/dillongoostudios/goo-engine) : Custom open-source build of Blender by DillonGoo Studios tailored for 3D anime and Non-Photorealistic Rendering (NPR). ![][gpl]
     - [UPBGE](https://upbge.org/) : Open-source standalone 3D game engine forked from Blender and distributed as a custom Blender build. [![][repo]](https://github.com/UPBGE/upbge)
     - [Bforartists](https://www.bforartists.de/) : Open-source Blender fork focused on streamlined UI ergonomics, menus, and discoverable workflows. [![][repo]](https://github.com/Bforartists/Bforartists)
-    - [BlenderUpdater](https://github.com/overmindstudios/BlenderUpdater) : Download and install nightly builds with one click.
+    - [BlenderUpdater](https://github.com/overmindstudios/BlenderUpdater) : Download and install nightly builds with one click. ![][gpl]
     - [BlenderUpdaterCLI](https://github.com/overmindstudios/BlenderUpdaterCLI) : Command line version of BlenderUpdater.
-    - [Blender Launcher V2](https://github.com/Victor-IX/Blender-Launcher-V2) : Standalone client for managing official builds of Blender.
-    - [Blender Manager](https://github.com/verlorengest/BlenderManager) : Auto-Update, Project Management and Time Tracking, Addon Control, Version Handling, Render Management, and More.
+    - [Blender Launcher V2](https://github.com/Victor-IX/Blender-Launcher-V2) : Standalone client for managing official builds of Blender. ![][gpl]
+    - [Blender Manager](https://github.com/verlorengest/BlenderManager) : Auto-Update, Project Management and Time Tracking, Addon Control, Version Handling, Render Management, and More. ![][nc]
     - [Sheep it Render Farm](https://www.sheepit-renderfarm.com/) : Free distributed render farm for Blender.
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>

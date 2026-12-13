@@ -1,0 +1,307 @@
+3dgs-render-by-kiri-engine:
+  blender:
+    value:
+      min: '5.1'
+    source: https://github.com/Kiri-Innovation/3dgs-render-blender-addon/blob/HEAD/blender_manifest.toml
+    quote: blender_version_min = "5.1.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/Kiri-Innovation/3dgs-render-blender-addon/blob/HEAD/README.md
+    quote: Download the packaged add-on `.zip` from **Assets**. Do not extract it.
+    checked: '2026-12-13'
+    confidence: high
+batex:
+  blender:
+    value:
+      min: '2.80'
+    source: https://github.com/jayanam/batex/blob/HEAD/__init__.py
+    quote: '"blender" : (2, 80, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: zip
+    source: https://github.com/jayanam/batex/blob/HEAD/README.md
+    quote: 'Download zip file: https://github.com/jayanam/batex/archive/master.zip'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://api.github.com/repos/jayanam/batex
+    quote: '"spdx_id":"GPL-3.0"'
+    checked: '2026-12-13'
+    confidence: high
+blendergis:
+  blender:
+    value:
+      min: '2.83'
+    source: https://github.com/domlysz/BlenderGIS/blob/HEAD/README.md
+    quote: 'Blender minimum version required : v2.83'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/domlysz/BlenderGIS/wiki/Install-and-usage
+    quote: Download source archive from latest release.
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://github.com/domlysz/BlenderGIS/blob/HEAD/LICENSE
+    quote: GNU GENERAL PUBLIC LICENSE Version 3
+    checked: '2026-12-13'
+    confidence: medium
+blenderkitti:
+  agent:
+    value:
+      cli: true
+      python_api: true
+      headless: true
+    source: https://github.com/risteon/blender_kitti/blob/HEAD/pyproject.toml
+    quote: blender_kitti_render = "blender_kitti.cli:render"
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '4.5'
+    source: https://github.com/risteon/blender_kitti/blob/HEAD/pyproject.toml
+    quote: '"bpy>=4.5.3",'
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: pip
+    source: https://github.com/risteon/blender_kitti/blob/HEAD/pyproject.toml
+    quote: name = "blender_kitti"
+    checked: '2026-12-13'
+    confidence: medium
+daz-to-blender-bridge:
+  blender:
+    value:
+      min: '2.80'
+    source: https://www.daz3d.com/daz-to-blender-bridge
+    quote: 'Supported Blender Versions: 2.80-2.83'
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: other
+    source: https://www.daz3d.com/daz-to-blender-bridge
+    quote: 'Install Types: DIM'
+    checked: '2026-12-13'
+    confidence: medium
+export-object-dimensions:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/export-object-dimensions/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/export-object-dimensions/"'
+    checked: '2026-12-13'
+    confidence: high
+export-paper-model-from-blender:
+  blender:
+    value:
+      min: '5.0'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"5.0.0","website":"https://extensions.blender.org/add-ons/export-paper-model/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/export-paper-model/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"AdamDominec","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+gauss-cannon:
+  blender:
+    value:
+      min: '5.0'
+    source: https://github.com/warpgatelabs/gauss-cannon/blob/HEAD/addon/blender_manifest.toml
+    quote: blender_version_min = "5.0.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/warpgatelabs/gauss-cannon/blob/HEAD/README.md
+    quote: Download the latest release from [GitHub Releases]
+    checked: '2026-12-13'
+    confidence: high
+gaussian-splat-to-nodes:
+  agent:
+    value:
+      cli: true
+      python_api: true
+      headless: true
+    source: https://github.com/gokayfem/gaussian-splat-to-blender-nodes/blob/HEAD/README.md
+    quote: blender -b --factory-startup --python-exit-code 1
+    checked: '2026-12-13'
+    confidence: medium
+  blender:
+    value:
+      min: '5.0'
+    source: https://github.com/gokayfem/gaussian-splat-to-blender-nodes/blob/HEAD/README.md
+    quote: Requires **Python 3.10+** and **Blender 5.0+**.
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: other
+    source: https://github.com/gokayfem/gaussian-splat-to-blender-nodes/blob/HEAD/README.md
+    quote: npx skills add gokayfem/gaussian-splat-to-blender-nodes
+    checked: '2026-12-13'
+    confidence: high
+libsm64-blender:
+  blender:
+    value:
+      min: '2.80'
+    source: https://github.com/libsm64/libsm64-blender/blob/HEAD/__init__.py
+    quote: '"blender" : (2, 80, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/libsm64/libsm64-blender/blob/HEAD/README.md
+    quote: Download the latest release zip [from here]
+    checked: '2026-12-13'
+    confidence: high
+maps-models-importer:
+  blender:
+    value:
+      min: '4.1'
+    source: https://github.com/eliemichel/MapsModelsImporter/blob/HEAD/blender/MapsModelsImporter/__init__.py
+    quote: '"blender": (4, 1, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/eliemichel/MapsModelsImporter/blob/HEAD/README.md
+    quote: Download a [release](https://github.com/eliemichel/MapsModelsImporter/releases)
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://github.com/eliemichel/MapsModelsImporter/blob/HEAD/LICENSE
+    quote: GNU GENERAL PUBLIC LICENSE Version 3
+    checked: '2026-12-13'
+    confidence: medium
+multi-user:
+  blender:
+    value:
+      min: '4.5'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.5.0","website":"https://extensions.blender.org/add-ons/multi-user/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/multi-user/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"slumber","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+needle-engine:
+  agent:
+    value:
+      mcp: true
+    source: https://engine.needle.tools/docs/blender/
+    quote: through Needle MCP
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: zip
+    source: https://engine.needle.tools/docs/blender/
+    quote: Choose the downloaded .zip file
+    checked: '2026-12-13'
+    confidence: medium
+ogc-3d-tiles-streaming:
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/Iconem/blender_ogc3dtiles/blob/HEAD/src/blender_ogc3dtiles/blender_manifest.toml
+    quote: blender_version_min = "4.2.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/Iconem/blender_ogc3dtiles/blob/HEAD/README.md
+    quote: https://github.com/Iconem/blender_ogc3dtiles/releases/latest/download/index.json
+    checked: '2026-12-13'
+    confidence: medium
+openskp-import-export:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.4","website":"https://extensions.blender.org/add-ons/openskp-import-export/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/openskp-import-export/"'
+    checked: '2026-12-13'
+    confidence: high
+photogrammetry-importer:
+  blender:
+    value:
+      min: '5.0'
+    source: https://github.com/SBCV/Blender-Addon-Photogrammetry-Importer/blob/HEAD/README.md
+    quote: latest release of the addon is currently compatible with **Blender 5.0.2 onwards**
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: mit
+    source: https://github.com/SBCV/Blender-Addon-Photogrammetry-Importer/blob/HEAD/LICENSE
+    quote: MIT License
+    checked: '2026-12-13'
+    confidence: high
+sketchfab-blender-addon:
+  install:
+    value: github-release
+    source: https://github.com/sketchfab/blender-plugin/blob/HEAD/README.md
+    quote: Download the **sketchfab-plugin-X-Y-Z.zip** asset from the [latest release]
+    checked: '2026-12-13'
+    confidence: high
+verge3d:
+  blender:
+    value:
+      min: '4.5'
+    source: https://www.soft8soft.com/get-verge3d/
+    quote: Verge3D works with Blender 4.5-5.3
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: zip
+    source: https://www.soft8soft.com/get-verge3d/
+    quote: Verge3D 4.14.1 (Windows) Verge3D 4.14.1 (macOS) Verge3D 4.14.1 (Linux)
+    checked: '2026-12-13'
+    confidence: medium
+vrm-add-on-for-blender:
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/saturday06/VRM-Addon-for-Blender/blob/HEAD/src/io_scene_vrm/blender_manifest.toml
+    quote: blender_version_min = "4.2.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/vrm/"'
+    checked: '2026-12-13'
+    confidence: high

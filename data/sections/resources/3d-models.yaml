@@ -17,6 +17,8 @@ entries:
       zh: 是每个人的免费高质量3D资产资源。这里的所有模型都是CC0。
     license: zero
     license_url: https://polyhaven.com/license
+    tags:
+    - game-assets
     added: '2021-09-04'
   - id: thebasemeshcom
     title: TheBaseMesh.com
@@ -25,6 +27,9 @@ entries:
       en: A public library of over 600+ base meshes. All assets are real world scale and come unwrapped.
       zh: 一个公共图书馆，拥有600多个基础网格。所有资产都是现实世界规模，并附带展开。
     license: zero
+    tags:
+    - modeling
+    - character-creation
     added: '2022-11-11'
   - id: kenney-3d-assets
     title: Kenney 3D Assets
@@ -33,6 +38,8 @@ entries:
       en: Hundreds of clean CC0 low-poly and game-ready 3D models ready for Blender and game engines.
       zh: 数百款干净整洁的 CC0 低多边形和游戏就绪 3D 模型库，可直接用于 Blender 与游戏引擎。
     license: zero
+    tags:
+    - game-assets
     added: '2026-11-18'
   - id: blender-boom
     title: Blender Boom
@@ -51,6 +58,8 @@ entries:
       zh: 高级质量的3D模型和场景。
     license: zero
     license_url: https://academy.chocofur.com/p/chocofur-license-agreement
+    tags:
+    - architecture
     added: '2020-06-25'
   - id: greeble-town
     title: Greeble Town
@@ -58,6 +67,8 @@ entries:
     description:
       en: Free premium quality sci-fi greebles hardsurface kitbash 3D assets.
       zh: 免费的高品质科幻细节 (Greebles) 硬表面 Kitbash 3D 资产库。
+    tags:
+    - hard-surface
     added: '2026-10-31'
   - id: poly-pizza
     title: Poly Pizza
@@ -65,6 +76,8 @@ entries:
     description:
       en: Free CC0 and Creative Commons low-poly 3D models ready for Blender, games, and rapid prototyping.
       zh: 免费的 CC0 与知识共享（Creative Commons）低多边形 3D 模型库，适用于 Blender、游戏开发与快速原型设计。
+    tags:
+    - game-assets
     added: '2022-04-29'
   - id: rigmodels
     title: Rigmodels
@@ -72,6 +85,9 @@ entries:
     description:
       en: Free rigged, animated and low poly models
       zh: 免费绑定、动画和低多边形模型
+    tags:
+    - rigging
+    - game-assets
     added: '2020-01-20'
   - id: nasa-3d-resources
     title: NASA-3D-Resources
@@ -80,6 +96,8 @@ entries:
       en: Growing collection of free 3D models, spacecraft, terrain scans, and textures from NASA.
       zh: NASA 官方开源与免费 3D 模型、航天器、地形扫描与纹理合集。
     repo: https://github.com/nasa/NASA-3D-Resources
+    tags:
+    - terrain
     added: '2020-01-20'
   - id: patch-toolbox
     title: Patch Toolbox
@@ -87,6 +105,9 @@ entries:
     description:
       en: Searchable library of 50,000+ free, open-source game-ready 3D models, textures, and rigged characters accessible via web, CLI, and MCP.
       zh: 聚合 50,000+ 免费开源游戏级 3D 模型、贴图与带骨骼角色的可检索资产库，支持网页、CLI 与 MCP 访问。
+    tags:
+    - game-assets
+    - mcp-server
     added: '2026-11-19'
   - id: polyfork
     title: Polyfork
@@ -94,6 +115,9 @@ entries:
     description:
       en: Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server.
       zh: 包含 3,600+ 免费参数化低多边形 3D 模型与主题套件的资源库（可商用、免署名），支持浏览器内调色/变形、GLB/FBX/USDZ 导出与 MCP 服务器。
+    tags:
+    - game-assets
+    - mcp-server
     added: '2026-11-30'
   - id: grab3d
     title: Grab3D
@@ -103,6 +127,9 @@ entries:
       zh: 3,000+ CC0 3D 模型，提供 `.blend`、GLB、FBX、OBJ 与 USDZ 下载，包含统一风格和比例的主题套件及 90 个已绑定角色；部分高精度模型由 3D AI 生成并在 Blender 中手工清理。
     license: zero
     license_url: https://grab3d.com/license/
+    tags:
+    - character-creation
+    - game-assets
     added: '2026-12-08'
   - id: mint-free-3d-models
     title: Mint Free 3D Models
@@ -112,6 +139,9 @@ entries:
       zh: 涵盖 38 个类别的 8,500+ 免费 CC0 GLB 3D 模型库，提供浏览器预览、三角面数标注、免账号直链下载与公开 GitHub 目录。
     repo: https://github.com/mintdotgg/free-3d-models
     license: zero
+    tags:
+    - game-assets
+    - web-3d
     added: '2026-12-08'
 - id: marketplaces-mixed-license-hubs
   group:
@@ -124,6 +154,9 @@ entries:
     description:
       en: Epic Games' unified 3D marketplace featuring the entire permanently free Quixel Megascans library alongside free and commercial assets for Blender and other DCC tools.
       zh: Epic Games 旗下统一 3D 资产市场，提供完整的永久免费 Quixel Megascans 扫描库及各类免费与商用 Blender 资产。
+    tags:
+    - materials
+    - photogrammetry
     added: '2026-11-18'
   - id: sofa3d-furniture-models
     title: Sofa3D Furniture Models
@@ -132,6 +165,8 @@ entries:
       en: Download furniture and decor models with real-world dimensions in GLB or OBJ. Model pages identify CC0 or CC BY 4.0 terms and attribution.
       zh: 按真实世界尺寸提供 GLB 或 OBJ 格式的家具与装饰 3D 模型下载，模型页明确标注 CC0 或 CC BY 4.0 协议及署名要求。
     license: cc
+    tags:
+    - architecture
     added: '2026-12-03'
   - id: sketchfab
     title: Sketchfab
@@ -169,6 +204,8 @@ entries:
     description:
       en: Free GLB models and Blender sources where supplied, with browser previews. AI-assisted JadeRealms assets use custom commercial-use terms; other collections retain their CC0 or CC BY licenses. [Licenses](https://3dmodelhub.io/license/)
       zh: 免费 GLB 模型及附带的 Blender 源文件，提供浏览器预览；AI 辅助制作的 JadeRealms 资产采用自定义商用条款，其余合集保留其 CC0 或 CC BY 协议。[协议说明](https://3dmodelhub.io/license/)
+    tags:
+    - ai-generation
     added: '2026-11-30'
   - id: 3d-warehouse
     title: 3D Warehouse
@@ -176,6 +213,9 @@ entries:
     description:
       en: Download sketchup models.
       zh: 下载sketchup模型。
+    tags:
+    - architecture
+    - cad
     added: '2020-01-20'
   - id: renderhub-free
     title: RenderHub/free
@@ -183,6 +223,8 @@ entries:
     description:
       en: Daz Content, 3D models, textures and materials.
       zh: Daz内容、3D模型、纹理和材质。
+    tags:
+    - materials
     added: '2020-08-12'
   - id: flyingarchitecture
     title: FlyingArchitecture
@@ -190,6 +232,8 @@ entries:
     description:
       en: Is both an architectural visualizations studio as well as an online store dedicated to 3D models, scenes, materials and tutorials.
       zh: 既是一个建筑可视化工作室，也是一个专门提供3D模型、场景、材质和教程的在线商店。
+    tags:
+    - architecture
     added: '2020-08-12'
   - id: kitbash3d
     title: KitBash3d
@@ -198,6 +242,9 @@ entries:
     description:
       en: 'Makes premium 3D assets for VFX, concept art and design. Their 3D model kits have immediately been adopted by the industry''s top artists, studios. _Get [Mini Kit: Neo City](https://kitbash3d.com/collections/kits/products/mini-kit-neo-city)_ for free.'
       zh: '为VFX、概念艺术和设计制作高级3D资产。他们的3D模型套件已被行业顶级艺术家和工作室采用。_免费获取[Mini Kit: Neo City](https://kitbash3d.com/collections/kits/products/mini-kit-neo-city)_。'
+    tags:
+    - hard-surface
+    - architecture
     added: '2020-01-20'
 - id: scanned-models
   group:
@@ -211,6 +258,9 @@ entries:
       en: CC0 Photoscan Library from Smithsonian. [(Collections)](https://3d.si.edu/collections)
       zh: 史密森尼的CC0 PhotoScan库。[(集合)](https://3d.si.edu/collections)
     license: zero
+    tags:
+    - photogrammetry
+    - 3d-scanning
     added: '2020-03-20'
   - id: three-d-scans
     title: Three D Scans
@@ -220,6 +270,9 @@ entries:
       zh: 免费的3D扫描.stl，无版权限制。
     license: cc
     license_url: https://threedscans.com/info/
+    tags:
+    - 3d-scanning
+    - 3d-printing
     added: '2020-08-30'
   - id: scan-the-world
     title: Scan the World
@@ -227,6 +280,9 @@ entries:
     description:
       en: Ambitious community-built initiative whose mission is to share 3D printable sculpture and cultural artefacts using democratised 3D scanning technologies, producing an extensive ecosystem of free to download digital cultural heritage. [[mixed license]](https://www.myminifactory.com/scantheworld/faq/#licensing)
       zh: 是一个雄心勃勃的社区建设倡议，其使命是使用民主化的3D扫描技术分享3D可打印雕塑和文化艺术品，产生一个免费下载的数字文化遗产的广泛生态系统。[(混合许可)](https://www.myminifactory.com/scantheworld/faq/#licensing)
+    tags:
+    - 3d-scanning
+    - 3d-printing
     added: '2020-01-20'
   - id: artec-3d
     title: Artec 3D
@@ -235,6 +291,8 @@ entries:
       en: Download high resolution 3D scans for free.
       zh: 下载高分辨率3D扫描，免费。
     license: by
+    tags:
+    - 3d-scanning
     added: '2020-01-20'
   - id: featured-free-scan-collections
     kind: collection
@@ -265,6 +323,8 @@ entries:
     description:
       en: Famous benchmark and research 3D meshes.
       zh: 经典的计算机图形学基准测试网格。
+    tags:
+    - benchmark
     added: '2020-06-25'
   - id: quaterniuss-ultimate-low-poly-models-first-anima
     kind: collection
@@ -334,6 +394,9 @@ entries:
     description:
       en: Free EmberGen VDB fire, smoke, and explosion sequences ready to import into Blender.
       zh: 免费 EmberGen VDB 火焰、烟雾与爆炸序列，可直接导入 Blender。
+    tags:
+    - fluids
+    - vfx
     added: '2020-03-13'
   - id: openvdb-sample-models
     title: OpenVDB Sample Models
@@ -341,6 +404,8 @@ entries:
     description:
       en: Official OpenVDB reference volumetric meshes and simulation datasets.
       zh: OpenVDB 官方参考体积网格与仿真数据集。
+    tags:
+    - fluids
     added: '2020-03-13'
   - id: disney-animation-clouds
     title: Disney Animation Clouds
@@ -348,6 +413,9 @@ entries:
     description:
       en: Production volumetric cloud VDB datasets released by Walt Disney Animation Studios.
       zh: 华特迪士尼动画工作室发布的电影级体积云 VDB 数据集。
+    tags:
+    - fluids
+    - vfx
     added: '2021-10-01'
   - id: community-vdb-clouds
     kind: collection

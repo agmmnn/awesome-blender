@@ -1,0 +1,21 @@
+armorpaint:
+  install:
+    value: standalone
+    source: https://github.com/armory3d/armorpaint
+    quote: 3D PBR texture painting
+    checked: '2026-12-13'
+    confidence: medium
+material-maker:
+  install:
+    value: standalone
+    source: https://github.com/RodZill4/material-maker
+    quote: A procedural textures authoring and 3D model painting tool based on the Godot game engine
+    checked: '2026-12-13'
+    confidence: medium
+materialize:
+  install:
+    value: standalone
+    source: https://github.com/BoundingBoxSoftware/Materialize
+    quote: program for converting images to materials for use in video games
+    checked: '2026-12-13'
+    confidence: medium

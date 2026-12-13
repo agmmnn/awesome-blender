@@ -16,6 +16,14 @@ entries:
       en: Motion-graphics toolset for offset animations and multi-object timing in Blender.
       zh: 面向动态图形的 Blender 偏移动画与多对象时间错帧工具集。
     repo: https://github.com/mrachinskiy/commotion
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.4'
+    tags:
+    - animation
+    - vfx
+    - workflow
     added: '2020-01-20'
   - id: animax
     title: Animax
@@ -24,6 +32,14 @@ entries:
     description:
       en: Procedural animation system for animating large object arrays and effects.
       zh: 适合批量多对象阵列与特效驱动的程序化动画系统。
+    license: gpl
+    install: marketplace
+    blender:
+      min: '2.79'
+    tags:
+    - procedural
+    - animation
+    - particles
     added: '2020-01-20'
   - id: coa-tools
     title: COA Tools
@@ -31,6 +47,17 @@ entries:
     description:
       en: 2D cutout animation suite offering a Spine/Spriter-style rigged sprite workflow inside Blender.
       zh: 2D 剪纸动画套件，在 Blender 内提供类似 Spine 或 Spriter 的骨骼精灵动画流程。
+    license: gpl
+    install: zip
+    blender:
+      min: '4.0'
+    tags:
+    - rigging
+    - animation
+    - 2d-animation
+    - import-export
+    engines:
+    - godot
     added: '2020-01-20'
   - id: stop-mo
     title: Stop-Mo
@@ -38,6 +65,14 @@ entries:
     description:
       en: Transforms animations into a hand-crafted stop-motion look with stepped timing controls.
       zh: 通过步进定时控制将常规动画转化为手工质感定格动画风格。
+    license: gpl
+    install: marketplace
+    blender:
+      min: '3.4'
+    tags:
+    - animation
+    - npr
+    - workflow
     added: '2023-05-01'
   - id: blender-nla-midi-copier
     title: Blender NLA Midi Copier
@@ -46,6 +81,13 @@ entries:
       en: Creates MIDI-driven animations directly inside Blender's Nonlinear Animation (NLA) editor.
       zh: 直接在非线性动画 (NLA) 视图中创建由 MIDI 音乐驱动的动画关键帧。
     repo: https://github.com/Cornerback24/Blender-NLA-Midi-Copier
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - animation
+    - workflow
     added: '2021-04-26'
 - id: rigging
   group:
@@ -60,6 +102,13 @@ entries:
       zh: Blender Studio 官方推出的电影级 Rigify 功能集与绑定生成器。
     repo: https://projects.blender.org/extensions/cloudrig
     license: gpl
+    install: extensions
+    blender:
+      min: '5.0'
+    tags:
+    - character-creation
+    - rigging
+    - animation
     added: '2026-11-01'
   - id: blenrig
     title: BlenRig
@@ -69,6 +118,13 @@ entries:
       zh: 自动绑定与蒙皮系统，提供包含高级面部控制系统在内的电影级角色绑定。
     market: https://superhivemarket.com/products/blenrig
     license: gpl
+    install: zip
+    blender:
+      min: '5.0'
+    tags:
+    - character-creation
+    - rigging
+    - facial-animation
     added: '2023-04-15'
   - id: rig-on-the-fly
     title: Rig on the Fly
@@ -76,6 +132,13 @@ entries:
     description:
       en: Rig on the Fly is a Blender dynamic rigging tool used to simplify and speed up animation workflow.
       zh: Rig on the Fly是一个Blender动态绑定工具，用于简化和加快动画工作流程。
+    license: mit
+    install: zip
+    blender:
+      min: '4.2'
+    tags:
+    - rigging
+    - animation
     added: '2020-11-13'
   - id: auto-rig-pro
     title: Auto-Rig Pro
@@ -84,6 +147,19 @@ entries:
     description:
       en: Auto-Rig Pro is an addon for Blender to rig characters, retarget animations, and provide Fbx export, with presets for Unity and Unreal Engine.
       zh: Auto-Rig Pro是一个Blender插件，用于绑定角色、重新定位动画，并提供Fbx导出，预设适用于Unity和Unreal Engine。
+    license: gpl
+    install: marketplace
+    blender:
+      min: '2.93'
+    tags:
+    - rigging
+    - retargeting
+    - import-export
+    - game-assets
+    engines:
+    - unity
+    - unreal
+    - godot
     added: '2022-10-30'
   - id: rigacar
     title: Rigacar
@@ -93,6 +169,12 @@ entries:
       zh: 为标准车型快速生成完整的绑定。
     repo: https://github.com/digicreatures/rigacar
     license: gpl
+    blender:
+      min: '2.83'
+    tags:
+    - rigging
+    - animation
+    - game-assets
     added: '2020-01-20'
   - id: wiggle-bones
     title: Wiggle Bones
@@ -100,8 +182,15 @@ entries:
     description:
       en: Jiggle bone implementation for Blender with realistic secondary physics.
       zh: 为 Blender 骨骼添加真实物理次级弹性抖动效果的插件。
-    repo: https://github.com/shteeve3d/blender-wiggle-2
+    repo: https://github.com/Hans-xwh/wiggle-bones
     license: gpl
+    install: extensions
+    blender:
+      min: '4.5'
+    tags:
+    - rigging
+    - animation
+    - physics
     added: '2023-04-15'
   - id: spring-bones
     title: Spring Bones
@@ -109,6 +198,13 @@ entries:
     description:
       en: Blender addon to add spring/bouncy dynamic effect to bones.
       zh: Blender插件，为骨骼添加弹簧/弹性动态效果。
+    install: zip
+    blender:
+      min: '2.8'
+    tags:
+    - rigging
+    - animation
+    - physics
     added: '2023-04-15'
   - id: bone-widget
     title: Bone Widget
@@ -117,4 +213,11 @@ entries:
       en: Blender addon to assist with making custom bone shapes.
       zh: Blender插件，协助制作自定义骨骼形状。
     repo: https://github.com/waylow/boneWidget
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - rigging
+    - animation
     added: '2023-05-01'

@@ -10,6 +10,8 @@ entries:
   description:
     en: Official home of the Blender community for artwork, WIPs, add-ons, and technical support.
     zh: Blender 社区大本营，汇集艺术作品、WIP 展示、插件发布与技术求助。
+  tags:
+  - community
   added: '2020-01-20'
 - id: blendernation
   title: BlenderNation
@@ -17,6 +19,8 @@ entries:
   description:
     en: Daily Blender news, artwork showcases, add-on spotlights, and tutorials.
     zh: Blender 每日新闻、作品精选、插件推荐与教程资讯。
+  tags:
+  - community
   added: '2020-01-20'
 - id: blender-chat
   title: Blender Chat
@@ -24,6 +28,8 @@ entries:
   description:
     en: Official real-time chat server for Blender artists and developers.
     zh: 面向艺术家与开发者的官方实时聊天服务器。
+  tags:
+  - community
   added: '2020-01-20'
 - id: blender-discord
   title: Blender Discord
@@ -31,6 +37,8 @@ entries:
   description:
     en: Community-managed Discord server for help, feedback, and showcases.
     zh: 由社区管理的 Discord 服务器，用于交流、反馈与作品展示。
+  tags:
+  - community
   added: '2020-01-20'
 - id: blender-stack-exchange
   title: Blender Stack Exchange
@@ -38,6 +46,10 @@ entries:
   description:
     en: Q&A forum for Blender modeling, shading, rigging, and Python scripting.
     zh: 专注于 Blender 建模、着色、绑定与 Python 脚本的问答社区。
+  tags:
+  - materials
+  - rigging
+  - scripting
   added: '2020-01-20'
 - id: blender-facebook-group
   title: Blender Facebook Group
@@ -45,6 +57,8 @@ entries:
   description:
     en: Community Facebook group for sharing Blender renders and questions.
     zh: 用于分享 Blender 渲染作品与日常问答的 Facebook 社区小组。
+  tags:
+  - community
   added: '2020-04-26'
 - id: blender-developers
   kind: collection

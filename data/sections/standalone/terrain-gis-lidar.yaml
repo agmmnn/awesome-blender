@@ -15,6 +15,9 @@ entries:
     description:
       en: Freeware terrain creation, heightmap editing, and erosion processing software.
       zh: 免费的地形创建、高度图编辑与侵蚀处理软件。
+    tags:
+    - procedural
+    - terrain
     added: '2020-01-20'
   - id: world-machine
     title: World Machine
@@ -22,6 +25,12 @@ entries:
     description:
       en: Procedural terrain, erosion, heightmap, and mesh generator for games and 3D scenes (free Basic Edition available).
       zh: 面向游戏与 3D 场景的程序化地形、侵蚀、高度图与网格生成软件（提供免费基础版）。
+    install: standalone
+    tags:
+    - procedural
+    - terrain
+    - import-export
+    - game-assets
     added: '2020-01-20'
   - id: terragen
     title: Terragen
@@ -29,6 +38,11 @@ entries:
     description:
       en: Ray-tracing terrain and atmosphere generator (free non-commercial edition available).
       zh: 支持光线追踪的地形与大气环境生成软件（提供免费非商业版）。
+    install: standalone
+    tags:
+    - procedural
+    - terrain
+    - rendering
     added: '2020-01-20'
   - id: world-creator
     title: World Creator
@@ -37,6 +51,11 @@ entries:
     description:
       en: Real-time GPU-accelerated terrain and landscape generator.
       zh: 实时 GPU 加速的地形与地貌景观生成器。
+    install: standalone
+    tags:
+    - procedural
+    - terrain
+    - game-assets
     added: '2020-01-20'
   - id: gaea
     title: Gaea
@@ -44,6 +63,12 @@ entries:
     description:
       en: Node-based terrain and environment design suite for VFX and games (free Community Edition available).
       zh: 面向影视视效与游戏开发的节点式地形与自然环境设计套件（提供免费社区版）。
+    install: standalone
+    tags:
+    - procedural
+    - terrain
+    - vfx
+    - game-assets
     added: '2020-01-20'
   - id: instant-terra
     title: Instant Terra
@@ -51,6 +76,13 @@ entries:
     description:
       en: Real-time node-based terrain generation tool for large worlds, games, and simulations.
       zh: 面向大型开放世界、游戏与仿真的实时节点式地形生成工具。
+    install: standalone
+    tags:
+    - procedural
+    - terrain
+    - game-assets
+    agent:
+      python_api: true
     added: '2020-11-13'
 - id: real-world-dem-lidar-data
   group:
@@ -63,6 +95,11 @@ entries:
     description:
       en: Interactive global grayscale heightmap browser for exporting elevation maps into 3D applications.
       zh: 交互式全球灰度高度图浏览器，可直接导出供 3D 软件使用的高程图。
+    install: web
+    tags:
+    - terrain
+    - gis
+    - import-export
     added: '2020-03-25'
   - id: opentopography
     title: OpenTopography
@@ -70,6 +107,11 @@ entries:
     description:
       en: Collaborative Earth-science portal providing high-resolution LiDAR point clouds and DEM topography datasets.
       zh: 面向地球科学的开放协作数据门户，提供高分辨率 LiDAR 点云与 DEM 地形数据集。
+    install: web
+    tags:
+    - terrain
+    - 3d-scanning
+    - gis
     added: '2020-03-25'
   - id: copernicus-dem-esa
     title: Copernicus DEM - ESA
@@ -77,6 +119,10 @@ entries:
     description:
       en: Global Digital Surface Model (DSM) from the European Space Agency covering terrain, buildings, and vegetation.
       zh: 欧洲航天局（ESA）发布的全球数字表面模型（DSM），涵盖地表地形、建筑与植被。
+    install: web
+    tags:
+    - terrain
+    - gis
     added: '2023-01-30'
   - id: noaa-data-access-viewer
     title: NOAA Data Access Viewer
@@ -84,6 +130,11 @@ entries:
     description:
       en: Search and download coastal LiDAR, aerial imagery, and land-cover datasets.
       zh: 支持按区域检索并下载海岸带 LiDAR 点云、航拍影像与土地覆盖数据。
+    install: web
+    tags:
+    - terrain
+    - 3d-scanning
+    - gis
     added: '2020-11-13'
   - id: usgs-national-map-lidar
     title: USGS National Map & LiDAR
@@ -92,4 +143,9 @@ entries:
       en: U.S. Geological Survey elevation and LiDAR downloader, alongside [Earth Explorer](https://earthexplorer.usgs.gov/) and the browser-based [USGS Entwine Point Cloud Viewer](https://usgs.entwine.io/).
       zh: 美国地质调查局高程与 LiDAR 数据下载门户，另可配合 [Earth Explorer](https://earthexplorer.usgs.gov/) 与网页端 [USGS Entwine 点云查看器](https://usgs.entwine.io/) 使用。
     repo: https://github.com/hobuinc/usgs-lidar
+    install: web
+    tags:
+    - terrain
+    - 3d-scanning
+    - gis
     added: '2026-10-31'

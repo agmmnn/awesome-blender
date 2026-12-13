@@ -9,40 +9,60 @@ entries:
   title: Blender User Manual
   title_zh: Blender 用户手册
   url: https://docs.blender.org/manual/en/latest/
+  tags:
+  - workflow
   added: '2020-01-20'
 - id: blender-donut-tutorial-2025-by-blender-guru
   media: playlist
   title: Blender Donut Tutorial (2025) by Blender Guru
   title_zh: Blender 甜甜圈新手教程 (2025) - Blender Guru
   url: https://www.youtube.com/playlist?list=PLjEaoINr3zgGUwGwXlj9kBe7TrVWNjkyv
+  tags:
+  - modeling
+  - materials
+  - rendering
   added: '2026-11-18'
 - id: learn-blender-5-by-grant-abbitt
   media: playlist
   title: Learn Blender 5 by Grant Abbitt
   title_zh: Learn Blender 5 完整新手教程 - Grant Abbitt
   url: https://www.youtube.com/playlist?list=PLn3ukorJv4vv9_e-htADGsPX9TMaQpHV8
+  tags:
+  - modeling
+  - animation
+  - rendering
   added: '2026-11-18'
 - id: blender-concepts-explained-core-52-lts-by-cg-coo
   media: playlist
   title: Blender Concepts Explained (CORE 5.2 LTS) by CG Cookie
   title_zh: Blender 核心概念详解 (CORE 5.2 LTS) - CG Cookie
   url: https://www.youtube.com/playlist?list=PLNhTACKHnPh0
+  tags:
+  - modeling
+  - workflow
   added: '2026-11-18'
 - id: the-right-way-to-learn-blender-in-2026-by-grant-
   media: video
   title: The Right Way to Learn Blender in 2026 by Grant Abbitt
   title_zh: 2026 年正确学习 Blender 的方式 - Grant Abbitt
   url: https://www.youtube.com/watch?v=R1NuvJlzZuY
+  tags:
+  - workflow
   added: '2026-11-18'
 - id: 5-blender-mistakes-id-never-make-if-i-started-in
   media: video
   title: 5 Blender Mistakes I'd Never Make If I Started in 2026 by BlenderVitals
   title_zh: 2026 年学习 Blender 需避开的 5 个常见错误 - BlenderVitals
   url: https://www.youtube.com/watch?v=xkQG1ij2XRM
+  tags:
+  - workflow
   added: '2026-11-18'
 - id: blender-fundamentals-by-dev-null-productions
   media: doc
   title: Blender Fundamentals by Dev Null Productions
   title_zh: Blender 基础指南 - Dev Null Productions
   url: https://docs.google.com/document/d/1oWYIJWIGyjYJeQ9ZXnwKgS2uFzZ6K8jfILafHJdvg7M
+  tags:
+  - modeling
+  - workflow
   added: '2026-10-31'

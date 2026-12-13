@@ -15,6 +15,9 @@ entries:
     description:
       en: Official benchmark, splash screen, Cycles, EEVEE, and simulation `.blend` demo scenes.
       zh: Blender 官方基准测试、启动画面、Cycles、EEVEE 与物理模拟演示场景。
+    tags:
+    - physics
+    - rendering
     added: '2020-01-20'
   - id: blender-studio-open-movies
     title: Blender Studio Open Movies
@@ -22,6 +25,9 @@ entries:
     description:
       en: Official production `.blend` files, rigs, and open-movie breakdown scenes from Blender Studio.
       zh: Blender Studio 官方开源电影项目的 `.blend` 制作文件、角色绑定与分解场景。
+    tags:
+    - rigging
+    - animation
     added: '2026-11-18'
   - id: blender-open-data
     title: Blender Open Data
@@ -29,6 +35,8 @@ entries:
     description:
       en: Official Cycles and hardware performance benchmark `.blend` scenes and open test database.
       zh: Blender 官方 Cycles 与硬件性能基准测试 `.blend` 场景及公开测试数据库。
+    tags:
+    - rendering
     added: '2026-11-18'
   - id: nvidia-orca
     title: NVIDIA ORCA
@@ -36,6 +44,9 @@ entries:
     description:
       en: Open Research Content Archive hosting large-scale PBR and ray-tracing benchmark scenes such as Amazon Lumberyard Bistro.
       zh: 开放研究内容档案库，提供 Amazon Lumberyard Bistro 等大规模 PBR 与光线追踪基准测试场景。
+    tags:
+    - lighting
+    - rendering
     added: '2026-11-18'
   - id: disney-moana-island-scene
     title: Disney Moana Island Scene
@@ -43,6 +54,10 @@ entries:
     description:
       en: Production OpenUSD Motunui Island dataset released by Walt Disney Animation Studios for large-scale instancing and lighting tests.
       zh: 华特迪士尼动画工作室开源的生产级 OpenUSD《海洋奇缘》岛屿数据集，适合超大规模实例化与光照测试。
+    tags:
+    - lighting
+    - rendering
+    - import-export
     added: '2026-11-18'
 - id: community-blend-libraries
   group:
@@ -55,6 +70,8 @@ entries:
     description:
       en: Curated highlights of free `.blend` models and scenes from the community.
       zh: 汇集来自社区的优质免费 Blender 3D 模型下载。
+    tags:
+    - modeling
     added: '2020-01-20'
   - id: mantissa-resources
     title: Mantissa Resources
@@ -62,6 +79,9 @@ entries:
     description:
       en: Free procedural `.blend` scenes and environment resources.
       zh: 免费程序化 `.blend` 场景与环境资源。
+    tags:
+    - modeling
+    - procedural
     added: '2020-01-20'
   - id: creator-gumroad-libraries
     kind: collection
@@ -85,6 +105,10 @@ entries:
     description:
       en: '[Rain v2](https://studio.blender.org/characters/rain/v2/), [Snow v2](https://studio.blender.org/characters/snow/v2/).'
       zh: '[Rain v2](https://studio.blender.org/characters/rain/v2/), [Snow v2](https://studio.blender.org/characters/snow/v2/)。'
+    tags:
+    - character-creation
+    - rigging
+    - animation
     added: '2026-11-01'
   - id: agora-community-assets
     title: Agora Community Assets
@@ -92,6 +116,10 @@ entries:
     description:
       en: Free studio-grade character rigs for Blender animation study (free account required).
       zh: 提供工作室级免费 Blender 动画练习角色绑定（需注册免费账号）。
+    tags:
+    - character-creation
+    - rigging
+    - animation
     added: '2026-11-18'
   - id: p2design-academy
     title: P2Design Academy
@@ -99,4 +127,7 @@ entries:
     description:
       en: Free Blender character and body-mechanics practice rigs created by Pierrick Picaut (free account required).
       zh: Pierrick Picaut 为 Blender 动画师提供的免费角色与人体运动力学练习绑定资源（需注册免费账号）。
+    tags:
+    - rigging
+    - animation
     added: '2026-11-18'

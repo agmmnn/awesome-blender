@@ -16,6 +16,8 @@ entries:
     description:
       en: Official Blender Python (`bpy`) API Reference ([Quickstart](https://docs.blender.org/api/current/info_quickstart.html)).
       zh: 官方 Blender Python (`bpy`) API 参考文档（[快速入门](https://docs.blender.org/api/current/info_quickstart.html)）。
+    tags:
+    - scripting
     added: '2020-01-20'
     fmt:
       no_period: true
@@ -26,6 +28,8 @@ entries:
     description:
       en: Official manual on packaging add-ons and themes using `blender_manifest.toml` for the Blender Extensions Platform ([CLI Arguments](https://docs.blender.org/manual/en/latest/advanced/command_line/extension_arguments.html)).
       zh: 使用 `blender_manifest.toml` 为 Blender 扩展平台打包插件与主题的官方手册（[CLI 参数](https://docs.blender.org/manual/en/latest/advanced/command_line/extension_arguments.html)）。
+    tags:
+    - scripting
     added: '2026-11-01'
     fmt:
       no_period: true
@@ -39,24 +43,35 @@ entries:
     title: Blender 4.2 Extensions vs Add-ons Explained by CG Python
     title_zh: Blender 4.2 扩展与传统插件区别详解 - CG Python
     url: https://www.youtube.com/watch?v=QrDt1_Bn670
+    tags:
+    - scripting
     added: '2026-11-18'
   - id: i-built-a-blender-add-on-using-a-100-free-ai-age
     media: video
     title: I Built a Blender Add-on Using a 100% FREE AI Agent by CG Python
     title_zh: 使用完全免费的 AI 智能体构建 Blender 插件 - CG Python
     url: https://www.youtube.com/watch?v=NHv33D2g-yI
+    tags:
+    - scripting
+    - llm-agent
     added: '2026-11-18'
   - id: ai-driven-blender-scripting-by-cg-python
     media: video
     title: AI-Driven Blender Scripting by CG Python
     title_zh: AI 驱动的 Blender 脚本自动化开发 - CG Python
     url: https://www.youtube.com/watch?v=OZY5Ck0IfQw
+    tags:
+    - scripting
+    - llm-agent
     added: '2026-11-18'
   - id: how-to-setup-blender-mcp-with-claude-codex-gemin
     media: video
     title: How to Setup Blender MCP with Claude, Codex & Gemini CLI by Building Aeon
     title_zh: 在 Claude、Codex 与 Gemini CLI 中配置 Blender MCP - Building Aeon
     url: https://www.youtube.com/watch?v=YQBO5de575Y
+    tags:
+    - mcp-server
+    - llm-agent
     added: '2026-11-18'
   - id: item
     note: See also the [AI & MCP section](#-ai--mcp) for MCP servers, coding agent skills (`DESIGN:OS`, `Blender Agent Skills`), and headless bridges.
@@ -71,6 +86,8 @@ entries:
     description:
       en: Type-checked Blender Python API (`bpy`) stub modules for autocompletion, static analysis, and AI coding agents in VS Code, PyCharm, and Cursor.
       zh: 用于 VS Code、PyCharm、Cursor 及 AI 编程智能体代码补全与静态类型检查的 `bpy` 存根模块。
+    tags:
+    - scripting
     added: '2020-01-20'
   - id: bpy-on-pypi
     title: '`bpy` on PyPI'
@@ -78,6 +95,9 @@ entries:
     description:
       en: Official Blender-as-a-Python-module package for headless pipelines and automated scripts inside Python environments.
       zh: 官方将 Blender 作为 Python 模块发布的 PyPI 包，适用于无头管线与自动化脚本。
+    tags:
+    - batch-processing
+    - scripting
     added: '2026-11-13'
   - id: blender-development-in-vs-code
     title: Blender Development in VS Code
@@ -86,6 +106,8 @@ entries:
       en: VS Code extension for building, running, and hot-reloading Blender add-ons and extensions.
       zh: 用于构建、运行与热重载 Blender 插件及扩展的 VS Code 扩展。
     repo: https://github.com/JacquesLucke/blender_vscode
+    tags:
+    - scripting
     added: '2020-09-21'
   - id: blender-addon-tester
     title: blender-addon-tester
@@ -93,4 +115,6 @@ entries:
     description:
       en: Pytest harness for running automated add-on and extension tests in CI against defined Blender versions.
       zh: 基于 pytest 的测试框架，可在 CI 中针对指定 Blender 版本自动运行插件与扩展测试。
+    tags:
+    - scripting
     added: '2020-04-26'

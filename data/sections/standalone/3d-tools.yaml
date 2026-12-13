@@ -17,6 +17,11 @@ entries:
       en: NURBS modeling CAD tool built for concept artists and hard-surface workflows alongside Blender.
       zh: 专为概念设计师与硬表面艺术打造的现代 NURBS 曲面建模 CAD 工具，常与 Blender 配合使用。
     repo: https://github.com/nkallen/plasticity
+    install: standalone
+    tags:
+    - modeling
+    - hard-surface
+    - cad
     added: '2026-11-18'
   - id: freecad
     title: FreeCAD
@@ -25,6 +30,14 @@ entries:
       en: Open-source parametric 3D CAD modeler suitable for precision mechanical parts and 3D printing exported to Blender.
       zh: 免费开源的参数化 3D CAD 建模软件，适合高精度机械零件与 3D 打印资产导入 Blender。
     repo: https://github.com/FreeCAD/FreeCAD
+    license: gpl
+    install: standalone
+    tags:
+    - modeling
+    - cad
+    - 3d-printing
+    agent:
+      python_api: true
     added: '2026-11-18'
   - id: blockbench
     title: Blockbench
@@ -34,6 +47,11 @@ entries:
       zh: 免费开源的低多边形与像素贴图 3D 建模编辑器，原生支持 glTF/OBJ 导出至 Blender 与游戏引擎。
     repo: https://github.com/JannisX11/blockbench
     license: gpl
+    install: standalone
+    tags:
+    - modeling
+    - texturing
+    - game-assets
     added: '2026-11-18'
   - id: trenchbroom
     title: TrenchBroom
@@ -43,6 +61,11 @@ entries:
       zh: 开源笔刷式（Brush-based）3D 关卡编辑器，广泛用于快速建筑白模搭建与独立游戏场景设计并导出至 Blender。
     repo: https://github.com/TrenchBroom/TrenchBroom
     license: gpl
+    install: standalone
+    tags:
+    - modeling
+    - level-design
+    - game-assets
     added: '2026-11-18'
   - id: sweet-home-3d
     title: Sweet Home 3D
@@ -51,6 +74,10 @@ entries:
       en: Free interior design application for drawing floor plans, arranging furniture, and exporting 3D room layouts.
       zh: 免费的室内设计应用程序，支持绘制户型图、布置家具并导出 3D 室内空间模型。
     repo: https://sourceforge.net/projects/sweethome3d/files/
+    install: standalone
+    tags:
+    - modeling
+    - architecture
     added: '2020-04-03'
 - id: mesh-processing-retopology-voxels
   group:
@@ -64,6 +91,13 @@ entries:
       en: Open-source system for processing, cleaning, and converting 3D triangular meshes.
       zh: 用于处理、清理和转换 3D 三角网格的开源系统。
     repo: https://github.com/cnr-isti-vclab/meshlab
+    license: gpl
+    install: standalone
+    tags:
+    - retopology
+    - 3d-scanning
+    - import-export
+    - optimization
     added: '2020-01-20'
   - id: cloudcompare
     title: CloudCompare
@@ -73,6 +107,11 @@ entries:
       zh: 开源 3D 点云与三角网格处理套件，广泛用于扫描对齐、比对检测与网格简化。
     repo: https://github.com/CloudCompare/CloudCompare
     license: gpl
+    install: standalone
+    tags:
+    - photogrammetry
+    - 3d-scanning
+    - optimization
     added: '2026-11-18'
   - id: instant-meshes
     title: Instant Meshes
@@ -80,6 +119,10 @@ entries:
     description:
       en: Interactive field-aligned quad/triangle remeshing tool.
       zh: 交互式场对齐四边面/三角面重拓扑工具。
+    install: standalone
+    tags:
+    - modeling
+    - retopology
     added: '2020-01-20'
   - id: magicavoxel
     title: MagicaVoxel
@@ -87,6 +130,9 @@ entries:
     description:
       en: Free lightweight 8-bit voxel art editor and GPU-based interactive path-tracing renderer.
       zh: 免费轻量级 8 位体素艺术编辑器与基于 GPU 的交互式路径追踪渲染器。
+    tags:
+    - modeling
+    - rendering
     added: '2020-01-20'
   - id: goxel
     title: Goxel
@@ -95,6 +141,11 @@ entries:
       en: Open-source 3D voxel editor with `.obj`, `.ply`, `.gltf`, and MagicaVoxel export support.
       zh: 开源 3D 体素编辑器，支持导出 `.obj`、`.ply`、`.gltf` 与 MagicaVoxel 格式。
     license: gpl
+    install: standalone
+    tags:
+    - modeling
+    - import-export
+    - game-assets
     added: '2020-04-13'
 - id: characters-sculpting-rigging-animation
   group:
@@ -108,6 +159,10 @@ entries:
     description:
       en: Popular portable sculpting and vertex-painting application for iPad, Android, and desktop with clean exports to Blender.
       zh: 热门的跨平台便携数字雕刻与顶点绘制应用（支持 iPad、Android 与桌面端），可顺畅导出网格至 Blender。
+    tags:
+    - sculpting
+    - texturing
+    - import-export
     added: '2026-11-18'
   - id: cascadeur
     title: Cascadeur
@@ -115,6 +170,11 @@ entries:
     description:
       en: Physics-assisted standalone 3D keyframe animation software for humanoid and creature characters (free non-commercial tier and paid Pro plans).
       zh: 物理辅助的独立 3D 角色与生物关键帧动画制作软件（提供免费非商业版与付费专业版）。
+    install: standalone
+    tags:
+    - rigging
+    - animation
+    - physics
     added: '2020-08-12'
   - id: vroid-studio
     title: VRoid Studio
@@ -122,6 +182,10 @@ entries:
     description:
       en: Free 3D character creator specializing in anime-style avatars with direct `.vrm` export to Blender.
       zh: 专注于日式动漫风格虚拟形象创作的免费 3D 角色制作软件，支持直接导出 `.vrm` 至 Blender。
+    tags:
+    - modeling
+    - character-creation
+    - import-export
     added: '2022-02-13'
   - id: accurig
     title: AccuRIG
@@ -129,6 +193,10 @@ entries:
     description:
       en: Free standalone auto-rigging application for humanoid characters with FBX/Blender export presets.
       zh: 免费独立人形角色自动绑定应用，内置面向 FBX 与 Blender 的导出预设。
+    tags:
+    - character-creation
+    - rigging
+    - import-export
     added: '2022-09-27'
 - id: simulation-camera-lighting-web-3d
   group:
@@ -142,6 +210,10 @@ entries:
     description:
       en: 'Real-time volumetric fire, smoke, and explosion simulator exporting `.vdb` volumes and flipbooks for Blender (companion real-time liquid simulator: [LiquiGen](https://jangafx.com/software/liquigen)).'
       zh: 实时体积火焰、烟雾与爆炸模拟工具，可即时导出供 Blender 使用的 `.vdb` 体积与序列帧（同系列实时流体模拟工具：[LiquiGen](https://jangafx.com/software/liquigen)）。
+    tags:
+    - fluids
+    - vfx
+    - import-export
     added: '2020-03-21'
   - id: fspy
     title: fSpy
@@ -151,6 +223,11 @@ entries:
       zh: 开源跨平台静态图片相机透视反求工具，用于在导入 Blender 建模前标定焦距与相机视角。
     repo: https://github.com/stuffmatic/fSpy
     license: gpl
+    install: github-release
+    tags:
+    - camera
+    - vfx
+    - import-export
     added: '2020-01-20'
   - id: hdr-light-studio
     title: HDR Light Studio
@@ -159,6 +236,11 @@ entries:
     description:
       en: Interactive HDRI and area-light design software with live connection support for Blender.
       zh: 交互式 HDRI 与面光源布光设计软件，支持与 Blender 实时桥接联动。
+    install: standalone
+    tags:
+    - lighting
+    - rendering
+    - live-link
     added: '2020-04-03'
   - id: spline
     title: Spline
@@ -166,4 +248,9 @@ entries:
     description:
       en: Browser-based 3D design and interactive web experience tool.
       zh: 基于浏览器的实时 3D 设计与交互式网页体验发布工具。
+    install: web
+    tags:
+    - modeling
+    - animation
+    - web-3d
     added: '2021-09-04'

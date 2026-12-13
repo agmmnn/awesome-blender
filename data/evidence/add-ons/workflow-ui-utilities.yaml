@@ -1,0 +1,183 @@
+amaranth:
+  blender:
+    value:
+      min: '5.3'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"5.3.0","website":"https://extensions.blender.org/add-ons/amaranth/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/amaranth/"'
+    checked: '2026-12-13'
+    confidence: high
+blenderkit:
+  blender:
+    value:
+      min: '3.0'
+    source: https://github.com/BlenderKit/BlenderKit/blob/HEAD/blender_manifest.toml
+    quote: blender_version_min = "3.0.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: zip
+    source: https://github.com/BlenderKit/BlenderKit/blob/HEAD/README.md
+    quote: Download the add-on from the Blendkit website.
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://api.github.com/repos/BlenderKit/Blendkit
+    quote: '"spdx_id":"GPL-2.0"'
+    checked: '2026-12-13'
+    confidence: high
+copy-attributes-menu:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/copy-attributes-menu/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/copy-attributes-menu/"'
+    checked: '2026-12-13'
+    confidence: high
+fontselector:
+  blender:
+    value:
+      min: '5.0'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"5.0.0","website":"https://extensions.blender.org/add-ons/font-selector/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/font-selector/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"tonton_","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+lodify:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/lodify-optimizer/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/lodify-optimizer/"'
+    checked: '2026-12-13'
+    confidence: high
+modifier-list:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/modifier-list-fork/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/modifier-list-fork/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"Dan-Gry","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+node-pie:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/nodepie/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/nodepie/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"Strike_Digital","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+nodetopython:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/node-to-python/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/node-to-python/"'
+    checked: '2026-12-13'
+    confidence: high
+powersave:
+  install:
+    value: zip
+    source: https://gumroad.com/l/powersave
+    quote: 'Blender addon: PowerSave by bonjorno7 $0+'
+    checked: '2026-12-13'
+    confidence: medium
+screencast-keys:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/screencast-keys/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/screencast-keys/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"nutti","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+simple-renaming-panel:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/simple-renaming-panel/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/simple-renaming-panel/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"MatthiasPatscheider","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high

@@ -11,6 +11,13 @@ entries:
     en: Powerful liquid simulation plugin that gives you the ability to create high quality fluid effects all within Blender, the free and open source 3D creation suite.
     zh: 是一个强大的液体模拟插件，让你能够在Blender这个免费且开源的3D创作套件中创建高质量的流体效果。
   market: https://superhivemarket.com/products/flipfluids
+  license: gpl
+  install: marketplace
+  blender:
+    min: '4.5'
+  tags:
+  - physics
+  - fluids
   added: '2020-01-20'
 - id: molecularnodes
   title: MolecularNodes
@@ -20,6 +27,13 @@ entries:
     zh: 使用几何节点在 Blender 中导入、制作动画和模拟分子生物学与结构数据。
   repo: https://github.com/BradyAJohnston/MolecularNodes
   license: gpl
+  install: extensions
+  blender:
+    min: '5.2'
+  tags:
+  - geometry-nodes
+  - vfx
+  - import-export
   added: '2026-11-01'
 - id: molecular
   title: Molecular+
@@ -28,6 +42,12 @@ entries:
     en: Modernized continuation of the [Molecular Script](https://github.com/scorpion81/Blender-Molecular-Script) add-on for particle collisions, linking, and physics simulations in Blender 4.x.
     zh: 面向 Blender 4.x 的 [Molecular Script](https://github.com/scorpion81/Blender-Molecular-Script) 现代化延续分支，用于粒子碰撞、连接和物理模拟。
   license: gpl
+  install: github-release
+  blender:
+    min: '5.1'
+  tags:
+  - physics
+  - particles
   added: '2026-11-01'
 - id: cell-fracture
   title: Cell Fracture
@@ -36,6 +56,10 @@ entries:
     en: Shatters meshes into Voronoi-based rigid-body fragments for destruction simulations in Blender.
     zh: 基于 Voronoi 算法将网格破碎为刚体碎片，用于 Blender 破坏物理模拟。
   license: gpl
+  install: extensions
+  tags:
+  - modeling
+  - physics
   added: '2026-11-18'
 - id: phobos
   title: Phobos
@@ -43,6 +67,13 @@ entries:
   description:
     en: Robotics modeling add-on for creating URDF, SDF, and SMURF robot descriptions in Blender.
     zh: 用于在 Blender 中创建 URDF、SDF 与 SMURF 机器人模型的机器人建模插件。
+  install: github-release
+  blender:
+    min: '3.3'
+  tags:
+  - physics
+  - import-export
+  - scripting
   added: '2020-01-20'
 - id: blender-optics-simulator
   title: Blender Optics Simulator
@@ -51,6 +82,13 @@ entries:
     en: Turns Blender into a physics-checked optical bench with live beam tracing, polarization, Gaussian-beam propagation, opto-mechanical mounts, and a headless Python API.
     zh: 将 Blender 变为经过物理校验的光学实验台，支持偏振与高斯光束传播的实时光线追踪、光机支架与无头 Python API。
   license: gpl
+  install: github-release
+  blender:
+    min: '4.2'
+  tags:
+  - physics
+  - scripting
+  - mcp-server
   added: '2026-10-31'
 - id: stop-motion-obj
   title: Stop-motion-OBJ
@@ -59,4 +97,11 @@ entries:
     en: Import sequences of `.obj`, `.ply`, or `.stl` mesh files (such as external fluid or particle simulations) as animated mesh sequences in Blender.
     zh: 将 `.obj`、`.ply` 或 `.stl` 网格序列（如外部流体或粒子模拟结果）作为动画网格序列导入 Blender。
   license: gpl
+  install: github-release
+  blender:
+    min: '4.0'
+  tags:
+  - animation
+  - fluids
+  - import-export
   added: '2026-10-31'

@@ -1,0 +1,282 @@
+archimesh:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/archimesh/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/archimesh/"'
+    checked: '2026-12-13'
+    confidence: high
+b3dsdf:
+  blender:
+    value:
+      min: '2.83'
+    source: https://github.com/williamchange/b3dsdf
+    quote: Toolkit of SDFs/vector utility nodes for Blender 2.83+
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/williamchange/b3dsdf
+    quote: Download the latest zip file from the release page and install as normal.
+    checked: '2026-12-13'
+    confidence: high
+bagapie-modifier:
+  blender:
+    value:
+      min: '5.0'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"5.0.0","website":"https://extensions.blender.org/add-ons/bagapie/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/bagapie/"'
+    checked: '2026-12-13'
+    confidence: high
+blender-data-visualisation:
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/Griperis/BlenderDataVis/blob/HEAD/data_vis/blender_manifest.toml
+    quote: blender_version_min = "4.2.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/Griperis/BlenderDataVis/blob/HEAD/README.md
+    quote: Download `data_vis.zip` and install it in Blender (Edit -> Preferences -> Addons).
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://api.github.com/repos/Griperis/BlenderDataVis
+    quote: '"spdx_id":"GPL-3.0"'
+    checked: '2026-12-13'
+    confidence: high
+bookgen:
+  install:
+    value: zip
+    source: https://www.oweissbarth.de/software/bookgen/
+    quote: 'Installation: Download the .zip Open Blender, click on “Edit” and open the “Preferences”'
+    checked: '2026-12-13'
+    confidence: high
+bricker:
+  blender:
+    value:
+      min: '2.93'
+    source: https://superhivemarket.com/products/bricker
+    quote: Blender Version 2.93 - 5.0
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: marketplace
+    source: https://superhivemarket.com/products/bricker
+    quote: 'Seats: − + $65'
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://superhivemarket.com/products/bricker
+    quote: License GPL
+    checked: '2026-12-13'
+    confidence: high
+buildify:
+  blender:
+    value:
+      min: '3.2'
+    source: https://paveloliva.gumroad.com/l/buildify
+    quote: Make sure to use Blender version 3.2. Older versions are not supported!
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: zip
+    source: https://paveloliva.gumroad.com/l/buildify
+    quote: Buildify is a geometry nodes library for easy building creation.
+    checked: '2026-12-13'
+    confidence: medium
+charmorph:
+  blender:
+    value:
+      min: '3.3'
+    source: https://github.com/Upliner/CharMorph/blob/HEAD/__init__.py
+    quote: '"blender": (3, 3, 0),'
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: github-release
+    source: https://github.com/Upliner/CharMorph/releases
+    quote: v0.4.0-3
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://github.com/Upliner/CharMorph/blob/HEAD/license.txt
+    quote: released under GNU General Public License 3
+    checked: '2026-12-13'
+    confidence: high
+facebuilder:
+  install:
+    value: zip
+    source: https://keentools.io/download/facebuilder-for-blender
+    quote: downloaded ZIP-file
+    checked: '2026-12-13'
+    confidence: medium
+geo-scatter:
+  install:
+    value: marketplace
+    source: https://superhivemarket.com/products/scatter
+    quote: Individual License • Commercial use allowed • For 1 user $99
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://superhivemarket.com/products/scatter
+    quote: plugin, mainly used to draw an interface is licensed under GNU GPL3
+    checked: '2026-12-13'
+    confidence: medium
+higgsas-geometry-nodes:
+  blender:
+    value:
+      min: '3.3'
+    source: https://higgsas.gumroad.com/l/wrusot
+    quote: Blender 3.3-5.3 Higgsas Geometry Nodes Groups Toolset Pack
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: zip
+    source: https://higgsas.gumroad.com/l/wrusot
+    quote: Blender Geometry Nodes toolset pack includes 270+ wide range of advance node groups
+    checked: '2026-12-13'
+    confidence: medium
+infinigen:
+  agent:
+    value:
+      cli: true
+      python_api: true
+      headless: true
+    source: https://github.com/princeton-vl/infinigen/blob/HEAD/docs/source/HelloWorld.md
+    quote: python -m infinigen_examples.generate_nature --seed 0 --task coarse
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: pip
+    source: https://github.com/princeton-vl/infinigen/blob/HEAD/docs/source/Installation.md
+    quote: Installs `bpy` as a pip dependency
+    checked: '2026-12-13'
+    confidence: high
+ivygen:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/ivygen/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/ivygen/"'
+    checked: '2026-12-13'
+    confidence: high
+mesh-maze:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/mesh-maze/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/mesh-maze/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"elfnorcat","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+modular-tree:
+  blender:
+    value:
+      min: '4.5'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.5.0","website":"https://extensions.blender.org/add-ons/modular-tree/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/modular-tree/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"Brandyn-Britton","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+mpfb:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/mpfb/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/mpfb/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"Joel-Palmius","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+sapling-tree-gen:
+  blender:
+    value:
+      min: '5.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"5.2.0","website":"https://extensions.blender.org/add-ons/sapling-tree-gen/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/sapling-tree-gen/"'
+    checked: '2026-12-13'
+    confidence: high
+sprytile:
+  blender:
+    value:
+      min: '2.80'
+    source: https://github.com/Sprytile/Sprytile/blob/HEAD/__init__.py
+    quote: '"blender": (2, 80, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: mit
+    source: https://api.github.com/repos/Sprytile/Sprytile
+    quote: '"spdx_id":"MIT"'
+    checked: '2026-12-13'
+    confidence: high
+the-grove-3d:
+  install:
+    value: marketplace
+    source: https://www.thegrove3d.com/
+    quote: Download updates to your purchases
+    checked: '2026-12-13'
+    confidence: medium

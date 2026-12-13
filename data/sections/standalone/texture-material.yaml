@@ -12,6 +12,11 @@ entries:
     zh: 基于 Godot 引擎打造的开源节点式程序化 PBR 材质创作与 3D 模型纹理绘制软件。
   repo: https://github.com/RodZill4/material-maker
   license: mit
+  install: standalone
+  tags:
+  - procedural
+  - texturing
+  - materials
   added: '2020-01-20'
 - id: armorpaint
   title: ArmorPaint
@@ -20,6 +25,11 @@ entries:
     en: Open-source 3D PBR texture painting application with node-based brushes and GPU map baking.
     zh: 开源 3D PBR 纹理绘制软件，支持节点式笔刷与 GPU 贴图烘焙工作流。
   repo: https://github.com/armory3d/armorpaint
+  install: standalone
+  tags:
+  - texturing
+  - materials
+  - texture-baking
   added: '2020-01-20'
 - id: instamat
   title: InstaMAT
@@ -27,6 +37,11 @@ entries:
   description:
     en: Node-based material authoring, layered 3D texturing, and GPU mesh baking suite (free Pioneer license for individuals/indies under $100k revenue).
     zh: 集节点式材质创作、多层 3D 纹理绘制与 GPU 网格烘焙于一体的套件（年收入 10 万美元以下个人与独立创作者可免费使用 Pioneer 授权）。
+  tags:
+  - procedural
+  - texturing
+  - materials
+  - texture-baking
   added: '2026-11-18'
 - id: materialize
   title: Materialize
@@ -36,6 +51,10 @@ entries:
     zh: 从单张图片生成可无缝平铺的漫反射、高度、法线、AO 与金属度全套 PBR 贴图的开源工具。
   repo: https://github.com/BoundingBoxSoftware/Materialize
   license: gpl
+  install: standalone
+  tags:
+  - texturing
+  - materials
   added: '2020-01-20'
 - id: normal-map-bench
   title: Normal Map Bench
@@ -43,6 +62,9 @@ entries:
   description:
     en: Free browser-based normal map generator from images with live strength, smoothing, edge and lighting controls; OpenGL/DirectX export.
     zh: 免费的基于浏览器的图像转法线贴图生成器，支持实时强度、平滑、边缘与光照控制，可导出 OpenGL/DirectX 格式。
+  tags:
+  - texturing
+  - materials
   added: '2026-10-31'
 - id: agisoft-de-lighter
   title: Agisoft De-Lighter
@@ -50,6 +72,9 @@ entries:
   description:
     en: Free standalone utility for removing baked shadows and ambient lighting from photogrammetry textures. [[download]](https://www.agisoft.com/downloads/installer/)
     zh: 用于去除摄影测量扫描模型贴图中自带阴影与环境光的免费独立工具。[[下载]](https://www.agisoft.com/downloads/installer/)
+  tags:
+  - texturing
+  - photogrammetry
   added: '2020-01-20'
 - id: architextures
   title: Architextures
@@ -57,6 +82,10 @@ entries:
   description:
     en: Browser-based generator for seamless architectural textures, bump maps, and CAD hatch patterns.
     zh: 基于浏览器的无缝建筑纹理、凹凸贴图与 CAD 填充图案生成器。
+  tags:
+  - architecture
+  - texturing
+  - materials
   added: '2022-09-26'
 - id: nvidia-texture-tools-exporter
   title: NVIDIA Texture Tools Exporter
@@ -64,6 +93,10 @@ entries:
   description:
     en: CUDA-accelerated standalone compressor and mipmap generator exporting `.dds` and `.ktx2` textures.
     zh: 利用 CUDA 加速导出高压缩比 `.dds` 与 `.ktx2` 纹理及 Mipmap 的独立工具。
+  tags:
+  - texturing
+  - optimization
+  - game-assets
   added: '2020-03-25'
 - id: agama-materials
   title: Agama Materials
@@ -71,4 +104,8 @@ entries:
   description:
     en: Freeware desktop tool for creating procedural PBR materials and painting directly on 3D models.
     zh: 免费的桌面端程序化 PBR 材质制作与 3D 模型直接绘制工具。
+  tags:
+  - procedural
+  - texturing
+  - materials
   added: '2021-09-04'

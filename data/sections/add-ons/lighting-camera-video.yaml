@@ -16,6 +16,14 @@ entries:
       en: Light manager that presents all scene lighting and HDRI settings in streamlined panels for quick experimentation.
       zh: 将所有场景灯光与 HDRI 设置集中在简洁面板中的灯光管理器，便于快速实验与布光。
     market: https://superhivemarket.com/products/gaffer-light-manager/
+    license: gpl
+    install: marketplace
+    blender:
+      min: '3.4'
+    tags:
+    - lighting
+    - rendering
+    - workflow
     added: '2020-01-20'
   - id: extra-lights
     title: Extra Lights
@@ -24,6 +32,13 @@ entries:
       en: Adds physically based, photometric lighting presets to the Add menu.
       zh: 在添加菜单中增加基于物理的光度学照明预设。
     market: https://superhivemarket.com/products/extra-lights
+    license: gpl
+    install: marketplace
+    blender:
+      min: '4.2'
+    tags:
+    - lighting
+    - rendering
     added: '2020-03-28'
   - id: hdri-sun-aligner
     title: HDRI Sun Aligner
@@ -31,6 +46,13 @@ entries:
     description:
       en: Automatically rotates a sun lamp or object to match the brightest point in an HDRI environment texture.
       zh: 自动旋转太阳光或物体以匹配 HDRI 环境纹理中最亮的位置。
+    license: gpl
+    install: github-release
+    blender:
+      min: '2.80'
+    tags:
+    - lighting
+    - rendering
     added: '2020-01-20'
   - id: leomoon-lightstudio
     title: LeoMoon LightStudio
@@ -39,6 +61,14 @@ entries:
       en: Interactive studio lighting system for Blender.
       zh: Blender 交互式摄影棚布光系统。
     market: https://superhivemarket.com/products/leomoon-lightstudio
+    license: gpl
+    install: marketplace
+    blender:
+      min: '3.2'
+    tags:
+    - lighting
+    - rendering
+    - workflow
     added: '2020-01-20'
   - id: physical-starlight-and-atmosphere
     title: Physical Starlight and Atmosphere
@@ -47,6 +77,14 @@ entries:
     description:
       en: Full procedural sky, sunlight, and atmosphere simulator for visual consistency across scenes.
       zh: 完整的程序化天空、日光与大气模拟器，为场景提供一致的视觉光照。
+    license: gpl
+    install: marketplace
+    blender:
+      min: '2.81'
+    tags:
+    - procedural
+    - lighting
+    - rendering
     added: '2020-03-25'
   - id: sun-position
     title: Sun Position
@@ -55,6 +93,12 @@ entries:
       en: Positions the sun lamp and Sky texture accurately by geographic coordinates, date, and time.
       zh: 根据经纬度地理坐标、日期和时间精确计算并定位太阳灯与天空纹理方向。
     license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - lighting
+    - gis
     added: '2026-11-18'
   - id: projectors
     title: Projectors
@@ -64,6 +108,12 @@ entries:
       zh: 在 Cycles 与 EEVEE 中创建带 Gobo 投射贴图的物理真实投影仪灯光。
     repo: https://github.com/Ocupe/Projectors
     license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - lighting
+    - rendering
     added: '2020-01-20'
 - id: camera-batch-rendering
   group:
@@ -76,6 +126,11 @@ entries:
     description:
       en: Physical camera exposure, white balance, and autofocus controls (v2 available for free).
       zh: 提供物理相机曝光、白平衡与自动对焦控制（v2 版本完全免费）。
+    install: zip
+    tags:
+    - lighting
+    - rendering
+    - camera
     added: '2021-06-29'
   - id: camera-shakify
     title: Camera Shakify
@@ -84,6 +139,14 @@ entries:
       en: Adds realistic, motion-captured camera shake to Blender cameras.
       zh: 为 Blender 相机轻松添加基于动作捕捉的真实镜头抖动。
     repo: https://github.com/EatTheFuture/camera_shakify
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.4'
+    tags:
+    - animation
+    - motion-capture
+    - camera
     added: '2021-10-21'
   - id: loom
     title: Loom
@@ -91,6 +154,14 @@ entries:
     description:
       en: Simplifies rendering specific frame ranges, batch rendering, and background video encoding.
       zh: 简化指定帧范围渲染、多任务批处理及后台视频编码流程。
+    license: gpl
+    install: github-release
+    blender:
+      min: '3.6'
+    tags:
+    - rendering
+    - video-editing
+    - batch-processing
     added: '2023-07-20'
 - id: video-sequence-editor-vse-audio
   group:
@@ -105,6 +176,12 @@ entries:
       zh: 完全免费开源的 Blender 视频序列编辑器 (VSE) 高效剪辑扩展工具集。
     repo: https://github.com/GDQuest/blender-power-sequencer
     license: gpl
+    install: extensions
+    blender:
+      min: '4.4'
+    tags:
+    - video-editing
+    - workflow
     added: '2020-01-20'
   - id: vseqf
     title: VSEQF
@@ -112,6 +189,13 @@ entries:
     description:
       en: Quick Functions overhaul for Blender VSE focused on real-time feedback and mouse/keyboard editing.
       zh: 全面改进 Blender VSE 工作流，主打实时反馈与键鼠协同快速剪辑。
+    license: gpl
+    install: github-release
+    blender:
+      min: '5.1'
+    tags:
+    - video-editing
+    - workflow
     added: '2020-02-11'
   - id: push-to-talk
     title: Push to Talk
@@ -119,6 +203,13 @@ entries:
     description:
       en: Record scratch dialogue directly into the VSE timeline.
       zh: 直接在 VSE 时间线中便捷录制临时配音。
+    license: gpl
+    install: github-release
+    blender:
+      min: '4.2'
+    tags:
+    - video-editing
+    - workflow
     added: '2020-08-11'
   - id: lut-exporter
     title: LUT Exporter
@@ -128,4 +219,11 @@ entries:
       zh: 从 VSE 调整图层导出 `.cube` LUT 调色文件。
     repo: https://github.com/ichlubna/BlenderLUTExporter
     license: mit
+    install: extensions
+    blender:
+      min: '5.0'
+    tags:
+    - compositing
+    - video-editing
+    - import-export
     added: '2026-01-22'

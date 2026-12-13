@@ -17,6 +17,10 @@ entries:
       zh: Poly Haven/Textures是一个网站，您可以在这里找到高质量的扫描纹理，全部免费。
     license: zero
     license_url: https://polyhaven.com/license
+    tags:
+    - texturing
+    - materials
+    - photogrammetry
     added: '2021-09-04'
   - id: ambientcg
     title: ambientCG
@@ -26,6 +30,9 @@ entries:
       zh: 获取数以百计的PBR材料和纹理，免费使用公共领域许可证。
     license: zero
     license_url: https://docs.ambientcg.com/license/
+    tags:
+    - texturing
+    - materials
     added: '2021-10-01'
   - id: cgbookcase
     title: cgbookcase
@@ -35,6 +42,9 @@ entries:
       zh: 发现一个高质量的PBR纹理库。永远免费，用于任何目的。这里和那里有一些Blender教程。
     license: zero
     license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    tags:
+    - texturing
+    - materials
     added: '2020-01-20'
   - id: 3dassetsone
     title: 3DAssets.one
@@ -42,6 +52,10 @@ entries:
     description:
       en: Search-engine allowing you to explore the largest free CC0 PBR texture, model, and HDRI sites all at once.
       zh: 一站式搜索引擎，可同时检索各大免费 CC0 PBR 纹理、3D 模型与 HDRI 资源站。
+    tags:
+    - texturing
+    - materials
+    - lighting
     added: '2021-10-01'
   - id: 3dtexturesme
     title: 3DTextures.me
@@ -51,6 +65,9 @@ entries:
       zh: 免费无缝PBR纹理。
     license: zero
     license_url: https://3dtextures.me/about/
+    tags:
+    - texturing
+    - materials
     added: '2020-01-20'
   - id: cc0-materials
     title: CC0 Materials
@@ -60,6 +77,9 @@ entries:
       zh: 最高 4K 分辨率的免费 PBR 材质库，提供 OpenGL/DirectX 法线贴图并支持 3D 预览。
     license: zero
     license_url: https://cc0materials.com/license
+    tags:
+    - texturing
+    - materials
     added: '2026-11-17'
   - id: freepbrcom
     title: FreePBR.com
@@ -67,6 +87,9 @@ entries:
     description:
       en: Free PBR materials and texture files.
       zh: 免费PBR材料和纹理文件。
+    tags:
+    - texturing
+    - materials
     added: '2020-01-20'
   - id: twirl
     title: twirl
@@ -74,6 +97,9 @@ entries:
     description:
       en: Free library of high quality PBR materials. Unlimited downloads with no signup.
       zh: 免费的高品质 PBR 材质库，无需注册即可无限下载。
+    tags:
+    - texturing
+    - materials
     added: '2026-10-31'
   - id: sharetextures
     title: ShareTextures
@@ -83,6 +109,9 @@ entries:
       zh: 免费高质量材质档案，供大家使用。
     license: zero
     license_url: https://www.sharetextures.com/p/license
+    tags:
+    - texturing
+    - materials
     added: '2020-01-20'
   - id: texturecan
     title: TextureCan
@@ -91,6 +120,10 @@ entries:
       en: Free CC0 PBR textures and material maps for 3D rendering and game development.
       zh: 面向 3D 渲染与游戏开发的免费 CC0 PBR 纹理和材质贴图库。
     license: zero
+    tags:
+    - texturing
+    - materials
+    - game-assets
     added: '2021-10-01'
   - id: textureninja
     title: Texture.Ninja
@@ -99,6 +132,8 @@ entries:
       en: Public domain photographic textures, reference images, cutouts.
       zh: 公共领域摄影纹理、参考图像、剪裁。
     license: zero
+    tags:
+    - texturing
     added: '2020-01-20'
   - id: 3dtexel
     title: 3DTexel
@@ -108,6 +143,10 @@ entries:
       zh: 1,000+ 款手工制作的 4K（部分高达 8K）无缝 PBR 材质，包含风格化与手绘材质。需注册免费账号。
     license: zero
     license_url: https://3dtexel.com/asset-license/
+    tags:
+    - texturing
+    - materials
+    - npr
     added: '2026-10-31'
   - id: texture-box
     title: Texture Box
@@ -115,6 +154,9 @@ entries:
     description:
       en: We are making free textures for 3D Artists from all over the world. Also, we offer custome texture services.
       zh: 我们为全世界的3D艺术家制作免费纹理。我们还提供定制纹理服务。
+    tags:
+    - texturing
+    - materials
     added: '2020-02-11'
   - id: matcaps
     title: MatCaps
@@ -122,6 +164,9 @@ entries:
     description:
       en: Huge library of matcap PNG textures organized by color.
       zh: 由颜色组织的大量matcap PNG纹理库。
+    tags:
+    - texturing
+    - materials
     added: '2020-05-02'
 - id: freemium-commercial-specialized-libraries
   group:
@@ -135,6 +180,9 @@ entries:
     description:
       en: Website that offers digital pictures of all sorts of materials. Sign up for free and download 15 free images every day!
       zh: 提供各种数字图片的网站。注册后，每天可以免费下载15张免费图片！
+    tags:
+    - texturing
+    - materials
     added: '2020-01-20'
   - id: lotpixel
     title: LotPixel
@@ -142,6 +190,11 @@ entries:
     description:
       en: Free scan-based textures of interior and exterior materials at up to 8K resolution. For commercial use.
       zh: 免费扫描基础纹理的内部和外部材料，高达8K分辨率。商业使用。
+    tags:
+    - architecture
+    - texturing
+    - materials
+    - 3d-scanning
     added: '2022-09-27'
   - id: ies-library
     title: IES Library
@@ -149,6 +202,8 @@ entries:
     description:
       en: Download free IES lighting files. IES files describe how light from a lamp is distributed in a room.
       zh: 免费下载IES照明文件。IES文件描述了灯具在房间中的分布。
+    tags:
+    - lighting
     added: '2020-08-12'
   - id: adobe-substance-3d-assets
     title: Adobe Substance 3D Assets
@@ -157,6 +212,9 @@ entries:
     description:
       en: Official PBR material library from Adobe Substance 3D, alongside free [Community Assets](https://substance3d.adobe.com/community-assets/).
       zh: Adobe 官方 PBR 材质库，同时提供免费的[社区资产](https://substance3d.adobe.com/community-assets/)。
+    tags:
+    - texturing
+    - materials
     added: '2026-11-13'
   - id: scanslibrary
     title: ScansLibrary
@@ -165,6 +223,10 @@ entries:
     description:
       en: Digital marketplace with thousands of Real-World scans.
       zh: 数字市场，拥有数千个现实世界扫描。
+    tags:
+    - texturing
+    - materials
+    - 3d-scanning
     added: '2020-03-27'
   - id: poliigon-freebies
     title: Poliigon/freebies
@@ -173,6 +235,10 @@ entries:
     description:
       en: A library of materials, and HDR's for artists including free textures that want photorealism.
       zh: 艺术家的材质库和HDR库，包括想要照片般真实感的免费纹理。
+    tags:
+    - texturing
+    - materials
+    - lighting
     added: '2020-01-20'
   - id: texturingxyz
     title: Texturing.xyz
@@ -181,6 +247,10 @@ entries:
     description:
       en: Our textures are used in the biggest and industry-leading VFX companies, and help them achieving their goals faster.
       zh: 我们的纹理被一些最大和行业领先的VFX公司使用，帮助他们更快地实现目标。
+    tags:
+    - texturing
+    - materials
+    - vfx
     added: '2020-01-20'
   - id: solar-textures
     title: Solar Textures
@@ -189,6 +259,9 @@ entries:
       en: Real planetary maps in equirectangular projection based on NASA elevation and imagery data.
       zh: 基于 NASA 高程和影像数据的等矩形投影真实行星贴图。
     license: by
+    tags:
+    - texturing
+    - gis
     added: '2020-01-20'
   - id: planetary-space-maps
     kind: collection

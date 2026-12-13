@@ -16,6 +16,18 @@ entries:
       en: A procedural Blender pipeline for photorealistic training image generation.
       zh: 用于逼真训练图像生成的程序化 Blender 管线。
     license: gpl
+    install: pip
+    blender:
+      min: '4.2'
+    tags:
+    - procedural
+    - rendering
+    - scripting
+    - synthetic-data
+    agent:
+      cli: true
+      python_api: true
+      headless: true
     added: '2022-04-29'
   - id: blendersynth
     title: BlenderSynth
@@ -23,6 +35,16 @@ entries:
     description:
       en: Blender scripting for generating synthetic datasets at scale.
       zh: 用于大规模生成合成数据集的 Blender 脚本工具。
+    license: mit
+    install: pip
+    blender:
+      min: '3.0'
+    tags:
+    - rendering
+    - scripting
+    - synthetic-data
+    agent:
+      python_api: true
     added: '2023-10-30'
   - id: kubric
     title: Kubric
@@ -30,6 +52,16 @@ entries:
     description:
       en: Data generation pipeline by Google Research for creating semi-realistic synthetic multi-object videos with rich ground-truth annotations using Blender and PyBullet.
       zh: Google Research 推出的数据生成管线，结合 Blender 与 PyBullet 生成带丰富真值标注的半逼真多物体合成视频。
+    install: other
+    blender:
+      min: '2.93'
+    tags:
+    - physics
+    - rendering
+    - synthetic-data
+    agent:
+      python_api: true
+      headless: true
     added: '2026-11-01'
   - id: sceneweaver
     title: SceneWeaver
@@ -37,6 +69,15 @@ entries:
     description:
       en: NeurIPS 2025 extensible, self-reflective agent framework for all-in-one 3D scene synthesis built on Infinigen and Blender.
       zh: 基于 Infinigen 与 Blender 的 NeurIPS 2025 可扩展自省式智能体 3D 场景合成框架。
+    install: other
+    blender:
+      min: '3.6'
+    tags:
+    - procedural
+    - ai-generation
+    - llm-agent
+    agent:
+      headless: true
     added: '2026-11-18'
 - id: benchmarks-prompts
   group:
@@ -50,6 +91,14 @@ entries:
       en: Visual agent benchmark by QwenLM containing 223 tasks and 2,651 criteria evaluating editable 3D Blender scene creation from real-world references.
       zh: QwenLM 推出的视觉智能体评测基准，包含 223 个任务与 2,651 项准则，用于评估基于真实参考生成可编辑 Blender 3D 场景的能力。
     license: mit
+    install: pip
+    blender:
+      min: '4.2'
+    tags:
+    - llm-agent
+    - benchmark
+    agent:
+      cli: true
     added: '2026-11-18'
   - id: blendergym
     title: BlenderGym
@@ -57,6 +106,11 @@ entries:
     description:
       en: CVPR VLM benchmark evaluating code-based 3D graphics editing in Blender across 245 scenes (procedural geometry, lighting, materials, blend shapes, and placement).
       zh: CVPR 视觉语言模型评测基准，涵盖 245 个 Blender 场景，评估程序化几何、光照、材质、形态键与物体布局的基于代码编辑能力。
+    install: other
+    tags:
+    - scripting
+    - llm-agent
+    - benchmark
     added: '2026-11-18'
   - id: blenderalchemy
     title: BlenderAlchemy
@@ -64,6 +118,11 @@ entries:
     description:
       en: ECCV 2024 Stanford research framework treating VLM-driven 3D Blender scene edits as iterative visual programs.
       zh: 斯坦福大学 ECCV 2024 研究框架，将 VLM 驱动的 Blender 3D 场景编辑建模为迭代式视觉程序。
+    install: other
+    tags:
+    - materials
+    - scripting
+    - llm-agent
     added: '2026-11-18'
   - id: blender-ai-arena
     title: Blender AI Arena
@@ -71,6 +130,11 @@ entries:
     description:
       en: Community-driven benchmark, prompt sets, and blind Elo/Glicko-2 leaderboard comparing 3D generative AI models and agents in Blender.
       zh: 社区驱动的 3D 生成式 AI 模型与智能体评测基准、提示词集与双盲 Glicko-2 排行榜。
+    install: web
+    tags:
+    - ai-generation
+    - llm-agent
+    - benchmark
     added: '2026-11-01'
   - id: awesome-astra-prompts
     title: Awesome Astra Prompts
@@ -78,6 +142,11 @@ entries:
     description:
       en: Curated 3D prompt collection and examples for generative AI models, games, and Blender scenes.
       zh: 精选面向生成式 AI 模型、游戏与 Blender 场景的 3D 提示词与示例集合。
+    license: mit
+    install: other
+    tags:
+    - ai-generation
+    - text-to-3d
     added: '2026-11-01'
   - id: awesome-3d-prompts
     title: Awesome 3D Prompts
@@ -86,4 +155,8 @@ entries:
       en: Pairs Blender scene and animation prompts with render previews and links to the original creators.
       zh: Pairs Blender scene and animation prompts with render previews and links to the original creators.
     license: mit
+    install: other
+    tags:
+    - ai-generation
+    - text-to-3d
     added: '2026-12-13'
