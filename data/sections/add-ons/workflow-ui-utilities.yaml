@@ -24,9 +24,6 @@ entries:
       zh: 在 Blender 内部直观地浏览和管理字体。
     repo: https://github.com/samytichadou/FontSelector_blender_addon/
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: simple-renaming-panel
     title: Simple Renaming Panel
     url: https://extensions.blender.org/add-ons/simple-renaming-panel/
@@ -35,9 +32,6 @@ entries:
       zh: 支持前缀、后缀、查找替换与规则的批量物体/骨骼/材质重命名面板。
     repo: https://github.com/Weisl/simple_renaming
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: lodify
     title: Lodify
     url: https://extensions.blender.org/add-ons/lodify-optimizer/
@@ -67,9 +61,6 @@ entries:
       zh: 提供紧凑列表布局、侧边栏标签页和快捷弹出菜单的修改器堆栈增强插件。[[帖子]](https://blenderartists.org/t/modifier-list-for-blender-4-2-addon-fork/1512291)
     repo: https://github.com/Symstract/modifier_list
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: copy-attributes-menu
     title: Copy Attributes Menu
     url: https://extensions.blender.org/add-ons/copy-attributes-menu/
@@ -94,9 +85,6 @@ entries:
       zh: 在视口中实时显示按键与鼠标操作，适合教程录制与演示。
     repo: https://github.com/nutti/Screencast-Keys
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: node-pie
     title: Node Pie
     url: https://extensions.blender.org/add-ons/nodepie/
@@ -105,9 +93,6 @@ entries:
       zh: 用于在着色器和几何节点编辑器中快速搜索并添加节点的饼菜单插件。
     repo: https://github.com/strike-digital/node_pie
     added: '2026-11-01'
-    fmt:
-      gap:
-        zh: ' '
   - id: nodetopython
     title: NodeToPython
     url: https://extensions.blender.org/add-ons/node-to-python/

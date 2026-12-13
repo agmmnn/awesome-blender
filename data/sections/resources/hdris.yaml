@@ -18,9 +18,6 @@ entries:
     license: zero
     license_url: https://polyhaven.com/license
     added: '2021-09-04'
-    fmt:
-      gap:
-        zh: ' '
   - id: openhdri
     title: OpenHDRI
     url: https://openhdri.org/
@@ -38,9 +35,6 @@ entries:
     license: zero
     license_url: https://docs.ambientcg.com/license/
     added: '2026-11-13'
-    fmt:
-      gap:
-        zh: ' '
   - id: pixar-hdri
     title: Pixar/HDRI
     url: https://renderman.pixar.com/category/111-hdri

@@ -61,8 +61,3 @@ entries:
   - title: Developer Forum
     url: https://forum.blender.org/
     title_zh: 开发者论坛
-  fmt:
-    sep:
-      en: ': '
-    list_sep:
-      zh: 、

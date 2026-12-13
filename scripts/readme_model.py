@@ -250,17 +250,29 @@ def render_entry(entry: dict[str, Any], lang: str, indent: str = "") -> str:
     return indent + line
 
 
-def render_nodes(nodes: list[dict[str, Any]], lang: str, depth: int = 0) -> list[str]:
+def render_nodes(
+    nodes: list[dict[str, Any]],
+    lang: str,
+    depth: int = 0,
+    out: list[str] | None = None,
+    positions: dict[tuple, int] | None = None,
+    cat_key: str = "",
+) -> list[str]:
+    """Render entries/groups as bullet lines. `positions` receives each node's index in `out`."""
     indent = "    " * depth
-    lines: list[str] = []
+    lines: list[str] = [] if out is None else out
     for node in nodes or []:
         if "group" in node:
             sep = (node.get("fmt") or {}).get("group_sep", DEFAULTS[lang]["group_sep"])
             if isinstance(sep, dict):
                 sep = sep.get(lang, DEFAULTS[lang]["group_sep"])
+            if positions is not None:
+                positions[("group", cat_key, node["id"])] = len(lines)
             lines.append(f"{indent}- {_t(node['group'], lang)}{sep}")
-            lines.extend(render_nodes(node.get("entries", []), lang, depth + 1))
+            render_nodes(node.get("entries", []), lang, depth + 1, lines, positions, cat_key)
         else:
+            if positions is not None:
+                positions[("entry", node["id"])] = len(lines)
             lines.append(render_entry(node, lang, indent))
     return lines
 
@@ -270,12 +282,22 @@ def render_nodes(nodes: list[dict[str, Any]], lang: str, depth: int = 0) -> list
 
 def _heading(obj: dict[str, Any], lang: str) -> str:
     title = _t(obj["title"], lang)
-    return f"{obj['emoji']} {title}" if obj.get("emoji") else title
+    emoji = _t(obj.get("emoji"), lang)
+    return f"{emoji} {title}" if emoji else title
 
 
-def render_body(sections: list[dict[str, Any]], lang: str, anchors: AnchorRegistry) -> tuple[str, list]:
-    """Render the content region and collect TOC data (heading text, anchor, children)."""
+def render_body(
+    sections: list[dict[str, Any]],
+    lang: str,
+    anchors: AnchorRegistry,
+    positions: dict[tuple, int] | None = None,
+) -> tuple[str, list]:
+    """Render the content region and collect TOC data (heading text, anchor, children).
+
+    If `positions` is given, it receives the 0-based body line index of every section,
+    category, intro block, group, entry and account (keyed by kind and id)."""
     out: list[str] = []
+    pos = positions if positions is not None else {}
     toc = []
     for sec in sections:
         out += ["---", ""]
@@ -283,8 +305,10 @@ def render_body(sections: list[dict[str, Any]], lang: str, anchors: AnchorRegist
             out += [_t(sec["before"], lang), ""]
         sec_heading = _heading(sec, lang)
         sec_toc = (sec_heading, anchors.anchor(sec_heading), [])
+        pos[("section", sec["id"])] = len(out)
         out += [f"## {sec_heading}", ""]
         if sec.get("intro"):
+            pos[("intro", sec["id"])] = len(out)
             out += [_t(sec["intro"], lang), ""]
         for cat in sec["categories"]:
             cat_heading = _heading(cat, lang)
@@ -293,19 +317,32 @@ def render_body(sections: list[dict[str, Any]], lang: str, anchors: AnchorRegist
             if isinstance(override, dict) and lang in override:
                 cat_anchor = override[lang]
             sec_toc[2].append((cat_heading, cat_anchor))
+            cat_key = f"{sec['id']}/{cat['id']}"
+            pos[("category", cat_key)] = len(out)
             out += [f"### {cat_heading}", ""]
             if cat.get("intro"):
+                pos[("intro", cat_key)] = len(out)
                 out += [_t(cat["intro"], lang), ""]
             if cat.get("accounts"):
-                handles = [_link(a["title"], a["url"]) for a in cat["accounts"]]
-                out += [h + ("," if i < len(handles) - 1 else "") for i, h in enumerate(handles)]
+                accounts = cat["accounts"]
+                for i, acc in enumerate(accounts):
+                    pos[("account", acc["id"])] = len(out)
+                    out.append(_link(acc["title"], acc["url"]) + ("," if i < len(accounts) - 1 else ""))
                 out.append("")
             if cat.get("entries"):
-                out += render_nodes(cat["entries"], lang)
+                render_nodes(cat["entries"], lang, 0, out, positions, cat_key)
                 out.append("")
             out += [BACK_TO_TOP[lang], ""]
         toc.append(sec_toc)
     out += ["---", ""]
+    if positions is not None:
+        # `out` items may span several lines (intro blocks); convert item index -> line index.
+        line_of, line = [], 0
+        for item in out:
+            line_of.append(line)
+            line += item.count("\n") + 1
+        for key, idx in positions.items():
+            positions[key] = line_of[idx]
     return "\n".join(out) + "\n", toc
 
 
@@ -327,7 +364,7 @@ def render_toc(toc: list) -> str:
 
 
 def extract_recent_block(text: str) -> str:
-    """The RECENT block is owned by build_catalog.py; carry over whatever is on disk."""
+    """Carry over the RECENT block on disk; scripts/build.py regenerates it from the catalog."""
     start = text.find(RECENT_START)
     end = text.find(RECENT_END)
     if start == -1 or end == -1:
@@ -335,7 +372,14 @@ def extract_recent_block(text: str) -> str:
     return text[start : end + len(RECENT_END)]
 
 
-def render_readme(sections: list[dict[str, Any]], lang: str, current_text: str = "") -> str:
+def render_readme(
+    sections: list[dict[str, Any]],
+    lang: str,
+    current_text: str = "",
+    line_numbers: dict[tuple, int] | None = None,
+) -> str:
+    """Render a README. If `line_numbers` is given, it receives the 1-based README line of
+    every section, category, intro block, group, entry and account (see `render_body`)."""
     template = (TEMPLATES_DIR / f"README.{lang}.md").read_text(encoding="utf-8")
     anchors = AnchorRegistry()
     # Headings that precede the body in the document (the RECENT block heading) register first.
@@ -344,10 +388,12 @@ def render_readme(sections: list[dict[str, Any]], lang: str, current_text: str =
     recent = extract_recent_block(current_text)
     for pre in re.findall(r"^#{1,6} (.+)$", recent, flags=re.M):
         anchors.anchor(pre)
-    body, toc = render_body(sections, lang, anchors)
-    return (
-        template.replace("{{NAV}}", render_nav(toc, lang))
-        .replace("{{TOC}}", render_toc(toc))
-        .replace("{{RECENT}}", recent)
-        .replace("{{BODY}}", body)
-    )
+    positions: dict[tuple, int] = {}
+    body, toc = render_body(sections, lang, anchors, positions)
+    head, _, tail = template.partition("{{BODY}}")
+    head = head.replace("{{NAV}}", render_nav(toc, lang)).replace("{{TOC}}", render_toc(toc)).replace("{{RECENT}}", recent)
+    tail = tail.replace("{{NAV}}", render_nav(toc, lang)).replace("{{TOC}}", render_toc(toc)).replace("{{RECENT}}", recent)
+    if line_numbers is not None:
+        offset = head.count("\n")
+        line_numbers.update({key: offset + idx + 1 for key, idx in positions.items()})
+    return head + body + tail

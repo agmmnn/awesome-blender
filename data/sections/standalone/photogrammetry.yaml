@@ -12,9 +12,6 @@ entries:
     zh: 是一个免费开源的3D摄影测量软件。
   repo: https://github.com/alicevision/meshroom
   added: '2020-01-20'
-  fmt:
-    gap:
-      zh: ' '
 - id: colmap
   title: COLMAP
   url: https://colmap.github.io/
@@ -23,9 +20,6 @@ entries:
     zh: 自动从有序或无序的图像集合重建3D模型。
   repo: https://github.com/colmap/colmap
   added: '2020-01-20'
-  fmt:
-    gap:
-      zh: ' '
 - id: 3df-zephyr-free
   title: 3DF Zephyr Free
   url: https://www.3dflow.net/3df-zephyr-free/
@@ -78,9 +72,6 @@ entries:
   repo: https://github.com/playcanvas/supersplat
   license: mit
   added: '2026-11-13'
-  fmt:
-    gap:
-      zh: ' '
 - id: brush
   title: Brush
   url: https://github.com/ArthurBrussee/brush
@@ -96,6 +87,3 @@ entries:
     zh: 开源 CUDA 加速光栅化库，用于训练和渲染 3D 高斯泼溅。
   repo: https://github.com/nerfstudio-project/gsplat
   added: '2026-11-13'
-  fmt:
-    gap:
-      zh: ' '

@@ -94,9 +94,6 @@ entries:
     repo: https://github.com/digicreatures/rigacar
     license: gpl
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: wiggle-bones
     title: Wiggle Bones
     url: https://extensions.blender.org/add-ons/wiggle-bones/
@@ -121,6 +118,3 @@ entries:
       zh: Blender插件，协助制作自定义骨骼形状。
     repo: https://github.com/waylow/boneWidget
     added: '2023-05-01'
-    fmt:
-      gap:
-        zh: ' '

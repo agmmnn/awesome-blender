@@ -87,9 +87,6 @@ entries:
       zh: 用于构建、运行与热重载 Blender 插件及扩展的 VS Code 扩展。
     repo: https://github.com/JacquesLucke/blender_vscode
     added: '2020-09-21'
-    fmt:
-      gap:
-        zh: ' '
   - id: blender-addon-tester
     title: blender-addon-tester
     url: https://github.com/nangtani/blender-addon-tester

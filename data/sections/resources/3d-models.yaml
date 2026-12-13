@@ -18,9 +18,6 @@ entries:
     license: zero
     license_url: https://polyhaven.com/license
     added: '2021-09-04'
-    fmt:
-      gap:
-        zh: ' '
   - id: thebasemeshcom
     title: TheBaseMesh.com
     url: https://www.thebasemesh.com/model-library
@@ -29,9 +26,6 @@ entries:
       zh: 一个公共图书馆，拥有600多个基础网格。所有资产都是现实世界规模，并附带展开。
     license: zero
     added: '2022-11-11'
-    fmt:
-      gap:
-        zh: ' '
   - id: kenney-3d-assets
     title: Kenney 3D Assets
     url: https://kenney.nl/assets/category:3D
@@ -49,9 +43,6 @@ entries:
     license: zero
     license_url: https://www.blenderboom.com/pages/licences/
     added: '2020-02-12'
-    fmt:
-      gap:
-        zh: ' '
   - id: chocofur-free
     title: Chocofur/Free
     url: https://store.chocofur.com/
@@ -172,9 +163,6 @@ entries:
     license: cc
     license_url: https://free3d.com/terms-conditions
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: jaderealms
     title: JadeRealms
     url: https://3dmodelhub.io/models/
@@ -224,9 +212,6 @@ entries:
       zh: 史密森尼的CC0 PhotoScan库。[(集合)](https://3d.si.edu/collections)
     license: zero
     added: '2020-03-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: three-d-scans
     title: Three D Scans
     url: https://threedscans.com/
@@ -236,9 +221,6 @@ entries:
     license: cc
     license_url: https://threedscans.com/info/
     added: '2020-08-30'
-    fmt:
-      gap:
-        zh: ' '
   - id: scan-the-world
     title: Scan the World
     url: https://www.myminifactory.com/scantheworld/full-collection/
@@ -254,9 +236,6 @@ entries:
       zh: 下载高分辨率3D扫描，免费。
     license: by
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: featured-free-scan-collections
     kind: collection
     label:
@@ -296,9 +275,6 @@ entries:
       url: https://sketchfab.com/morethanadodo/collections/first-animals-f7736e90b06a49669e34356b65fb2659
     - title: 'Wire Wheels Club: Free Car Models'
       url: https://wirewheelsclub.com/models/
-    fmt:
-      end:
-        zh: .
 - id: other-sites
   group:
     en: Other Sites
@@ -319,9 +295,6 @@ entries:
       url: https://3dsky.org/3dmodels?types=free&page=1
     - title: Models-Resource.com
       url: https://www.models-resource.com/
-    fmt:
-      end:
-        zh: .
 - id: cad-models
   group:
     en: CAD Models
@@ -334,9 +307,6 @@ entries:
       url: https://grabcad.com/library
     - title: McMaster-Carr
       url: https://www.mcmaster.com/cad-models/
-    fmt:
-      end:
-        zh: .
 - id: kitbash-models
   group:
     en: Kitbash Models
@@ -353,9 +323,6 @@ entries:
       url: https://gumroad.com/adrianrutkowski
     - title: Kitbash Sci-fi Buildings
       url: https://www.artstation.com/art-mage/store/Vb1A/kitbash-sci-fi-buildings-vol-1-5
-    fmt:
-      end:
-        zh: .
 - id: vdb-models
   group:
     en: VDB Models
@@ -392,6 +359,3 @@ entries:
       url: https://gumroad.com/l/PCJDF
     - title: High Altitude Clouds
       url: https://gumroad.com/l/RcgNe
-    fmt:
-      end:
-        zh: .

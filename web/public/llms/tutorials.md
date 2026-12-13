@@ -1,6 +1,6 @@
 # Tutorials
 
-> 80 curated entries across 11 categories. Index: https://awesome-blender.vercel.app/llms.txt
+> 79 curated entries across 11 categories. Index: https://awesome-blender.vercel.app/llms.txt
 
 - ▷ video, ☰ playlist, ☷ channel, 🧾 doc.
 
@@ -125,7 +125,6 @@
 - [I Built a Blender Add-on Using a 100% FREE AI Agent by CG Python](https://www.youtube.com/watch?v=NHv33D2g-yI) `[video]`
 - [AI-Driven Blender Scripting by CG Python](https://www.youtube.com/watch?v=OZY5Ck0IfQw) `[video]`
 - [How to Setup Blender MCP with Claude, Codex & Gemini CLI by Building Aeon](https://www.youtube.com/watch?v=YQBO5de575Y) `[video]`
-- ****
 
 ### Core Developer & Verification Tools
 

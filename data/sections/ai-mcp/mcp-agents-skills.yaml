@@ -51,9 +51,6 @@ entries:
     zh: 通过多智能体协作从文本提示词生成完整、逼真的 Blender 3D 场景，涵盖道具生成、房间布局、环境氛围与电影级渲染。[[演示视频]](https://x.com/apekshik/status/2116638903923073290)
   license: mit
   added: '2026-11-01'
-  fmt:
-    gap:
-      zh: ' '
 - id: anymachine
   title: AnyMachine
   url: https://github.com/apekshik/anymachine

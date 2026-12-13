@@ -45,7 +45,7 @@ jobs:
                   changed=$(git diff --name-only "origin/$BASE_REF...HEAD")
                   if echo "$changed" | grep -qxE 'README(_ZH)?\.md|RECENT\.md|web/src/data/.*|web/public/.*'; then
                       if ! python3 scripts/build.py --check; then
-                          echo "::error::README.md, README_ZH.md and the web catalog are generated from data/**/*.yaml. Add or edit entries in data/ (see CONTRIBUTING.md) instead of the README, or run \`python3 scripts/build.py\` and commit the result."
+                          echo "::error::README.md, README_ZH.md and the web catalog are generated from data/**/*.yaml. Add or edit entries in data/ (see CONTRIBUTING.md; scripts/add_entry.py converts a README line) instead of the README, or run \`python3 scripts/build.py\` and commit the result."
                           exit 1
                       fi
                   else

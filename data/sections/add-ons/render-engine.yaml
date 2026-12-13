@@ -13,9 +13,6 @@ entries:
   repo: https://github.com/prman-pixar/RenderManForBlender
   license: mit
   added: '2021-09-04'
-  fmt:
-    gap:
-      zh: ' '
 - id: octanerender-prime-for-blender
   title: OctaneRender Prime for Blender
   url: https://home.otoy.com/render/octane-render/demo/#prime
@@ -35,13 +32,11 @@ entries:
   title: LuxCore
   url: https://luxcorerender.org/
   description:
-    en: LuxCoreRender is a physically based and unbiased rendering engine. It offers advanced features like accelerated rendering of indirect light and efficient rendering of caustics. [![][repo]](https://github.com/LuxCoreRender/LuxCore) [(blender addon)](https://github.com/LuxCoreRender/BlendLuxCore)
-    zh: LuxCoreRender是一个基于物理和无偏的渲染引擎。它提供了像加速间接光和高效渲染焦散等高级功能。[![][repo]](https://github.com/LuxCoreRender/LuxCore) [(Blender插件)](https://github.com/LuxCoreRender/BlendLuxCore)
+    en: LuxCoreRender is a physically based and unbiased rendering engine. It offers advanced features like accelerated rendering of indirect light and efficient rendering of caustics. [(blender addon)](https://github.com/LuxCoreRender/BlendLuxCore)
+    zh: LuxCoreRender是一个基于物理和无偏的渲染引擎。它提供了像加速间接光和高效渲染焦散等高级功能。 [(Blender插件)](https://github.com/LuxCoreRender/BlendLuxCore)
+  repo: https://github.com/LuxCoreRender/LuxCore
   license: gpl
   added: '2020-01-20'
-  fmt:
-    gap:
-      zh: ' '
 - id: malt
   title: Malt
   url: https://malt3d.com/
@@ -51,15 +46,13 @@ entries:
   repo: https://github.com/bnpr/Malt
   license: mit
   added: '2023-03-11'
-  fmt:
-    gap:
-      zh: ' '
 - id: mitsuba-renderer
   title: Mitsuba Renderer
   url: https://www.mitsuba-renderer.org/
   description:
-    en: Mitsuba 3 is a research-oriented retargetable rendering system for forward and inverse light transport simulation. [![][repo]](https://github.com/mitsuba-renderer/mitsuba3) [(blender addon)](https://github.com/mitsuba-renderer/mitsuba-blender)
-    zh: Mitsuba 3是一个面向研究的可重定向渲染系统，用于前向和反向光传输模拟。[![][repo]](https://github.com/mitsuba-renderer/mitsuba3) [(Blender插件)](https://github.com/mitsuba-renderer/mitsuba-blender)
+    en: Mitsuba 3 is a research-oriented retargetable rendering system for forward and inverse light transport simulation. [(blender addon)](https://github.com/mitsuba-renderer/mitsuba-blender)
+    zh: Mitsuba 3是一个面向研究的可重定向渲染系统，用于前向和反向光传输模拟。 [(Blender插件)](https://github.com/mitsuba-renderer/mitsuba-blender)
+  repo: https://github.com/mitsuba-renderer/mitsuba3
   added: '2023-03-16'
 - id: k-cycles
   title: K-Cycles

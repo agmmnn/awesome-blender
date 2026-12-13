@@ -9,7 +9,6 @@ on:
             - "scripts/**"
             - "README.md"
             - "README_ZH.md"
-            - "web/scripts/build_catalog.py"
     schedule:
         - cron: "0 2 * * 0" # Refresh GitHub stars & dates every Sunday at 02:00 UTC
     workflow_dispatch:

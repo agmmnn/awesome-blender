@@ -12,9 +12,6 @@ entries:
     zh: 是一个强大的液体模拟插件，让你能够在Blender这个免费且开源的3D创作套件中创建高质量的流体效果。
   market: https://superhivemarket.com/products/flipfluids
   added: '2020-01-20'
-  fmt:
-    gap:
-      zh: ' '
 - id: molecularnodes
   title: MolecularNodes
   url: https://extensions.blender.org/add-ons/molecularnodes/

@@ -17,9 +17,6 @@ entries:
       zh: 将所有场景灯光与 HDRI 设置集中在简洁面板中的灯光管理器，便于快速实验与布光。
     market: https://superhivemarket.com/products/gaffer-light-manager/
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: extra-lights
     title: Extra Lights
     url: https://github.com/jlampel/extra_lights
@@ -28,9 +25,6 @@ entries:
       zh: 在添加菜单中增加基于物理的光度学照明预设。
     market: https://superhivemarket.com/products/extra-lights
     added: '2020-03-28'
-    fmt:
-      gap:
-        zh: ' '
   - id: hdri-sun-aligner
     title: HDRI Sun Aligner
     url: https://github.com/akej74/hdri-sun-aligner
@@ -46,9 +40,6 @@ entries:
       zh: Blender 交互式摄影棚布光系统。
     market: https://superhivemarket.com/products/leomoon-lightstudio
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: physical-starlight-and-atmosphere
     title: Physical Starlight and Atmosphere
     url: https://superhivemarket.com/products/physical-starlight-and-atmosphere
@@ -94,9 +85,6 @@ entries:
       zh: 为 Blender 相机轻松添加基于动作捕捉的真实镜头抖动。
     repo: https://github.com/EatTheFuture/camera_shakify
     added: '2021-10-21'
-    fmt:
-      gap:
-        zh: ' '
   - id: loom
     title: Loom
     url: https://github.com/p2or/blender-loom

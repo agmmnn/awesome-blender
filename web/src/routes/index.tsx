@@ -225,7 +225,17 @@ function DirectoryPage() {
       const raw = localStorage.getItem("awesome-blender-stack");
       if (raw) {
         const parsed = JSON.parse(raw);
-        if (Array.isArray(parsed)) setStarredIds(parsed);
+        if (Array.isArray(parsed)) {
+          // Entry ids used to embed the README line (`L119-machin3tools`); they are now
+          // stable slugs (`machin3tools`). Upgrade saved stacks in place.
+          const ids = parsed
+            .filter((id): id is string => typeof id === "string")
+            .map((id) => id.replace(/^L\d+-/, ""));
+          setStarredIds(ids);
+          if (ids.some((id, i) => id !== parsed[i])) {
+            localStorage.setItem("awesome-blender-stack", JSON.stringify(ids));
+          }
+        }
       }
     } catch {}
   }, []);
@@ -326,9 +336,13 @@ function DirectoryPage() {
         }
         return;
       }
+      // Old links may carry the former line-based id (`#L119-machin3tools`).
+      const legacyHash = rawHash.replace(/^l\d+-/, "");
       const matched = DIRECTORY_DATA.items.find(
         (i) =>
-          i.slug.toLowerCase() === rawHash || i.id.toLowerCase() === rawHash
+          i.slug.toLowerCase() === rawHash ||
+          i.id.toLowerCase() === rawHash ||
+          i.id.toLowerCase() === legacyHash
       );
       if (matched) {
         setDetailItem(matched);

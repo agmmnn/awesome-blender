@@ -3,9 +3,6 @@ emoji: 🔬
 title:
   en: Synthetic Data & Benchmarks
   zh: 合成数据与评测基准
-fmt:
-  toc_anchor:
-    zh: -%E5%90%88%E6%88%90%E6%95%B0%E6%8D%AE%E4%B8%8E%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86
 entries:
 - id: synthetic-data-vision-ai
   group:
@@ -90,8 +87,3 @@ entries:
       zh: Pairs Blender scene and animation prompts with render previews and links to the original creators.
     license: mit
     added: '2026-12-13'
-    fmt:
-      sep:
-        zh: ' : '
-      gap:
-        zh: ' '
