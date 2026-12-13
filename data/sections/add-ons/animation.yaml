@@ -182,7 +182,7 @@ entries:
     description:
       en: Jiggle bone implementation for Blender with realistic secondary physics.
       zh: 为 Blender 骨骼添加真实物理次级弹性抖动效果的插件。
-    repo: https://github.com/shteeve3d/blender-wiggle-2
+    repo: https://github.com/Hans-xwh/wiggle-bones
     license: gpl
     install: extensions
     blender:

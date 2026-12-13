@@ -1,6 +1,6 @@
 # Awesome Blender — Full Catalog
 
-> Complete plain-Markdown index of 601 curated Blender add-ons, AI & MCP workflows, 3D assets, standalone tools, tutorials, and community links (570 free, 31 paid, 208 GitHub repos, 54 Blender Extensions). Index: https://awesome-blender.vercel.app/llms.txt
+> Complete plain-Markdown index of 601 curated Blender add-ons, AI & MCP workflows, 3D assets, standalone tools, tutorials, and community links (569 free, 32 paid, 208 GitHub repos, 54 Blender Extensions). Index: https://awesome-blender.vercel.app/llms.txt
 ## Add-ons
 
 - [Blender Extensions Platform](https://extensions.blender.org/)
@@ -175,7 +175,7 @@
 - [Rig on the Fly](https://gitlab.com/dypsloom/rigonthefly): Rig on the Fly is a Blender dynamic rigging tool used to simplify and speed up animation workflow. `[MIT]`
 - [Auto-Rig Pro](https://superhivemarket.com/products/auto-rig-pro): Auto-Rig Pro is an addon for Blender to rig characters, retarget animations, and provide Fbx export, with presets for Unity and Unreal Engine. `[paid · GPL]`
 - [Rigacar](https://digicreatures.net/articles/rigacar.html): Generate a complete rig as quickly as possible for standard car models. `[GPL]` ([Repository](https://github.com/digicreatures/rigacar))
-- [Wiggle Bones](https://extensions.blender.org/add-ons/wiggle-bones/): Jiggle bone implementation for Blender with realistic secondary physics. `[GPL · ext:wiggle-bones]` ([Repository](https://github.com/shteeve3d/blender-wiggle-2))
+- [Wiggle Bones](https://extensions.blender.org/add-ons/wiggle-bones/): Jiggle bone implementation for Blender with realistic secondary physics. `[GPL · ext:wiggle-bones]` ([Repository](https://github.com/Hans-xwh/wiggle-bones))
 - [Spring Bones](https://github.com/artellblender/springbones): Blender addon to add spring/bouncy dynamic effect to bones. `[open-source]`
 - [Bone Widget](https://extensions.blender.org/add-ons/bone-widget/): Blender addon to assist with making custom bone shapes. `[GPL · ext:bone-widget]` ([Repository](https://github.com/waylow/boneWidget))
 
@@ -583,7 +583,7 @@
 
 - [PureRef](https://www.pureref.com/): Simple way to view and organize your reference images.
 - [Allusion](https://allusion-app.github.io/): Organizer for your entire collection of references, inspiration and any other kinds of images. `[GPL]` ([Repository](https://github.com/allusion-app/Allusion))
-- [Connecter](https://connecterapp.com/): Free visual digital asset management (DAM) desktop application for 3D models, materials, and AEC libraries.
+- [Connecter](https://connecterapp.com/): Visual digital asset management (DAM) desktop application for 3D models, materials, and AEC libraries. `[paid]`
 - [DJV](https://grizzlypeak3d.github.io/DJV/): Professional image sequence, media review software for VFX, animation, and film production. `[open-source]` ([Repository](https://github.com/grizzlypeak3d/DJV))
 - [Exr-IO](https://www.exr-io.com/): Robust and exact solution for dealing with multi-layer EXR pictures. It supports Cryptomatte.
 - [GameTextureViewer](https://jangafx.com/software/gametextureviewer/): Fast, reliable, and simple tool for artists to preview textures and sprite sheet animations on the fly.

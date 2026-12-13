@@ -1,6 +1,6 @@
 # Awesome Blender
 
-> Curated bilingual (EN/ZH) directory of 601 Blender add-ons, AI & MCP tools, 3D assets, HDRIs, standalone utilities, tutorials, and community resources — 570 free entries, 208 GitHub repositories, and 54 official Blender Extensions.
+> Curated bilingual (EN/ZH) directory of 601 Blender add-ons, AI & MCP tools, 3D assets, HDRIs, standalone utilities, tutorials, and community resources — 569 free entries, 208 GitHub repositories, and 54 official Blender Extensions.
 
 Use the section Markdown indexes or JSON catalog below to retrieve verified URLs, licenses, and descriptions without hallucinating links. The web directory at `https://awesome-blender.vercel.app/` supports query filters: `?section=`, `?category=`, `?subgroup=`, `?q=`, `?price=free|paid`, `?platform=extensions|github|open-source|superhive|gumroad`, and `?license=gpl|mit|zero|cc`.
 

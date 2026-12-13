@@ -174,7 +174,7 @@
 - [Rig on the Fly](https://gitlab.com/dypsloom/rigonthefly): Rig on the Fly is a Blender dynamic rigging tool used to simplify and speed up animation workflow. `[MIT]`
 - [Auto-Rig Pro](https://superhivemarket.com/products/auto-rig-pro): Auto-Rig Pro is an addon for Blender to rig characters, retarget animations, and provide Fbx export, with presets for Unity and Unreal Engine. `[paid · GPL]`
 - [Rigacar](https://digicreatures.net/articles/rigacar.html): Generate a complete rig as quickly as possible for standard car models. `[GPL]` ([Repository](https://github.com/digicreatures/rigacar))
-- [Wiggle Bones](https://extensions.blender.org/add-ons/wiggle-bones/): Jiggle bone implementation for Blender with realistic secondary physics. `[GPL · ext:wiggle-bones]` ([Repository](https://github.com/shteeve3d/blender-wiggle-2))
+- [Wiggle Bones](https://extensions.blender.org/add-ons/wiggle-bones/): Jiggle bone implementation for Blender with realistic secondary physics. `[GPL · ext:wiggle-bones]` ([Repository](https://github.com/Hans-xwh/wiggle-bones))
 - [Spring Bones](https://github.com/artellblender/springbones): Blender addon to add spring/bouncy dynamic effect to bones. `[open-source]`
 - [Bone Widget](https://extensions.blender.org/add-ons/bone-widget/): Blender addon to assist with making custom bone shapes. `[GPL · ext:bone-widget]` ([Repository](https://github.com/waylow/boneWidget))
 

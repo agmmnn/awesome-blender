@@ -36,9 +36,10 @@ entries:
   - id: connecter
     title: Connecter
     url: https://connecterapp.com/
+    paid: true
     description:
-      en: Free visual digital asset management (DAM) desktop application for 3D models, materials, and AEC libraries.
-      zh: 面向 3D 模型、材质与建筑可视化资产库的免费可视化桌面数字资产管理 (DAM) 软件。
+      en: Visual digital asset management (DAM) desktop application for 3D models, materials, and AEC libraries.
+      zh: 面向 3D 模型、材质与建筑可视化资产库的可视化桌面数字资产管理 (DAM) 软件。
     install: standalone
     tags:
     - asset-management

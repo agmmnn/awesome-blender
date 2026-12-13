@@ -260,7 +260,7 @@
     - [Rig on the Fly](https://gitlab.com/dypsloom/rigonthefly)：Rig on the Fly是一个Blender动态绑定工具，用于简化和加快动画工作流程。![][mit]
     - [Auto-Rig Pro](https://superhivemarket.com/products/auto-rig-pro) 💰：Auto-Rig Pro是一个Blender插件，用于绑定角色、重新定位动画，并提供Fbx导出，预设适用于Unity和Unreal Engine。![][gpl]
     - [Rigacar](https://digicreatures.net/articles/rigacar.html)：为标准车型快速生成完整的绑定。[![][repo]](https://github.com/digicreatures/rigacar) ![][gpl]
-    - [Wiggle Bones](https://extensions.blender.org/add-ons/wiggle-bones/)：为 Blender 骨骼添加真实物理次级弹性抖动效果的插件。[![][repo]](https://github.com/shteeve3d/blender-wiggle-2) ![][gpl]
+    - [Wiggle Bones](https://extensions.blender.org/add-ons/wiggle-bones/)：为 Blender 骨骼添加真实物理次级弹性抖动效果的插件。[![][repo]](https://github.com/Hans-xwh/wiggle-bones) ![][gpl]
     - [Spring Bones](https://github.com/artellblender/springbones)：Blender插件，为骨骼添加弹簧/弹性动态效果。
     - [Bone Widget](https://extensions.blender.org/add-ons/bone-widget/)：Blender插件，协助制作自定义骨骼形状。[![][repo]](https://github.com/waylow/boneWidget) ![][gpl]
 
@@ -650,7 +650,7 @@
 - 参考图管理与媒体审阅：
     - [PureRef](https://www.pureref.com/)：简单的方式查看和组织您的参考图像。
     - [Allusion](https://allusion-app.github.io/)：您的整个参考收藏、灵感和其他类型的图像的组织者。[![][repo]](https://github.com/allusion-app/Allusion) ![][gpl]
-    - [Connecter](https://connecterapp.com/)：面向 3D 模型、材质与建筑可视化资产库的免费可视化桌面数字资产管理 (DAM) 软件。
+    - [Connecter](https://connecterapp.com/) 💰：面向 3D 模型、材质与建筑可视化资产库的可视化桌面数字资产管理 (DAM) 软件。
     - [DJV](https://grizzlypeak3d.github.io/DJV/)：面向视效、动画和影视制作的专业图像序列与媒体审阅软件。[![][repo]](https://github.com/grizzlypeak3d/DJV)
     - [Exr-IO](https://www.exr-io.com/)：是处理多层EXR图片的健壮和精确的解决方案。它支持Cryptomatte。
     - [GameTextureViewer](https://jangafx.com/software/gametextureviewer/)：一款快速、可靠且简洁的工具，供艺术家即时预览纹理与精灵表动画。

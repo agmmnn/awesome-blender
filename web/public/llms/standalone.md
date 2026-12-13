@@ -40,7 +40,7 @@
 
 - [PureRef](https://www.pureref.com/): Simple way to view and organize your reference images.
 - [Allusion](https://allusion-app.github.io/): Organizer for your entire collection of references, inspiration and any other kinds of images. `[GPL]` ([Repository](https://github.com/allusion-app/Allusion))
-- [Connecter](https://connecterapp.com/): Free visual digital asset management (DAM) desktop application for 3D models, materials, and AEC libraries.
+- [Connecter](https://connecterapp.com/): Visual digital asset management (DAM) desktop application for 3D models, materials, and AEC libraries. `[paid]`
 - [DJV](https://grizzlypeak3d.github.io/DJV/): Professional image sequence, media review software for VFX, animation, and film production. `[open-source]` ([Repository](https://github.com/grizzlypeak3d/DJV))
 - [Exr-IO](https://www.exr-io.com/): Robust and exact solution for dealing with multi-layer EXR pictures. It supports Cryptomatte.
 - [GameTextureViewer](https://jangafx.com/software/gametextureviewer/): Fast, reliable, and simple tool for artists to preview textures and sprite sheet animations on the fly.
