@@ -1,0 +1,204 @@
+id: generator-builder
+emoji: 🦑
+title:
+  en: Generator/Builder
+  zh: 生成器/构建器
+entries:
+- id: characters-faces
+  group:
+    en: Characters & Faces
+    zh: 角色与人脸
+  entries:
+  - id: charmorph
+    title: CharMorph
+    url: https://blenderartists.org/t/charmorph-character-creation-tool-mb-lab-based/1252543
+    description:
+      en: Open-source character creation tool for Blender, built as a modern rewrite of MB-Lab.
+      zh: Blender 的开源角色创建工具，是已停止维护的 MB-Lab 的现代化重写版本。
+    repo: https://github.com/Upliner/CharMorph
+    added: '2022-05-07'
+    fmt:
+      gap:
+        zh: ' '
+  - id: mpfb
+    title: MPFB
+    url: https://extensions.blender.org/add-ons/mpfb/
+    description:
+      en: Open-source human generator for Blender and complete rewrite of MakeHuman as a native add-on. [[docs]](https://static.makehumancommunity.org/mpfb.html)
+      zh: Blender 的开源人体生成器，作为原生插件完整重写了 MakeHuman。[[文档]](https://static.makehumancommunity.org/mpfb.html)
+    repo: https://github.com/makehumancommunity/mpfb2
+    added: '2023-07-07'
+    fmt:
+      gap:
+        zh: ' '
+  - id: facebuilder
+    title: FaceBuilder
+    url: https://keentools.io/download/facebuilder-for-blender
+    paid: true
+    description:
+      en: Creates photorealistic 3D models of human faces and heads from a few reference photographs. [[medium]](https://medium.com/keentools/facebuilder-for-blender-guide-cbb10c717f7c)
+      zh: 仅凭几张参考照片即可创建逼真的 3D 人脸与头部模型。[[medium]](https://medium.com/keentools/facebuilder-for-blender-guide-cbb10c717f7c)
+    added: '2020-01-20'
+- id: environment-terrain-vegetation
+  group:
+    en: Environment, Terrain & Vegetation
+    zh: 环境、地形与植被
+  entries:
+  - id: infinigen
+    title: Infinigen
+    url: https://infinigen.org
+    description:
+      en: Procedural generator of photorealistic 3D worlds, nature, and indoor scenes using real geometry, optimized for computer vision and 3D training data.
+      zh: 使用真实几何体生成无限逼真自然与室内 3D 世界的程序化生成器，针对计算机视觉研究与 3D 训练数据进行了优化。
+    repo: https://github.com/princeton-vl/infinigen
+    added: '2023-07-07'
+    fmt:
+      gap:
+        zh: ' '
+  - id: the-grove-3d
+    title: The Grove 3D
+    url: https://www.thegrove3d.com/
+    paid: true
+    description:
+      en: Simulates natural tree growth, branching, pruning, and seasonal changes for visualization and film.
+      zh: 模拟自然树木生长、分枝、修剪和季节变化，适用于建筑可视化与影视制作。
+    added: '2020-01-20'
+  - id: modular-tree
+    title: Modular Tree
+    url: https://extensions.blender.org/add-ons/modular-tree/
+    description:
+      en: Node-based procedural tree and vegetation generator for Blender.
+      zh: 基于节点的程序化树木与植被生成插件。
+    repo: https://github.com/GoodPie/modular_tree
+    added: '2020-01-20'
+    fmt:
+      gap:
+        zh: ' '
+  - id: sapling-tree-gen
+    title: Sapling Tree Gen
+    url: https://extensions.blender.org/add-ons/sapling-tree-gen/
+    description:
+      en: Parametric Weber-Penn trees with leaves, pruning, armature rigs, and wind animation.
+      zh: 支持树叶、修剪、骨架绑定与风力动画的参数化 Weber-Penn 树木生成器。
+    license: gpl
+    added: '2026-10-31'
+  - id: ivygen
+    title: IvyGen
+    url: https://extensions.blender.org/add-ons/ivygen/
+    description:
+      en: Procedurally grows realistic ivy and climbing vegetation across mesh surfaces in Blender.
+      zh: 沿网格表面程序化生长逼真常春藤与攀援植被的工具。
+    license: gpl
+    added: '2026-11-18'
+- id: architecture-props-data
+  group:
+    en: Architecture, Props & Data
+    zh: 建筑、道具与数据可视化
+  entries:
+  - id: archimesh
+    title: Archimesh
+    url: https://extensions.blender.org/add-ons/archimesh/
+    description:
+      en: Generates parametric architectural elements including rooms, doors, windows, stairs, and roofs.
+      zh: 用于程序化生成房间、门窗、楼梯和屋顶等参数化建筑构件的插件。
+    license: gpl
+    added: '2026-11-18'
+  - id: buildify
+    title: Buildify
+    url: https://paveloliva.gumroad.com/l/buildify
+    description:
+      en: Geometry Nodes library for modular procedural building creation.
+      zh: 用于模块化程序化建筑创建的几何节点库。
+    added: '2022-09-27'
+  - id: scenecity
+    title: SceneCity
+    url: https://superhivemarket.com/products/scenecity
+    paid: true
+    description:
+      en: Generates large-scale road networks and places tens of thousands of procedural and custom buildings.
+      zh: 生成大型道路网络并批量布置数以万计的程序化与自定义建筑。
+    added: '2020-03-25'
+  - id: bookgen
+    title: BookGen
+    url: https://www.oweissbarth.de/software/book-gen-blender-addon/
+    description:
+      en: Free book-generation add-on for shelves and interior scenes in Blender.
+      zh: 用于书架与室内场景的免费书籍生成插件。
+    added: '2020-03-20'
+  - id: bricker
+    title: Bricker
+    url: https://superhivemarket.com/products/bricker
+    paid: true
+    description:
+      en: Converts 3D meshes and simulations into photorealistic Lego and Minecraft brick models.
+      zh: 将 3D 网格与模拟转化为逼真的乐高与 Minecraft 积木模型。
+    added: '2020-01-20'
+  - id: sprytile
+    title: Sprytile
+    url: https://github.com/Sprytile/Sprytile
+    description:
+      en: Builds tile-based low-poly scenes in Blender with paint and map-editor tools. [[more info]](https://jeiel.itch.io/sprytile)
+      zh: 使用类似画图与地图编辑器的工具构建基于瓦片的低多边形场景。[[更多信息]](https://jeiel.itch.io/sprytile)
+    added: '2020-01-20'
+  - id: mesh-maze
+    title: Mesh Maze
+    url: https://extensions.blender.org/add-ons/mesh-maze/
+    description:
+      en: Generates procedural maze patterns over any mesh surface.
+      zh: 在任意网格表面生成程序化迷宫图案。
+    repo: https://github.com/elfnor/mesh_maze
+    added: '2020-02-12'
+    fmt:
+      gap:
+        zh: ' '
+  - id: blender-data-visualisation
+    title: Blender Data Visualisation
+    url: https://github.com/Griperis/BlenderDataVis
+    description:
+      en: Loads data into Blender and generates 3D charts and visualizations.
+      zh: 将数据加载到 Blender 中并生成 3D 图表与可视化效果。
+    added: '2020-04-26'
+- id: scatter
+  group:
+    en: Scatter
+    zh: 散布
+  entries:
+  - id: geo-scatter
+    title: Geo-Scatter
+    url: https://superhivemarket.com/products/scatter
+    paid: true
+    description:
+      en: Professional biome and instancing scattering system for Blender.
+      zh: Blender 专业级生物群落与实例化散布系统。
+    added: '2020-03-25'
+  - id: bagapie-modifier
+    title: BagaPie Modifier
+    url: https://extensions.blender.org/add-ons/bagapie/
+    description:
+      en: Modifier and Geometry Nodes preset toolkit including booleans, scattering, arrays, and architecture tools.
+      zh: 集成布尔、散布、曲线阵列与建筑工具的修改器与几何节点预设工具包。
+    license: gpl
+    added: '2021-08-22'
+    fmt:
+      gap:
+        zh: ' '
+- id: geometry-nodes-packs-presets
+  group:
+    en: Geometry Nodes Packs & Presets
+    zh: 几何节点包与预设
+  entries:
+  - id: higgsas-geometry-nodes
+    title: Higgsas Geometry Nodes
+    url: https://higgsas.gumroad.com/l/wrusot
+    description:
+      en: Extensive collection of utility and deformer node groups for Geometry Nodes, plus [Mesh Tension Map](https://higgsas.gumroad.com/l/tnqal).
+      zh: 丰富的几何节点实用工具与变形器节点组集合，另含 [Mesh Tension Map](https://higgsas.gumroad.com/l/tnqal)。
+    added: '2022-04-29'
+  - id: b3dsdf
+    title: b3dsdf
+    url: https://github.com/williamchange/b3dsdf
+    description:
+      en: Over 170 signed distance functions (SDF), vector operations, and procedural utility node groups for Shader Editor and Geometry Nodes in Blender.
+      zh: 为 Blender 着色器编辑器与几何节点提供超过 170 个有符号距离场 (SDF)、向量运算与程序化实用节点组。
+    license: gpl
+    added: '2026-11-01'

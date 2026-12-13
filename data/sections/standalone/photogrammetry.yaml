@@ -1,0 +1,101 @@
+id: photogrammetry
+emoji: 📷
+title:
+  en: Photogrammetry
+  zh: 摄影测量
+entries:
+- id: meshroom
+  title: Meshroom
+  url: https://alicevision.org/#meshroom
+  description:
+    en: Free, open-source 3D Photogrammetry Software.
+    zh: 是一个免费开源的3D摄影测量软件。
+  repo: https://github.com/alicevision/meshroom
+  added: '2020-01-20'
+  fmt:
+    gap:
+      zh: ' '
+- id: colmap
+  title: COLMAP
+  url: https://colmap.github.io/
+  description:
+    en: Reconstruct 3D models from ordered or unordered image collections automatically.
+    zh: 自动从有序或无序的图像集合重建3D模型。
+  repo: https://github.com/colmap/colmap
+  added: '2020-01-20'
+  fmt:
+    gap:
+      zh: ' '
+- id: 3df-zephyr-free
+  title: 3DF Zephyr Free
+  url: https://www.3dflow.net/3df-zephyr-free/
+  description:
+    en: Is free version of 3DF Zephyr photogrammetry software for personal use. It comes with some limitations.
+    zh: 是3DF Zephyr摄影测量软件的免费版本，用于个人使用。它有一些限制。
+  added: '2020-01-20'
+- id: micmac
+  title: MicMac
+  url: https://github.com/micmacIGN/micmac
+  description:
+    en: Free open-source photogrammetric suite that can be used in a variety of 3D reconstruction scenarios.
+    zh: 是一个免费的开源摄影测量套件，可用于多种3D重建场景。
+  added: '2020-01-20'
+- id: realityscan
+  title: RealityScan
+  url: https://www.realityscan.com/
+  description:
+    en: Unified desktop and mobile photogrammetry suite by Epic Games (formerly RealityCapture), free under indie/small-revenue thresholds.
+    zh: Epic Games 整合桌面与移动端推出的摄影测量软件（原 RealityCapture），个人与中小工作室免费使用。
+  added: '2022-04-29'
+- id: agisoft-metashape
+  title: Agisoft Metashape
+  url: https://www.agisoft.com/
+  paid: true
+  description:
+    en: Stand-alone software product that performs photogrammetric processing of digital images and generates 3D spatial data.
+    zh: 是一个独立的软件产品，执行数字图像的摄影测量处理，并生成3D空间数据。
+  added: '2020-08-12'
+- id: postshot
+  title: Postshot
+  url: https://www.jawset.com/
+  description:
+    en: Standalone desktop application for training and editing 3D Gaussian Splatting (`.ply`) and radiance field scenes ready for Blender.
+    zh: 用于训练与编辑 3D 高斯泼溅（`.ply`）及辐射场场景的桌面独立软件，可顺畅导入 Blender。
+  added: '2026-11-18'
+- id: nerfstudio
+  title: Nerfstudio
+  url: https://github.com/nerfstudio-project/nerfstudio
+  description:
+    en: Open-source studio for training, editing, and exporting NeRF and 3D Gaussian Splatting scenes.
+    zh: 开源 NeRF 与 3D 高斯泼溅训练、编辑和导出工作室框架。
+  added: '2026-11-18'
+- id: supersplat
+  title: SuperSplat
+  url: https://superspl.at/editor
+  description:
+    en: Free browser-based 3D Gaussian Splat editor for inspecting, cropping, cleaning, and exporting splat scenes.
+    zh: 免费基于浏览器的 3D 高斯泼溅（3DGS）编辑器，可用于查看、裁剪、清理与导出泼溅场景。
+  repo: https://github.com/playcanvas/supersplat
+  license: mit
+  added: '2026-11-13'
+  fmt:
+    gap:
+      zh: ' '
+- id: brush
+  title: Brush
+  url: https://github.com/ArthurBrussee/brush
+  description:
+    en: Cross-platform 3D reconstruction and Gaussian Splatting training engine supporting real-time rendering.
+    zh: 跨平台 3D 重建与高斯泼溅训练引擎，支持实时渲染交互。
+  added: '2026-11-13'
+- id: gsplat
+  title: gsplat
+  url: https://docs.gsplat.studio/main/
+  description:
+    en: Open-source CUDA-accelerated rasterization library for training and rendering 3D Gaussian Splats.
+    zh: 开源 CUDA 加速光栅化库，用于训练和渲染 3D 高斯泼溅。
+  repo: https://github.com/nerfstudio-project/gsplat
+  added: '2026-11-13'
+  fmt:
+    gap:
+      zh: ' '

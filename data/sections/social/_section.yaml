@@ -1,0 +1,15 @@
+id: social
+emoji: 🌐
+title:
+  en: Social
+  zh: 社交
+before: |-
+  <!-- Contributing Guidelines for Social:
+  -->
+categories:
+- explore-artworks
+- communities
+- accounts
+- youtube-channels
+- blogs
+- challenges-events

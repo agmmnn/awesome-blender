@@ -1,0 +1,353 @@
+"""
+Shared data model for Awesome Blender: load the YAML source of truth in `data/`,
+dump it in canonical form, and render README.md / README_ZH.md from it.
+
+Layout:
+    data/sections/_index.yaml              ordered list of section ids
+    data/sections/<section>/_section.yaml  section heading, intro and category order
+    data/sections/<section>/<category>.yaml category heading, intro and entries
+    templates/README.<lang>.md             static header/footer with {{NAV}}, {{TOC}}, {{RECENT}}, {{BODY}}
+"""
+
+from __future__ import annotations
+
+import re
+import unicodedata
+from pathlib import Path
+from typing import Any
+
+import yaml
+
+ROOT_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = ROOT_DIR / "data"
+SECTIONS_DIR = DATA_DIR / "sections"
+TEMPLATES_DIR = ROOT_DIR / "templates"
+
+LANGS = ("en", "zh")
+README_PATHS = {"en": ROOT_DIR / "README.md", "zh": ROOT_DIR / "README_ZH.md"}
+
+MEDIA_SYMBOLS = {"video": "▷", "playlist": "☰", "channel": "☷", "doc": "🧾", "course": "📦"}
+LICENSES = ("gpl", "mit", "zero", "cc", "by", "nc")
+
+BACK_TO_TOP = {
+    "en": '<p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>',
+    "zh": '<p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>',
+}
+RECENT_START = "<!-- RECENT:START -->"
+RECENT_END = "<!-- RECENT:END -->"
+
+# Default punctuation per language. Entries may override with `fmt`.
+DEFAULTS = {
+    "en": {"sep": " : ", "group_sep": ":", "gap": " ", "also": " & ", "end": ".", "list_sep": ", "},
+    "zh": {"sep": "：", "group_sep": "：", "gap": "", "also": " 与 ", "end": "。", "list_sep": ", "},
+}
+
+
+# --------------------------------------------------------------------------- YAML I/O
+
+
+class _Dumper(yaml.SafeDumper):
+    pass
+
+
+def _str_representer(dumper: yaml.SafeDumper, value: str) -> Any:
+    if "\n" in value:
+        return dumper.represent_scalar("tag:yaml.org,2002:str", value, style="|")
+    return dumper.represent_scalar("tag:yaml.org,2002:str", value)
+
+
+_Dumper.add_representer(str, _str_representer)
+
+
+def dump_yaml(data: Any) -> str:
+    """Canonical YAML: key order preserved, no line folding, unicode kept as-is."""
+    return yaml.dump(
+        data,
+        Dumper=_Dumper,
+        allow_unicode=True,
+        sort_keys=False,
+        width=100_000,
+        default_flow_style=False,
+        indent=2,
+    )
+
+
+# Canonical key order for each kind of object (unknown keys keep their relative order at the end).
+SECTION_KEYS = ("id", "emoji", "title", "before", "intro", "categories")
+CATEGORY_KEYS = ("id", "emoji", "title", "intro", "fmt", "accounts", "entries")
+GROUP_KEYS = ("id", "group", "fmt", "entries")
+ENTRY_KEYS = (
+    "id", "kind", "media", "title", "title_zh", "url", "also", "after", "paid",
+    "label", "links", "description", "note",
+    "repo", "market", "license", "license_url",
+    "install", "blender", "tags", "engines", "agent",
+    "added", "fmt",
+)
+
+
+def _ordered(obj: dict[str, Any], keys: tuple[str, ...]) -> dict[str, Any]:
+    out = {k: obj[k] for k in keys if k in obj}
+    out.update({k: v for k, v in obj.items() if k not in out})
+    return out
+
+
+def canonical_nodes(nodes: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    out = []
+    for node in nodes or []:
+        if "group" in node:
+            node = _ordered(node, GROUP_KEYS)
+            node["entries"] = canonical_nodes(node.get("entries", []))
+            out.append(node)
+        else:
+            out.append(_ordered(node, ENTRY_KEYS))
+    return out
+
+
+def canonical_category(cat: dict[str, Any]) -> dict[str, Any]:
+    cat = _ordered(cat, CATEGORY_KEYS)
+    if "entries" in cat:
+        cat["entries"] = canonical_nodes(cat["entries"])
+    return cat
+
+
+def canonical_section(sec: dict[str, Any]) -> dict[str, Any]:
+    return _ordered(sec, SECTION_KEYS)
+
+
+def load_yaml(path: Path) -> Any:
+    return yaml.safe_load(path.read_text(encoding="utf-8"))
+
+
+def load_data() -> list[dict[str, Any]]:
+    """Return sections with their categories loaded, in README order."""
+    order = load_yaml(SECTIONS_DIR / "_index.yaml")["sections"]
+    sections = []
+    for sec_id in order:
+        sec_dir = SECTIONS_DIR / sec_id
+        sec = load_yaml(sec_dir / "_section.yaml")
+        sec["categories"] = [load_yaml(sec_dir / f"{cat_id}.yaml") for cat_id in sec["categories"]]
+        sections.append(sec)
+    return sections
+
+
+def iter_entries(nodes: list[dict[str, Any]]):
+    """Yield every entry in a category's `entries`, descending into groups."""
+    for node in nodes or []:
+        if "group" in node:
+            yield from iter_entries(node.get("entries", []))
+        else:
+            yield node
+
+
+# --------------------------------------------------------------------------- anchors
+
+
+def github_anchor(heading: str) -> str:
+    """GitHub heading anchor (github-slugger rules), with U+FE0F percent-encoded as in the README."""
+    out = []
+    for ch in heading.lower():
+        cat = unicodedata.category(ch)
+        if ord(ch) > 0xFFFF:  # emoji and other astral symbols (e.g. 𝕏) are dropped
+            continue
+        if ch in (" ", "-") or cat[0] in ("L", "N", "M") or cat == "Pc":
+            out.append(ch)
+    slug = "".join(out).replace(" ", "-")
+    return slug.replace("️", "%ef%b8%8f")
+
+
+class AnchorRegistry:
+    """Tracks duplicate headings the way GitHub does (`-1`, `-2` suffixes)."""
+
+    def __init__(self) -> None:
+        self.seen: dict[str, int] = {}
+
+    def anchor(self, heading: str) -> str:
+        base = github_anchor(heading)
+        n = self.seen.get(base, 0)
+        self.seen[base] = n + 1
+        return base if n == 0 else f"{base}-{n}"
+
+
+# --------------------------------------------------------------------------- entry rendering
+
+
+def _t(value: Any, lang: str) -> str:
+    """Pick a localized value: plain strings are shared by both languages."""
+    if value is None:
+        return ""
+    if isinstance(value, dict):
+        return value.get(lang, value.get("en", ""))
+    return value
+
+
+def _fmt(entry: dict[str, Any], key: str, lang: str) -> str:
+    fmt = entry.get("fmt") or {}
+    val = fmt.get(key)
+    if isinstance(val, dict) and lang in val:
+        return val[lang]
+    if isinstance(val, str):
+        return val
+    return DEFAULTS[lang][key]
+
+
+def _link(title: str, url: str) -> str:
+    return f"[{title}]({url})"
+
+
+def _badges(entry: dict[str, Any]) -> list[str]:
+    out = []
+    if entry.get("repo"):
+        out.append(f"[![][repo]]({entry['repo']})")
+    if entry.get("market"):
+        out.append(f"[![market]]({entry['market']})")
+    lic = entry.get("license")
+    if lic:
+        lic_url = entry.get("license_url")
+        out.append(f"[![][{lic}]]({lic_url})" if lic_url else f"![][{lic}]")
+    return out
+
+
+def _title(item: dict[str, Any], lang: str) -> str:
+    if lang == "zh" and "title_zh" in item:
+        return item["title_zh"]
+    return item["title"]
+
+
+def render_entry(entry: dict[str, Any], lang: str, indent: str = "") -> str:
+    """Render one list entry as a README bullet line."""
+    if "note" in entry:
+        # Free-text bullet (no primary link), rendered verbatim.
+        return f"{indent}- {_t(entry['note'], lang)}"
+
+    media = MEDIA_SYMBOLS[entry["media"]] if entry.get("media") else ""
+    kind = entry.get("kind", "item")
+
+    if kind == "collection":
+        links = _fmt(entry, "list_sep", lang).join(_link(_title(l, lang), l["url"]) for l in entry["links"])
+        end = _fmt(entry, "end", lang)
+        label = _t(entry.get("label"), lang)
+        body = f"{label}{_fmt(entry, 'sep', lang)}{links}{end}" if label else f"{links}{end}"
+        line = f"- {media}{body}"
+    else:
+        title = _title(entry, lang)
+        if entry.get("media") and not (entry.get("fmt") or {}).get("no_period"):
+            title += "。" if lang == "zh" else "."
+        head = _link(title, entry["url"])
+        for extra in entry.get("also", []):
+            head += _fmt(entry, "also", lang) + _link(_title(extra, lang), extra["url"])
+        if entry.get("after"):
+            head += _t(entry["after"], lang)
+        if entry.get("paid"):
+            head += " 💰"
+        desc = _t(entry.get("description"), lang)
+        line = f"- {media}{head}"
+        if desc:
+            line += _fmt(entry, "sep", lang) + desc
+
+    badges = _badges(entry)
+    if badges:
+        line += _fmt(entry, "gap", lang) + " ".join(badges)
+    return indent + line
+
+
+def render_nodes(nodes: list[dict[str, Any]], lang: str, depth: int = 0) -> list[str]:
+    indent = "    " * depth
+    lines: list[str] = []
+    for node in nodes or []:
+        if "group" in node:
+            sep = (node.get("fmt") or {}).get("group_sep", DEFAULTS[lang]["group_sep"])
+            if isinstance(sep, dict):
+                sep = sep.get(lang, DEFAULTS[lang]["group_sep"])
+            lines.append(f"{indent}- {_t(node['group'], lang)}{sep}")
+            lines.extend(render_nodes(node.get("entries", []), lang, depth + 1))
+        else:
+            lines.append(render_entry(node, lang, indent))
+    return lines
+
+
+# --------------------------------------------------------------------------- document rendering
+
+
+def _heading(obj: dict[str, Any], lang: str) -> str:
+    title = _t(obj["title"], lang)
+    return f"{obj['emoji']} {title}" if obj.get("emoji") else title
+
+
+def render_body(sections: list[dict[str, Any]], lang: str, anchors: AnchorRegistry) -> tuple[str, list]:
+    """Render the content region and collect TOC data (heading text, anchor, children)."""
+    out: list[str] = []
+    toc = []
+    for sec in sections:
+        out += ["---", ""]
+        if sec.get("before"):
+            out += [_t(sec["before"], lang), ""]
+        sec_heading = _heading(sec, lang)
+        sec_toc = (sec_heading, anchors.anchor(sec_heading), [])
+        out += [f"## {sec_heading}", ""]
+        if sec.get("intro"):
+            out += [_t(sec["intro"], lang), ""]
+        for cat in sec["categories"]:
+            cat_heading = _heading(cat, lang)
+            cat_anchor = anchors.anchor(cat_heading)
+            override = (cat.get("fmt") or {}).get("toc_anchor")
+            if isinstance(override, dict) and lang in override:
+                cat_anchor = override[lang]
+            sec_toc[2].append((cat_heading, cat_anchor))
+            out += [f"### {cat_heading}", ""]
+            if cat.get("intro"):
+                out += [_t(cat["intro"], lang), ""]
+            if cat.get("accounts"):
+                handles = [_link(a["title"], a["url"]) for a in cat["accounts"]]
+                out += [h + ("," if i < len(handles) - 1 else "") for i, h in enumerate(handles)]
+                out.append("")
+            if cat.get("entries"):
+                out += render_nodes(cat["entries"], lang)
+                out.append("")
+            out += [BACK_TO_TOP[lang], ""]
+        toc.append(sec_toc)
+    out += ["---", ""]
+    return "\n".join(out) + "\n", toc
+
+
+def render_nav(toc: list, lang: str) -> str:
+    links = [f'<a href="#{anchor}">{heading}</a>' for heading, anchor, _ in toc]
+    return "    <p>" + " &nbsp;·&nbsp; ".join(links) + "</p>"
+
+
+def render_toc(toc: list) -> str:
+    lines = []
+    for heading, anchor, cats in toc:
+        lines.append(f'    <li><a href="#{anchor}">{heading}</a>')
+        lines.append("        <ul>")
+        for cat_heading, cat_anchor in cats:
+            lines.append(f'            <li><a href="#{cat_anchor}">{cat_heading}</a></li>')
+        lines.append("        </ul>")
+        lines.append("    </li>")
+    return "\n".join(lines)
+
+
+def extract_recent_block(text: str) -> str:
+    """The RECENT block is owned by build_catalog.py; carry over whatever is on disk."""
+    start = text.find(RECENT_START)
+    end = text.find(RECENT_END)
+    if start == -1 or end == -1:
+        return f"{RECENT_START}\n{RECENT_END}"
+    return text[start : end + len(RECENT_END)]
+
+
+def render_readme(sections: list[dict[str, Any]], lang: str, current_text: str = "") -> str:
+    template = (TEMPLATES_DIR / f"README.{lang}.md").read_text(encoding="utf-8")
+    anchors = AnchorRegistry()
+    # Headings that precede the body in the document (the RECENT block heading) register first.
+    for pre in re.findall(r"^#{1,6} (.+)$", template.split("{{BODY}}")[0], flags=re.M):
+        anchors.anchor(pre)
+    recent = extract_recent_block(current_text)
+    for pre in re.findall(r"^#{1,6} (.+)$", recent, flags=re.M):
+        anchors.anchor(pre)
+    body, toc = render_body(sections, lang, anchors)
+    return (
+        template.replace("{{NAV}}", render_nav(toc, lang))
+        .replace("{{TOC}}", render_toc(toc))
+        .replace("{{RECENT}}", recent)
+        .replace("{{BODY}}", body)
+    )

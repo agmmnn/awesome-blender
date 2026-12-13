@@ -4,3 +4,4 @@
 node_modules/
 lychee/
 report.md
+__pycache__/
