@@ -25,15 +25,16 @@ The purpose of this list is to curate the best add-ons, extensions, standalone t
 
 ## 📐 Where Entries Live
 
-`README.md` and `docs/README.zh.md` are **generated**. Every entry lives in a YAML file under [`data/sections/`](../data/sections), one file per category, in the same order as the README:
+`README.md` and the localized READMEs under `docs/README.*.md` (`zh`, `ru`, `ja`, `es`, `fr`, `tr`) are **generated**. Every entry lives in a YAML file under [`data/sections/`](../data/sections), one file per category, in the same order as the README:
 
 ```
 data/sections/<section>/_section.yaml     section heading, intro and category order
-data/sections/<section>/<category>.yaml   category heading and its entries
+data/sections/<section>/<category>.yaml   category heading and its entries (English)
+data/i18n/<lang>.yaml                     optional localized overlays (zh, ru, ja, es, fr, tr)
 data/schema.json                          what each field may contain
 ```
 
-For example, **Add-ons → GameDev** is `data/sections/add-ons/gamedev.yaml`. Add your entry where it belongs in that file (inside a `group` if the category has sub-groups).
+For example, **Add-ons → GameDev** is `data/sections/add-ons/gamedev.yaml`. Add your entry where it belongs in that file (inside a `group` if the category has sub-groups). You only need to write English — translations in `data/i18n/<lang>.yaml` are optional and fall back to English automatically.
 
 ### 1. Entry Template
 
@@ -41,9 +42,7 @@ For example, **Add-ons → GameDev** is `data/sections/add-ons/gamedev.yaml`. Ad
 - id: tool-name # unique, lowercase, hyphenated
   title: Tool Name
   url: https://example.com
-  description:
-      en: Concise, neutral description starting with a capital letter.
-      zh: Concise, neutral description starting with a capital letter. # a Chinese translation is welcome; otherwise copy the English text
+  description: Concise, neutral description starting with a capital letter.
   repo: https://github.com/user/repo # optional: source repository badge
   license: gpl # optional: gpl | mit | zero | cc | by | nc
 ```
@@ -71,7 +70,7 @@ CI validates every PR. To check locally:
 ```bash
 pip install -r scripts/requirements.txt
 python3 scripts/build.py --validate   # schema, unique ids, YAML formatting
-python3 scripts/build.py              # regenerate README.md, docs/README.zh.md and the web catalog
+python3 scripts/build.py              # regenerate README.md, docs/README.*.md and the web catalog
 ```
 
 Indentation and key order do not need to be perfect: the build rewrites `data/` into its canonical YAML layout.
@@ -101,7 +100,7 @@ tags: [retopology, game-assets] # task tags from data/vocabulary.yaml
 ## 🔄 Pull Request Checklist
 
 - **One resource per PR:** Submit a separate pull request for each resource so it can be reviewed independently.
-- **Edit `data/` only:** Add your entry to the right file under [`data/sections/`](../data/sections). Do **not** edit [`README.md`](../README.md), [`docs/README.zh.md`](../docs/README.zh.md), [`RECENT.md`](../docs/RECENT.md) or files under `web/` by hand — they are generated from `data/` and rebuilt automatically after merge.
+- **Edit `data/` only:** Add your entry to the right file under [`data/sections/`](../data/sections). Do **not** edit [`README.md`](../README.md), `docs/README.*.md`, [`docs/RECENT.md`](../docs/RECENT.md) or files under `web/` by hand — they are generated from `data/` and rebuilt automatically after merge.
 - **Verify links:** Every PR is automatically checked by `scripts/build.py --validate` (schema and unique ids; YAML layout is normalized automatically after merge) and **Lychee** (broken-link checker). Ensure all URLs return `200 OK` without unnecessary tracking parameters.
 
 ---
