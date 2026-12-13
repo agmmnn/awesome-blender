@@ -1,0 +1,70 @@
+id: challenges-events
+emoji: 🏆
+title:
+  en: Challenges & Events
+  zh: 挑战与活动
+entries:
+- id: blender-conference
+  title: Blender Conference
+  url: https://conference.blender.org/
+  description:
+    en: Annual Blender Conference in Amsterdam featuring talks, workshops, and community meetups ([Bcon26](https://www.youtube.com/playlist?list=PLa1F2ddGya_-I9y1nXALrBqrZNdlUE012), [Bcon25](https://www.youtube.com/playlist?list=PLa1F2ddGya_8u-HEvmfCVuS_OImW8HaLd), [Bcon24](https://www.youtube.com/playlist?list=PLa1F2ddGya_-Ymw4YlOjqrdQxiRMJql5x), [All Playlists](https://www.youtube.com/@blenderofficial/playlists)).
+    zh: 每年在阿姆斯特丹举办的 Blender 年度官方大会，涵盖技术演讲、工作坊与社区交流（[Bcon26](https://www.youtube.com/playlist?list=PLa1F2ddGya_-I9y1nXALrBqrZNdlUE012)、[Bcon25](https://www.youtube.com/playlist?list=PLa1F2ddGya_8u-HEvmfCVuS_OImW8HaLd)、[Bcon24](https://www.youtube.com/playlist?list=PLa1F2ddGya_-Ymw4YlOjqrdQxiRMJql5x)、[全部播放列表](https://www.youtube.com/@blenderofficial/playlists)）。
+  added: '2020-01-20'
+- id: blender-artists-contests
+  title: Blender Artists Contests
+  title_zh: Blender Artists 竞赛板块
+  url: https://blenderartists.org/c/contests/7
+  description:
+    en: Ongoing community-run Weekend Challenges and themed Blender competitions on Blender Artists.
+    zh: Blender Artists 社区持续举办的周末挑战赛（Weekend Challenge）及主题创作竞赛。
+  added: '2026-11-13'
+- id: cg-boost-challenges
+  title: CG Boost Challenges
+  url: https://community.cgboost.com/c/challenge/
+  description:
+    en: Regular themed 3D art challenges and prizes hosted by CG Boost for Blender artists.
+    zh: CG Boost 定期举办的 Blender 主题 3D 艺术挑战赛与获奖作品展示。
+  added: '2026-11-13'
+- id: pwnisher
+  title: pwnisher
+  url: https://www.youtube.com/@pwnisher/videos
+  description:
+    en: Clinton Jones' YouTube channel hosting large-scale community 3D render challenges.
+    zh: Clinton Jones 的 YouTube 频道，定期举办全球大型社区 3D 渲染挑战赛。
+  added: '2022-04-29'
+- id: render-challenge
+  title: Render Challenge
+  url: https://renderchallenge.com/
+  description:
+    en: Weekly curated aggregator of active 3D art competitions and render challenges.
+    zh: 每周更新的全球 3D 艺术竞赛与渲染挑战汇总平台。
+  added: '2022-02-13'
+- id: the-rookies-contests
+  title: The Rookies Contests
+  url: https://www.therookies.co/contests
+  description:
+    en: Global 3D, VFX, and game art contests for emerging and student artists.
+    zh: 面向学生与新生代艺术家的全球大型 3D、视效与游戏美术竞赛平台。
+  added: '2026-11-18'
+- id: artstation-challenges
+  title: ArtStation Challenges
+  url: https://www.artstation.com/challenges
+  description:
+    en: Large-scale themed production challenges for environment, character, and prop artists.
+    zh: 围绕场景、角色与道具制作的大型主题专业创作挑战赛。
+  added: '2026-11-18'
+- id: nodevember
+  title: Nodevember
+  url: https://x.com/hashtag/nodevember
+  description:
+    en: Annual month-long November challenge dedicated to creating and sharing procedural 3D art and node setups.
+    zh: 一年一度的十一月程序化 3D 艺术挑战，围绕节点创作与分享灵感。
+  added: '2020-01-20'
+- id: sculptjanuary
+  title: SculptJanuary
+  url: https://www.artstation.com/search?sort_by=relevance&query=sculptjanuary
+  description:
+    en: Annual 31-day January sculpting challenge with daily prompts to build speed and anatomy skills.
+    zh: 每年一月为期 31 天的每日主题雕刻挑战，适合提升速度与人体结构塑造能力。
+  added: '2020-01-20'

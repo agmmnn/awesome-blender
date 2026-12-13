@@ -1,0 +1,135 @@
+id: art-reference
+title:
+  en: 🖼️ Art/Reference
+  zh: 🖼 ️ 艺术/参考
+entries:
+- id: open-access-museums-art-archives
+  group:
+    en: Open-Access Museums & Art Archives
+    zh: 开放获取博物馆与艺术档案
+  entries:
+  - id: dezoomify
+    title: Dezoomify
+    url: https://dezoomify.ophir.dev/
+    description:
+      en: Download zoomable images from [Google Arts & Culture](https://artsandculture.google.com/), [The National Gallery](https://www.nationalgallery.org.uk/), [Gallica](https://gallica.bnf.fr/), [Van Gogh Museum](https://www.vangoghmuseum.nl/en/collection) and [more](https://github.com/lovasoa/dezoomify#supported-zoomable-image-formats).
+      zh: 从 [Google Arts & Culture](https://artsandculture.google.com/)、[The National Gallery](https://www.nationalgallery.org.uk/)、[Gallica](https://gallica.bnf.fr/)、[Van Gogh Museum](https://www.vangoghmuseum.nl/en/collection) 及[更多网站](https://github.com/lovasoa/dezoomify#supported-zoomable-image-formats)下载可缩放的高清图像。
+    repo: https://github.com/lovasoa/dezoomify
+    added: '2020-01-20'
+    fmt:
+      gap:
+        zh: ' '
+  - id: the-metropolitan-museum-of-art
+    title: The Metropolitan Museum of Art
+    url: https://www.metmuseum.org/art/collection/search#!?searchField=All&showOnly=openAccess&sortBy=Relevance&offset=0&pageSize=0
+    description:
+      en: Browse more than 406,000 hi-res images of public-domain works in The Met collection that can be downloaded, shared, and remixed without restriction.
+      zh: 浏览大都会博物馆收藏中的406,000多件公共领域作品的高清图像，可以下载、分享和重新混合，没有任何限制。
+    added: '2020-01-22'
+  - id: smithsonian-open-access
+    title: Smithsonian Open Access
+    url: https://www.si.edu/openaccess
+    description:
+      en: Download, share, and reuse millions of the Smithsonian’s images right now, without asking.
+      zh: 现在就下载、分享和重用史密森尼的数百万图像，无需请求。
+    license: zero
+    license_url: https://www.si.edu/termsofuse
+    added: '2020-04-03'
+    fmt:
+      gap:
+        zh: ' '
+  - id: rijksmuseum
+    title: Rijksmuseum
+    url: https://www.rijksmuseum.nl/en/collection/search
+    description:
+      en: One of the largest museums in Europe dedicated to arts and history, with hundreds of thousands of works available for free online viewing or download.
+      zh: 欧洲最大的艺术与历史博物馆之一，数十万件馆藏作品可供免费在线浏览与下载。
+    added: '2020-01-22'
+  - id: wikimedia-commons-art
+    title: Wikimedia Commons/Art
+    url: https://commons.wikimedia.org/wiki/Category:Art
+    description:
+      en: A collection of freely usable media files to which anyone can contribute.
+      zh: 一个自由使用的媒体文件集合，任何人都可以贡献。
+    license: cc
+    added: '2020-01-22'
+    fmt:
+      gap:
+        zh: ' '
+- id: anatomy-nature-historical-concept-references
+  group:
+    en: Anatomy, Nature, Historical & Concept References
+    zh: 解剖、自然、历史与概念参考
+  entries:
+  - id: anatomy-360-free-reference
+    title: Anatomy 360, Free Reference
+    url: https://anatomy360.info/anatomy-scan-reference-dump/
+    description:
+      en: 3D scanned human reference images.
+      zh: 3D扫描的人类参考图像。
+    added: '2020-11-13'
+  - id: wildlife-reference-photos
+    title: Wildlife Reference Photos
+    url: https://wildlifereferencephotos.com/gallery.php?mode=newest-media&page=1
+    description:
+      en: Wildlife reference photos for artists.
+      zh: 艺术家的野生动物参考照片。
+    added: '2020-11-13'
+  - id: biodiversity-heritage-library
+    title: Biodiversity Heritage Library
+    url: https://www.flickr.com/photos/biodivlibrary/
+    description:
+      en: 300,000+ Botanical and Animal Illustrations available for free download.
+      zh: 300,000+植物和动物插图可供免费下载。
+    license: zero
+    added: '2020-04-03'
+    fmt:
+      gap:
+        zh: ' '
+  - id: natural-history-museum-data-portal
+    title: Natural History Museum, Data Portal
+    url: https://data.nhm.ac.uk/
+    description:
+      en: Explore and download the Museum’s research and collections data. Collection information, images, sounds, videos, research results, 3D scans.
+      zh: 探索和下载博物馆的研究和收藏数据。集合信息、图像、声音、视频、研究成果、3D扫描。
+    added: '2020-04-13'
+  - id: mindat-mineral-database
+    title: Mindat, Mineral Database
+    url: https://www.mindat.org/
+    description:
+      en: Is the world's largest open database of minerals, rocks, meteorites and the localities they come from.
+      zh: 是世界上最大的开放矿物数据库，包含矿物、岩石、陨石及其产地。
+    added: '2020-11-13'
+  - id: the-empire-university-weapons-library
+    title: The Empire University, Weapons Library
+    url: https://dinustyempire.notion.site/6-1-Weapons-library-0ab1d28137e749f0abfca738d93a9222
+    description:
+      en: Free reference resource for many types of weapons.
+      zh: 许多类型的武器的免费参考资源。
+    added: '2021-09-27'
+  - id: old-maps-online
+    title: Old Maps Online
+    url: https://www.oldmapsonline.org/
+    description:
+      en: Discovering the Cartography of the Past. Welcome to Old Maps Online, the easy-to-use gateway to historical maps in libraries around the world.
+      zh: 探索过去的制图。欢迎来到Old Maps Online，这是一个易于使用的网关，提供世界各地图书馆的历史地图。
+    added: '2022-10-30'
+  - id: flickr-creative-commons
+    title: Flickr, Creative Commons
+    url: https://www.flickr.com/creativecommons/
+    description:
+      en: Many Flickr users have chosen to offer their work under a Creative Commons license.
+      zh: 许多Flickr用户选择在Creative Commons许可下提供他们的作品。
+    added: '2020-11-13'
+  - id: nasa-space-imagery
+    kind: collection
+    label:
+      en: NASA Space Imagery
+      zh: NASA 太空影像档案
+    links:
+    - title: James Webb Images
+      url: https://science.nasa.gov/mission/webb/multimedia/images/
+    - title: Hubble Image Gallery
+      url: https://science.nasa.gov/mission/hubble/multimedia/hubble-images/
+    - title: Astronomy Picture of the Day
+      url: https://science.nasa.gov/apod/archive/

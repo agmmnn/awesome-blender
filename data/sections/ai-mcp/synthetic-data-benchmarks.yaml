@@ -1,0 +1,97 @@
+id: synthetic-data-benchmarks
+emoji: 🔬
+title:
+  en: Synthetic Data & Benchmarks
+  zh: 合成数据与评测基准
+fmt:
+  toc_anchor:
+    zh: -%E5%90%88%E6%88%90%E6%95%B0%E6%8D%AE%E4%B8%8E%E8%AF%84%E6%B5%8B%E5%9F%BA%E5%87%86
+entries:
+- id: synthetic-data-vision-ai
+  group:
+    en: Synthetic Data & Vision AI
+    zh: 合成数据与视觉 AI
+  entries:
+  - id: blenderproc
+    title: BlenderProc
+    url: https://github.com/DLR-RM/BlenderProc
+    description:
+      en: A procedural Blender pipeline for photorealistic training image generation.
+      zh: 用于逼真训练图像生成的程序化 Blender 管线。
+    license: gpl
+    added: '2022-04-29'
+  - id: blendersynth
+    title: BlenderSynth
+    url: https://github.com/OllieBoyne/BlenderSynth
+    description:
+      en: Blender scripting for generating synthetic datasets at scale.
+      zh: 用于大规模生成合成数据集的 Blender 脚本工具。
+    added: '2023-10-30'
+  - id: kubric
+    title: Kubric
+    url: https://github.com/google-research/kubric
+    description:
+      en: Data generation pipeline by Google Research for creating semi-realistic synthetic multi-object videos with rich ground-truth annotations using Blender and PyBullet.
+      zh: Google Research 推出的数据生成管线，结合 Blender 与 PyBullet 生成带丰富真值标注的半逼真多物体合成视频。
+    added: '2026-11-01'
+  - id: sceneweaver
+    title: SceneWeaver
+    url: https://github.com/Scene-Weaver/SceneWeaver
+    description:
+      en: NeurIPS 2025 extensible, self-reflective agent framework for all-in-one 3D scene synthesis built on Infinigen and Blender.
+      zh: 基于 Infinigen 与 Blender 的 NeurIPS 2025 可扩展自省式智能体 3D 场景合成框架。
+    added: '2026-11-18'
+- id: benchmarks-prompts
+  group:
+    en: Benchmarks & Prompts
+    zh: 基准测试与提示词
+  entries:
+  - id: blenderworld
+    title: BlenderWorld
+    url: https://github.com/QwenLM/BlenderWorld
+    description:
+      en: Visual agent benchmark by QwenLM containing 223 tasks and 2,651 criteria evaluating editable 3D Blender scene creation from real-world references.
+      zh: QwenLM 推出的视觉智能体评测基准，包含 223 个任务与 2,651 项准则，用于评估基于真实参考生成可编辑 Blender 3D 场景的能力。
+    license: mit
+    added: '2026-11-18'
+  - id: blendergym
+    title: BlenderGym
+    url: https://github.com/richard-guyunqi/BlenderGym-Open
+    description:
+      en: CVPR VLM benchmark evaluating code-based 3D graphics editing in Blender across 245 scenes (procedural geometry, lighting, materials, blend shapes, and placement).
+      zh: CVPR 视觉语言模型评测基准，涵盖 245 个 Blender 场景，评估程序化几何、光照、材质、形态键与物体布局的基于代码编辑能力。
+    added: '2026-11-18'
+  - id: blenderalchemy
+    title: BlenderAlchemy
+    url: https://github.com/ianhuang0630/BlenderAlchemyOfficial
+    description:
+      en: ECCV 2024 Stanford research framework treating VLM-driven 3D Blender scene edits as iterative visual programs.
+      zh: 斯坦福大学 ECCV 2024 研究框架，将 VLM 驱动的 Blender 3D 场景编辑建模为迭代式视觉程序。
+    added: '2026-11-18'
+  - id: blender-ai-arena
+    title: Blender AI Arena
+    url: https://blenderai.org/
+    description:
+      en: Community-driven benchmark, prompt sets, and blind Elo/Glicko-2 leaderboard comparing 3D generative AI models and agents in Blender.
+      zh: 社区驱动的 3D 生成式 AI 模型与智能体评测基准、提示词集与双盲 Glicko-2 排行榜。
+    added: '2026-11-01'
+  - id: awesome-astra-prompts
+    title: Awesome Astra Prompts
+    url: https://github.com/TripoGrowthLab/awesome-astra-prompts
+    description:
+      en: Curated 3D prompt collection and examples for generative AI models, games, and Blender scenes.
+      zh: 精选面向生成式 AI 模型、游戏与 Blender 场景的 3D 提示词与示例集合。
+    added: '2026-11-01'
+  - id: awesome-3d-prompts
+    title: Awesome 3D Prompts
+    url: https://github.com/BeatAPI/awesome-3d-prompts
+    description:
+      en: Pairs Blender scene and animation prompts with render previews and links to the original creators.
+      zh: Pairs Blender scene and animation prompts with render previews and links to the original creators.
+    license: mit
+    added: '2026-12-13'
+    fmt:
+      sep:
+        zh: ' : '
+      gap:
+        zh: ' '

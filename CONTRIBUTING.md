@@ -23,55 +23,66 @@ The purpose of this list is to curate the best add-ons, extensions, standalone t
 
 ---
 
-## 📐 Formatting & Style Rules
+## 📐 Where Entries Live
 
-### 1. General Entry Format
+`README.md` and `README_ZH.md` are **generated**. Every entry lives in a YAML file under [`data/sections/`](data/sections), one file per category, in the same order as the README:
 
-Every entry must be a single line starting with a capital letter in its description—**do not** start descriptions with filler phrases like `is a...`, `is an...`, or `this add-on...`, and avoid marketing buzzwords (`"revolutionary"`, `"ultimate"`, `"best"`):
-
-```markdown
-- [Tool Name](https://example.com) : Concise, neutral description starting with a capital letter.
+```
+data/sections/<section>/_section.yaml     section heading, intro and category order
+data/sections/<section>/<category>.yaml   category heading and its entries
+data/schema.json                          what each field may contain
 ```
 
-### 2. Copy-Paste Templates (Badges & Symbols)
+For example, **Add-ons → GameDev** is `data/sections/add-ons/gamedev.yaml`. Add your entry where it belongs in that file (inside a `group` if the category has sub-groups).
 
-Always use the exact reference badge syntax (`[![][repo]](url)`, `[![market]](url)`, `![][gpl]`, `![][mit]`, `![][zero]`) at the end of the line:
+### 1. Entry Template
 
-```markdown
-# Open-source add-on (Website + GitHub Repo + License):
-
-- [Tool Name](https://example.com) : Concise description starting with a capital letter. [![][repo]](https://github.com/user/repo) ![][gpl]
-
-# Open-source add-on (Direct GitHub Repo + License):
-
-- [Tool Name](https://github.com/user/repo) : Concise description starting with a capital letter. ![][mit]
-
-# Paid add-on (with Superhive / Blender Market link):
-
-- [Tool Name](https://gumroad.com/l/example) 💰 : Concise description starting with a capital letter. [![market]](https://superhivemarket.com/products/example)
-
-# Free CC0 resource:
-
-- [Resource Name](https://example.com) : Concise description starting with a capital letter. [![][zero]](https://example.com/license)
+```yaml
+- id: tool-name # unique, lowercase, hyphenated
+  title: Tool Name
+  url: https://example.com
+  description:
+      en: Concise, neutral description starting with a capital letter.
+      zh: Concise, neutral description starting with a capital letter. # a Chinese translation is welcome; otherwise copy the English text
+  repo: https://github.com/user/repo # optional: source repository badge
+  license: gpl # optional: gpl | mit | zero | cc | by | nc
 ```
 
-### 3. Tutorials Format
+Optional fields:
 
-Prefix tutorial links with the appropriate symbol (`▷` video, `☰` playlist, `☷` channel, `🧾` documentation) and avoid hardcoding Blender version numbers unless the tutorial is version-specific:
+- `paid: true` — paid add-on or tool (rendered as `💰`).
+- `market: https://superhivemarket.com/products/example` — Superhive (Blender Market) badge.
+- `license_url: https://example.com/license` — links the license badge.
+- `media: video | playlist | channel | doc | course` — tutorials (rendered as `▷`, `☰`, `☷`, `🧾`, `📦`). For tutorials, write the title without a trailing period, e.g. `title: Blender Donut Tutorial by Blender Guru`.
 
-```markdown
-- ▷[Tutorial Title by Creator.](https://www.youtube.com/watch?v=example)
-- ☰[Playlist Title by Creator.](https://www.youtube.com/playlist?list=example)
+Leave out `added`: the date is filled in automatically when your entry is merged. Do not add or change `fmt` (it only preserves legacy punctuation).
+
+### 2. Description Style
+
+- Start with a capital letter. **Do not** start with filler like `is a...`, `is an...` or `this add-on...`.
+- Avoid marketing buzzwords (`"revolutionary"`, `"ultimate"`, `"best"`).
+- Descriptions are Markdown: inline links such as `[[docs]](https://example.com/docs)` are allowed at the end.
+- Tutorials: avoid hardcoding Blender version numbers unless the tutorial is version-specific.
+
+### 3. Check Your Change (optional)
+
+CI validates every PR. To check locally:
+
+```bash
+pip install -r scripts/requirements.txt
+python3 scripts/build.py --validate   # schema, unique ids, YAML formatting
+python3 scripts/build.py              # regenerate README.md, README_ZH.md and the web catalog
 ```
+
+Indentation and key order do not need to be perfect: the build rewrites `data/` into its canonical YAML layout.
 
 ---
 
 ## 🔄 Pull Request Checklist
 
 - **One resource per PR:** Submit a separate pull request for each resource so it can be reviewed independently.
-- **Edit `README.md` only (do not edit generated files):** Add your entry under the appropriate category in [`README.md`](README.md) only. Do **not** edit [`README_ZH.md`](README_ZH.md), [`RECENT.md`](RECENT.md), the auto-generated `Recently Added` block at the top of `README.md`, or files under `web/` — all of these are synced automatically after merge.
-- **4-space indentation:** Use 4 spaces for nested sub-lists.
-- **Verify links & formatting:** Every PR is automatically checked by **Prettier** (`npx prettier . --check`) and **Lychee** (broken-link checker). Ensure all URLs return `200 OK` without unnecessary tracking parameters.
+- **Edit `data/` only:** Add your entry to the right file under [`data/sections/`](data/sections). Do **not** edit [`README.md`](README.md), [`README_ZH.md`](README_ZH.md), [`RECENT.md`](RECENT.md) or files under `web/` by hand — they are generated from `data/` and rebuilt automatically after merge.
+- **Verify links:** Every PR is automatically checked by `scripts/build.py --validate` (schema and unique ids; YAML layout is normalized automatically after merge) and **Lychee** (broken-link checker). Ensure all URLs return `200 OK` without unnecessary tracking parameters.
 
 ---
 

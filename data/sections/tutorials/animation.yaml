@@ -1,0 +1,60 @@
+id: animation
+emoji: 🌠
+title:
+  en: Animation
+  zh: 动画
+entries:
+- id: animation-rigging-manual
+  media: doc
+  title: Animation & Rigging Manual
+  title_zh: 动画与绑定手册
+  url: https://docs.blender.org/manual/en/latest/animation/index.html
+  added: '2020-01-20'
+- id: grease-pencil-manual
+  media: doc
+  title: Grease Pencil Manual
+  title_zh: 蜡笔 (Grease Pencil) 手册
+  url: https://docs.blender.org/manual/en/latest/grease_pencil/index.html
+  added: '2026-11-01'
+- id: rigging-isnt-scary-complete-series-by-cgdive
+  media: playlist
+  title: Rigging isn't Scary (Complete Series) by CGDive
+  title_zh: Rigging isn't Scary 系统角色绑定课程 - CGDive
+  url: https://www.youtube.com/playlist?list=PLdcL5aF8ZcJtHIzFLsCwF8pGdUbVHBOHa
+  added: '2026-11-18'
+- id: blender-50-new-rigging-and-animation-features-by
+  media: video
+  title: 'Blender 5.0: NEW Rigging and Animation Features by CGDive'
+  title_zh: Blender 5.0 绑定与动画新特性详解 - CGDive
+  url: https://www.youtube.com/watch?v=s3kcPME65ic
+  added: '2026-11-18'
+- id: blender-52-new-rigging-and-animation-features-by
+  media: video
+  title: 'Blender 5.2: NEW Rigging and Animation Features by CGDive'
+  title_zh: Blender 5.2 绑定与动画新特性详解 - CGDive
+  url: https://www.youtube.com/watch?v=cERh1l2RtfU
+  added: '2026-11-18'
+- id: grease-pencil-beginners-guide-blender-44-by-gran
+  media: playlist
+  title: Grease Pencil Beginners Guide (Blender 4.4+) by Grant Abbitt
+  title_zh: 蜡笔新手指南 (Blender 4.4+) - Grant Abbitt
+  url: https://www.youtube.com/playlist?list=PLn3ukorJv4vvY5gjkFxhfAH0zSRQ32jUE
+  added: '2026-11-18'
+- id: 2d-blender-grease-pencil-basics-start-animating-
+  media: video
+  title: '2D Blender Grease Pencil Basics: Start Animating in 10 Minutes by Micah Buzan'
+  title_zh: 10 分钟上手 2D 蜡笔动画基础 - Micah Buzan
+  url: https://www.youtube.com/watch?v=ZkqZRe9IXQ8
+  added: '2026-11-18'
+- id: blender-character-animation-shape-keys-by-southe
+  media: video
+  title: 'Blender Character Animation: Shape Keys by SouthernShotty'
+  title_zh: Blender 角色动画：形态键 (Shape Keys) - SouthernShotty
+  url: https://www.youtube.com/watch?v=YDu6y_2jFg0
+  added: '2020-01-20'
+- id: quick-smooth-camera-movements-by-polyfjord
+  media: video
+  title: Quick Smooth Camera Movements by Polyfjord
+  title_zh: 快速平滑相机运镜技巧 - Polyfjord
+  url: https://www.youtube.com/watch?v=a7qyW1G350g
+  added: '2020-03-15'
