@@ -7,6 +7,7 @@
 <div align="center">
     <p>
         <a href="https://awesome-blender.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Web-Directory-orange.svg?logo=blender&amp;theme=orange&amp;variant=default&amp;size=xs&amp;mode=dark"><img alt="Web Directory" src="https://www.shieldcn.dev/badge/Web-Directory-orange.svg?logo=blender&amp;theme=orange&amp;variant=default&amp;size=xs&amp;mode=light"></picture></a>
+        <a href="#ai-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/MCP-Server.svg?logo=lu:Bot&amp;variant=secondary&amp;size=xs&amp;mode=dark"><img alt="MCP Server" src="https://www.shieldcn.dev/badge/MCP-Server.svg?logo=lu:Bot&amp;variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
         <a href="https://www.blender.org/download/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Download-Blender.svg?logo=blender&amp;variant=secondary&amp;size=xs&amp;mode=dark"><img alt="Download Blender" src="https://www.shieldcn.dev/badge/Download-Blender.svg?logo=blender&amp;variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
         <a href="https://github.com/agmmnn/awesome-blender/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/stars/agmmnn/awesome-blender.svg?variant=secondary&amp;size=xs&amp;mode=dark"><img alt="GitHub Stars" src="https://www.shieldcn.dev/github/stars/agmmnn/awesome-blender.svg?variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
         <a href="https://discord.com/invite/blender"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/discord/online-members/blender.svg?variant=secondary&amp;size=xs&amp;mode=dark"><img alt="Blender Discord Online" src="https://www.shieldcn.dev/discord/online-members/blender.svg?variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
@@ -21,6 +22,7 @@
 <details><summary><b>📖 展开完整目录</b></summary>
 <ul>
 {{TOC}}
+    <li><a href="#ai-agents">在 AI 代理中使用</a></li>
     <li><a href="#符号">符号</a></li>
     <li><a href="#贡献">贡献</a></li>
 </ul>
@@ -46,9 +48,51 @@
 
 ---
 
-### 在 AI 代理中使用
+<a id="ai-agents"></a>
 
-本目录也以远程 MCP 服务器的形式提供给 AI 代理：`https://awesome-blender.vercel.app/api/mcp`，支持多语言搜索，并可按许可证、价格、游戏引擎、安装方式和 Blender 版本筛选。在 Claude Code 中运行 `/plugin install awesome-blender --marketplace agmmnn/awesome-blender` 即可安装，并附带一个用于规划 Blender 工作流程的技能。其他客户端可将该地址添加为 Streamable HTTP 服务器，或读取 [`llms.txt`](https://awesome-blender.vercel.app/llms.txt)。
+### 🧑‍🍳 在 AI 代理中使用
+
+让你的 AI 直接检索 Blender 插件、免费 3D 资产和 MCP 工具，附带真实协议、版本兼容性与 GitHub 活跃度。
+
+**Claude Code** _（MCP + Skill）_：
+
+```bash
+/plugin install awesome-blender --marketplace agmmnn/awesome-blender
+```
+
+**任意 MCP 客户端** _（Cursor、Claude Desktop、VS Code、Antigravity、Codex 等）_：
+
+```json
+{
+    "mcpServers": {
+        "awesome-blender": {
+            "url": "https://awesome-blender.vercel.app/api/mcp"
+        }
+    }
+}
+```
+
+<sub>没有 MCP 客户端？可直接让代理读取 <a href="https://awesome-blender.vercel.app/llms.txt"><code>llms.txt</code></a>。</sub>
+
+**试试这样问：**
+
+- _"我正在做一款低多边形 Godot 游戏，帮我找免费的 CC0 模型库和顺手的建模工具。"_
+- _"有哪些免费开源工具可以清理并重拓扑 3D 扫描网格？"_
+- _"有哪些活跃维护的 MCP 服务器可以无头驱动 Blender？"_
+
+<details><summary><b>👀 查看代理回复示例与可用 MCP 工具</b></summary>
+
+> **你：** 我正在开发一款低多边形独立游戏，需要免费的 3D 模型。
+>
+> **代理** _（调用 `search_resources` → `get_resources`）_：
+>
+> - **[Polyfork](https://polyfork.dev/)** · 3,600+ 免费参数化低多边形模型（可商用、免署名、GLB/FBX + MCP）
+> - **[Kenney 3D Assets](https://kenney.nl/assets/category:3D)** · CC0 游戏级低多边形套件
+> - **[Blockbench](https://blockbench.net/)** · 开源（GPL）低多边形与像素纹理编辑器，原生支持 glTF / Blender 工作流
+
+**提供的工具：** `search_resources`（筛选条件：`free`、`license`、`engines`、`blender`、`install`、`agent`）· `get_resources` · `catalog_overview`
+
+</details>
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
 

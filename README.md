@@ -7,6 +7,7 @@
 <div align="center">
     <p>
         <a href="https://awesome-blender.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Web-Directory-orange.svg?logo=blender&amp;theme=orange&amp;variant=default&amp;size=xs&amp;mode=dark"><img alt="Web Directory" src="https://www.shieldcn.dev/badge/Web-Directory-orange.svg?logo=blender&amp;theme=orange&amp;variant=default&amp;size=xs&amp;mode=light"></picture></a>
+        <a href="#ai-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/MCP-Server.svg?logo=lu:Bot&amp;variant=secondary&amp;size=xs&amp;mode=dark"><img alt="MCP Server" src="https://www.shieldcn.dev/badge/MCP-Server.svg?logo=lu:Bot&amp;variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
         <a href="https://www.blender.org/download/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Download-Blender.svg?logo=blender&amp;variant=secondary&amp;size=xs&amp;mode=dark"><img alt="Download Blender" src="https://www.shieldcn.dev/badge/Download-Blender.svg?logo=blender&amp;variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
         <a href="https://github.com/agmmnn/awesome-blender/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/stars/agmmnn/awesome-blender.svg?variant=secondary&amp;size=xs&amp;mode=dark"><img alt="GitHub Stars" src="https://www.shieldcn.dev/github/stars/agmmnn/awesome-blender.svg?variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
         <a href="https://discord.com/invite/blender"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/discord/online-members/blender.svg?variant=secondary&amp;size=xs&amp;mode=dark"><img alt="Blender Discord Online" src="https://www.shieldcn.dev/discord/online-members/blender.svg?variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
@@ -88,6 +89,7 @@
             <li><a href="#-challenges--events">🏆 Challenges & Events</a></li>
         </ul>
     </li>
+    <li><a href="#ai-agents">Use with AI Agents</a></li>
     <li><a href="#symbols">Symbols</a></li>
     <li><a href="#contributing">Contributing</a></li>
 </ul>
@@ -1067,9 +1069,51 @@ _Some accounts where you can find different kinds of content related to blender.
 
 ---
 
-### Use with AI Agents
+<a id="ai-agents"></a>
 
-This catalog is also available to AI agents as a remote MCP server at `https://awesome-blender.vercel.app/api/mcp`, with multilingual search and filters for license, price, game engine, install route and Blender version. In Claude Code, `/plugin install awesome-blender --marketplace agmmnn/awesome-blender` installs it together with a skill for planning Blender pipelines. Other clients can add the URL as a Streamable HTTP server, or read [`llms.txt`](https://awesome-blender.vercel.app/llms.txt).
+### 🧑‍🍳 Use with AI Agents
+
+Let your AI search Blender add-ons, free 3D assets, and MCP tools with real licenses, versions, and GitHub freshness.
+
+**Claude Code** _(MCP + Skill)_:
+
+```bash
+/plugin install awesome-blender --marketplace agmmnn/awesome-blender
+```
+
+**Any MCP client** _(Cursor, Claude Desktop, VS Code, Antigravity, Codex…)_:
+
+```json
+{
+    "mcpServers": {
+        "awesome-blender": {
+            "url": "https://awesome-blender.vercel.app/api/mcp"
+        }
+    }
+}
+```
+
+<sub>No MCP client? Point your agent to <a href="https://awesome-blender.vercel.app/llms.txt"><code>llms.txt</code></a>.</sub>
+
+**Try asking:**
+
+- _"I'm making a low-poly Godot game — find me free CC0 models and a fast modeling tool."_
+- _"What free open-source tools can clean and retopologize a 3D scan?"_
+- _"Which active MCP servers can drive Blender headlessly?"_
+
+<details><summary><b>👀 See a sample agent reply &amp; available MCP tools</b></summary>
+
+> **You:** I'm building a low-poly indie game and need free 3D models.
+>
+> **Agent** _(calls `search_resources` → `get_resources`)_:
+>
+> - **[Polyfork](https://polyfork.dev/)** · 3,600+ free parametric low-poly models (commercial, no attribution, GLB/FBX + MCP)
+> - **[Kenney 3D Assets](https://kenney.nl/assets/category:3D)** · CC0 game-ready low-poly kits
+> - **[Blockbench](https://blockbench.net/)** · Open-source (GPL) low-poly &amp; pixel-texture editor with native glTF/Blender export
+
+**Tools exposed:** `search_resources` (filters: `free`, `license`, `engines`, `blender`, `install`, `agent`) · `get_resources` · `catalog_overview`
+
+</details>
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
