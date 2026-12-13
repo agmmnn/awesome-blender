@@ -15,6 +15,10 @@ entries:
     description:
       en: Simple way to view and organize your reference images.
       zh: 简单的方式查看和组织您的参考图像。
+    install: standalone
+    tags:
+    - asset-management
+    - workflow
     added: '2020-01-20'
   - id: allusion
     title: Allusion
@@ -23,6 +27,11 @@ entries:
       en: Organizer for your entire collection of references, inspiration and any other kinds of images.
       zh: 您的整个参考收藏、灵感和其他类型的图像的组织者。
     repo: https://github.com/allusion-app/Allusion
+    license: gpl
+    install: github-release
+    tags:
+    - asset-management
+    - workflow
     added: '2023-05-25'
   - id: connecter
     title: Connecter
@@ -30,6 +39,10 @@ entries:
     description:
       en: Free visual digital asset management (DAM) desktop application for 3D models, materials, and AEC libraries.
       zh: 面向 3D 模型、材质与建筑可视化资产库的免费可视化桌面数字资产管理 (DAM) 软件。
+    install: standalone
+    tags:
+    - asset-management
+    - workflow
     added: '2022-02-13'
   - id: djv
     title: DJV
@@ -38,6 +51,11 @@ entries:
       en: Professional image sequence, media review software for VFX, animation, and film production.
       zh: 面向视效、动画和影视制作的专业图像序列与媒体审阅软件。
     repo: https://github.com/grizzlypeak3d/DJV
+    install: standalone
+    tags:
+    - rendering
+    - compositing
+    - vfx
     added: '2020-01-20'
   - id: exr-io
     title: Exr-IO
@@ -45,6 +63,10 @@ entries:
     description:
       en: Robust and exact solution for dealing with multi-layer EXR pictures. It supports Cryptomatte.
       zh: 是处理多层EXR图片的健壮和精确的解决方案。它支持Cryptomatte。
+    install: standalone
+    tags:
+    - compositing
+    - import-export
     added: '2021-04-26'
   - id: gametextureviewer
     title: GameTextureViewer
@@ -52,6 +74,9 @@ entries:
     description:
       en: Fast, reliable, and simple tool for artists to preview textures and sprite sheet animations on the fly.
       zh: 一款快速、可靠且简洁的工具，供艺术家即时预览纹理与精灵表动画。
+    tags:
+    - texturing
+    - game-assets
     added: '2022-09-27'
 - id: shaders-particles-3d-viewers
   group:
@@ -64,6 +89,11 @@ entries:
     description:
       en: Lightweight tool for creating and testing HLSL and GLSL shaders.
       zh: 是一个轻量级工具，用于创建和测试HLSL和GLSL着色器。
+    license: mit
+    install: standalone
+    tags:
+    - materials
+    - rendering
     added: '2020-03-01'
   - id: cineshader
     title: CineShader
@@ -71,6 +101,11 @@ entries:
     description:
       en: CineShader is a real-time 3D shader visualiser. It leverages the _Shadertoy_ API to bring thousands of existing shader artworks into a cinematic 3D environment.
       zh: CineShader是一个实时3D着色器可视化工具。它利用Shadertoy API将数千个现有的着色器艺术作品带入电影3D环境。
+    install: web
+    tags:
+    - rendering
+    - web-3d
+    - xr
     added: '2020-02-12'
   - id: glsl-studies
     title: GLSL Studies
@@ -79,6 +114,12 @@ entries:
       en: Collection of 454 procedural graphics studies in GLSL ES 3.00 / WebGL2 covering cloth, fur, terrain, volumes, optics, and surface wear with shader source and rendered previews.
       zh: 454 个 GLSL ES 3.00 / WebGL2 程序化图形研究合集，涵盖织物、毛发、地形、体积、光学与表面磨损，附带着色器源码和渲染预览。
     license: mit
+    install: other
+    tags:
+    - procedural
+    - texturing
+    - materials
+    - web-3d
     added: '2026-12-01'
   - id: light-tracer-render
     title: Light Tracer Render
@@ -86,6 +127,10 @@ entries:
     description:
       en: Provides you with everything you need to create photorealistic renderings interactively, in both desktop Web browsers and Windows application.
       zh: 提供您需要的一切，以交互式方式创建逼真的渲染，无论是在桌面Web浏览器还是Windows应用程序中。
+    install: standalone
+    tags:
+    - lighting
+    - rendering
     added: '2020-02-12'
   - id: effekseer
     title: Effekseer
@@ -93,6 +138,13 @@ entries:
     description:
       en: Open source particle effect creating tool.
       zh: 开源粒子效果创建工具。
+    license: mit
+    install: standalone
+    tags:
+    - particles
+    - vfx
+    - game-assets
+    - game-engine
     added: '2020-03-27'
   - id: particle-illusion
     title: Particle Illusion
@@ -100,6 +152,10 @@ entries:
     description:
       en: Free GPU-accelerated 2D particle generator.
       zh: 免费的GPU加速2D粒子生成器。
+    install: standalone
+    tags:
+    - particles
+    - vfx
     added: '2020-06-25'
   - id: f3d
     title: F3D
@@ -108,6 +164,13 @@ entries:
       en: Fast and minimalist open source cross-platform 3D viewer. Support many fileformats and rendering style.
       zh: 快速且简约的开源跨平台3D查看器。支持许多文件格式和渲染风格。
     repo: https://github.com/f3d-app/f3d
+    install: standalone
+    tags:
+    - import-export
+    - workflow
+    agent:
+      cli: true
+      python_api: true
     added: '2023-05-25'
   - id: processing
     title: Processing
@@ -116,6 +179,10 @@ entries:
       en: Flexible software sketchbook and a language for learning how to code within the context of the visual arts.
       zh: 一个灵活的软件素描本和一个在视觉艺术背景下学习如何编码的语言。
     repo: https://github.com/processing/processing
+    license: gpl
+    tags:
+    - procedural
+    - scripting
     added: '2020-01-20'
 - id: blender-tools-custom-builds
   group:
@@ -129,6 +196,10 @@ entries:
       en: Custom open-source build of Blender by DillonGoo Studios tailored for 3D anime and Non-Photorealistic Rendering (NPR).
       zh: DillonGoo Studios 打造的开源定制版 Blender，专为 3D 动漫与非真实感渲染（NPR）量身定制。
     license: gpl
+    install: other
+    tags:
+    - rendering
+    - npr
     added: '2026-11-01'
   - id: upbge
     title: UPBGE
@@ -137,6 +208,9 @@ entries:
       en: Open-source standalone 3D game engine forked from Blender and distributed as a custom Blender build.
       zh: 基于原 Blender 游戏引擎分叉的开源独立 3D 游戏引擎定制版 Blender 构建。
     repo: https://github.com/UPBGE/upbge
+    tags:
+    - game-assets
+    - game-engine
     added: '2020-01-20'
   - id: bforartists
     title: Bforartists
@@ -145,6 +219,8 @@ entries:
       en: Open-source Blender fork focused on streamlined UI ergonomics, menus, and discoverable workflows.
       zh: 注重优化界面人体工学与菜单易用性的开源 Blender 分支版本。
     repo: https://github.com/Bforartists/Bforartists
+    tags:
+    - workflow
     added: '2020-01-20'
   - id: blenderupdater
     title: BlenderUpdater
@@ -152,6 +228,10 @@ entries:
     description:
       en: Download and install nightly builds with one click.
       zh: 一键下载和安装夜间构建。
+    license: gpl
+    install: github-release
+    tags:
+    - workflow
     added: '2020-01-20'
   - id: blenderupdatercli
     title: BlenderUpdaterCLI
@@ -159,6 +239,9 @@ entries:
     description:
       en: Command line version of BlenderUpdater.
       zh: BlenderUpdater的命令行版本。
+    tags:
+    - batch-processing
+    - workflow
     added: '2020-01-20'
   - id: blender-launcher-v2
     title: Blender Launcher V2
@@ -166,6 +249,10 @@ entries:
     description:
       en: Standalone client for managing official builds of Blender.
       zh: 用于管理 Blender 官方构建版本的独立客户端。
+    license: gpl
+    install: github-release
+    tags:
+    - workflow
     added: '2026-11-13'
   - id: blender-manager
     title: Blender Manager
@@ -173,6 +260,11 @@ entries:
     description:
       en: Auto-Update, Project Management and Time Tracking, Addon Control, Version Handling, Render Management, and More.
       zh: 支持自动更新、项目管理与时间追踪、插件控制、版本管理、渲染管理等功能。
+    license: nc
+    install: github-release
+    tags:
+    - asset-management
+    - workflow
     added: '2026-01-22'
   - id: sheep-it-render-farm
     title: Sheep it Render Farm
@@ -180,4 +272,7 @@ entries:
     description:
       en: Free distributed render farm for Blender.
       zh: Blender 的免费分布式渲染农场。
+    tags:
+    - rendering
+    - batch-processing
     added: '2020-01-20'

@@ -11,6 +11,9 @@ entries:
   description:
     en: Pixar and Khan Academy have collaborated to create a series of learning tutorials demonstrating how math, science, and the arts power Pixar's filmmaking process.
     zh: 皮克斯与可汗学院合作创建的一系列学习教程，展示数学、科学和艺术等学科在皮克斯电影制作流程中的核心作用。
+  tags:
+  - animation
+  - rendering
   added: '2020-01-20'
   fmt:
     no_period: true
@@ -22,6 +25,10 @@ entries:
   description:
     en: Open-source markdown curriculum sourced from the official Blender Manual covering Object vs Edit mode, viewport navigation, Properties Editor, core modifiers, materials, lighting, and rendering.
     zh: 源自官方 Blender 手册的开源 Markdown 课程，涵盖物体/编辑模式、视口导航、属性编辑器、核心修改器、材质、灯光与渲染。
+  tags:
+  - modeling
+  - rendering
+  - workflow
   added: '2026-10-31'
   fmt:
     no_period: true
@@ -33,6 +40,8 @@ entries:
     en: Teaches how raytracing and rasterization work from first principles without relying on OpenGL or DirectX.
     zh: 不依赖 OpenGL 或 DirectX，从零讲解光线追踪与光栅化的计算机图形学底层原理。
   repo: https://github.com/ggambetta/computer-graphics-from-scratch
+  tags:
+  - rendering
   added: '2020-01-20'
   fmt:
     no_period: true
@@ -42,6 +51,8 @@ entries:
   description:
     en: Understandable raytracing implementation in 256 lines of bare C++.
     zh: 仅用 256 行裸 C++ 实现的极简可理解光线追踪器。
+  tags:
+  - rendering
   added: '2020-01-20'
 - id: tinyrenderer
   title: tinyrenderer
@@ -49,4 +60,6 @@ entries:
   description:
     en: How OpenGL works under the hood via software rendering in 500 lines of C++.
     zh: 通过 500 行 C++ 软件渲染代码理解 OpenGL 底层工作原理。
+  tags:
+  - rendering
   added: '2020-01-20'

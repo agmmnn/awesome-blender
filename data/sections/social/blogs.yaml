@@ -10,6 +10,8 @@ entries:
   description:
     en: Official engineering blog covering core Blender architecture, release roadmaps, Geometry Nodes, EEVEE, and Cycles development.
     zh: Blender 官方核心工程博客，发布版本路线图、Geometry Nodes、EEVEE 与 Cycles 底层架构文章。
+  tags:
+  - workflow
   added: '2020-01-20'
 - id: blender-studio-blog
   title: Blender Studio Blog
@@ -17,6 +19,8 @@ entries:
   description:
     en: Production logs, open-movie behind-the-scenes breakdowns, and pipeline notes from the Blender Studio team.
     zh: Blender Studio 官方团队的开源电影制作日志、幕后拆解与生产管线笔记。
+  tags:
+  - workflow
   added: '2026-11-18'
 - id: 80-level-blender
   title: 80 Level — Blender
@@ -24,6 +28,9 @@ entries:
   description:
     en: Industry interviews and step-by-step environment, shader, and Geometry Nodes breakdowns by 3D artists using Blender.
     zh: 汇集游戏与视效行业 3D 艺术家的 Blender 场景、着色器与几何节点实战访谈拆解。
+  tags:
+  - modeling
+  - procedural
   added: '2026-11-18'
 - id: creative-shrimp
   title: Creative Shrimp
@@ -31,6 +38,9 @@ entries:
   description:
     en: High-quality CG articles, digital art breakdowns, and lighting tutorials by Gleb Alexandrov and Aidy Burrows.
     zh: 由 Gleb Alexandrov 与 Aidy Burrows 撰写的高质量 CG 文章、数字艺术解析与布光教程。
+  tags:
+  - lighting
+  - rendering
   added: '2020-01-20'
 - id: interplanety
   title: Interplanety
@@ -38,6 +48,8 @@ entries:
   description:
     en: Frequently updated technical articles, `bpy` Python scripting notes, and node workflow guides.
     zh: 高频更新的 Blender 技术博客，涵盖 `bpy` Python 脚本开发、节点技巧与工作流笔记。
+  tags:
+  - scripting
   added: '2020-03-27'
 - id: blender-3d-architect
   title: Blender 3D Architect
@@ -45,6 +57,8 @@ entries:
   description:
     en: News, tutorials, and training focused on architectural visualization and open-source AEC tools in Blender.
     zh: 专注于 Blender 建筑可视化与开源 AEC 工作流的新闻、教程与实战指南。
+  tags:
+  - architecture
   added: '2020-01-20'
 - id: blenderaddonsorg
   title: BlenderAddons.org
@@ -52,4 +66,6 @@ entries:
   description:
     en: Curated blog and directory of free and paid Blender add-ons organized by category and tag.
     zh: 按分类与标签整理的免费及付费 Blender 插件博客与目录。
+  tags:
+  - workflow
   added: '2020-01-20'

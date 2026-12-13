@@ -1,0 +1,110 @@
+blockbench:
+  install:
+    value: standalone
+    source: https://github.com/JannisX11/blockbench/blob/HEAD/README.md
+    quote: If you just want to use the latest version, please download the app
+    checked: '2026-12-13'
+    confidence: medium
+cascadeur:
+  install:
+    value: standalone
+    source: https://cascadeur.com/
+    quote: Cascadeur is now ready to be installed.
+    checked: '2026-12-13'
+    confidence: medium
+cloudcompare:
+  install:
+    value: standalone
+    source: https://github.com/CloudCompare/CloudCompare/blob/HEAD/README.md
+    quote: CloudCompare is a 3D point cloud (and triangular mesh) processing software.
+    checked: '2026-12-13'
+    confidence: medium
+freecad:
+  agent:
+    value:
+      python_api: true
+    source: https://github.com/FreeCAD/FreeCAD/blob/HEAD/README.md
+    quote: FreeCAD offers a broad Python API
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: standalone
+    source: https://github.com/FreeCAD/FreeCAD/blob/HEAD/README.md
+    quote: FreeCAD is an open-source parametric 3D modeler
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://api.github.com/repos/FreeCAD/FreeCAD
+    quote: '"spdx_id":"LGPL-2.1"'
+    checked: '2026-12-13'
+    confidence: high
+fspy:
+  install:
+    value: github-release
+    source: https://github.com/stuffmatic/fSpy/blob/HEAD/README.md
+    quote: download the latest executable for your platform
+    checked: '2026-12-13'
+    confidence: medium
+goxel:
+  install:
+    value: standalone
+    source: https://github.com/guillaumechereau/goxel/blob/HEAD/README.md
+    quote: You can use goxel to create voxel graphics (3D images formed of cubes).
+    checked: '2026-12-13'
+    confidence: medium
+hdr-light-studio:
+  install:
+    value: standalone
+    source: https://www.lightmap.co.uk/
+    quote: Standalone or with Live Connections to your 3D Software
+    checked: '2026-12-13'
+    confidence: medium
+instant-meshes:
+  install:
+    value: standalone
+    source: https://github.com/wjakob/instant-meshes/blob/HEAD/README.md
+    quote: launch the binary and select a dataset using the "Open mesh" button
+    checked: '2026-12-13'
+    confidence: medium
+meshlab:
+  install:
+    value: standalone
+    source: https://github.com/cnr-isti-vclab/meshlab/blob/HEAD/README.md
+    quote: You can find the last MeshLab release in the Releases Tab
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://github.com/cnr-isti-vclab/meshlab/blob/HEAD/README.md
+    quote: The Meshlab source is released under the GPL License.
+    checked: '2026-12-13'
+    confidence: high
+plasticity:
+  install:
+    value: standalone
+    source: https://www.plasticity.xyz/
+    quote: Download for your OS Try for Free
+    checked: '2026-12-13'
+    confidence: medium
+spline:
+  install:
+    value: web
+    source: https://spline.design/
+    quote: Free 3D design and 3D modeling software in your browser
+    checked: '2026-12-13'
+    confidence: high
+sweet-home-3d:
+  install:
+    value: standalone
+    source: https://www.sweethome3d.com/
+    quote: 'Sweet Home 3D: Free Interior Design Software for All'
+    checked: '2026-12-13'
+    confidence: medium
+trenchbroom:
+  install:
+    value: standalone
+    source: https://github.com/TrenchBroom/TrenchBroom/blob/HEAD/README.md
+    quote: TrenchBroom is a modern cross-platform level editor for Quake-engine based games.
+    checked: '2026-12-13'
+    confidence: medium

@@ -200,3 +200,14 @@ facets:
         benchmark:
             meaning: Evaluating AI models or agents on 3D tasks
             aliases: [evaluation, eval]
+
+    resources:
+        audio:
+            meaning: Sound effects, music and audio tools for 3D, animation and games
+            aliases: [sound, sfx, music, foley]
+        reference:
+            meaning: Image and photo collections used as artistic reference
+            aliases: [references, art-reference, reference-images]
+        community:
+            meaning: Forums, chats and news sites where Blender users meet
+            aliases: [forum, discord, news]

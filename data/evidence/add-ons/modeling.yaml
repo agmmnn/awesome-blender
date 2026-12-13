@@ -1,0 +1,546 @@
+3d-print-toolbox:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/print3d-toolbox/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/print3d-toolbox/"'
+    checked: '2026-12-13'
+    confidence: high
+archipack:
+  blender:
+    value:
+      min: '3.0'
+    source: https://gumroad.com/l/ZRMyP
+    quote: archipack 2.x for blender 3.0+ / 5.0+
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: marketplace
+    source: https://gumroad.com/l/ZRMyP
+    quote: You'll get archipack 2.x for blender 3.0+ / 5.0+ including free updates
+    checked: '2026-12-13'
+    confidence: high
+auto-mirror:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/auto-mirror/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/auto-mirror/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"Community","license":["SPDX:GPL-2.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+bezierutility:
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/Shriinivas/blenderbezierutils/blob/HEAD/bezier_utils/__init__.py
+    quote: '"blender": (4, 2, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/Shriinivas/blenderbezierutils/blob/HEAD/README.md
+    quote: Download the latest `bezier_utils.zip` from [Releases]
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://api.github.com/repos/Shriinivas/blenderbezierutils
+    quote: '"spdx_id":"GPL-3.0"'
+    checked: '2026-12-13'
+    confidence: high
+blendercam:
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/vilemduha/blendercam/blob/HEAD/fabex/blender_manifest.toml
+    quote: blender_version_min = "4.2.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/vilemduha/blendercam/releases
+    quote: fabexcnc.zip
+    checked: '2026-12-13'
+    confidence: medium
+bonsai-formerly-blenderbim:
+  agent:
+    value:
+      python_api: true
+    source: https://bonsaibim.org/
+    quote: Powered by IfcOpenShell and fully scriptable in Python.
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/bonsai/"'
+    checked: '2026-12-13'
+    confidence: high
+bool-tool:
+  blender:
+    value:
+      min: '4.5'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.5.0","website":"https://extensions.blender.org/add-ons/bool-tool/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/bool-tool/"'
+    checked: '2026-12-13'
+    confidence: high
+building-tools:
+  blender:
+    value:
+      min: '3.3'
+    source: https://github.com/ranjian0/building_tools/blob/HEAD/__init__.py
+    quote: '"blender": (3, 3, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: mit
+    source: https://api.github.com/repos/ranjian0/building_tools
+    quote: '"spdx_id":"MIT"'
+    checked: '2026-12-13'
+    confidence: high
+by-gen:
+  blender:
+    value:
+      min: '5.0'
+    source: https://github.com/curtisjamesholt/BY-GEN-public/blob/HEAD/__init__.py
+    quote: '"blender" : (5, 0, 1),'
+    checked: '2026-12-13'
+    confidence: medium
+cad-sketcher:
+  blender:
+    value:
+      min: '5.0'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"5.0.0","website":"https://extensions.blender.org/add-ons/cad-sketcher/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/cad-sketcher/"'
+    checked: '2026-12-13'
+    confidence: high
+cad-transform:
+  blender:
+    value:
+      min: '3.6'
+    source: https://github.com/s-leger/blender_cad_transforms/blob/HEAD/README.md
+    quote: download cad transform 2.0 for blender 3.6+ / 4.x
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: marketplace
+    source: https://github.com/s-leger/blender_cad_transforms/blob/HEAD/README.md
+    quote: download cad transform 2.0 for blender 3.6+ / 4.x
+    checked: '2026-12-13'
+    confidence: medium
+click-joints:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/click-joints/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/click-joints/"'
+    checked: '2026-12-13'
+    confidence: high
+edgeflow:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/edgeflow/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/edgeflow/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"Benjamin-Sauder","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+f2:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/f2/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/f2/"'
+    checked: '2026-12-13'
+    confidence: high
+fspy-blender:
+  blender:
+    value:
+      min: '2.80'
+    source: https://github.com/stuffmatic/fSpy-Blender/blob/HEAD/fspy_blender/__init__.py
+    quote: '"blender": (2, 80, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/stuffmatic/fSpy-Blender/blob/HEAD/README.md
+    quote: Download the latest version
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://github.com/stuffmatic/fSpy-Blender/blob/HEAD/fspy_blender/__init__.py
+    quote: GNU General Public License as published by
+    checked: '2026-12-13'
+    confidence: high
+gob:
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/JoseConseco/GoB/blob/HEAD/blender_manifest.toml
+    quote: blender_version_min = "4.2.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/JoseConseco/GoB/blob/HEAD/README.md
+    quote: Download the latest "Source code (zip)" from "Releases"
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://api.github.com/repos/JoseConseco/GoB
+    quote: '"spdx_id":"GPL-3.0"'
+    checked: '2026-12-13'
+    confidence: high
+hardops-boxcutter:
+  install:
+    value: marketplace
+    source: https://superhivemarket.com/products/hard-ops--boxcutter-ultimate-bundle
+    quote: $38
+    checked: '2026-12-13'
+    confidence: medium
+jewelcraft:
+  blender:
+    value:
+      min: '4.5'
+    source: https://github.com/mrachinskiy/jewelcraft/blob/HEAD/source/blender_manifest.toml
+    quote: blender_version_min = "4.5.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/mrachinskiy/jewelcraft/blob/HEAD/README.md
+    quote: releases/download/v3.0.0/jewelcraft-3.0.0.zip?repository=
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://api.github.com/repos/mrachinskiy/jewelcraft
+    quote: '"spdx_id":"GPL-3.0"'
+    checked: '2026-12-13'
+    confidence: high
+kekit:
+  blender:
+    value:
+      min: '5.0'
+    source: https://ke-code.xyz/scripts/kekit
+    quote: keKit 3.5+ is Blender 5+ only (not backwards compatible)
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: marketplace
+    source: https://ke-code.xyz/scripts/kekit
+    quote: 'Pro version (paid) - GitHub: Standard version (older, unsupported & free)'
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://ke-code.xyz/scripts/kekit
+    quote: Blender GNU General Public License GPLv3
+    checked: '2026-12-13'
+    confidence: medium
+kit-ops:
+  install:
+    value: zip
+    source: https://gumroad.com/l/kitops
+    quote: KIT OPS 2 FREE kitbashing addon for Blender
+    checked: '2026-12-13'
+    confidence: medium
+looptools:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/looptools/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/looptools/"'
+    checked: '2026-12-13'
+    confidence: high
+machin3tools:
+  blender:
+    value:
+      min: '4.2'
+    source: https://superhivemarket.com/products/MACHIN3tools
+    quote: works with Blender 4.2 LTS to 5.3!
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: marketplace
+    source: https://superhivemarket.com/products/MACHIN3tools
+    quote: MACHIN3tools 1.14.1 works with Blender 4.2 LTS to 5.3!
+    checked: '2026-12-13'
+    confidence: medium
+maxivzs-interactive-tools:
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/maxivz/interactivetoolsblender/blob/HEAD/__init__.py
+    quote: '"blender": (4, 2, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://maxivz.github.io/interactivetoolsblenderdocs.github.io/
+    quote: The tool can be downloaded from Github or Gumroad
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://github.com/maxivz/interactivetoolsblender/blob/HEAD/README.md
+    quote: Interactive Tools uses the GPL 3.0 license
+    checked: '2026-12-13'
+    confidence: high
+measureit-arch:
+  blender:
+    value:
+      min: '2.83'
+    source: https://github.com/kevancress/MeasureIt_ARCH/blob/HEAD/__init__.py
+    quote: '"blender": (2, 83, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://kevancress.github.io/MeasureIt_ARCH/tutorials/install/
+    quote: Download a zip file of the latest version of MeasureIt_ARCH from https://github.com/kevancress/MeasureIt_ARCH
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://github.com/kevancress/MeasureIt_ARCH/blob/HEAD/LICENSE
+    quote: GNU General Public License as published by the Free Software Foundation
+    checked: '2026-12-13'
+    confidence: high
+mesh-align-plus:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/mesh-mesh-align-plus/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/mesh-mesh-align-plus/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"BitByte","license":["SPDX:GPL-2.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+modeling-cloth:
+  blender:
+    value:
+      min: '2.78'
+    source: https://github.com/the3dadvantage/Modeling-Cloth/blob/HEAD/__init__.py
+    quote: '"blender": (2, 78, 0),'
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: mit
+    source: https://github.com/the3dadvantage/Modeling-Cloth/blob/HEAD/LICENSE
+    quote: MIT License
+    checked: '2026-12-13'
+    confidence: high
+nd:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/nd/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/nd/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"HugeMenace","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+polyquilt:
+  blender:
+    value:
+      min: '4.5'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.5.0","website":"https://extensions.blender.org/add-ons/polyquilt-fork/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/polyquilt-fork/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"Dan-Gry","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+qremeshify:
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/ksami/QRemeshify/blob/HEAD/QRemeshify/blender_manifest.toml
+    quote: blender_version_min = "4.2.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/ksami/QRemeshify/blob/HEAD/README.md
+    quote: from [Releases](https://github.com/ksami/QRemeshify/releases)
+    checked: '2026-12-13'
+    confidence: high
+retopoflow:
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/CGCookie/retopoflow/blob/HEAD/blender_manifest.toml
+    quote: blender_version_min = "4.2.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/CGCookie/retopoflow/blob/HEAD/README.md
+    quote: from RetopoFlow's GitHub Releases Page
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://github.com/CGCookie/retopoflow/blob/HEAD/blender_manifest.toml
+    quote: '"SPDX:GPL-2.0-or-later"'
+    checked: '2026-12-13'
+    confidence: high
+snapsplit:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/snapsplit/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/snapsplit/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"Christoph-Medicus","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+sverchok:
+  blender:
+    value:
+      min: '3.5'
+    source: https://github.com/nortikin/sverchok/blob/HEAD/__init__.py
+    quote: '"blender": (3, 5, 0),'
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: zip
+    source: https://github.com/nortikin/sverchok/blob/HEAD/README.md
+    quote: Download the Sverchok [archive (zip) from GitHub]
+    checked: '2026-12-13'
+    confidence: high
+tinycad-mesh-tools:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/tinycad-mesh-tools/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/tinycad-mesh-tools/"'
+    checked: '2026-12-13'
+    confidence: high
+tissue:
+  blender:
+    value:
+      min: '4.5'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.5.0","website":"https://extensions.blender.org/add-ons/tissue/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/tissue/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"AlessandroZomparelli","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high

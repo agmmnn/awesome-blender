@@ -1,0 +1,240 @@
+animax:
+  blender:
+    value:
+      min: '2.79'
+    source: https://superhivemarket.com/products/animax---procedural-animation-system-
+    quote: Blender Version 2.79 - 5.2
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: marketplace
+    source: https://superhivemarket.com/products/animax---procedural-animation-system-
+    quote: 'Seats: − + $25'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://superhivemarket.com/products/animax---procedural-animation-system-
+    quote: Extension Type Add-on License GPL
+    checked: '2026-12-13'
+    confidence: high
+auto-rig-pro:
+  blender:
+    value:
+      min: '2.93'
+    source: https://superhivemarket.com/products/auto-rig-pro
+    quote: Blender Version 2.93 - 5.3
+    checked: '2026-12-13'
+    confidence: medium
+  engines:
+    value:
+    - unity
+    - unreal
+    - godot
+    source: https://superhivemarket.com/products/auto-rig-pro
+    quote: dedicated settings for Unity, Unreal Engine, Godot
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: marketplace
+    source: https://superhivemarket.com/products/auto-rig-pro
+    quote: Auto-Rig Pro core only, updates and support messages $25
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://superhivemarket.com/products/auto-rig-pro
+    quote: Extension Type Add-on License GPL
+    checked: '2026-12-13'
+    confidence: high
+blender-nla-midi-copier:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/nla-midi-copier/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/nla-midi-copier/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"Cornerback24","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+blenrig:
+  blender:
+    value:
+      min: '5.0'
+    source: https://github.com/jpbouza/BlenRig/blob/HEAD/__init__.py
+    quote: '''blender'': (5, 00, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: zip
+    source: https://github.com/jpbouza/BlenRig
+    quote: Rig your character by adding the BlenRig rig to the scene
+    checked: '2026-12-13'
+    confidence: medium
+bone-widget:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/bone-widget/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/bone-widget/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"WayneDixon","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+cloudrig:
+  blender:
+    value:
+      min: '5.0'
+    source: https://extensions.blender.org/add-ons/cloudrig/
+    quote: Blender 5.0 Unsupported 6.0 and above
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/cloudrig/"'
+    checked: '2026-12-13'
+    confidence: high
+coa-tools:
+  blender:
+    value:
+      min: '4.0'
+    source: https://github.com/ndee85/coa_tools/blob/HEAD/Blender/coa_tools/__init__.py
+    quote: '"blender": (4, 0, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  engines:
+    value:
+    - godot
+    source: https://github.com/ndee85/coa_tools#description
+    quote: Blender Addon, Godot importer
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: zip
+    source: https://github.com/ndee85/coa_tools#download-and-installation
+    quote: Zip the coa_folder. Go to File -> User Preferences -> Add-ons
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://api.github.com/repos/ndee85/coa_tools
+    quote: '"spdx_id":"GPL-3.0"'
+    checked: '2026-12-13'
+    confidence: high
+commotion:
+  blender:
+    value:
+      min: '4.4'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.4.0","website":"https://extensions.blender.org/add-ons/commotion/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/commotion/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"MikhailRachinskiy","license":["SPDX:GPL-3.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+rig-on-the-fly:
+  blender:
+    value:
+      min: '4.2'
+    source: https://gitlab.com/dypsloom/rigonthefly/-/raw/master/__init__.py
+    quote: '''blender'': (4, 2, 0)'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: zip
+    source: https://gitlab.com/dypsloom/rigonthefly/-/raw/master/README.md
+    quote: download the addon to a chosen folder on your computer
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: mit
+    source: https://gitlab.com/dypsloom/rigonthefly/-/raw/master/LICENSE
+    quote: MIT License
+    checked: '2026-12-13'
+    confidence: high
+rigacar:
+  blender:
+    value:
+      min: '2.83'
+    source: https://github.com/digicreatures/rigacar/blob/HEAD/__init__.py
+    quote: '"blender": (2, 83, 0),'
+    checked: '2026-12-13'
+    confidence: high
+spring-bones:
+  blender:
+    value:
+      min: '2.8'
+    source: https://github.com/artellblender/springbones/blob/HEAD/README.md
+    quote: Download and install the spring_bones.py file in Blender 2.8
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: zip
+    source: https://github.com/artellblender/springbones/blob/HEAD/README.md
+    quote: Download and install the spring_bones.py file in Blender 2.8
+    checked: '2026-12-13'
+    confidence: medium
+stop-mo:
+  blender:
+    value:
+      min: '3.4'
+    source: https://superhivemarket.com/products/stop-mo
+    quote: Blender Version 3.4 - 5.1
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: marketplace
+    source: https://superhivemarket.com/products/stop-mo
+    quote: A Free Addon From SouthernShotty
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://superhivemarket.com/products/stop-mo
+    quote: Blender Version 3.4 - 5.1 License GPL
+    checked: '2026-12-13'
+    confidence: high
+wiggle-bones:
+  blender:
+    value:
+      min: '4.5'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.5.0","website":"https://extensions.blender.org/add-ons/wiggle-bones/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/wiggle-bones/"'
+    checked: '2026-12-13'
+    confidence: high

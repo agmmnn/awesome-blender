@@ -1,0 +1,163 @@
+allusion:
+  install:
+    value: github-release
+    source: https://github.com/allusion-app/Allusion/blob/HEAD/README.md
+    quote: Find the latest version of Allusion on the Releases page.
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://api.github.com/repos/allusion-app/Allusion
+    quote: '"spdx_id":"GPL-3.0"'
+    checked: '2026-12-13'
+    confidence: high
+blender-launcher-v2:
+  install:
+    value: github-release
+    source: https://github.com/Victor-IX/Blender-Launcher-V2/blob/HEAD/README.md
+    quote: Latest Release
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://api.github.com/repos/Victor-IX/Blender-Launcher-V2
+    quote: '"spdx_id":"GPL-3.0"'
+    checked: '2026-12-13'
+    confidence: high
+blender-manager:
+  install:
+    value: github-release
+    source: https://github.com/verlorengest/BlenderManager/blob/HEAD/README.md
+    quote: Download Latest Release
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: nc
+    source: https://github.com/verlorengest/BlenderManager/blob/HEAD/LICENSE
+    quote: This software is licensed for non-commercial use only.
+    checked: '2026-12-13'
+    confidence: high
+blenderupdater:
+  install:
+    value: github-release
+    source: https://github.com/overmindstudios/BlenderUpdater/blob/HEAD/README.md
+    quote: 'Here''s the latest release: https://github.com/overmindstudios/BlenderUpdater/releases/latest'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://github.com/overmindstudios/BlenderUpdater/blob/HEAD/README.md
+    quote: GPL3 License
+    checked: '2026-12-13'
+    confidence: high
+cineshader:
+  install:
+    value: web
+    source: https://cineshader.com/editor
+    quote: Open this site in your VR-headset browser to experience it!
+    checked: '2026-12-13'
+    confidence: medium
+connecter:
+  install:
+    value: standalone
+    source: https://connecterapp.com/
+    quote: A local-first DAM that helps you organize with automation and AI.
+    checked: '2026-12-13'
+    confidence: medium
+djv:
+  install:
+    value: standalone
+    source: https://github.com/grizzlypeak3d/DJV
+    quote: DJV is a free, open source media player built for professional image review.
+    checked: '2026-12-13'
+    confidence: high
+effekseer:
+  install:
+    value: standalone
+    source: https://github.com/effekseer/Effekseer
+    quote: This software is a particle effect editing tool.
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: mit
+    source: https://api.github.com/repos/effekseer/Effekseer
+    quote: '"spdx_id":"MIT"'
+    checked: '2026-12-13'
+    confidence: high
+exr-io:
+  install:
+    value: standalone
+    source: https://www.exr-io.com/
+    quote: Free Photoshop plug-in for Windows. Open OpenEXR render channels
+    checked: '2026-12-13'
+    confidence: high
+f3d:
+  agent:
+    value:
+      cli: true
+      python_api: true
+    source: https://github.com/f3d-app/f3d/blob/HEAD/README.md
+    quote: It is fully controllable from the command line and supports configuration files.
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: standalone
+    source: https://github.com/f3d-app/f3d/blob/HEAD/README.md
+    quote: Install F3D from the download page
+    checked: '2026-12-13'
+    confidence: high
+glsl-studies:
+  install:
+    value: other
+    source: https://github.com/gokayfem/glsl-studies
+    quote: Click a preview to open the shader.
+    checked: '2026-12-13'
+    confidence: medium
+goo-engine:
+  install:
+    value: other
+    source: https://github.com/dillongoostudios/goo-engine/blob/HEAD/README.md
+    quote: Get the pre-built download on the Patreon page
+    checked: '2026-12-13'
+    confidence: high
+light-tracer-render:
+  install:
+    value: standalone
+    source: https://lighttracer.org/
+    quote: Cross-platform (Windows, macOS, Web)
+    checked: '2026-12-13'
+    confidence: medium
+particle-illusion:
+  install:
+    value: standalone
+    source: https://borisfx.com/products/particle-illusion/
+    quote: Available as a fully functional standalone application and as a plugin
+    checked: '2026-12-13'
+    confidence: high
+processing:
+  license:
+    value: gpl
+    source: https://github.com/processing/processing/blob/HEAD/license.txt
+    quote: For the 'core' library, it's LGPL, for everything else, it's GPL.
+    checked: '2026-12-13'
+    confidence: high
+pureref:
+  install:
+    value: standalone
+    source: https://www.pureref.com/
+    quote: a stand-alone program for Windows, Mac and Linux
+    checked: '2026-12-13'
+    confidence: high
+shadered:
+  install:
+    value: standalone
+    source: https://github.com/dfranx/SHADERed
+    quote: SHADERed is a lightweight tool for writing and debugging shaders.
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: mit
+    source: https://api.github.com/repos/dfranx/SHADERed
+    quote: '"spdx_id":"MIT"'
+    checked: '2026-12-13'
+    confidence: high

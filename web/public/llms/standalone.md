@@ -7,14 +7,14 @@
 ### CAD, Modeling & Blockout
 
 - [Plasticity](https://www.plasticity.xyz/): NURBS modeling CAD tool built for concept artists and hard-surface workflows alongside Blender. `[paid · open-source]` ([Repository](https://github.com/nkallen/plasticity))
-- [FreeCAD](https://www.freecad.org/): Open-source parametric 3D CAD modeler suitable for precision mechanical parts and 3D printing exported to Blender. `[open-source]` ([Repository](https://github.com/FreeCAD/FreeCAD))
+- [FreeCAD](https://www.freecad.org/): Open-source parametric 3D CAD modeler suitable for precision mechanical parts and 3D printing exported to Blender. `[GPL]` ([Repository](https://github.com/FreeCAD/FreeCAD))
 - [Blockbench](https://blockbench.net/): Open-source low-poly and pixel-textured 3D model editor with native glTF/OBJ workflows for Blender and game engines. `[GPL]` ([Repository](https://github.com/JannisX11/blockbench))
 - [TrenchBroom](https://trenchbroom.github.io/): Open-source brush-based 3D level editor widely used for fast architectural blockouts and indie game environments exported to Blender. `[GPL]` ([Repository](https://github.com/TrenchBroom/TrenchBroom))
 - [Sweet Home 3D](https://www.sweethome3d.com/): Free interior design application for drawing floor plans, arranging furniture, and exporting 3D room layouts. `[open-source]` ([Repository](https://sourceforge.net/projects/sweethome3d/files/))
 
 ### Mesh Processing, Retopology & Voxels
 
-- [MeshLab](https://www.meshlab.net/): Open-source system for processing, cleaning, and converting 3D triangular meshes. `[open-source]` ([Repository](https://github.com/cnr-isti-vclab/meshlab))
+- [MeshLab](https://www.meshlab.net/): Open-source system for processing, cleaning, and converting 3D triangular meshes. `[GPL]` ([Repository](https://github.com/cnr-isti-vclab/meshlab))
 - [CloudCompare](https://www.cloudcompare.org/): Open-source 3D point-cloud and triangular mesh processing suite for scan alignment, inspection, and decimation. `[GPL]` ([Repository](https://github.com/CloudCompare/CloudCompare))
 - [Instant Meshes](https://github.com/wjakob/instant-meshes): Interactive field-aligned quad/triangle remeshing tool. `[open-source]`
 - [MagicaVoxel](https://ephtracy.github.io/index.html?page=mv_main): Free lightweight 8-bit voxel art editor and GPU-based interactive path-tracing renderer.
@@ -39,7 +39,7 @@
 ### Reference Boards & Media Review
 
 - [PureRef](https://www.pureref.com/): Simple way to view and organize your reference images.
-- [Allusion](https://allusion-app.github.io/): Organizer for your entire collection of references, inspiration and any other kinds of images. `[open-source]` ([Repository](https://github.com/allusion-app/Allusion))
+- [Allusion](https://allusion-app.github.io/): Organizer for your entire collection of references, inspiration and any other kinds of images. `[GPL]` ([Repository](https://github.com/allusion-app/Allusion))
 - [Connecter](https://connecterapp.com/): Free visual digital asset management (DAM) desktop application for 3D models, materials, and AEC libraries.
 - [DJV](https://grizzlypeak3d.github.io/DJV/): Professional image sequence, media review software for VFX, animation, and film production. `[open-source]` ([Repository](https://github.com/grizzlypeak3d/DJV))
 - [Exr-IO](https://www.exr-io.com/): Robust and exact solution for dealing with multi-layer EXR pictures. It supports Cryptomatte.
@@ -47,24 +47,24 @@
 
 ### Shaders, Particles & 3D Viewers
 
-- [SHADERed](https://github.com/dfranx/SHADERed): Lightweight tool for creating and testing HLSL and GLSL shaders. `[open-source]`
+- [SHADERed](https://github.com/dfranx/SHADERed): Lightweight tool for creating and testing HLSL and GLSL shaders. `[MIT]`
 - [CineShader](https://cineshader.com/editor): CineShader is a real-time 3D shader visualiser. It leverages the _Shadertoy_ API to bring thousands of existing shader artworks into a cinematic 3D environment.
 - [GLSL Studies](https://github.com/gokayfem/glsl-studies): Collection of 454 procedural graphics studies in GLSL ES 3.00 / WebGL2 covering cloth, fur, terrain, volumes, optics, and surface wear with shader source and rendered previews. `[MIT]`
 - [Light Tracer Render](https://lighttracer.org/): Provides you with everything you need to create photorealistic renderings interactively, in both desktop Web browsers and Windows application.
-- [Effekseer](https://effekseer.github.io/en/): Open source particle effect creating tool.
+- [Effekseer](https://effekseer.github.io/en/): Open source particle effect creating tool. `[MIT]`
 - [Particle Illusion](https://borisfx.com/products/particle-illusion/): Free GPU-accelerated 2D particle generator.
 - [F3D](https://f3d.app): Fast and minimalist open source cross-platform 3D viewer. Support many fileformats and rendering style. `[open-source]` ([Repository](https://github.com/f3d-app/f3d))
-- [Processing](https://processing.org/): Flexible software sketchbook and a language for learning how to code within the context of the visual arts. `[open-source]` ([Repository](https://github.com/processing/processing))
+- [Processing](https://processing.org/): Flexible software sketchbook and a language for learning how to code within the context of the visual arts. `[GPL]` ([Repository](https://github.com/processing/processing))
 
 ### Blender Tools & Custom Builds
 
 - [Goo Engine](https://github.com/dillongoostudios/goo-engine): Custom open-source build of Blender by DillonGoo Studios tailored for 3D anime and Non-Photorealistic Rendering (NPR). `[GPL]`
 - [UPBGE](https://upbge.org/): Open-source standalone 3D game engine forked from Blender and distributed as a custom Blender build. `[open-source]` ([Repository](https://github.com/UPBGE/upbge))
 - [Bforartists](https://www.bforartists.de/): Open-source Blender fork focused on streamlined UI ergonomics, menus, and discoverable workflows. `[open-source]` ([Repository](https://github.com/Bforartists/Bforartists))
-- [BlenderUpdater](https://github.com/overmindstudios/BlenderUpdater): Download and install nightly builds with one click. `[open-source]`
+- [BlenderUpdater](https://github.com/overmindstudios/BlenderUpdater): Download and install nightly builds with one click. `[GPL]`
 - [BlenderUpdaterCLI](https://github.com/overmindstudios/BlenderUpdaterCLI): Command line version of BlenderUpdater. `[open-source]`
-- [Blender Launcher V2](https://github.com/Victor-IX/Blender-Launcher-V2): Standalone client for managing official builds of Blender. `[open-source]`
-- [Blender Manager](https://github.com/verlorengest/BlenderManager): Auto-Update, Project Management and Time Tracking, Addon Control, Version Handling, Render Management, and More. `[open-source]`
+- [Blender Launcher V2](https://github.com/Victor-IX/Blender-Launcher-V2): Standalone client for managing official builds of Blender. `[GPL]`
+- [Blender Manager](https://github.com/verlorengest/BlenderManager): Auto-Update, Project Management and Time Tracking, Addon Control, Version Handling, Render Management, and More. `[NC · open-source]`
 - [Sheep it Render Farm](https://www.sheepit-renderfarm.com/): Free distributed render farm for Blender.
 
 ## Photogrammetry

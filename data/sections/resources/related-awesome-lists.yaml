@@ -10,6 +10,9 @@ entries:
   description:
     en: Curated CC0 reference hub for 3D, VFX, and game development covering 3,400+ tools, assets, and tutorials.
     zh: 面向 3D、VFX 和游戏开发的精选 CC0 参考中心，涵盖 3,400 多个工具、资产与教程。
+  tags:
+  - vfx
+  - game-assets
   added: '2026-11-01'
 - id: awesome-3d-printing
   title: awesome-3d-printing
@@ -17,6 +20,8 @@ entries:
   description:
     en: Curated list of 3D printing tools, slicers, hardware, and resources.
     zh: 精选的 3D 打印工具、切片软件、硬件与相关资源列表。
+  tags:
+  - 3d-printing
   added: '2020-01-20'
 - id: 3d-machine-learning
   title: 3D-Machine-Learning
@@ -24,6 +29,9 @@ entries:
   description:
     en: Resource repository for 3D machine learning and neural 3D reconstruction.
     zh: 3D 机器学习与神经 3D 重建资源索引库。
+  tags:
+  - photogrammetry
+  - ai-generation
   added: '2020-01-20'
 - id: photogrammetry-guide
   title: Photogrammetry Guide
@@ -31,6 +39,9 @@ entries:
   description:
     en: Guide covering photogrammetry applications, libraries, and 3D capture workflows.
     zh: 涵盖摄影测量应用、开源库与三维重建流程的指南。
+  tags:
+  - photogrammetry
+  - 3d-scanning
   added: '2022-09-26'
 - id: awesome-gamedev
   title: Awesome Gamedev
@@ -38,6 +49,9 @@ entries:
   description:
     en: Curated list of game development tools, engines, and resources.
     zh: 精选游戏开发工具、引擎与相关技术资源列表。
+  tags:
+  - game-assets
+  - game-engine
   added: '2020-01-20'
 - id: gamedev-resources
   title: GameDev Resources
@@ -45,6 +59,9 @@ entries:
   description:
     en: Curated collection of game development assets, engines, and learning links.
     zh: 面向游戏开发的精选资产、引擎与学习资源集合。
+  tags:
+  - game-assets
+  - game-engine
   added: '2020-02-22'
 - id: awesome-stock-resources
   title: Awesome Stock Resources

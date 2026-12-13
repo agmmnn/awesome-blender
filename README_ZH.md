@@ -119,57 +119,57 @@
 
 - 一体化工具包与交互式创建：
     - [MACHIN3tools](https://gumroad.com/l/MACHIN3tools) 💰：在一个可自定义的软件包中集成了持续演进的 Blender 实用工具与饼菜单集合。[![market]](https://superhivemarket.com/products/MACHIN3tools)
-    - [KeKit](https://ke-code.xyz/scripts/kekit)：集成类 CAD 吸附、选择、建模及饼菜单的综合生产级工具包。
-    - [Maxivz’s Interactive Tools](https://gumroad.com/l/ynJmIV)：支持智能选择、变换以及 Drop It 表面贴合的上下文敏感建模工具套件。[![][repo]](https://github.com/maxivz/interactivetoolsblender)
-    - [PolyQuilt](https://extensions.blender.org/add-ons/polyquilt-fork/)：在编辑模式下全程仅用鼠标左键手势即可完成建面、切刀、扇形及循环边操作的高效重拓扑与建模插件。[[更多信息]](https://www.youtube.com/watch?v=VKLPHh3CYCU)[![][repo]](https://github.com/Dangry98/PolyQuilt-for-Blender-4.0)
-    - [fSpy-Blender](https://github.com/perarnia/fSpy-Blender)：官方 Blender 导入插件，可将独立相机反求工具 fSpy 的工程文件直接导入 Blender 辅助参照建模。
+    - [KeKit](https://ke-code.xyz/scripts/kekit)：集成类 CAD 吸附、选择、建模及饼菜单的综合生产级工具包。![][gpl]
+    - [Maxivz’s Interactive Tools](https://gumroad.com/l/ynJmIV)：支持智能选择、变换以及 Drop It 表面贴合的上下文敏感建模工具套件。[![][repo]](https://github.com/maxivz/interactivetoolsblender) ![][gpl]
+    - [PolyQuilt](https://extensions.blender.org/add-ons/polyquilt-fork/)：在编辑模式下全程仅用鼠标左键手势即可完成建面、切刀、扇形及循环边操作的高效重拓扑与建模插件。[[更多信息]](https://www.youtube.com/watch?v=VKLPHh3CYCU)[![][repo]](https://github.com/Dangry98/PolyQuilt-for-Blender-4.0) ![][gpl]
+    - [fSpy-Blender](https://github.com/perarnia/fSpy-Blender)：官方 Blender 导入插件，可将独立相机反求工具 fSpy 的工程文件直接导入 Blender 辅助参照建模。![][gpl]
 - 编辑模式、曲线与修改器：
     - [LoopTools](https://extensions.blender.org/add-ons/looptools/)：必备的编辑模式网格工具集，包含桥接、放样、圆化、拍平、松弛与均分间距等功能。![][gpl]
     - [F2](https://extensions.blender.org/add-ons/f2/)：扩展编辑模式下的单顶点与单边补面功能，大幅提升四边面重拓扑与建模速度。![][gpl]
     - [tinyCAD Mesh tools](https://extensions.blender.org/add-ons/tinycad-mesh-tools/)：面向编辑模式的类 CAD 边线求交、平分、交叉分割与三点定圆实用工具集。![][gpl]
-    - [Auto Mirror](https://extensions.blender.org/add-ons/auto-mirror/)：一键执行网格半边切割并自动配置带裁切选项的镜像修改器。[[帖子]](https://blenderartists.org/t/auto-mirror-ex/1151539)
-    - [Mesh Align Plus](https://extensions.blender.org/add-ons/mesh-mesh-align-plus/)：精确对齐、移动和测量匹配 3D 场景中的对象和网格部件。[![][repo]](https://github.com/egtwobits/mesh_mesh_align_plus)
-    - [BezierUtility](https://github.com/Shriinivas/blenderbezierutils)：用于精准编辑、拆分、偏移与测量贝塞尔曲线的工具包。
-    - [Tissue](https://extensions.blender.org/add-ons/tissue/)：用于计算设计与程序化网格嵌合图案生成的工具包。[![][repo]](https://github.com/alessandro-zomparelli/tissue)
+    - [Auto Mirror](https://extensions.blender.org/add-ons/auto-mirror/)：一键执行网格半边切割并自动配置带裁切选项的镜像修改器。[[帖子]](https://blenderartists.org/t/auto-mirror-ex/1151539)![][gpl]
+    - [Mesh Align Plus](https://extensions.blender.org/add-ons/mesh-mesh-align-plus/)：精确对齐、移动和测量匹配 3D 场景中的对象和网格部件。[![][repo]](https://github.com/egtwobits/mesh_mesh_align_plus) ![][gpl]
+    - [BezierUtility](https://github.com/Shriinivas/blenderbezierutils)：用于精准编辑、拆分、偏移与测量贝塞尔曲线的工具包。![][gpl]
+    - [Tissue](https://extensions.blender.org/add-ons/tissue/)：用于计算设计与程序化网格嵌合图案生成的工具包。[![][repo]](https://github.com/alessandro-zomparelli/tissue) ![][gpl]
     - [BY-GEN](https://gumroad.com/l/BY-GEN)：利用修改器堆栈简化非破坏性、程序化与生成式建模风格创建的插件。[![][repo]](https://github.com/curtisjamesholt/BY-GEN-public)
-    - [Modeling Cloth](https://github.com/the3dadvantage/Modeling-Cloth)：在 Blender 中直接实现实时类布料网格变形的工具。
-    - [JewelCraft](https://github.com/mrachinskiy/jewelcraft)：集成宝石镶嵌、重量与尺寸测量功能的珠宝设计工具包。
+    - [Modeling Cloth](https://github.com/the3dadvantage/Modeling-Cloth)：在 Blender 中直接实现实时类布料网格变形的工具。![][mit]
+    - [JewelCraft](https://github.com/mrachinskiy/jewelcraft)：集成宝石镶嵌、重量与尺寸测量功能的珠宝设计工具包。![][gpl]
 - CAD：
     - [Bonsai (原 BlenderBIM)](https://extensions.blender.org/add-ons/bonsai/)：原生的 OpenBIM 创作与 IFC 数据管理套件，用于在 Blender 中构建高精度建筑结构数据。[[官网]](https://bonsaibim.org)[![][repo]](https://github.com/IfcOpenShell/IfcOpenShell) ![][gpl]
     - [Archipack](https://gumroad.com/l/ZRMyP) 💰：建筑可视化参数化原语套装，支持实时屏幕内交互编辑墙体、屋顶、楼梯和门窗。
-    - [Building Tools](https://github.com/ranjian0/building_tools)：面向 Blender 的程序化建筑与立面生成插件。
+    - [Building Tools](https://github.com/ranjian0/building_tools)：面向 Blender 的程序化建筑与立面生成插件。![][mit]
     - [Sverchok](https://nortikin.github.io/sverchok/)：基于节点的参数化可视化编程系统，适用于计算架构与复杂几何生成。[![][repo]](https://github.com/nortikin/sverchok) ![][gpl]
     - [CAD Sketcher](https://extensions.blender.org/add-ons/cad-sketcher/)：为 Blender 带来基于几何约束的 2D CAD 草图与精密建模工作流。[[官网]](https://www.cadsketcher.com)[![][repo]](https://github.com/hlorus/CAD_Sketcher) ![][gpl]
     - [CAD Transform](https://blenderartists.org/t/cad-like-transform/1226197)：在物体与编辑模式下提供类似 CAD 的高精度移动、旋转与缩放吸附及约束工具。[![][repo]](https://github.com/s-leger/blender_cad_transforms) ![][gpl]
-    - [MeasureIt-ARCH](https://github.com/kevancress/MeasureIt_ARCH)：基于 MeasureIt 扩展的建筑制图、尺寸标注与矢量 CAD 绘图插件。
+    - [MeasureIt-ARCH](https://github.com/kevancress/MeasureIt_ARCH)：基于 MeasureIt 扩展的建筑制图、尺寸标注与矢量 CAD 绘图插件。![][gpl]
 - 3D 打印与制造/CAM：
     - [3D Print Toolbox](https://extensions.blender.org/add-ons/print3d-toolbox/)：在 Blender 中检查、清理并导出流形 3D 打印模型的必备工具集。![][gpl]
-    - [Snapsplit](https://extensions.blender.org/add-ons/snapsplit/)：为超出打印平台尺寸的复杂 3D 模型自动生成无胶水精密卡扣拼接结构。[![][repo]](https://github.com/Betakontext/snapsplit)
+    - [Snapsplit](https://extensions.blender.org/add-ons/snapsplit/)：为超出打印平台尺寸的复杂 3D 模型自动生成无胶水精密卡扣拼接结构。[![][repo]](https://github.com/Betakontext/snapsplit) ![][gpl]
     - [Click Joints](https://extensions.blender.org/add-ons/click-joints/)：以毫米级间隙在网格中切割出可 3D 打印的球窝关节或销钉关节，并实时显示碰撞角度预览。[![][repo]](https://github.com/thijsduinhouwer2002-coder/click-joints) ![][gpl]
     - [BlenderCAM](https://blendercam.com)：直接在 Blender 内生成 CNC 加工与 CAM 刀具路径的开源方案。[![][repo]](https://github.com/vilemduha/blendercam) ![][gpl]
 - 重拓扑与雕刻：
-    - [RetopoFlow](https://github.com/CGCookie/retopoflow)：集成轮廓线、描边与多边形条带绘制工具的交互式视口重拓扑套件。[![market]](https://superhivemarket.com/products/retopoflow)
+    - [RetopoFlow](https://github.com/CGCookie/retopoflow)：集成轮廓线、描边与多边形条带绘制工具的交互式视口重拓扑套件。[![market]](https://superhivemarket.com/products/retopoflow) ![][gpl]
     - [QRemeshify](https://github.com/ksami/QRemeshify)：生成高品质四边形拓扑的便捷 Blender 重网格扩展。![][gpl]
-    - [GoB](https://github.com/JoseConseco/GoB)：兼容 GoZ 的桥接插件，用于 ZBrush 与 Blender 之间的无缝雕刻互导。
+    - [GoB](https://github.com/JoseConseco/GoB)：兼容 GoZ 的桥接插件，用于 ZBrush 与 Blender 之间的无缝雕刻互导。![][gpl]
 - 硬表面：
     - [Bool Tool](https://extensions.blender.org/add-ons/bool-tool/)：通过视口快捷键简化破坏性与非破坏性布尔运算工作流的必备插件。![][gpl]
     - [KIT OPS](https://gumroad.com/l/kitops)：面向工业设计与硬表面场景的高速 Kitbash 资产拼装与布尔插件系统。
-    - [ND](https://extensions.blender.org/add-ons/nd/)：免费的非破坏性与交互式硬表面工具包，集成智能修改器与布尔管理。[![][repo]](https://github.com/hugemenace/nd) [![market]](https://superhivemarket.com/products/nd-addon)
+    - [ND](https://extensions.blender.org/add-ons/nd/)：免费的非破坏性与交互式硬表面工具包，集成智能修改器与布尔管理。[![][repo]](https://github.com/hugemenace/nd) [![market]](https://superhivemarket.com/products/nd-addon) ![][gpl]
     - [HardOps/Boxcutter](https://superhivemarket.com/products/hard-ops--boxcutter-ultimate-bundle) 💰：业界标准的硬表面建模辅助工具套件（`HardOps`）与交互式布尔切割系统（`Boxcutter`）。
-    - [EdgeFlow](https://extensions.blender.org/add-ons/edgeflow/)：自动平滑与调整循环边弧度和间距，使其顺滑贴合周围网格拓扑。[![][repo]](https://github.com/BenjaminSauder/EdgeFlow)
+    - [EdgeFlow](https://extensions.blender.org/add-ons/edgeflow/)：自动平滑与调整循环边弧度和间距，使其顺滑贴合周围网格拓扑。[![][repo]](https://github.com/BenjaminSauder/EdgeFlow) ![][gpl]
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
 
 ### 🦑 生成器/构建器
 
 - 角色与人脸：
-    - [CharMorph](https://blenderartists.org/t/charmorph-character-creation-tool-mb-lab-based/1252543)：Blender 的开源角色创建工具，是已停止维护的 MB-Lab 的现代化重写版本。[![][repo]](https://github.com/Upliner/CharMorph)
-    - [MPFB](https://extensions.blender.org/add-ons/mpfb/)：Blender 的开源人体生成器，作为原生插件完整重写了 MakeHuman。[[文档]](https://static.makehumancommunity.org/mpfb.html)[![][repo]](https://github.com/makehumancommunity/mpfb2)
+    - [CharMorph](https://blenderartists.org/t/charmorph-character-creation-tool-mb-lab-based/1252543)：Blender 的开源角色创建工具，是已停止维护的 MB-Lab 的现代化重写版本。[![][repo]](https://github.com/Upliner/CharMorph) ![][gpl]
+    - [MPFB](https://extensions.blender.org/add-ons/mpfb/)：Blender 的开源人体生成器，作为原生插件完整重写了 MakeHuman。[[文档]](https://static.makehumancommunity.org/mpfb.html)[![][repo]](https://github.com/makehumancommunity/mpfb2) ![][gpl]
     - [FaceBuilder](https://keentools.io/download/facebuilder-for-blender) 💰：仅凭几张参考照片即可创建逼真的 3D 人脸与头部模型。[[medium]](https://medium.com/keentools/facebuilder-for-blender-guide-cbb10c717f7c)
 - 环境、地形与植被：
     - [Infinigen](https://infinigen.org)：使用真实几何体生成无限逼真自然与室内 3D 世界的程序化生成器，针对计算机视觉研究与 3D 训练数据进行了优化。[![][repo]](https://github.com/princeton-vl/infinigen)
     - [The Grove 3D](https://www.thegrove3d.com/) 💰：模拟自然树木生长、分枝、修剪和季节变化，适用于建筑可视化与影视制作。
-    - [Modular Tree](https://extensions.blender.org/add-ons/modular-tree/)：基于节点的程序化树木与植被生成插件。[![][repo]](https://github.com/GoodPie/modular_tree)
+    - [Modular Tree](https://extensions.blender.org/add-ons/modular-tree/)：基于节点的程序化树木与植被生成插件。[![][repo]](https://github.com/GoodPie/modular_tree) ![][gpl]
     - [Sapling Tree Gen](https://extensions.blender.org/add-ons/sapling-tree-gen/)：支持树叶、修剪、骨架绑定与风力动画的参数化 Weber-Penn 树木生成器。![][gpl]
     - [IvyGen](https://extensions.blender.org/add-ons/ivygen/)：沿网格表面程序化生长逼真常春藤与攀援植被的工具。![][gpl]
 - 建筑、道具与数据可视化：
@@ -177,12 +177,12 @@
     - [Buildify](https://paveloliva.gumroad.com/l/buildify)：用于模块化程序化建筑创建的几何节点库。
     - [SceneCity](https://superhivemarket.com/products/scenecity) 💰：生成大型道路网络并批量布置数以万计的程序化与自定义建筑。
     - [BookGen](https://www.oweissbarth.de/software/book-gen-blender-addon/)：用于书架与室内场景的免费书籍生成插件。
-    - [Bricker](https://superhivemarket.com/products/bricker) 💰：将 3D 网格与模拟转化为逼真的乐高与 Minecraft 积木模型。
-    - [Sprytile](https://github.com/Sprytile/Sprytile)：使用类似画图与地图编辑器的工具构建基于瓦片的低多边形场景。[[更多信息]](https://jeiel.itch.io/sprytile)
-    - [Mesh Maze](https://extensions.blender.org/add-ons/mesh-maze/)：在任意网格表面生成程序化迷宫图案。[![][repo]](https://github.com/elfnor/mesh_maze)
-    - [Blender Data Visualisation](https://github.com/Griperis/BlenderDataVis)：将数据加载到 Blender 中并生成 3D 图表与可视化效果。
+    - [Bricker](https://superhivemarket.com/products/bricker) 💰：将 3D 网格与模拟转化为逼真的乐高与 Minecraft 积木模型。![][gpl]
+    - [Sprytile](https://github.com/Sprytile/Sprytile)：使用类似画图与地图编辑器的工具构建基于瓦片的低多边形场景。[[更多信息]](https://jeiel.itch.io/sprytile)![][mit]
+    - [Mesh Maze](https://extensions.blender.org/add-ons/mesh-maze/)：在任意网格表面生成程序化迷宫图案。[![][repo]](https://github.com/elfnor/mesh_maze) ![][gpl]
+    - [Blender Data Visualisation](https://github.com/Griperis/BlenderDataVis)：将数据加载到 Blender 中并生成 3D 图表与可视化效果。![][gpl]
 - 散布：
-    - [Geo-Scatter](https://superhivemarket.com/products/scatter) 💰：Blender 专业级生物群落与实例化散布系统。
+    - [Geo-Scatter](https://superhivemarket.com/products/scatter) 💰：Blender 专业级生物群落与实例化散布系统。![][gpl]
     - [BagaPie Modifier](https://extensions.blender.org/add-ons/bagapie/)：集成布尔、散布、曲线阵列与建筑工具的修改器与几何节点预设工具包。![][gpl]
 - 几何节点包与预设：
     - [Higgsas Geometry Nodes](https://higgsas.gumroad.com/l/wrusot)：丰富的几何节点实用工具与变形器节点组集合，另含 [Mesh Tension Map](https://higgsas.gumroad.com/l/tnqal)。
@@ -193,8 +193,8 @@
 ### 🗺️ 纹理/UV
 
 - UV 展开、打包与像素密度：
-    - [TexTools](https://blenderartists.org/t/textools-for-blender/700811)：TexTools是Blender 3D的免费插件，包含一组专业的UV和纹理工具。[![][repo]](https://github.com/franMarz/TexTools-Blender)
-    - [Magic UV](https://extensions.blender.org/add-ons/magic-uv/)：这是一个Blender插件Magic UV，由许多UV操作功能组成，这些是Blender所缺乏的。[[文档]](https://nutti.github.io/Magic-UV/)[![][repo]](https://github.com/nutti/Magic-UV)
+    - [TexTools](https://blenderartists.org/t/textools-for-blender/700811)：TexTools是Blender 3D的免费插件，包含一组专业的UV和纹理工具。[![][repo]](https://github.com/franMarz/TexTools-Blender) ![][gpl]
+    - [Magic UV](https://extensions.blender.org/add-ons/magic-uv/)：这是一个Blender插件Magic UV，由许多UV操作功能组成，这些是Blender所缺乏的。[[文档]](https://nutti.github.io/Magic-UV/)[![][repo]](https://github.com/nutti/Magic-UV) ![][gpl]
     - [DreamUV](https://github.com/leukbaars/DreamUV)：是一系列工具，允许您在3D视口中操作UV。
     - [UV-Packer](https://www.uv-packer.com/blender/)：自动且免费的Blender UV-Packer插件。
     - [UVgami](https://extensions.blender.org/add-ons/uvgami/)：低形变的 Blender 一键自动 UV 展开插件。[![][repo]](https://github.com/danielboxer/UVgami) ![][gpl]
@@ -207,28 +207,28 @@
     - [Grungit](https://abdoubouam.gumroad.com/l/grungit)：一键为模型添加可控的程序化边缘磨损、污垢与表面损伤效果。![][gpl]
     - [Sanctus Library](https://superhivemarket.com/products/sanctus-library-addon---procedural-shaders-collection-for-blender/) 💰：持续扩充的 Blender 程序化材质资产库。
     - [Poliigon Blender Addon](https://help.poliigon.com/en/articles/6342599-poliigon-blender-addon)：直接在 Blender 内浏览、下载并导入 Poliigon 纹理、模型与 HDRI，并支持生成资产浏览器目录。
-    - [Lily Surface Scraper](https://github.com/eliemichel/LilySurfaceScraper)：仅凭单个网页 URL 直接向 Blender 导入 PBR 着色器与贴图。
+    - [Lily Surface Scraper](https://github.com/eliemichel/LilySurfaceScraper)：仅凭单个网页 URL 直接向 Blender 导入 PBR 着色器与贴图。![][gpl]
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
 
 ### 🎬 灯光、相机与视频
 
 - 灯光与环境：
-    - [Gaffer](https://github.com/gregzaal/Gaffer)：将所有场景灯光与 HDRI 设置集中在简洁面板中的灯光管理器，便于快速实验与布光。[![market]](https://superhivemarket.com/products/gaffer-light-manager/)
-    - [Extra Lights](https://github.com/jlampel/extra_lights)：在添加菜单中增加基于物理的光度学照明预设。[![market]](https://superhivemarket.com/products/extra-lights)
-    - [HDRI Sun Aligner](https://github.com/akej74/hdri-sun-aligner)：自动旋转太阳光或物体以匹配 HDRI 环境纹理中最亮的位置。
-    - [LeoMoon LightStudio](https://leomoon.com/store/plugins/leomoon-lightstudio/)：Blender 交互式摄影棚布光系统。[![market]](https://superhivemarket.com/products/leomoon-lightstudio)
-    - [Physical Starlight and Atmosphere](https://superhivemarket.com/products/physical-starlight-and-atmosphere) 💰：完整的程序化天空、日光与大气模拟器，为场景提供一致的视觉光照。
+    - [Gaffer](https://github.com/gregzaal/Gaffer)：将所有场景灯光与 HDRI 设置集中在简洁面板中的灯光管理器，便于快速实验与布光。[![market]](https://superhivemarket.com/products/gaffer-light-manager/) ![][gpl]
+    - [Extra Lights](https://github.com/jlampel/extra_lights)：在添加菜单中增加基于物理的光度学照明预设。[![market]](https://superhivemarket.com/products/extra-lights) ![][gpl]
+    - [HDRI Sun Aligner](https://github.com/akej74/hdri-sun-aligner)：自动旋转太阳光或物体以匹配 HDRI 环境纹理中最亮的位置。![][gpl]
+    - [LeoMoon LightStudio](https://leomoon.com/store/plugins/leomoon-lightstudio/)：Blender 交互式摄影棚布光系统。[![market]](https://superhivemarket.com/products/leomoon-lightstudio) ![][gpl]
+    - [Physical Starlight and Atmosphere](https://superhivemarket.com/products/physical-starlight-and-atmosphere) 💰：完整的程序化天空、日光与大气模拟器，为场景提供一致的视觉光照。![][gpl]
     - [Sun Position](https://extensions.blender.org/add-ons/sun-position/)：根据经纬度地理坐标、日期和时间精确计算并定位太阳灯与天空纹理方向。![][gpl]
     - [Projectors](https://extensions.blender.org/add-ons/eevee-projectors/)：在 Cycles 与 EEVEE 中创建带 Gobo 投射贴图的物理真实投影仪灯光。[![][repo]](https://github.com/Ocupe/Projectors) ![][gpl]
 - 相机与批量渲染：
     - [Photographer 2](https://gumroad.com/chafouin#FWQf)：提供物理相机曝光、白平衡与自动对焦控制（v2 版本完全免费）。
-    - [Camera Shakify](https://extensions.blender.org/add-ons/camera-shakify/)：为 Blender 相机轻松添加基于动作捕捉的真实镜头抖动。[![][repo]](https://github.com/EatTheFuture/camera_shakify)
-    - [Loom](https://github.com/p2or/blender-loom)：简化指定帧范围渲染、多任务批处理及后台视频编码流程。
+    - [Camera Shakify](https://extensions.blender.org/add-ons/camera-shakify/)：为 Blender 相机轻松添加基于动作捕捉的真实镜头抖动。[![][repo]](https://github.com/EatTheFuture/camera_shakify) ![][gpl]
+    - [Loom](https://github.com/p2or/blender-loom)：简化指定帧范围渲染、多任务批处理及后台视频编码流程。![][gpl]
 - 视频序列编辑器 (VSE) 与音频：
     - [Power Sequencer](https://extensions.blender.org/add-ons/power-sequencer/)：完全免费开源的 Blender 视频序列编辑器 (VSE) 高效剪辑扩展工具集。[![][repo]](https://github.com/GDQuest/blender-power-sequencer) ![][gpl]
-    - [VSEQF](https://github.com/snuq/VSEQF)：全面改进 Blender VSE 工作流，主打实时反馈与键鼠协同快速剪辑。
-    - [Push to Talk](https://github.com/britalmeida/push_to_talk)：直接在 VSE 时间线中便捷录制临时配音。
+    - [VSEQF](https://github.com/snuq/VSEQF)：全面改进 Blender VSE 工作流，主打实时反馈与键鼠协同快速剪辑。![][gpl]
+    - [Push to Talk](https://github.com/britalmeida/push_to_talk)：直接在 VSE 时间线中便捷录制临时配音。![][gpl]
     - [LUT Exporter](https://extensions.blender.org/add-ons/blender-lut-exporter/)：从 VSE 调整图层导出 `.cube` LUT 调色文件。[![][repo]](https://github.com/ichlubna/BlenderLUTExporter) ![][mit]
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
@@ -249,26 +249,26 @@
 ### 🌠 动画
 
 - 动画与动态图形：
-    - [Commotion](https://extensions.blender.org/add-ons/commotion/)：面向动态图形的 Blender 偏移动画与多对象时间错帧工具集。[![][repo]](https://github.com/mrachinskiy/commotion)
-    - [Animax](https://superhivemarket.com/products/animax---procedural-animation-system-) 💰：适合批量多对象阵列与特效驱动的程序化动画系统。
-    - [COA Tools](https://github.com/ndee85/coa_tools)：2D 剪纸动画套件，在 Blender 内提供类似 Spine 或 Spriter 的骨骼精灵动画流程。
-    - [Stop-Mo](https://superhivemarket.com/products/stop-mo)：通过步进定时控制将常规动画转化为手工质感定格动画风格。
-    - [Blender NLA Midi Copier](https://extensions.blender.org/add-ons/nla-midi-copier/)：直接在非线性动画 (NLA) 视图中创建由 MIDI 音乐驱动的动画关键帧。[![][repo]](https://github.com/Cornerback24/Blender-NLA-Midi-Copier)
+    - [Commotion](https://extensions.blender.org/add-ons/commotion/)：面向动态图形的 Blender 偏移动画与多对象时间错帧工具集。[![][repo]](https://github.com/mrachinskiy/commotion) ![][gpl]
+    - [Animax](https://superhivemarket.com/products/animax---procedural-animation-system-) 💰：适合批量多对象阵列与特效驱动的程序化动画系统。![][gpl]
+    - [COA Tools](https://github.com/ndee85/coa_tools)：2D 剪纸动画套件，在 Blender 内提供类似 Spine 或 Spriter 的骨骼精灵动画流程。![][gpl]
+    - [Stop-Mo](https://superhivemarket.com/products/stop-mo)：通过步进定时控制将常规动画转化为手工质感定格动画风格。![][gpl]
+    - [Blender NLA Midi Copier](https://extensions.blender.org/add-ons/nla-midi-copier/)：直接在非线性动画 (NLA) 视图中创建由 MIDI 音乐驱动的动画关键帧。[![][repo]](https://github.com/Cornerback24/Blender-NLA-Midi-Copier) ![][gpl]
 - 绑定：
     - [CloudRig](https://extensions.blender.org/add-ons/cloudrig/)：Blender Studio 官方推出的电影级 Rigify 功能集与绑定生成器。[![][repo]](https://projects.blender.org/extensions/cloudrig) ![][gpl]
     - [BlenRig](https://github.com/jpbouza/BlenRig)：自动绑定与蒙皮系统，提供包含高级面部控制系统在内的电影级角色绑定。[![market]](https://superhivemarket.com/products/blenrig) ![][gpl]
-    - [Rig on the Fly](https://gitlab.com/dypsloom/rigonthefly)：Rig on the Fly是一个Blender动态绑定工具，用于简化和加快动画工作流程。
-    - [Auto-Rig Pro](https://superhivemarket.com/products/auto-rig-pro) 💰：Auto-Rig Pro是一个Blender插件，用于绑定角色、重新定位动画，并提供Fbx导出，预设适用于Unity和Unreal Engine。
+    - [Rig on the Fly](https://gitlab.com/dypsloom/rigonthefly)：Rig on the Fly是一个Blender动态绑定工具，用于简化和加快动画工作流程。![][mit]
+    - [Auto-Rig Pro](https://superhivemarket.com/products/auto-rig-pro) 💰：Auto-Rig Pro是一个Blender插件，用于绑定角色、重新定位动画，并提供Fbx导出，预设适用于Unity和Unreal Engine。![][gpl]
     - [Rigacar](https://digicreatures.net/articles/rigacar.html)：为标准车型快速生成完整的绑定。[![][repo]](https://github.com/digicreatures/rigacar) ![][gpl]
     - [Wiggle Bones](https://extensions.blender.org/add-ons/wiggle-bones/)：为 Blender 骨骼添加真实物理次级弹性抖动效果的插件。[![][repo]](https://github.com/shteeve3d/blender-wiggle-2) ![][gpl]
     - [Spring Bones](https://github.com/artellblender/springbones)：Blender插件，为骨骼添加弹簧/弹性动态效果。
-    - [Bone Widget](https://extensions.blender.org/add-ons/bone-widget/)：Blender插件，协助制作自定义骨骼形状。[![][repo]](https://github.com/waylow/boneWidget)
+    - [Bone Widget](https://extensions.blender.org/add-ons/bone-widget/)：Blender插件，协助制作自定义骨骼形状。[![][repo]](https://github.com/waylow/boneWidget) ![][gpl]
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
 
 ### 🌊 模拟/物理
 
-- [FLIP Fluids](https://github.com/rlguy/Blender-FLIP-Fluids)：是一个强大的液体模拟插件，让你能够在Blender这个免费且开源的3D创作套件中创建高质量的流体效果。[![market]](https://superhivemarket.com/products/flipfluids)
+- [FLIP Fluids](https://github.com/rlguy/Blender-FLIP-Fluids)：是一个强大的液体模拟插件，让你能够在Blender这个免费且开源的3D创作套件中创建高质量的流体效果。[![market]](https://superhivemarket.com/products/flipfluids) ![][gpl]
 - [MolecularNodes](https://extensions.blender.org/add-ons/molecularnodes/)：使用几何节点在 Blender 中导入、制作动画和模拟分子生物学与结构数据。[![][repo]](https://github.com/BradyAJohnston/MolecularNodes) ![][gpl]
 - [Molecular+](https://github.com/u3dreal/molecular-plus)：面向 Blender 4.x 的 [Molecular Script](https://github.com/scorpion81/Blender-Molecular-Script) 现代化延续分支，用于粒子碰撞、连接和物理模拟。![][gpl]
 - [Cell Fracture](https://extensions.blender.org/add-ons/cell-fracture/)：基于 Voronoi 算法将网格破碎为刚体碎片，用于 Blender 破坏物理模拟。![][gpl]
@@ -304,42 +304,42 @@
     - [OpenSKP Import/Export](https://extensions.blender.org/add-ons/openskp-import-export/)：无需安装 SketchUp 或 Trimble SDK 即可导入/导出 SketchUp `.skp` 文件，并将重复组件放置为集合实例。[![][repo]](https://github.com/iamahsanmehmood/blender-openskp) ![][gpl]
     - 格式导入器：[Daz Importer](https://bitbucket.org/Diffeomorphic/import_daz), [Rhinoceros 3D (`.3dm`)](https://blenderartists.org/t/import-rhinoceros-3d-files-into-blender/1136070), [XPS/XNALara](https://github.com/johnzero7/XNALaraMesh)。
 - 导出与格式转换：
-    - [Export Paper Model from Blender](https://extensions.blender.org/add-ons/export-paper-model/)：将 3D 网格展开为可打印的 SVG/PDF 纸模图纸。[[文档]](https://addam.github.io/Export-Paper-Model-from-Blender/)[![][repo]](https://github.com/addam/Export-Paper-Model-from-Blender)
-    - [Batex](https://github.com/jayanam/batex)：批量将所选物体导出为兼容 Unity 坐标系与缩放系统的 FBX 文件。
+    - [Export Paper Model from Blender](https://extensions.blender.org/add-ons/export-paper-model/)：将 3D 网格展开为可打印的 SVG/PDF 纸模图纸。[[文档]](https://addam.github.io/Export-Paper-Model-from-Blender/)[![][repo]](https://github.com/addam/Export-Paper-Model-from-Blender) ![][gpl]
+    - [Batex](https://github.com/jayanam/batex)：批量将所选物体导出为兼容 Unity 坐标系与缩放系统的 FBX 文件。![][gpl]
     - [Export Object Dimensions](https://extensions.blender.org/add-ons/export-object-dimensions/)：将所选物体的宽度、高度、深度和体积导出为 TXT、CSV 或 JSON，支持自定义标签与单位换算。[![][repo]](https://github.com/rafaeloliveiraz/blender-dimexport) ![][gpl]
     - 格式导出器：[Bezier2SVG](https://leomoon.com/store/plugins/leomoon-bezier2svg/), [Panda3D (`blend2bam`)](https://github.com/Moguri/blend2bam), [X-Ray Engine](https://github.com/PavelBlend/blender-xray)。
 - 摄影测量与高斯泼溅 (3DGS)：
     - [3DGS Render by KIRI Engine](https://github.com/Kiri-Innovation/3dgs-render-blender-addon)：开源插件，支持在 Blender 中直接导入、编辑、变形和渲染 3D 高斯泼溅（3DGS `.ply`）场景。![][gpl]
     - [Gauss Cannon](https://github.com/warpgatelabs/gauss-cannon)：直接从 Blender 场景生成与管理 3D 高斯泼溅 (3DGS) 的工具套件。![][gpl]
     - [Gaussian Splat to Nodes](https://github.com/gokayfem/gaussian-splat-to-blender-nodes)：将 3D 高斯泼溅重构为可编辑的几何节点网格与着色器设置的工具包。![][mit]
-    - [Photogrammetry Importer](https://github.com/SBCV/Blender-Addon-Photogrammetry-Importer)：将 COLMAP、Meshroom、OpenMVG 和 VisualSFM 等摄影测量重建结果导入 Blender。
+    - [Photogrammetry Importer](https://github.com/SBCV/Blender-Addon-Photogrammetry-Importer)：将 COLMAP、Meshroom、OpenMVG 和 VisualSFM 等摄影测量重建结果导入 Blender。![][mit]
     - [blender_kitti](https://github.com/risteon/blender_kitti)：在 Blender 中渲染大型 LiDAR 点云与体素网格。
 - 地理与地图：
-    - [BlenderGIS](https://github.com/domlysz/BlenderGIS)：在 Blender 与地理空间数据（Shapefile、DEM 高程图、卫星影像与 OpenStreetMap）之间架起桥梁。
-    - [Maps Models Importer](https://github.com/eliemichel/MapsModelsImporter)：从 Google Maps 导入 3D 城市网格模型至 Blender。[更多信息](https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps)
+    - [BlenderGIS](https://github.com/domlysz/BlenderGIS)：在 Blender 与地理空间数据（Shapefile、DEM 高程图、卫星影像与 OpenStreetMap）之间架起桥梁。![][gpl]
+    - [Maps Models Importer](https://github.com/eliemichel/MapsModelsImporter)：从 Google Maps 导入 3D 城市网格模型至 Blender。[更多信息](https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps)![][gpl]
     - [blender-osm](https://gumroad.com/l/blender-osm)：一键下载并导入 OpenStreetMap 建筑与地形数据。
     - [OGC 3D Tiles Streaming](https://blender-3dtiles.iconem.com/)：在视口和渲染中按 LOD 流式加载 OGC 3D Tiles，支持 Google Photorealistic 3D Tiles、Cesium ion、摄影测量网格、点云与 3D 高斯溅射。[![][repo]](https://github.com/Iconem/blender_ogc3dtiles) ![][mit]
 - Web、XR 与实时协作：
     - [Needle Engine](https://engine.needle.tools/docs/blender/)：直接在 Blender 中创建高交互性、轻量的 Three.js / WebXR 网页应用。
     - [Verge3D](https://www.soft8soft.com/get-verge3d/)：将 Blender 场景转化为交互式 3D Web 体验与产品配置器的工具套件。
-    - [Multi-user](https://extensions.blender.org/add-ons/multi-user/)：在 Blender 内实现多用户实时协同场景编辑。[[帖子]](https://blenderartists.org/t/multi-user/1187118)[![][repo]](https://gitlab.com/slumber/multi-user)
+    - [Multi-user](https://extensions.blender.org/add-ons/multi-user/)：在 Blender 内实现多用户实时协同场景编辑。[[帖子]](https://blenderartists.org/t/multi-user/1187118)[![][repo]](https://gitlab.com/slumber/multi-user) ![][gpl]
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
 
 ### ⚡ 工作流、界面与实用工具
 
 - 资产与场景管理：
-    - [BlenderKit](https://www.blendkit.com/)：一键将 3D 模型、PBR 材质、HDRI 和笔刷下载至 Blender 客户端。
-    - [FontSelector](https://extensions.blender.org/add-ons/font-selector/)：在 Blender 内部直观地浏览和管理字体。[![][repo]](https://github.com/samytichadou/FontSelector_blender_addon/)
-    - [Simple Renaming Panel](https://extensions.blender.org/add-ons/simple-renaming-panel/)：支持前缀、后缀、查找替换与规则的批量物体/骨骼/材质重命名面板。[![][repo]](https://github.com/Weisl/simple_renaming)
+    - [BlenderKit](https://www.blendkit.com/)：一键将 3D 模型、PBR 材质、HDRI 和笔刷下载至 Blender 客户端。![][gpl]
+    - [FontSelector](https://extensions.blender.org/add-ons/font-selector/)：在 Blender 内部直观地浏览和管理字体。[![][repo]](https://github.com/samytichadou/FontSelector_blender_addon/) ![][gpl]
+    - [Simple Renaming Panel](https://extensions.blender.org/add-ons/simple-renaming-panel/)：支持前缀、后缀、查找替换与规则的批量物体/骨骼/材质重命名面板。[![][repo]](https://github.com/Weisl/simple_renaming) ![][gpl]
     - [Lodify](https://extensions.blender.org/add-ons/lodify-optimizer/)：Blender 细节层次 (LOD) 与代理网格管理系统。[![][repo]](https://github.com/DB3D/Lodify) ![][gpl]
     - [PowerSave](https://gumroad.com/l/powersave)：面向艺术家工作流的增量保存与自动保存管理工具。
 - 视口、节点与界面增强：
-    - [Modifier List](https://extensions.blender.org/add-ons/modifier-list-fork/)：提供紧凑列表布局、侧边栏标签页和快捷弹出菜单的修改器堆栈增强插件。[[帖子]](https://blenderartists.org/t/modifier-list-for-blender-4-2-addon-fork/1512291)[![][repo]](https://github.com/Symstract/modifier_list)
+    - [Modifier List](https://extensions.blender.org/add-ons/modifier-list-fork/)：提供紧凑列表布局、侧边栏标签页和快捷弹出菜单的修改器堆栈增强插件。[[帖子]](https://blenderartists.org/t/modifier-list-for-blender-4-2-addon-fork/1512291)[![][repo]](https://github.com/Symstract/modifier_list) ![][gpl]
     - [Copy Attributes Menu](https://extensions.blender.org/add-ons/copy-attributes-menu/)：通过 `Ctrl+C` 快捷菜单快速在物体间复制变换、修改器、约束及各项属性。![][gpl]
     - [Amaranth](https://extensions.blender.org/add-ons/amaranth/)：由 Blender Studio 维护的生产力小工具集，包含界面快捷操作、渲染辅助与场景调试实用功能。![][gpl]
-    - [Screencast-Keys](https://extensions.blender.org/add-ons/screencast-keys/)：在视口中实时显示按键与鼠标操作，适合教程录制与演示。[![][repo]](https://github.com/nutti/Screencast-Keys)
-    - [Node Pie](https://extensions.blender.org/add-ons/nodepie/)：用于在着色器和几何节点编辑器中快速搜索并添加节点的饼菜单插件。[![][repo]](https://github.com/strike-digital/node_pie)
+    - [Screencast-Keys](https://extensions.blender.org/add-ons/screencast-keys/)：在视口中实时显示按键与鼠标操作，适合教程录制与演示。[![][repo]](https://github.com/nutti/Screencast-Keys) ![][gpl]
+    - [Node Pie](https://extensions.blender.org/add-ons/nodepie/)：用于在着色器和几何节点编辑器中快速搜索并添加节点的饼菜单插件。[![][repo]](https://github.com/strike-digital/node_pie) ![][gpl]
     - [NodeToPython](https://extensions.blender.org/add-ons/node-to-python/)：将几何节点、着色器节点和合成节点转换为易读的 Python 脚本与插件。[![][repo]](https://github.com/BrendanParmer/NodeToPython) [![][mit]](https://github.com/BrendanParmer/NodeToPython/blob/main/LICENSE)
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
@@ -374,7 +374,7 @@
 
 - [ComfyUI-BlenderAI-node](https://github.com/AIGODLIKE/ComfyUI-BlenderAI-node)：Blender 中最受欢迎的节点式 ComfyUI 集成插件，用于 AI 3D 模型生成、纹理增强与 AI 渲染工作流。![][gpl]
 - [BlenderAIStudio](https://github.com/AIGODLIKE/BlenderAIStudio)：由 AIGODLIKE 基于 Addon UI-Forge 框架构建的新一代 Blender AI 工作流工作室插件。![][gpl]
-- [ComfyUI-Blender](https://github.com/alexisrolland/ComfyUI-Blender)：在 Blender 内部直接运行 ComfyUI 工作流的插件，用于 AI 贴图、图像和 3D 资产生成。
+- [ComfyUI-Blender](https://github.com/alexisrolland/ComfyUI-Blender)：在 Blender 内部直接运行 ComfyUI 工作流的插件，用于 AI 贴图、图像和 3D 资产生成。![][gpl]
 - [Scenario for Blender](https://github.com/scenario-labs/blender-plugin)：在视口内生成 AI 图像、视频、3D 和 PBR 材质，并为智能体提供本地 MCP 服务器。![][gpl]
 - [fal.ai for Blender](https://github.com/fal-ai/fal-blender-extension)：fal.ai 官方 Blender 4.2+ 扩展插件，将文本/图像转 3D（Meshy、Hunyuan3D、Tripo、Rodin）、PBR 材质生成、AI 渲染与音视频工作流集成到 3D 视口和 VSE 中（需 fal.ai API Key）。![][gpl]
 - [UniRig](https://github.com/VAST-AI-Research/UniRig)：清华大学与 VAST (Tripo) 联合推出的通用 AI 自动骨骼绑定与蒙皮框架（SIGGRAPH 2025），内置 Blender 流程与 VRM 插件集成。![][mit]
@@ -389,7 +389,7 @@
 - [trompe](https://github.com/patch-gg/trompe)：为带 UV 的灰模 `.glb` 游戏关卡自动生成完整贴图的开源工具，通过规划可行走视角、图像模型绘制、几何回投并烘焙反照率贴图输出 glTF。
 - [Potemkin 3D](https://github.com/wrong-nebula/potemkin3D)：基于 [trompe](https://github.com/patch-gg/trompe) 的增强扩展，新增 `xatlas` 自动展 UV、SAM/MoGe 接缝与几何校验、表面浮雕、KTX2 GLB 导出、MCP 服务器及 Blender `dcc-sync` 同步。
 - [Dream Textures](https://github.com/carson-katri/dream-textures)：内置于 Blender 着色器编辑器、图像编辑器和合成器中的 Stable Diffusion 插件。![][gpl]
-- [AI Render](https://github.com/benrugg/AI-Render)：在 Blender 中使用 Stable Diffusion，根据文本提示词与当前场景渲染 AI 生成图像。
+- [AI Render](https://github.com/benrugg/AI-Render)：在 Blender 中使用 Stable Diffusion，根据文本提示词与当前场景渲染 AI 生成图像。![][mit]
 - [Pallaidium](https://github.com/tin2tin/Pallaidium)：集成在 Blender 视频序列编辑器 (VSE) 中的生成式 AI 影视工作室，支持文本、图像、音频和视频生成。![][gpl]
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
@@ -398,7 +398,7 @@
 
 - 合成数据与视觉 AI：
     - [BlenderProc](https://github.com/DLR-RM/BlenderProc)：用于逼真训练图像生成的程序化 Blender 管线。![][gpl]
-    - [BlenderSynth](https://github.com/OllieBoyne/BlenderSynth)：用于大规模生成合成数据集的 Blender 脚本工具。
+    - [BlenderSynth](https://github.com/OllieBoyne/BlenderSynth)：用于大规模生成合成数据集的 Blender 脚本工具。![][mit]
     - [Kubric](https://github.com/google-research/kubric)：Google Research 推出的数据生成管线，结合 Blender 与 PyBullet 生成带丰富真值标注的半逼真多物体合成视频。
     - [SceneWeaver](https://github.com/Scene-Weaver/SceneWeaver)：基于 Infinigen 与 Blender 的 NeurIPS 2025 可扩展自省式智能体 3D 场景合成框架。
 - 基准测试与提示词：
@@ -406,7 +406,7 @@
     - [BlenderGym](https://github.com/richard-guyunqi/BlenderGym-Open)：CVPR 视觉语言模型评测基准，涵盖 245 个 Blender 场景，评估程序化几何、光照、材质、形态键与物体布局的基于代码编辑能力。
     - [BlenderAlchemy](https://github.com/ianhuang0630/BlenderAlchemyOfficial)：斯坦福大学 ECCV 2024 研究框架，将 VLM 驱动的 Blender 3D 场景编辑建模为迭代式视觉程序。
     - [Blender AI Arena](https://blenderai.org/)：社区驱动的 3D 生成式 AI 模型与智能体评测基准、提示词集与双盲 Glicko-2 排行榜。
-    - [Awesome Astra Prompts](https://github.com/TripoGrowthLab/awesome-astra-prompts)：精选面向生成式 AI 模型、游戏与 Blender 场景的 3D 提示词与示例集合。
+    - [Awesome Astra Prompts](https://github.com/TripoGrowthLab/awesome-astra-prompts)：精选面向生成式 AI 模型、游戏与 Blender 场景的 3D 提示词与示例集合。![][mit]
     - [Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)：Pairs Blender scene and animation prompts with render previews and links to the original creators.![][mit]
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
@@ -622,12 +622,12 @@
 
 - CAD、建模与关卡白模 (Blockout)：
     - [Plasticity](https://www.plasticity.xyz/) 💰：专为概念设计师与硬表面艺术打造的现代 NURBS 曲面建模 CAD 工具，常与 Blender 配合使用。[![][repo]](https://github.com/nkallen/plasticity)
-    - [FreeCAD](https://www.freecad.org/)：免费开源的参数化 3D CAD 建模软件，适合高精度机械零件与 3D 打印资产导入 Blender。[![][repo]](https://github.com/FreeCAD/FreeCAD)
+    - [FreeCAD](https://www.freecad.org/)：免费开源的参数化 3D CAD 建模软件，适合高精度机械零件与 3D 打印资产导入 Blender。[![][repo]](https://github.com/FreeCAD/FreeCAD) ![][gpl]
     - [Blockbench](https://blockbench.net/)：免费开源的低多边形与像素贴图 3D 建模编辑器，原生支持 glTF/OBJ 导出至 Blender 与游戏引擎。[![][repo]](https://github.com/JannisX11/blockbench) ![][gpl]
     - [TrenchBroom](https://trenchbroom.github.io/)：开源笔刷式（Brush-based）3D 关卡编辑器，广泛用于快速建筑白模搭建与独立游戏场景设计并导出至 Blender。[![][repo]](https://github.com/TrenchBroom/TrenchBroom) ![][gpl]
     - [Sweet Home 3D](https://www.sweethome3d.com/)：免费的室内设计应用程序，支持绘制户型图、布置家具并导出 3D 室内空间模型。[![][repo]](https://sourceforge.net/projects/sweethome3d/files/)
 - 网格处理、重拓扑与体素：
-    - [MeshLab](https://www.meshlab.net/)：用于处理、清理和转换 3D 三角网格的开源系统。[![][repo]](https://github.com/cnr-isti-vclab/meshlab)
+    - [MeshLab](https://www.meshlab.net/)：用于处理、清理和转换 3D 三角网格的开源系统。[![][repo]](https://github.com/cnr-isti-vclab/meshlab) ![][gpl]
     - [CloudCompare](https://www.cloudcompare.org/)：开源 3D 点云与三角网格处理套件，广泛用于扫描对齐、比对检测与网格简化。[![][repo]](https://github.com/CloudCompare/CloudCompare) ![][gpl]
     - [Instant Meshes](https://github.com/wjakob/instant-meshes)：交互式场对齐四边面/三角面重拓扑工具。
     - [MagicaVoxel](https://ephtracy.github.io/index.html?page=mv_main)：免费轻量级 8 位体素艺术编辑器与基于 GPU 的交互式路径追踪渲染器。
@@ -649,28 +649,28 @@
 
 - 参考图管理与媒体审阅：
     - [PureRef](https://www.pureref.com/)：简单的方式查看和组织您的参考图像。
-    - [Allusion](https://allusion-app.github.io/)：您的整个参考收藏、灵感和其他类型的图像的组织者。[![][repo]](https://github.com/allusion-app/Allusion)
+    - [Allusion](https://allusion-app.github.io/)：您的整个参考收藏、灵感和其他类型的图像的组织者。[![][repo]](https://github.com/allusion-app/Allusion) ![][gpl]
     - [Connecter](https://connecterapp.com/)：面向 3D 模型、材质与建筑可视化资产库的免费可视化桌面数字资产管理 (DAM) 软件。
     - [DJV](https://grizzlypeak3d.github.io/DJV/)：面向视效、动画和影视制作的专业图像序列与媒体审阅软件。[![][repo]](https://github.com/grizzlypeak3d/DJV)
     - [Exr-IO](https://www.exr-io.com/)：是处理多层EXR图片的健壮和精确的解决方案。它支持Cryptomatte。
     - [GameTextureViewer](https://jangafx.com/software/gametextureviewer/)：一款快速、可靠且简洁的工具，供艺术家即时预览纹理与精灵表动画。
 - 着色器、粒子与 3D 查看器：
-    - [SHADERed](https://github.com/dfranx/SHADERed)：是一个轻量级工具，用于创建和测试HLSL和GLSL着色器。
+    - [SHADERed](https://github.com/dfranx/SHADERed)：是一个轻量级工具，用于创建和测试HLSL和GLSL着色器。![][mit]
     - [CineShader](https://cineshader.com/editor)：CineShader是一个实时3D着色器可视化工具。它利用Shadertoy API将数千个现有的着色器艺术作品带入电影3D环境。
     - [GLSL Studies](https://github.com/gokayfem/glsl-studies)：454 个 GLSL ES 3.00 / WebGL2 程序化图形研究合集，涵盖织物、毛发、地形、体积、光学与表面磨损，附带着色器源码和渲染预览。![][mit]
     - [Light Tracer Render](https://lighttracer.org/)：提供您需要的一切，以交互式方式创建逼真的渲染，无论是在桌面Web浏览器还是Windows应用程序中。
-    - [Effekseer](https://effekseer.github.io/en/)：开源粒子效果创建工具。
+    - [Effekseer](https://effekseer.github.io/en/)：开源粒子效果创建工具。![][mit]
     - [Particle Illusion](https://borisfx.com/products/particle-illusion/)：免费的GPU加速2D粒子生成器。
     - [F3D](https://f3d.app)：快速且简约的开源跨平台3D查看器。支持许多文件格式和渲染风格。[![][repo]](https://github.com/f3d-app/f3d)
-    - [Processing](https://processing.org/)：一个灵活的软件素描本和一个在视觉艺术背景下学习如何编码的语言。[![][repo]](https://github.com/processing/processing)
+    - [Processing](https://processing.org/)：一个灵活的软件素描本和一个在视觉艺术背景下学习如何编码的语言。[![][repo]](https://github.com/processing/processing) ![][gpl]
 - Blender 工具与定制构建：
     - [Goo Engine](https://github.com/dillongoostudios/goo-engine)：DillonGoo Studios 打造的开源定制版 Blender，专为 3D 动漫与非真实感渲染（NPR）量身定制。![][gpl]
     - [UPBGE](https://upbge.org/)：基于原 Blender 游戏引擎分叉的开源独立 3D 游戏引擎定制版 Blender 构建。[![][repo]](https://github.com/UPBGE/upbge)
     - [Bforartists](https://www.bforartists.de/)：注重优化界面人体工学与菜单易用性的开源 Blender 分支版本。[![][repo]](https://github.com/Bforartists/Bforartists)
-    - [BlenderUpdater](https://github.com/overmindstudios/BlenderUpdater)：一键下载和安装夜间构建。
+    - [BlenderUpdater](https://github.com/overmindstudios/BlenderUpdater)：一键下载和安装夜间构建。![][gpl]
     - [BlenderUpdaterCLI](https://github.com/overmindstudios/BlenderUpdaterCLI)：BlenderUpdater的命令行版本。
-    - [Blender Launcher V2](https://github.com/Victor-IX/Blender-Launcher-V2)：用于管理 Blender 官方构建版本的独立客户端。
-    - [Blender Manager](https://github.com/verlorengest/BlenderManager)：支持自动更新、项目管理与时间追踪、插件控制、版本管理、渲染管理等功能。
+    - [Blender Launcher V2](https://github.com/Victor-IX/Blender-Launcher-V2)：用于管理 Blender 官方构建版本的独立客户端。![][gpl]
+    - [Blender Manager](https://github.com/verlorengest/BlenderManager)：支持自动更新、项目管理与时间追踪、插件控制、版本管理、渲染管理等功能。![][nc]
     - [Sheep it Render Farm](https://www.sheepit-renderfarm.com/)：Blender 的免费分布式渲染农场。
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>

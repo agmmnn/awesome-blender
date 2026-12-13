@@ -1,0 +1,165 @@
+bake-wrangler:
+  install:
+    value: marketplace
+    source: https://blenderartists.org/t/bake-wrangler-node-based-baking-tool-set/1187732
+    quote: 'Blendermarket: blendermarket.com/products/bake-wrangler'
+    checked: '2026-12-13'
+    confidence: medium
+bystedts-blender-baker:
+  install:
+    value: zip
+    source: https://3dbystedt.gumroad.com/l/JAqLT
+    quote: Blender addon - Bystedts Blender Baker by Daniel Bystedt $0+
+    checked: '2026-12-13'
+    confidence: medium
+dreamuv:
+  blender:
+    value:
+      min: '2.90'
+    source: https://github.com/leukbaars/DreamUV/blob/HEAD/__init__.py
+    quote: '"blender": (2, 90, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: zip
+    source: https://github.com/leukbaars/DreamUV/blob/HEAD/README.md
+    quote: download as a zip and in user Preferences/Add-ons, use "Install from File..."
+    checked: '2026-12-13'
+    confidence: high
+grungit:
+  install:
+    value: zip
+    source: https://abdoubouam.gumroad.com/l/grungit
+    quote: Grungit - 1-Click Wear And Tear for Blender by Abdou Bouam $0+
+    checked: '2026-12-13'
+    confidence: medium
+lily-surface-scraper:
+  blender:
+    value:
+      min: '4.1'
+    source: https://github.com/eliemichel/LilySurfaceScraper/blob/HEAD/README.md
+    quote: versions of Blender strictly older than 4.1 are no longer supported
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/eliemichel/LilySurfaceScraper/blob/HEAD/README.md
+    quote: Download the [latest release](https://github.com/eliemichel/LilySurfaceScraper/releases/latest)
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://github.com/eliemichel/LilySurfaceScraper/blob/HEAD/LICENSE.md
+    quote: released under the terms of the GPLv3 license
+    checked: '2026-12-13'
+    confidence: high
+magic-uv:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/magic-uv/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/magic-uv/"'
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"maintainer":"nutti","license":["SPDX:GPL-2.0-or-later"]'
+    checked: '2026-12-13'
+    confidence: high
+poliigon-blender-addon:
+  blender:
+    value:
+      min: '2.83'
+    source: https://help.poliigon.com/en/articles/6342599-poliigon-blender-addon
+    quote: Works in Blender 2.83+, including 5.x
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: zip
+    source: https://help.poliigon.com/en/articles/6342599-poliigon-blender-addon
+    quote: Download the .zip file to any location . ( DO NOT extract the zip file)
+    checked: '2026-12-13'
+    confidence: medium
+sanctus-library:
+  install:
+    value: marketplace
+    source: https://superhivemarket.com/products/sanctus-library-addon---procedural-shaders-collection-for-blender/
+    quote: Sanctus Library - Procedural Materials - Superhive (formerly Blender Market)
+    checked: '2026-12-13'
+    confidence: high
+texel-density-checker:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/texel-density-checker/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/texel-density-checker/"'
+    checked: '2026-12-13'
+    confidence: high
+textools:
+  blender:
+    value:
+      min: '2.80'
+    source: https://github.com/franMarz/TexTools-Blender/blob/HEAD/__init__.py
+    quote: '"blender": (2, 80, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: zip
+    source: https://github.com/franMarz/TexTools-Blender
+    quote: Download TexTools for Blender from master (best), or the latest release.
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://github.com/franMarz/TexTools-Blender/blob/HEAD/LICENSE.txt
+    quote: it under the terms of the GNU General Public License as published by
+    checked: '2026-12-13'
+    confidence: medium
+ucupaint:
+  blender:
+    value:
+      min: '4.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"4.2.0","website":"https://extensions.blender.org/add-ons/ucupaint/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/ucupaint/"'
+    checked: '2026-12-13'
+    confidence: high
+uv-packer:
+  install:
+    value: zip
+    source: https://www.uv-packer.com/blender/
+    quote: Simply drag and drop the ZIP file into Blender to complete the installation.
+    checked: '2026-12-13'
+    confidence: high
+uvgami:
+  blender:
+    value:
+      min: '5.1'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"5.1.0","website":"https://extensions.blender.org/add-ons/uvgami/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/uvgami/"'
+    checked: '2026-12-13'
+    confidence: high

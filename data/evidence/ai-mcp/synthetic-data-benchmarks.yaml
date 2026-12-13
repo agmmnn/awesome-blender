@@ -1,0 +1,155 @@
+awesome-3d-prompts:
+  install:
+    value: other
+    source: https://github.com/BeatAPI/awesome-3d-prompts/blob/HEAD/README.md
+    quote: Visually verified gallery of **66 GPT-6.3 Astra 3D showcases**
+    checked: '2026-12-13'
+    confidence: medium
+awesome-astra-prompts:
+  install:
+    value: other
+    source: https://github.com/TripoGrowthLab/awesome-astra-prompts/blob/HEAD/README.md
+    quote: Explore GPT-6 Astra prompts and 3D examples for Blender, Three.js
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: mit
+    source: https://github.com/TripoGrowthLab/awesome-astra-prompts/blob/HEAD/LICENSE
+    quote: MIT License
+    checked: '2026-12-13'
+    confidence: high
+blender-ai-arena:
+  install:
+    value: web
+    source: https://blenderai.org/
+    quote: Two AIs, one prompt. Names appear after you vote.
+    checked: '2026-12-13'
+    confidence: medium
+blenderalchemy:
+  install:
+    value: other
+    source: https://github.com/ianhuang0630/BlenderAlchemyOfficial/blob/HEAD/README.md
+    quote: python main.py \ --starter_blend [PATH_TO_BLENDER_FILE]
+    checked: '2026-12-13'
+    confidence: medium
+blendergym:
+  install:
+    value: other
+    source: https://github.com/richard-guyunqi/BlenderGym-Open/blob/HEAD/README.md
+    quote: git clone https://github.com/richard-guyunqi/BlenderGym-Open.git
+    checked: '2026-12-13'
+    confidence: high
+blenderproc:
+  agent:
+    value:
+      cli: true
+      python_api: true
+      headless: true
+    source: https://github.com/DLR-RM/BlenderProc/blob/HEAD/README.md
+    quote: blenderproc run <your_python_script>
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/DLR-RM/BlenderProc/blob/HEAD/blenderproc/__init__.py
+    quote: bpy module is not from Blender 4.2
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: pip
+    source: https://github.com/DLR-RM/BlenderProc/blob/HEAD/README.md
+    quote: 'The simplest way to install blenderproc is via pip:'
+    checked: '2026-12-13'
+    confidence: high
+blendersynth:
+  agent:
+    value:
+      python_api: true
+    source: https://github.com/OllieBoyne/BlenderSynth/blob/HEAD/README.md
+    quote: BlenderSynth is a Python library for generating large scale synthetic datasets
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '3.0'
+    source: https://github.com/OllieBoyne/BlenderSynth/blob/HEAD/README.md
+    quote: BlenderSynth supports Blender 3 and 4.
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: pip
+    source: https://ollieboyne.github.io/BlenderSynth/getting_started/installation.html
+    quote: pip install blendersynth
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: mit
+    source: https://github.com/OllieBoyne/BlenderSynth/blob/HEAD/LICENSE
+    quote: MIT
+    checked: '2026-12-13'
+    confidence: high
+blenderworld:
+  agent:
+    value:
+      cli: true
+    source: https://github.com/QwenLM/BlenderWorld/blob/HEAD/pyproject.toml
+    quote: bw = "blenderworld.cli:main"
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/QwenLM/BlenderWorld/blob/HEAD/README.md
+    quote: Generate projects with **Blender 4.2.10**
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: pip
+    source: https://github.com/QwenLM/BlenderWorld/blob/HEAD/README.md
+    quote: python -m pip install -e .
+    checked: '2026-12-13'
+    confidence: medium
+kubric:
+  agent:
+    value:
+      python_api: true
+      headless: true
+    source: https://github.com/google-research/kubric/blob/HEAD/README.md
+    quote: /usr/bin/python3 examples/helloworld.py
+    checked: '2026-12-13'
+    confidence: medium
+  blender:
+    value:
+      min: '2.93'
+    source: https://github.com/google-research/kubric/blob/HEAD/README.md
+    quote: Kubric employs **Blender 2.93**
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: other
+    source: https://github.com/google-research/kubric/blob/HEAD/README.md
+    quote: docker pull kubricdockerhub/kubruntu
+    checked: '2026-12-13'
+    confidence: high
+sceneweaver:
+  agent:
+    value:
+      headless: true
+    source: https://github.com/Scene-Weaver/SceneWeaver/blob/HEAD/README.md
+    quote: 'Mode 1: Run with Blender in the background'
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '3.6'
+    source: https://github.com/Scene-Weaver/SceneWeaver/blob/HEAD/pyproject.toml
+    quote: '"bpy==3.6.0"'
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: other
+    source: https://github.com/Scene-Weaver/SceneWeaver/blob/HEAD/README.md
+    quote: git clone https://github.com/Scene-Weaver/SceneWeaver.git
+    checked: '2026-12-13'
+    confidence: high

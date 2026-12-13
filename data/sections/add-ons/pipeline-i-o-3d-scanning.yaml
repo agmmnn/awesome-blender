@@ -17,6 +17,14 @@ entries:
       zh: 为 Blender 添加 VRM 人形虚拟形象导入、导出、材质和绑定功能。
     repo: https://github.com/saturday06/VRM-Addon-for-Blender
     license: mit
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - character-creation
+    - rigging
+    - import-export
+    - xr
     added: '2026-11-01'
   - id: sketchfab-blender-addon
     title: Sketchfab Blender Addon
@@ -24,6 +32,11 @@ entries:
     description:
       en: Browse, import, and upload 3D models directly between Sketchfab and Blender.
       zh: 在 Blender 与 Sketchfab 之间直接浏览、导入和上传 3D 模型。
+    install: github-release
+    tags:
+    - import-export
+    - asset-management
+    - web-3d
     added: '2020-04-13'
   - id: substance-3d-add-on-for-blender-by-adobe
     title: Substance 3D add-on for Blender by Adobe
@@ -31,6 +44,10 @@ entries:
     description:
       en: Load and tweak parametric Substance `.sbsar` materials directly inside Blender.
       zh: 在 Blender 中直接加载并调整参数化 Substance `.sbsar` 材质。
+    tags:
+    - procedural
+    - texturing
+    - materials
     added: '2021-09-04'
   - id: daz-to-blender-bridge
     title: Daz to Blender Bridge
@@ -38,6 +55,14 @@ entries:
     description:
       en: Transfers Genesis characters and rigs from Daz Studio directly into Blender.
       zh: 将 Daz Studio 中的 Genesis 角色与绑定直接传输至 Blender。
+    install: other
+    blender:
+      min: '2.80'
+    tags:
+    - character-creation
+    - rigging
+    - import-export
+    - live-link
     added: '2020-08-30'
   - id: libsm64-blender
     title: LibSM64-Blender
@@ -45,6 +70,13 @@ entries:
     description:
       en: Integrates `libsm64` physics and Mario 64 character workflows into Blender.
       zh: 将 `libsm64` 物理与《超级马里奥 64》角色工作流集成至 Blender。
+    install: github-release
+    blender:
+      min: '2.80'
+    tags:
+    - level-design
+    - physics
+    - game-assets
     added: '2022-04-29'
   - id: openskp-import-export
     title: OpenSKP Import/Export
@@ -54,6 +86,13 @@ entries:
       zh: 无需安装 SketchUp 或 Trimble SDK 即可导入/导出 SketchUp `.skp` 文件，并将重复组件放置为集合实例。
     repo: https://github.com/iamahsanmehmood/blender-openskp
     license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - architecture
+    - cad
+    - import-export
     added: '2026-11-26'
   - id: format-importers
     kind: collection
@@ -79,6 +118,14 @@ entries:
       en: Unfolds 3D meshes into printable SVG/PDF papercraft patterns. [[docs]](https://addam.github.io/Export-Paper-Model-from-Blender/)
       zh: 将 3D 网格展开为可打印的 SVG/PDF 纸模图纸。[[文档]](https://addam.github.io/Export-Paper-Model-from-Blender/)
     repo: https://github.com/addam/Export-Paper-Model-from-Blender
+    license: gpl
+    install: extensions
+    blender:
+      min: '5.0'
+    tags:
+    - uv-unwrapping
+    - import-export
+    - 3d-printing
     added: '2020-01-20'
   - id: batex
     title: Batex
@@ -86,6 +133,14 @@ entries:
     description:
       en: Batch-exports selected objects as FBX compatible with Unity's coordinate and scaling system.
       zh: 批量将所选物体导出为兼容 Unity 坐标系与缩放系统的 FBX 文件。
+    license: gpl
+    install: zip
+    blender:
+      min: '2.80'
+    tags:
+    - import-export
+    - batch-processing
+    - game-assets
     added: '2020-05-28'
   - id: export-object-dimensions
     title: Export Object Dimensions
@@ -95,6 +150,13 @@ entries:
       zh: 将所选物体的宽度、高度、深度和体积导出为 TXT、CSV 或 JSON，支持自定义标签与单位换算。
     repo: https://github.com/rafaeloliveiraz/blender-dimexport
     license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - import-export
+    - workflow
+    - 3d-printing
     added: '2026-10-31'
   - id: format-exporters
     kind: collection
@@ -120,6 +182,13 @@ entries:
       en: Open-source add-on for importing, editing, deforming, and rendering 3D Gaussian Splatting (`.ply`) scenes directly inside Blender.
       zh: 开源插件，支持在 Blender 中直接导入、编辑、变形和渲染 3D 高斯泼溅（3DGS `.ply`）场景。
     license: gpl
+    install: github-release
+    blender:
+      min: '5.1'
+    tags:
+    - rendering
+    - gaussian-splatting
+    - import-export
     added: '2026-11-01'
   - id: gauss-cannon
     title: Gauss Cannon
@@ -128,6 +197,13 @@ entries:
       en: Utilities for generating and managing 3D Gaussian Splats directly from Blender scenes.
       zh: 直接从 Blender 场景生成与管理 3D 高斯泼溅 (3DGS) 的工具套件。
     license: gpl
+    install: github-release
+    blender:
+      min: '5.0'
+    tags:
+    - camera
+    - gaussian-splatting
+    - import-export
     added: '2026-11-01'
   - id: gaussian-splat-to-nodes
     title: Gaussian Splat to Nodes
@@ -136,6 +212,18 @@ entries:
       en: Toolkit for reconstructing 3D Gaussian Splats as editable Geometry Nodes meshes and shader setups in Blender.
       zh: 将 3D 高斯泼溅重构为可编辑的几何节点网格与着色器设置的工具包。
     license: mit
+    install: other
+    blender:
+      min: '5.0'
+    tags:
+    - geometry-nodes
+    - 3d-scanning
+    - gaussian-splatting
+    - agent-skill
+    agent:
+      cli: true
+      python_api: true
+      headless: true
     added: '2026-11-01'
   - id: photogrammetry-importer
     title: Photogrammetry Importer
@@ -143,6 +231,14 @@ entries:
     description:
       en: Imports reconstruction outputs from COLMAP, Meshroom, OpenMVG, and VisualSFM into Blender.
       zh: 将 COLMAP、Meshroom、OpenMVG 和 VisualSFM 等摄影测量重建结果导入 Blender。
+    license: mit
+    blender:
+      min: '5.0'
+    tags:
+    - motion-tracking
+    - photogrammetry
+    - 3d-scanning
+    - import-export
     added: '2020-03-20'
   - id: blenderkitti
     title: blender_kitti
@@ -150,6 +246,18 @@ entries:
     description:
       en: Renders large LiDAR point clouds and voxel grids in Blender.
       zh: 在 Blender 中渲染大型 LiDAR 点云与体素网格。
+    install: pip
+    blender:
+      min: '4.5'
+    tags:
+    - rendering
+    - 3d-scanning
+    - scripting
+    - synthetic-data
+    agent:
+      cli: true
+      python_api: true
+      headless: true
     added: '2020-03-20'
 - id: geographic-maps
   group:
@@ -162,6 +270,15 @@ entries:
     description:
       en: Bridges Blender with geographic data (shapefiles, DEM elevation, satellite imagery, and OpenStreetMap).
       zh: 在 Blender 与地理空间数据（Shapefile、DEM 高程图、卫星影像与 OpenStreetMap）之间架起桥梁。
+    license: gpl
+    install: github-release
+    blender:
+      min: '2.83'
+    tags:
+    - architecture
+    - terrain
+    - gis
+    - import-export
     added: '2020-01-20'
   - id: maps-models-importer
     title: Maps Models Importer
@@ -169,6 +286,15 @@ entries:
     description:
       en: Imports 3D city captures from Google Maps into Blender. [[more info]](https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps)
       zh: 从 Google Maps 导入 3D 城市网格模型至 Blender。[更多信息](https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps)
+    license: gpl
+    install: github-release
+    blender:
+      min: '4.1'
+    tags:
+    - photogrammetry
+    - gis
+    - import-export
+    - game-assets
     added: '2020-01-20'
   - id: blender-osm
     title: blender-osm
@@ -176,6 +302,11 @@ entries:
     description:
       en: One-click download and import of OpenStreetMap buildings and terrain for Blender.
       zh: 一键下载并导入 OpenStreetMap 建筑与地形数据。
+    tags:
+    - architecture
+    - terrain
+    - gis
+    - import-export
     added: '2020-03-20'
   - id: ogc-3d-tiles-streaming
     title: OGC 3D Tiles Streaming
@@ -185,6 +316,14 @@ entries:
       zh: 在视口和渲染中按 LOD 流式加载 OGC 3D Tiles，支持 Google Photorealistic 3D Tiles、Cesium ion、摄影测量网格、点云与 3D 高斯溅射。
     repo: https://github.com/Iconem/blender_ogc3dtiles
     license: mit
+    install: github-release
+    blender:
+      min: '4.2'
+    tags:
+    - photogrammetry
+    - 3d-scanning
+    - gaussian-splatting
+    - gis
     added: '2026-11-27'
 - id: web-xr-collaboration
   group:
@@ -197,6 +336,14 @@ entries:
     description:
       en: Creates interactive, lightweight Three.js / WebXR web applications directly inside Blender.
       zh: 直接在 Blender 中创建高交互性、轻量的 Three.js / WebXR 网页应用。
+    install: zip
+    tags:
+    - import-export
+    - game-engine
+    - web-3d
+    - xr
+    agent:
+      mcp: true
     added: '2026-01-22'
   - id: verge3d
     title: Verge3D
@@ -204,6 +351,14 @@ entries:
     description:
       en: Toolkit for creating interactive 3D web experiences and product configurators from Blender scenes.
       zh: 将 Blender 场景转化为交互式 3D Web 体验与产品配置器的工具套件。
+    install: zip
+    blender:
+      min: '4.5'
+    tags:
+    - import-export
+    - game-engine
+    - web-3d
+    - xr
     added: '2020-03-20'
   - id: multi-user
     title: Multi-user
@@ -212,4 +367,12 @@ entries:
       en: Enables real-time multi-user collaborative scene editing inside Blender. [[thread]](https://blenderartists.org/t/multi-user/1187118)
       zh: 在 Blender 内实现多用户实时协同场景编辑。[[帖子]](https://blenderartists.org/t/multi-user/1187118)
     repo: https://gitlab.com/slumber/multi-user
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.5'
+    tags:
+    - live-link
+    - asset-management
+    - workflow
     added: '2020-05-28'

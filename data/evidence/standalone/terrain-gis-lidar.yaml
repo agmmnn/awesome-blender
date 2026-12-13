@@ -1,0 +1,77 @@
+copernicus-dem-esa:
+  install:
+    value: web
+    source: https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+    quote: Copernicus DEM - Global and European Digital Elevation Model
+    checked: '2026-12-13'
+    confidence: high
+gaea:
+  install:
+    value: standalone
+    source: https://quadspinner.com/
+    quote: Download Gaea 3.0 Free
+    checked: '2026-12-13'
+    confidence: medium
+instant-terra:
+  agent:
+    value:
+      python_api: true
+    source: https://www.wysilab.com/
+    quote: Python & C# API for automation, C++ API for a live link
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: standalone
+    source: https://www.wysilab.com/
+    quote: Version 2.5.1 for Windows
+    checked: '2026-12-13'
+    confidence: high
+noaa-data-access-viewer:
+  install:
+    value: web
+    source: https://coast.noaa.gov/dataviewer/
+    quote: Data Access Viewer
+    checked: '2026-12-13'
+    confidence: medium
+opentopography:
+  install:
+    value: web
+    source: https://portal.opentopography.org/datasets
+    quote: Developers/API
+    checked: '2026-12-13'
+    confidence: medium
+tangram-heightmapper:
+  install:
+    value: web
+    source: https://tangrams.github.io/heightmapper/
+    quote: suitable for use as a displacement map in 3D applications
+    checked: '2026-12-13'
+    confidence: high
+terragen:
+  install:
+    value: standalone
+    source: https://planetside.co.uk/free-downloads/
+    quote: Terragen 4 is available as a free download.
+    checked: '2026-12-13'
+    confidence: medium
+usgs-national-map-lidar:
+  install:
+    value: web
+    source: https://apps.nationalmap.gov/downloader/
+    quote: TNM Downloader - The National Map
+    checked: '2026-12-13'
+    confidence: high
+world-creator:
+  install:
+    value: standalone
+    source: https://www.bitethebytes.com/products/world-creator
+    quote: Real time terrain, landscape and scenery generator
+    checked: '2026-12-13'
+    confidence: medium
+world-machine:
+  install:
+    value: standalone
+    source: https://www.world-machine.com/
+    quote: Windows · macOS · Linux
+    checked: '2026-12-13'
+    confidence: medium
