@@ -89,13 +89,13 @@
     "customOgImage": null,
     "isArchived": false
   },
-  "armory3d/armorpaint": {
-    "stars": 5578,
-    "pushedAt": "2026-12-09",
+  "armory3d/armorblend": {
+    "stars": 7,
+    "pushedAt": "2026-12-11",
     "customOgImage": null,
     "isArchived": false
   },
-  "armory3d/armory": {
+  "armory3d/armorpaint": {
     "stars": 5578,
     "pushedAt": "2026-12-09",
     "customOgImage": null,
@@ -464,6 +464,12 @@
   "guillaumechereau/goxel": {
     "stars": 3280,
     "pushedAt": "2026-07-26",
+    "customOgImage": null,
+    "isArchived": false
+  },
+  "Hans-xwh/wiggle-bones": {
+    "stars": 19,
+    "pushedAt": "2026-09-07",
     "customOgImage": null,
     "isArchived": false
   },
@@ -1013,12 +1019,6 @@
     "customOgImage": null,
     "isArchived": false
   },
-  "shteeve3d/blender-wiggle-2": {
-    "stars": 1045,
-    "pushedAt": "2024-04-18",
-    "customOgImage": null,
-    "isArchived": false
-  },
   "sketchfab/blender-plugin": {
     "stars": 1368,
     "pushedAt": "2026-11-29",
@@ -1236,7 +1236,7 @@
     "isArchived": false
   },
   "wrong-nebula/sculta": {
-    "stars": 23053,
+    "stars": 23058,
     "pushedAt": "2026-12-13",
     "customOgImage": null,
     "isArchived": false
