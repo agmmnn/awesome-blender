@@ -1,15 +1,11 @@
 id: painting-audio-post-production
 emoji: 📹
-title:
-  en: Painting, Audio & Post-Production
-  zh: 绘画、音频与后期
+title: Painting, Audio & Post-Production
 entries:
 - id: artcraft
   title: ArtCraft
   url: https://getartcraft.com/
-  description:
-    en: Open-source, Rust-built suite of 17 native creative apps serving as free alternatives to Adobe Creative Cloud and Substance (`PhotoCraft`, `VectorCraft`, `FilmCraft`, `EffectCraft`, `TextureCraft`, `MaterialCraft`, `SoundCraft`, `CADCraft`).
-    zh: 基于纯 Rust 构建的 17 款原生开源创意软件套装，对标 Adobe Creative Cloud 与 Substance 生态提供免费开源替代方案（含 `PhotoCraft`、`VectorCraft`、`FilmCraft`、`EffectCraft`、`TextureCraft`、`MaterialCraft`、`SoundCraft`、`CADCraft` 等）。
+  description: Open-source, Rust-built suite of 17 native creative apps serving as free alternatives to Adobe Creative Cloud and Substance (`PhotoCraft`, `VectorCraft`, `FilmCraft`, `EffectCraft`, `TextureCraft`, `MaterialCraft`, `SoundCraft`, `CADCraft`).
   repo: https://github.com/storytold/craft-launcher
   license: mit
   install: standalone
@@ -21,9 +17,7 @@ entries:
 - id: davinci-resolve
   title: DaVinci Resolve
   url: https://www.blackmagicdesign.com/products/davinciresolve
-  description:
-    en: Industry-standard NLE, color grading (ACES/AgX), and Fusion node compositing companion for Blender EXR sequences (free & Studio editions).
-    zh: 业界标准的剪辑、调色 (ACES/AgX) 与 Fusion 节点合成软件，是 Blender EXR 序列后期的首选搭档（含免费版与 Studio 版）。
+  description: Industry-standard NLE, color grading (ACES/AgX), and Fusion node compositing companion for Blender EXR sequences (free & Studio editions).
   install: standalone
   tags:
   - compositing
@@ -32,9 +26,7 @@ entries:
 - id: natron
   title: Natron
   url: https://natrongithub.github.io/
-  description:
-    en: Open-source node-based compositing software for VFX and motion-graphics multi-pass rendering workflows.
-    zh: 面向视觉特效与动态图形多通道渲染合成的开源节点式合成软件。
+  description: Open-source node-based compositing software for VFX and motion-graphics multi-pass rendering workflows.
   repo: https://github.com/NatronGitHub/Natron
   license: gpl
   install: standalone
@@ -45,9 +37,7 @@ entries:
 - id: krita
   title: Krita
   url: https://krita.org/en/
-  description:
-    en: Professional free and open-source digital painting and texture editing application.
-    zh: 专业的免费开源数字绘画与纹理贴图绘制软件。
+  description: Professional free and open-source digital painting and texture editing application.
   repo: https://github.com/KDE/krita
   license: gpl
   install: standalone
@@ -57,9 +47,7 @@ entries:
 - id: inkscape
   title: Inkscape
   url: https://inkscape.org/
-  description:
-    en: Open-source vector graphics editor ideal for preparing `.svg` profiles, curves, decals, and trim sheets for Blender.
-    zh: 主流开源矢量图形编辑器，非常适合为 Blender 准备 `.svg` 截面轮廓、曲线、贴花（Decals）与装饰贴图。
+  description: Open-source vector graphics editor ideal for preparing `.svg` profiles, curves, decals, and trim sheets for Blender.
   repo: https://gitlab.com/inkscape/inkscape
   license: gpl
   install: standalone
@@ -69,9 +57,7 @@ entries:
 - id: audacity
   title: Audacity
   url: https://www.audacityteam.org/
-  description:
-    en: Free, open-source, cross-platform multi-track audio editor and recorder.
-    zh: 免费开源的跨平台多轨音频编辑与录音软件。
+  description: Free, open-source, cross-platform multi-track audio editor and recorder.
   repo: https://github.com/audacity/audacity
   license: gpl
   install: standalone

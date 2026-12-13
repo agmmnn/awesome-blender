@@ -8,6 +8,7 @@ import {
   useRouterState,
 } from "@tanstack/react-router";
 import { Analytics } from "@vercel/analytics/react";
+import { LOCALE_META, resolveLocale } from "@/lib/i18n";
 import { OG_IMAGE_URL, SITE_NAME } from "@/lib/seo";
 import appCss from "@/styles/app.css?url";
 
@@ -72,12 +73,13 @@ export const Route = createRootRoute({
 });
 
 function RootComponent() {
-  const lang = useRouterState({
+  const rawLang = useRouterState({
     select: (s) => (s.location.search as { lang?: string } | undefined)?.lang,
   });
+  const htmlLang = LOCALE_META[resolveLocale(rawLang)].htmlLang;
 
   return (
-    <html lang={lang === "zh" ? "zh-CN" : "en"} suppressHydrationWarning>
+    <html lang={htmlLang} suppressHydrationWarning>
       <head>
         <HeadContent />
         <script

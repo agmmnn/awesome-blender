@@ -1,20 +1,14 @@
 id: animation
 emoji: 🌠
-title:
-  en: Animation
-  zh: 动画
+title: Animation
 entries:
 - id: animation-motion
-  group:
-    en: Animation & Motion
-    zh: 动画与动态图形
+  group: Animation & Motion
   entries:
   - id: commotion
     title: Commotion
     url: https://extensions.blender.org/add-ons/commotion/
-    description:
-      en: Motion-graphics toolset for offset animations and multi-object timing in Blender.
-      zh: 面向动态图形的 Blender 偏移动画与多对象时间错帧工具集。
+    description: Motion-graphics toolset for offset animations and multi-object timing in Blender.
     repo: https://github.com/mrachinskiy/commotion
     license: gpl
     install: extensions
@@ -29,9 +23,7 @@ entries:
     title: Animax
     url: https://superhivemarket.com/products/animax---procedural-animation-system-
     paid: true
-    description:
-      en: Procedural animation system for animating large object arrays and effects.
-      zh: 适合批量多对象阵列与特效驱动的程序化动画系统。
+    description: Procedural animation system for animating large object arrays and effects.
     license: gpl
     install: marketplace
     blender:
@@ -44,9 +36,7 @@ entries:
   - id: coa-tools
     title: COA Tools
     url: https://github.com/ndee85/coa_tools
-    description:
-      en: 2D cutout animation suite offering a Spine/Spriter-style rigged sprite workflow inside Blender.
-      zh: 2D 剪纸动画套件，在 Blender 内提供类似 Spine 或 Spriter 的骨骼精灵动画流程。
+    description: 2D cutout animation suite offering a Spine/Spriter-style rigged sprite workflow inside Blender.
     license: gpl
     install: zip
     blender:
@@ -62,9 +52,7 @@ entries:
   - id: stop-mo
     title: Stop-Mo
     url: https://superhivemarket.com/products/stop-mo
-    description:
-      en: Transforms animations into a hand-crafted stop-motion look with stepped timing controls.
-      zh: 通过步进定时控制将常规动画转化为手工质感定格动画风格。
+    description: Transforms animations into a hand-crafted stop-motion look with stepped timing controls.
     license: gpl
     install: marketplace
     blender:
@@ -77,9 +65,7 @@ entries:
   - id: blender-nla-midi-copier
     title: Blender NLA Midi Copier
     url: https://extensions.blender.org/add-ons/nla-midi-copier/
-    description:
-      en: Creates MIDI-driven animations directly inside Blender's Nonlinear Animation (NLA) editor.
-      zh: 直接在非线性动画 (NLA) 视图中创建由 MIDI 音乐驱动的动画关键帧。
+    description: Creates MIDI-driven animations directly inside Blender's Nonlinear Animation (NLA) editor.
     repo: https://github.com/Cornerback24/Blender-NLA-Midi-Copier
     license: gpl
     install: extensions
@@ -90,16 +76,12 @@ entries:
     - workflow
     added: '2021-04-26'
 - id: rigging
-  group:
-    en: Rigging
-    zh: 绑定
+  group: Rigging
   entries:
   - id: cloudrig
     title: CloudRig
     url: https://extensions.blender.org/add-ons/cloudrig/
-    description:
-      en: Blender Studio's official feature-film quality Rigify feature set and rig generator for Blender.
-      zh: Blender Studio 官方推出的电影级 Rigify 功能集与绑定生成器。
+    description: Blender Studio's official feature-film quality Rigify feature set and rig generator for Blender.
     repo: https://projects.blender.org/extensions/cloudrig
     license: gpl
     install: extensions
@@ -113,9 +95,7 @@ entries:
   - id: blenrig
     title: BlenRig
     url: https://github.com/jpbouza/BlenRig
-    description:
-      en: Auto-rigging and skinning system delivering feature-film character rigs, including an advanced facial system.
-      zh: 自动绑定与蒙皮系统，提供包含高级面部控制系统在内的电影级角色绑定。
+    description: Auto-rigging and skinning system delivering feature-film character rigs, including an advanced facial system.
     market: https://superhivemarket.com/products/blenrig
     license: gpl
     install: zip
@@ -129,9 +109,7 @@ entries:
   - id: rig-on-the-fly
     title: Rig on the Fly
     url: https://gitlab.com/dypsloom/rigonthefly
-    description:
-      en: Rig on the Fly is a Blender dynamic rigging tool used to simplify and speed up animation workflow.
-      zh: Rig on the Fly是一个Blender动态绑定工具，用于简化和加快动画工作流程。
+    description: Rig on the Fly is a Blender dynamic rigging tool used to simplify and speed up animation workflow.
     license: mit
     install: zip
     blender:
@@ -144,9 +122,7 @@ entries:
     title: Auto-Rig Pro
     url: https://superhivemarket.com/products/auto-rig-pro
     paid: true
-    description:
-      en: Auto-Rig Pro is an addon for Blender to rig characters, retarget animations, and provide Fbx export, with presets for Unity and Unreal Engine.
-      zh: Auto-Rig Pro是一个Blender插件，用于绑定角色、重新定位动画，并提供Fbx导出，预设适用于Unity和Unreal Engine。
+    description: Auto-Rig Pro is an addon for Blender to rig characters, retarget animations, and provide Fbx export, with presets for Unity and Unreal Engine.
     license: gpl
     install: marketplace
     blender:
@@ -164,9 +140,7 @@ entries:
   - id: rigacar
     title: Rigacar
     url: https://digicreatures.net/articles/rigacar.html
-    description:
-      en: Generate a complete rig as quickly as possible for standard car models.
-      zh: 为标准车型快速生成完整的绑定。
+    description: Generate a complete rig as quickly as possible for standard car models.
     repo: https://github.com/digicreatures/rigacar
     license: gpl
     blender:
@@ -179,9 +153,7 @@ entries:
   - id: wiggle-bones
     title: Wiggle Bones
     url: https://extensions.blender.org/add-ons/wiggle-bones/
-    description:
-      en: Jiggle bone implementation for Blender with realistic secondary physics.
-      zh: 为 Blender 骨骼添加真实物理次级弹性抖动效果的插件。
+    description: Jiggle bone implementation for Blender with realistic secondary physics.
     repo: https://github.com/Hans-xwh/wiggle-bones
     license: gpl
     install: extensions
@@ -195,9 +167,7 @@ entries:
   - id: spring-bones
     title: Spring Bones
     url: https://github.com/artellblender/springbones
-    description:
-      en: Blender addon to add spring/bouncy dynamic effect to bones.
-      zh: Blender插件，为骨骼添加弹簧/弹性动态效果。
+    description: Blender addon to add spring/bouncy dynamic effect to bones.
     install: zip
     blender:
       min: '2.8'
@@ -209,9 +179,7 @@ entries:
   - id: bone-widget
     title: Bone Widget
     url: https://extensions.blender.org/add-ons/bone-widget/
-    description:
-      en: Blender addon to assist with making custom bone shapes.
-      zh: Blender插件，协助制作自定义骨骼形状。
+    description: Blender addon to assist with making custom bone shapes.
     repo: https://github.com/waylow/boneWidget
     license: gpl
     install: extensions

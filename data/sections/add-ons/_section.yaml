@@ -1,8 +1,6 @@
 id: add-ons
 emoji: 🧩
-title:
-  en: Add-ons
-  zh: 插件
+title: Add-ons
 intro: |-
   <p>
       <a href="https://extensions.blender.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Blender-Extensions.svg?logo=blender&amp;variant=secondary&amp;size=xs&amp;mode=dark"><img alt="Blender Extensions Platform" src="https://www.shieldcn.dev/badge/Blender-Extensions.svg?logo=blender&amp;variant=secondary&amp;size=xs&amp;mode=light"></picture></a>

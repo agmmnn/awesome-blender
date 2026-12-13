@@ -1,15 +1,11 @@
 id: render-engine
 emoji: 🗜
-title:
-  en: Render Engine
-  zh: 渲染引擎
+title: Render Engine
 entries:
 - id: pixars-renderman
   title: Pixar's RenderMan
   url: https://renderman.pixar.com/
-  description:
-    en: Physically-based production renderer from Pixar with an open-source Blender bridge (free non-commercial tier; proprietary renderer license applies). [[docs]](https://rmanwiki-27.pixar.com/display/RFB27)
-    zh: 皮克斯出品的物理渲染器及开源 Blender 桥接插件（提供免费非商业版；渲染器本体受商业许可约束）。[[文档]](https://rmanwiki-27.pixar.com/display/RFB27)
+  description: Physically-based production renderer from Pixar with an open-source Blender bridge (free non-commercial tier; proprietary renderer license applies). [[docs]](https://rmanwiki-27.pixar.com/display/RFB27)
   repo: https://github.com/prman-pixar/RenderManForBlender
   license: mit
   install: github-release
@@ -23,9 +19,7 @@ entries:
 - id: octanerender-prime-for-blender
   title: OctaneRender Prime for Blender
   url: https://home.otoy.com/render/octane-render/demo/#prime
-  description:
-    en: Fully integrated Octane Render, free tier. [(blender plugin manual)](https://docs.otoy.com/BlenderH/BlenderPluginManual.htm)
-    zh: 完全集成的Octane Render，免费层。[(Blender插件手册)](https://docs.otoy.com/BlenderH/BlenderPluginManual.htm)
+  description: Fully integrated Octane Render, free tier. [(blender plugin manual)](https://docs.otoy.com/BlenderH/BlenderPluginManual.htm)
   tags:
   - materials
   - lighting
@@ -35,9 +29,7 @@ entries:
   title: Redshift Blender Integration
   url: https://www.maxon.net/en/redshift
   paid: true
-  description:
-    en: Redshift by Maxon is a GPU-accelerated renderer built to meet the specific demands of contemporary high-end production rendering.
-    zh: Maxon的Redshift是一个GPU加速渲染器，专为满足当代高端生产渲染的特定需求而构建。
+  description: Redshift by Maxon is a GPU-accelerated renderer built to meet the specific demands of contemporary high-end production rendering.
   tags:
   - materials
   - lighting
@@ -46,9 +38,7 @@ entries:
 - id: luxcore
   title: LuxCore
   url: https://luxcorerender.org/
-  description:
-    en: LuxCoreRender is a physically based and unbiased rendering engine. It offers advanced features like accelerated rendering of indirect light and efficient rendering of caustics. [(blender addon)](https://github.com/LuxCoreRender/BlendLuxCore)
-    zh: LuxCoreRender是一个基于物理和无偏的渲染引擎。它提供了像加速间接光和高效渲染焦散等高级功能。 [(Blender插件)](https://github.com/LuxCoreRender/BlendLuxCore)
+  description: LuxCoreRender is a physically based and unbiased rendering engine. It offers advanced features like accelerated rendering of indirect light and efficient rendering of caustics. [(blender addon)](https://github.com/LuxCoreRender/BlendLuxCore)
   repo: https://github.com/LuxCoreRender/LuxCore
   license: gpl
   install: github-release
@@ -62,9 +52,7 @@ entries:
 - id: malt
   title: Malt
   url: https://malt3d.com/
-  description:
-    en: Malt is a non photorealistic rendering (NPR) framework. It offers fully customizable real-time rendering framework for animation and illustration.
-    zh: Malt是一个非真实感渲染(NPR)框架。它为动画和插图提供了完全可定制的实时渲染框架。
+  description: Malt is a non photorealistic rendering (NPR) framework. It offers fully customizable real-time rendering framework for animation and illustration.
   repo: https://github.com/bnpr/Malt
   license: mit
   install: github-release
@@ -78,9 +66,7 @@ entries:
 - id: mitsuba-renderer
   title: Mitsuba Renderer
   url: https://www.mitsuba-renderer.org/
-  description:
-    en: Mitsuba 3 is a research-oriented retargetable rendering system for forward and inverse light transport simulation. [(blender addon)](https://github.com/mitsuba-renderer/mitsuba-blender)
-    zh: Mitsuba 3是一个面向研究的可重定向渲染系统，用于前向和反向光传输模拟。 [(Blender插件)](https://github.com/mitsuba-renderer/mitsuba-blender)
+  description: Mitsuba 3 is a research-oriented retargetable rendering system for forward and inverse light transport simulation. [(blender addon)](https://github.com/mitsuba-renderer/mitsuba-blender)
   repo: https://github.com/mitsuba-renderer/mitsuba3
   install: github-release
   blender:
@@ -94,9 +80,7 @@ entries:
   title: K-Cycles
   url: https://superhivemarket.com/products/k-cycles
   paid: true
-  description:
-    en: Optimized custom Cycles build of Blender featuring faster GPU rendering, post-processing effects, and performance presets.
-    zh: 面向 Cycles 的优化定制版 Blender 构建，提供更快的 GPU 渲染、后期处理效果和性能预设。
+  description: Optimized custom Cycles build of Blender featuring faster GPU rendering, post-processing effects, and performance presets.
   tags:
   - lighting
   - rendering
@@ -105,9 +89,7 @@ entries:
 - id: pseudorenderingfarm
   title: PseudoRenderingFarm
   url: https://extensions.blender.org/add-ons/pseudo-rendering-farm/
-  description:
-    en: Blender add-on that renders EEVEE animations 1.3–2.4× faster on one PC by running several render instances in parallel, raising GPU utilisation. Multi-GPU via Vulkan.
-    zh: 通过在同一台电脑上并行运行多个渲染实例来提高 GPU 利用率，使 EEVEE 动画渲染提速 1.3–2.4×，并通过 Vulkan 支持多 GPU。
+  description: Blender add-on that renders EEVEE animations 1.3–2.4× faster on one PC by running several render instances in parallel, raising GPU utilisation. Multi-GPU via Vulkan.
   repo: https://github.com/MKlimenko/PseudoRenderingFarm
   license: gpl
   install: extensions

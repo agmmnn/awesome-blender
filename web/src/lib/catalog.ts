@@ -1,15 +1,13 @@
 import rawCatalogJson from "@/data/directory_lite.json";
 import rawGithubMetaJson from "@/data/github_meta.json";
 import type {
-  CatalogCategory,
-  CatalogData,
-  CatalogEntry,
-  CatalogSubgroup,
   LicenseCode,
   Locale,
-  LocalizedText,
+  MediaType,
   PlatformTag,
+  SecondaryLinkType,
 } from "@/data/schema";
+import type { LocaleBundle } from "@/lib/i18n";
 
 interface GithubRepoMeta {
   stars: number;
@@ -18,11 +16,65 @@ interface GithubRepoMeta {
   isArchived?: boolean;
 }
 
-type LiteCatalogEntry = Omit<CatalogEntry, "kind" | "descriptionMd" | "allUrls"> & {
-  kind?: CatalogEntry["kind"];
-};
+export interface LiteSecondaryLink {
+  label: string;
+  url: string;
+  type: SecondaryLinkType;
+}
 
-const rawCatalog = rawCatalogJson as unknown as CatalogData;
+export interface LiteSubgroup {
+  id: string;
+  line: number;
+  title: string;
+  url: string | null;
+  mediaType: MediaType | null;
+}
+
+export interface LiteCatalogEntry {
+  id: string;
+  line: number;
+  sectionId: string;
+  categoryId: string;
+  subgroupId: string | null;
+  subgroup?: string | null;
+  title: string;
+  url: string | null;
+  description: string;
+  secondaryLinks: LiteSecondaryLink[];
+  isPaid: boolean;
+  isFree: boolean;
+  licenses: LicenseCode[];
+  mediaType: MediaType | null;
+  platforms: PlatformTag[];
+  githubRepo: string | null;
+  blenderExtensionId: string | null;
+  addedAt?: string | null;
+}
+
+interface LiteCatalogCategory {
+  id: string;
+  slug: string;
+  sectionId: string;
+  line: number;
+  emoji: string | null;
+  title: string;
+  subgroups: LiteSubgroup[];
+  entries: LiteCatalogEntry[];
+}
+
+interface LiteCatalogSection {
+  id: string;
+  line: number;
+  emoji: string | null;
+  title: string;
+  categories: LiteCatalogCategory[];
+}
+
+interface LiteCatalogData {
+  sections: LiteCatalogSection[];
+}
+
+const rawCatalog = rawCatalogJson as unknown as LiteCatalogData;
 const githubMetaMap = rawGithubMetaJson as unknown as Record<
   string,
   GithubRepoMeta
@@ -57,10 +109,6 @@ const ALLOWED_SECTIONS = new Set<string>([
   "social",
 ]);
 
-/**
- * Exclude non-downloadable reference/article categories inside Resources
- * so every item in the directory is a downloadable/usable add-on, asset, or tool.
- */
 const EXCLUDED_CATEGORY_IDS = new Set<string>([
   "resources/art-reference",
   "resources/related-awesome-lists",
@@ -69,8 +117,8 @@ const EXCLUDED_CATEGORY_IDS = new Set<string>([
 export interface DirectoryItem extends LiteCatalogEntry {
   slug: string;
   sectionId: DirectorySectionId;
-  sectionTitle: LocalizedText;
-  categoryTitle: LocalizedText;
+  sectionTitle: string;
+  categoryTitle: string;
   categorySlug: string;
   categoryEmoji: string | null;
   addedAt: string | null;
@@ -99,7 +147,7 @@ function extractYoutubeVideoId(url: string | null): string | null {
   return null;
 }
 
-function deriveVisualMeta(entry: CatalogEntry) {
+function deriveVisualMeta(entry: LiteCatalogEntry) {
   const ghMeta = entry.githubRepo
     ? githubMetaMap[entry.githubRepo] ?? null
     : null;
@@ -144,17 +192,110 @@ export interface DirectoryCategory {
   slug: string;
   sectionId: DirectorySectionId;
   emoji: string | null;
-  title: LocalizedText;
-  subgroups: CatalogSubgroup[];
+  title: string;
+  subgroups: LiteSubgroup[];
   itemCount: number;
 }
 
 export interface DirectorySection {
   id: DirectorySectionId;
   emoji: string | null;
-  title: LocalizedText;
+  title: string;
   categories: DirectoryCategory[];
   itemCount: number;
+}
+
+export function getSectionTitle(
+  sec: Pick<DirectorySection, "id" | "title">,
+  bundle: LocaleBundle | null
+): string {
+  return bundle?.sections[sec.id] || sec.title;
+}
+
+export function getCategoryTitle(
+  cat: Pick<DirectoryCategory, "id" | "title">,
+  bundle: LocaleBundle | null
+): string {
+  return bundle?.categories[cat.id] || cat.title;
+}
+
+export function getSubgroupTitle(
+  categoryId: string,
+  sg: Pick<LiteSubgroup, "id" | "title">,
+  bundle: LocaleBundle | null
+): string {
+  return bundle?.subgroups[`${categoryId}/${sg.id}`] || sg.title;
+}
+
+export function getItemTitle(
+  item: Pick<DirectoryItem, "id" | "title">,
+  bundle: LocaleBundle | null
+): string {
+  return bundle?.entries[item.id]?.t || item.title;
+}
+
+export function getItemDescription(
+  item: Pick<DirectoryItem, "id" | "description">,
+  bundle: LocaleBundle | null
+): string {
+  return bundle?.entries[item.id]?.d || item.description;
+}
+
+export function getItemSectionTitle(
+  item: Pick<DirectoryItem, "sectionId" | "sectionTitle">,
+  bundle: LocaleBundle | null
+): string {
+  return bundle?.sections[item.sectionId] || item.sectionTitle;
+}
+
+export function getItemCategoryTitle(
+  item: Pick<DirectoryItem, "categoryId" | "categoryTitle">,
+  bundle: LocaleBundle | null
+): string {
+  return bundle?.categories[item.categoryId] || item.categoryTitle;
+}
+
+export function getItemSubgroupTitle(
+  item: Pick<DirectoryItem, "categoryId" | "subgroupId" | "subgroup">,
+  bundle: LocaleBundle | null
+): string | null {
+  if (!item.subgroup && !item.subgroupId) return null;
+  if (item.subgroupId) {
+    const tr = bundle?.subgroups[`${item.categoryId}/${item.subgroupId}`];
+    if (tr) return tr;
+  }
+  return item.subgroup ?? null;
+}
+
+export function getItemSecondaryLinkLabel(
+  item: Pick<DirectoryItem, "id" | "secondaryLinks">,
+  idx: number,
+  bundle: LocaleBundle | null
+): string {
+  return (
+    bundle?.entries[item.id]?.l?.[idx] || item.secondaryLinks[idx]?.label || ""
+  );
+}
+
+export function itemMatchesQuery(
+  item: DirectoryItem,
+  qLower: string,
+  bundle: LocaleBundle | null
+): boolean {
+  if (!qLower) return true;
+  if (item.searchText.includes(qLower)) return true;
+  if (!bundle) return false;
+  const localHaystack = [
+    bundle.entries[item.id]?.t ?? "",
+    bundle.entries[item.id]?.d ?? "",
+    bundle.categories[item.categoryId] ?? "",
+    item.subgroupId
+      ? bundle.subgroups[`${item.categoryId}/${item.subgroupId}`] ?? ""
+      : "",
+  ]
+    .join(" ")
+    .toLowerCase();
+  return localHaystack.includes(qLower);
 }
 
 function buildDirectoryData() {
@@ -172,9 +313,7 @@ function buildDirectoryData() {
     for (const cat of sec.categories) {
       if (EXCLUDED_CATEGORY_IDS.has(cat.id)) continue;
 
-      const validEntries = cat.entries.filter(
-        (e) => (!e.kind || e.kind === "item") && Boolean(e.url)
-      );
+      const validEntries = cat.entries.filter((e) => Boolean(e.url));
       if (validEntries.length === 0) continue;
 
       const activeSubgroupIds = new Set(
@@ -210,14 +349,10 @@ function buildDirectoryData() {
         usedSlugs.add(slug);
 
         const searchText = [
-          entry.title.en,
-          entry.title.zh,
-          entry.description.en,
-          entry.description.zh,
-          cat.title.en,
-          cat.title.zh,
-          entry.subgroup?.en ?? "",
-          entry.subgroup?.zh ?? "",
+          entry.title,
+          entry.description,
+          cat.title,
+          entry.subgroup ?? "",
           entry.githubRepo ?? "",
           entry.blenderExtensionId ?? "",
         ]
@@ -249,54 +384,47 @@ function buildDirectoryData() {
     });
   }
 
-  // Deterministic "New" window (14 days from latest catalog addition) to avoid SSR hydration mismatches
   let latestAddedDate: string | null = null;
   for (const item of items) {
     if (item.addedAt && (!latestAddedDate || item.addedAt > latestAddedDate)) {
       latestAddedDate = item.addedAt;
     }
   }
-  const latestMs = latestAddedDate ? Date.parse(`${latestAddedDate}T00:00:00Z`) : 0;
-  const NEW_WINDOW_MS = 14 * 86_400_000;
-  if (latestMs > 0) {
+  if (latestAddedDate) {
+    const [y, m, d] = latestAddedDate.split("-").map(Number);
+    const cutoffMs = Date.UTC(y, m - 1, d) - 14 * 86_400_000;
+    const cutoffIso = new Date(cutoffMs).toISOString().slice(0, 10);
     for (const item of items) {
-      if (item.addedAt) {
-        const itemMs = Date.parse(`${item.addedAt}T00:00:00Z`);
-        if (!Number.isNaN(itemMs) && latestMs - itemMs <= NEW_WINDOW_MS) {
-          item.isNew = true;
-        }
+      if (item.addedAt && item.addedAt >= cutoffIso) {
+        item.isNew = true;
       }
     }
   }
+
+  const totalCount = items.length;
+  const freeCount = items.filter((i) => i.isFree).length;
+  const paidCount = items.filter((i) => i.isPaid).length;
+  const extensionsCount = items.filter((i) =>
+    i.platforms.includes("extensions")
+  ).length;
+  const openSourceCount = items.filter((i) =>
+    i.platforms.includes("open-source")
+  ).length;
+  const newCount = items.filter((i) => i.isNew).length;
 
   return {
     sections,
     categories,
     items,
-    totalCount: items.length,
-    latestAddedDate,
-    newCount: items.filter((i) => i.isNew).length,
-    extensionsCount: items.filter(
-      (i) => i.platforms.includes("extensions") || Boolean(i.blenderExtensionId)
-    ).length,
-    openSourceCount: items.filter(
-      (i) =>
-        i.platforms.includes("open-source") ||
-        i.platforms.includes("github") ||
-        i.licenses.includes("gpl") ||
-        i.licenses.includes("mit")
-    ).length,
-    freeCount: items.filter((i) => i.isFree).length,
+    totalCount,
+    freeCount,
+    paidCount,
+    extensionsCount,
+    openSourceCount,
+    newCount,
   };
 }
 
 export const DIRECTORY_DATA = buildDirectoryData();
 
-export type {
-  CatalogCategory,
-  CatalogSubgroup,
-  LicenseCode,
-  Locale,
-  LocalizedText,
-  PlatformTag,
-};
+export type { Locale, LocaleBundle };

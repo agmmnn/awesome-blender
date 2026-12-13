@@ -16,7 +16,7 @@ Awesome Blender is a curated catalog of about 600 Blender resources. Every entry
 
 1. **Pin down constraints** that change the answer, and ask only when they matter and are missing: Blender version, target engine (Unity, Unreal, Godot…), budget (free only?), license needs for commercial work, and whether an AI agent should drive the tool (MCP, CLI, headless).
 2. **Split pipelines into stages.** "A game-ready character" is modeling or sculpting → retopology → UVs → texturing/baking → rigging → animation → export to the engine. Search once per stage. Use `catalog_overview` to see the categories and tags.
-3. **Search with filters, not adjectives.** Put the need in `query`, in the user's language, and hard constraints in filters: `free`, `license`, `engines`, `agent`, `install`, `blender`, `section`, `category`, `tags`.
+3. **Search in English with filters, not adjectives.** Translate the user's need into concise English keywords for `query` (the catalog index is in English), put hard constraints in filters (`free`, `license`, `engines`, `agent`, `install`, `blender`, `section`, `category`, `tags`), and present the final answer in the user's language.
 4. **Respect `confident: false`.** It means nothing in the catalog fits well. Say so plainly. You may then suggest a general approach, labeled as outside the catalog, but never present the near misses as recommendations.
 5. **Check details** with `get_resources` before recommending something specific: its repository, Blender Extensions page and other links.
 

@@ -38,7 +38,7 @@ const INSTRUCTIONS = `Awesome Blender is a curated catalog of about 600 Blender 
 
 How to use it:
 - For a multi-step job (for example "a game-ready character"), split it into stages (modeling, UVs, texturing, rigging, export) and call search_resources once per stage.
-- Queries can be in any language; Turkish and English work best. Put hard constraints in filters (free, license, engines, agent, install, blender) rather than in the query text.
+- Write search_resources queries in concise English (translate the user's request if needed; Turkish also has a fallback lexicon), and reply in the user's language. Put hard constraints in filters (free, license, engines, agent, install, blender) rather than in the query text.
 - If a response has confident=false, the catalog has nothing that fits well: say so, and do not present those results as recommendations.
 - Recommend only entries returned by these tools, with their url. Mention when something is paid, its license, its install route and its Blender version when known, and when a GitHub repository is archived or has not been updated for a long time.
 - catalog_overview lists the categories and tags; get_resources returns full records for ids.`;
@@ -198,13 +198,14 @@ const TOOLS = [
     name: "search_resources",
     title: "Search Blender resources",
     description:
-      "Search the curated Awesome Blender catalog for add-ons, AI/MCP tools, standalone apps, assets, tutorials and communities. The query can be in any language (Turkish and English work best). Returns ranked entries with install route, Blender version, license, tags and GitHub activity, plus confident=false when nothing fits the request well.",
+      "Search the curated Awesome Blender catalog for add-ons, AI/MCP tools, standalone apps, assets, tutorials and communities. Write `query` in concise English (translate the user's request if needed) and present the results in the user's language. Returns ranked entries with install route, Blender version, license, tags and GitHub activity, plus confident=false when nothing fits the request well.",
     inputSchema: {
       type: "object",
       properties: {
         query: {
           type: "string",
-          description: "What the user needs, in their own words.",
+          description:
+            "What the user needs, translated into concise English keywords (leave empty only when browsing purely by filters).",
         },
         free: {
           type: "boolean",
@@ -323,6 +324,15 @@ function searchResources(args: Record<string, unknown>) {
   }
   const limit = Math.min(Math.max(Number(args.limit) || 8, 1), 25);
   const res = search(getIndex(), query, { filters, limit });
+  if (
+    query.trim().length > 0 &&
+    res.concepts.length === 0 &&
+    /[^\x00-\x7F]/.test(query)
+  ) {
+    throw new ToolError(
+      "Please translate `query` into English keywords before calling search_resources (the catalog index is in English); present the results in the user's language.",
+    );
+  }
   return {
     confident: res.confident,
     note: res.confident

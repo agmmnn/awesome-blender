@@ -88,12 +88,30 @@ def classify_platforms(urls: list[str], open_source_hint: bool) -> tuple[list[st
     return platforms, gh_repo, ext_id
 
 
+REPO_LABELS = {
+    "en": "Repository",
+    "zh": "源码仓库",
+    "ru": "Репозиторий",
+    "ja": "リポジトリ",
+    "es": "Repositorio",
+    "tr": "Depo",
+}
+LICENSE_LABELS = {
+    "en": "License",
+    "zh": "许可证",
+    "ru": "Лицензия",
+    "ja": "ライセンス",
+    "es": "Licencia",
+    "tr": "Lisans",
+}
+
+
 def _loc(value: Any) -> dict[str, str]:
-    return {"en": rm._t(value, "en"), "zh": rm._t(value, "zh")}
+    return {lang: rm._t(value, lang) for lang in rm.LANGS}
 
 
 def _title(item: dict[str, Any]) -> dict[str, str]:
-    return {"en": item["title"], "zh": item.get("title_zh", item["title"])}
+    return {lang: rm._title(item, lang) for lang in rm.LANGS}
 
 
 def _link_type(label: str) -> str:
@@ -107,25 +125,41 @@ def _link_type(label: str) -> str:
 def _badge_links(entry: dict[str, Any]) -> list[dict[str, Any]]:
     links = []
     if entry.get("repo"):
-        links.append({"label": {"en": "Repository", "zh": "源码仓库"}, "url": entry["repo"], "type": "repo"})
+        links.append(
+            {
+                "label": {lang: REPO_LABELS.get(lang, "Repository") for lang in rm.LANGS},
+                "url": entry["repo"],
+                "type": "repo",
+            }
+        )
     if entry.get("market"):
-        links.append({"label": {"en": "Superhive", "zh": "Superhive"}, "url": entry["market"], "type": "market"})
+        links.append(
+            {
+                "label": {lang: "Superhive" for lang in rm.LANGS},
+                "url": entry["market"],
+                "type": "market",
+            }
+        )
     if entry.get("license_url"):
         code = entry["license"].upper()
         links.append(
-            {"label": {"en": f"License ({code})", "zh": f"许可证 ({code})"}, "url": entry["license_url"], "type": "license"}
+            {
+                "label": {lang: f"{LICENSE_LABELS.get(lang, 'License')} ({code})" for lang in rm.LANGS},
+                "url": entry["license_url"],
+                "type": "license",
+            }
         )
     return links
 
 
 def build_entry(entry: dict[str, Any], ctx: dict[str, Any]) -> dict[str, Any]:
     """Catalog entry for an item or collection from data/."""
-    en_line = rm.render_entry(entry, "en")[2:]
-    zh_line = rm.render_entry(entry, "zh")[2:]
+    rendered_lines = {lang: rm.render_entry(entry, lang)[2:] for lang in rm.LANGS}
+    en_line = rendered_lines["en"]
     secondary: list[dict[str, Any]] = []
     kind = entry.get("kind", "item")
     url = None
-    desc_md = {"en": "", "zh": ""}
+    desc_md = {lang: "" for lang in rm.LANGS}
 
     if kind == "collection":
         links = entry["links"]
@@ -133,54 +167,59 @@ def build_entry(entry: dict[str, Any], ctx: dict[str, Any]) -> dict[str, Any]:
             t = _title(link)
             secondary.append(
                 {
-                    "label": {"en": strip_markdown_to_text(t["en"]), "zh": strip_markdown_to_text(t["zh"])},
+                    "label": {lang: strip_markdown_to_text(t[lang]) for lang in rm.LANGS},
                     "url": link["url"],
                     "type": "collection-item",
                 }
             )
         if entry.get("label"):
             label = _loc(entry["label"])
-            title = {"en": strip_markdown_to_text(label["en"]).rstrip(":"), "zh": strip_markdown_to_text(label["zh"]).rstrip("：:")}
+            title = {lang: strip_markdown_to_text(label[lang]).rstrip("：:") for lang in rm.LANGS}
             # Description = the rendered link list after the label.
-            for lang, line in (("en", en_line), ("zh", zh_line)):
-                desc_md[lang] = line[len(label[lang]) + len(rm._fmt(entry, "sep", lang)) :].strip()
+            for lang in rm.LANGS:
+                desc_md[lang] = rendered_lines[lang][len(label[lang]) + len(rm._fmt(entry, "sep", lang)) :].strip()
         else:
             sub = ctx.get("subgroup")
-            titles = {lang: [strip_markdown_to_text(_title(l)[lang]) for l in links] for lang in ("en", "zh")}
+            titles = {lang: [strip_markdown_to_text(_title(l)[lang]) for l in links] for lang in rm.LANGS}
             if len(links) > 3:
-                title = (
-                    dict(sub)
-                    if sub
-                    else {
-                        "en": " / ".join(titles["en"][:3]) + f" (+{len(links) - 3} more)",
-                        "zh": " / ".join(titles["zh"][:3]) + f" (等 {len(links)} 项)",
+                if sub:
+                    title = dict(sub)
+                else:
+                    title = {
+                        lang: (
+                            " / ".join(titles[lang][:3])
+                            + (f" (等 {len(links)} 项)" if lang == "zh" else f" (+{len(links) - 3} more)")
+                        )
+                        for lang in rm.LANGS
                     }
-                )
             else:
-                title = {lang: " / ".join(titles[lang]) for lang in ("en", "zh")}
-            desc_md = {"en": en_line.strip(), "zh": zh_line.strip()}
+                title = {lang: " / ".join(titles[lang]) for lang in rm.LANGS}
+            desc_md = {lang: rendered_lines[lang].strip() for lang in rm.LANGS}
     else:
         t = _title(entry)
         url = entry["url"]
         desc = entry.get("description")
         if desc:
-            title = {"en": strip_markdown_to_text(t["en"]), "zh": strip_markdown_to_text(t["zh"])}
-            desc_md = {"en": desc["en"].strip(), "zh": desc["zh"].strip()}
+            title = {lang: strip_markdown_to_text(t[lang]) for lang in rm.LANGS}
+            desc_md = {lang: rm._t(desc, lang).strip() for lang in rm.LANGS}
         else:
-            title = {"en": strip_markdown_to_text(t["en"]).rstrip("."), "zh": strip_markdown_to_text(t["zh"]).rstrip("。.")}
+            title = {lang: strip_markdown_to_text(t[lang]).rstrip("。.") for lang in rm.LANGS}
         for extra in entry.get("also", []):
             et = _title(extra)
-            label = {"en": strip_markdown_to_text(et["en"]), "zh": strip_markdown_to_text(et["zh"])}
+            label = {lang: strip_markdown_to_text(et[lang]) for lang in rm.LANGS}
             if not desc:
                 label = {k: v.strip("[]") for k, v in label.items()}
             secondary.append({"label": label, "url": extra["url"], "type": "companion"})
         if desc:
-            links_en = MD_LINK_RE.findall(desc["en"])
-            links_zh = MD_LINK_RE.findall(desc["zh"])
+            links_by_lang = {lang: MD_LINK_RE.findall(rm._t(desc, lang)) for lang in rm.LANGS}
+            links_en = links_by_lang["en"]
             for idx, (lbl_e, u_e) in enumerate(links_en):
-                lbl_z = links_zh[idx][0] if idx < len(links_zh) else lbl_e
-                lbl_e, lbl_z = lbl_e.strip("[]"), lbl_z.strip("[]")
-                secondary.append({"label": {"en": lbl_e, "zh": lbl_z}, "url": u_e, "type": _link_type(lbl_e)})
+                lbl_e_clean = lbl_e.strip("[]")
+                loc_label = {}
+                for lang in rm.LANGS:
+                    lang_links = links_by_lang[lang]
+                    loc_label[lang] = lang_links[idx][0].strip("[]") if idx < len(lang_links) else lbl_e_clean
+                secondary.append({"label": loc_label, "url": u_e, "type": _link_type(lbl_e_clean)})
 
     secondary += _badge_links(entry)
     all_urls = URL_RE.findall(en_line)
@@ -204,7 +243,7 @@ def build_entry(entry: dict[str, Any], ctx: dict[str, Any]) -> dict[str, Any]:
         "subgroup": ctx.get("subgroup"),
         "title": title,
         "url": url,
-        "description": {lang: strip_markdown_to_text(desc_md[lang]) for lang in ("en", "zh")},
+        "description": {lang: strip_markdown_to_text(desc_md[lang]) for lang in rm.LANGS},
         "descriptionMd": desc_md,
         "secondaryLinks": secondary,
         "allUrls": all_urls,
@@ -238,10 +277,10 @@ def _simple_entry(eid: str, line: int, kind: str, ctx: dict[str, Any], title: st
         "categoryId": ctx["categoryId"],
         "subgroupId": None,
         "subgroup": None,
-        "title": {"en": title, "zh": title},
+        "title": {lang: title for lang in rm.LANGS},
         "url": url,
-        "description": {"en": "", "zh": ""},
-        "descriptionMd": {"en": "", "zh": ""},
+        "description": {lang: "" for lang in rm.LANGS},
+        "descriptionMd": {lang: "" for lang in rm.LANGS},
         "secondaryLinks": [],
         "allUrls": urls,
         "isPaid": False,
@@ -268,7 +307,7 @@ def _intro_badges(intro: Any, start_line: int) -> list[tuple[int, str, str, list
 def _intro_note(intro: Any) -> dict[str, str] | None:
     """A one-line italic (`_…_`) or quoted (`> …`) intro becomes a note."""
     note = {}
-    for lang in ("en", "zh"):
+    for lang in rm.LANGS:
         text = rm._t(intro, lang)
         if "\n" in text:
             return None
@@ -290,7 +329,7 @@ def build_catalog(sections: list[dict[str, Any]], lines: dict[tuple, int]) -> di
         if sec.get("intro"):
             start = lines[("intro", sec["id"])]
             for line, href, alt, urls in _intro_badges(sec["intro"], start):
-                banners.append({"line": line, "title": {"en": alt, "zh": alt}, "url": href, "allUrls": urls})
+                banners.append({"line": line, "title": {lang: alt for lang in rm.LANGS}, "url": href, "allUrls": urls})
                 content_urls += urls
             note = _intro_note(sec["intro"])
             if note:

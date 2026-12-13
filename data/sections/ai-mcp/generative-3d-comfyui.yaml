@@ -1,15 +1,11 @@
 id: generative-3d-comfyui
 emoji: 🎨
-title:
-  en: Generative 3D & ComfyUI
-  zh: 生成式 3D 与 ComfyUI
+title: Generative 3D & ComfyUI
 entries:
 - id: comfyui-blenderai-node
   title: ComfyUI-BlenderAI-node
   url: https://github.com/AIGODLIKE/ComfyUI-BlenderAI-node
-  description:
-    en: Popular node-based ComfyUI integration inside Blender for AI model generation, texture enhancement, and AI-assisted rendering.
-    zh: Blender 中最受欢迎的节点式 ComfyUI 集成插件，用于 AI 3D 模型生成、纹理增强与 AI 渲染工作流。
+  description: Popular node-based ComfyUI integration inside Blender for AI model generation, texture enhancement, and AI-assisted rendering.
   license: gpl
   install: github-release
   blender:
@@ -23,9 +19,7 @@ entries:
 - id: blenderaistudio
   title: BlenderAIStudio
   url: https://github.com/AIGODLIKE/BlenderAIStudio
-  description:
-    en: Next-generation AI workflow studio add-on for Blender built on the Addon UI-Forge framework by AIGODLIKE.
-    zh: 由 AIGODLIKE 基于 Addon UI-Forge 框架构建的新一代 Blender AI 工作流工作室插件。
+  description: Next-generation AI workflow studio add-on for Blender built on the Addon UI-Forge framework by AIGODLIKE.
   license: gpl
   install: github-release
   blender:
@@ -38,9 +32,7 @@ entries:
 - id: comfyui-blender
   title: ComfyUI-Blender
   url: https://github.com/alexisrolland/ComfyUI-Blender
-  description:
-    en: Blender add-on to run ComfyUI workflows directly inside Blender for AI texture, image, and 3D asset generation.
-    zh: 在 Blender 内部直接运行 ComfyUI 工作流的插件，用于 AI 贴图、图像和 3D 资产生成。
+  description: Blender add-on to run ComfyUI workflows directly inside Blender for AI texture, image, and 3D asset generation.
   license: gpl
   install: github-release
   blender:
@@ -54,9 +46,7 @@ entries:
 - id: scenario-for-blender
   title: Scenario for Blender
   url: https://github.com/scenario-labs/blender-plugin
-  description:
-    en: AI image, video, 3D, and PBR material generation in the viewport, plus a local MCP server for agents.
-    zh: 在视口内生成 AI 图像、视频、3D 和 PBR 材质，并为智能体提供本地 MCP 服务器。
+  description: AI image, video, 3D, and PBR material generation in the viewport, plus a local MCP server for agents.
   license: gpl
   install: extensions
   blender:
@@ -72,9 +62,7 @@ entries:
 - id: falai-for-blender
   title: fal.ai for Blender
   url: https://github.com/fal-ai/fal-blender-extension
-  description:
-    en: Official Blender 4.2+ extension from fal.ai integrating Text/Image-to-3D (Meshy, Hunyuan3D, Tripo, Rodin), PBR material synthesis, AI rendering, video, and audio workflows into the 3D Viewport and VSE (requires fal.ai API key).
-    zh: fal.ai 官方 Blender 4.2+ 扩展插件，将文本/图像转 3D（Meshy、Hunyuan3D、Tripo、Rodin）、PBR 材质生成、AI 渲染与音视频工作流集成到 3D 视口和 VSE 中（需 fal.ai API Key）。
+  description: Official Blender 4.2+ extension from fal.ai integrating Text/Image-to-3D (Meshy, Hunyuan3D, Tripo, Rodin), PBR material synthesis, AI rendering, video, and audio workflows into the 3D Viewport and VSE (requires fal.ai API key).
   license: gpl
   install: github-release
   blender:
@@ -88,9 +76,7 @@ entries:
 - id: unirig
   title: UniRig
   url: https://github.com/VAST-AI-Research/UniRig
-  description:
-    en: Universal AI automatic skeletal rigging and skinning framework (SIGGRAPH 2025) by Tsinghua & VAST with Blender workflow and VRM add-on integration.
-    zh: 清华大学与 VAST (Tripo) 联合推出的通用 AI 自动骨骼绑定与蒙皮框架（SIGGRAPH 2025），内置 Blender 流程与 VRM 插件集成。
+  description: Universal AI automatic skeletal rigging and skinning framework (SIGGRAPH 2025) by Tsinghua & VAST with Blender workflow and VRM add-on integration.
   license: mit
   install: other
   tags:
@@ -103,9 +89,7 @@ entries:
 - id: tripo-3d-for-blender
   title: Tripo 3D for Blender
   url: https://github.com/Tripo-Developer/tripo-3d-for-blender
-  description:
-    en: Official open-source Blender extension for Tripo AI enabling Text/Image-to-3D generation and textured, rig-ready asset imports inside the viewport sidebar.
-    zh: Tripo AI 官方开源 Blender 扩展，支持在视口侧边栏直接进行文本/图像转 3D 生成并导入带贴图和可绑定拓扑的资产。
+  description: Official open-source Blender extension for Tripo AI enabling Text/Image-to-3D generation and textured, rig-ready asset imports inside the viewport sidebar.
   license: mit
   install: github-release
   blender:
@@ -119,9 +103,7 @@ entries:
   title: Meshy for Blender
   url: https://docs.meshy.ai/en/webapp/plugins/blender/introduction
   paid: true
-  description:
-    en: Official local bridge plugin from Meshy AI for sending static or rigged/animated 3D assets directly into Blender alongside mesh cleanup and 3D-print tools.
-    zh: Meshy AI 官方本地桥接插件，可将静态或带骨骼动画的 3D 模型直接发送至 Blender，并附带网格清理与 3D 打印准备工具。
+  description: Official local bridge plugin from Meshy AI for sending static or rigged/animated 3D assets directly into Blender alongside mesh cleanup and 3D-print tools.
   install: zip
   blender:
     min: '4.2'
@@ -134,9 +116,7 @@ entries:
 - id: trellisblender
   title: trellis_blender
   url: https://github.com/FishWoWater/trellis_blender
-  description:
-    en: Blender sidebar integration for Microsoft's [TRELLIS](https://github.com/microsoft/TRELLIS) and [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) models supporting local Text-to-3D and Image-to-3D generation.
-    zh: 面向微软 [TRELLIS](https://github.com/microsoft/TRELLIS) 与 [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) 模型的 Blender 侧边栏插件，支持本地文本转 3D 和图像转 3D。
+  description: Blender sidebar integration for Microsoft's [TRELLIS](https://github.com/microsoft/TRELLIS) and [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) models supporting local Text-to-3D and Image-to-3D generation.
   install: zip
   blender:
     min: '3.6'
@@ -151,9 +131,7 @@ entries:
 - id: hunyuan3d-2
   title: Hunyuan3D-2
   url: https://github.com/Tencent-Hunyuan/Hunyuan3D-2
-  description:
-    en: High-resolution open-source 3D asset creation system (Text/Image-to-3D geometry and PBR textures) with an official Blender add-on.
-    zh: 开源高分辨率 3D 资产生成系统（支持文本/图像转 3D 几何体与 PBR 纹理），内置官方 Blender 插件。
+  description: High-resolution open-source 3D asset creation system (Text/Image-to-3D geometry and PBR textures) with an official Blender add-on.
   install: other
   blender:
     min: '3.0'
@@ -166,9 +144,7 @@ entries:
 - id: comfyui-hunyuan3d-2-1
   title: ComfyUI-Hunyuan3d-2-1
   url: https://github.com/visualbruno/ComfyUI-Hunyuan3d-2-1
-  description:
-    en: ComfyUI wrapper for [Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) bringing fully open-source PBR texture synthesis workflows to Blender + ComfyUI pipelines.
-    zh: '[Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) 的 ComfyUI 封装节点，将完全开源的 PBR 材质合成工作流引入 Blender + ComfyUI 管线。'
+  description: ComfyUI wrapper for [Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) bringing fully open-source PBR texture synthesis workflows to Blender + ComfyUI pipelines.
   install: other
   tags:
   - texturing
@@ -178,9 +154,7 @@ entries:
 - id: comfyui-lato2
   title: ComfyUI-LATO2
   url: https://github.com/sakalond/ComfyUI-LATO2
-  description:
-    en: ComfyUI low-poly remeshing node designed to convert dense AI-generated meshes (`TRELLIS.2`, `Hunyuan3D`, 3D scans) into clean quad/low-poly topology.
-    zh: 面向 ComfyUI 的低多边形重拓扑节点，可将 `TRELLIS.2`、`Hunyuan3D` 及扫描产生的密集网格转换为干净的四边面低模拓扑。
+  description: ComfyUI low-poly remeshing node designed to convert dense AI-generated meshes (`TRELLIS.2`, `Hunyuan3D`, 3D scans) into clean quad/low-poly topology.
   license: gpl
   install: other
   tags:
@@ -191,9 +165,7 @@ entries:
 - id: assetfurnace
   title: AssetFurnace
   url: https://github.com/Bingeljell/image-to-3dlab
-  description:
-    en: Complete open-source image-to-3D pipeline generating textured, rigged, and animated game characters locally via TRELLIS.2 and Hunyuan3D.
-    zh: 完整的开源图像转 3D 流水线，通过 TRELLIS.2 与混元 3D 在本地生成带贴图、骨架绑定与动画的游戏角色。
+  description: Complete open-source image-to-3D pipeline generating textured, rigged, and animated game characters locally via TRELLIS.2 and Hunyuan3D.
   install: standalone
   tags:
   - rigging
@@ -208,9 +180,7 @@ entries:
 - id: anymove
   title: anymove
   url: https://github.com/patch-gg/anymove
-  description:
-    en: AI motion capture pipeline for any rigged creature (wings, tails, multi-leg rigs) using dual-view AI video, DINOv2 joint tracking, and Blender 5.x to fit the rig frame-by-frame and export GLB.
-    zh: 面向任意绑定生物（支持翅膀、尾巴与多足骨骼）的 AI 动作捕捉管线，结合双视角 AI 视频、DINOv2 关节点追踪与 Blender 5.x 逐帧拟合骨骼并导出 GLB。
+  description: AI motion capture pipeline for any rigged creature (wings, tails, multi-leg rigs) using dual-view AI video, DINOv2 joint tracking, and Blender 5.x to fit the rig frame-by-frame and export GLB.
   install: other
   blender:
     min: '5.0'
@@ -226,9 +196,7 @@ entries:
 - id: trompe
   title: trompe
   url: https://github.com/patch-gg/trompe
-  description:
-    en: Textures entire UV-mapped `.glb` game levels from a gray blockout by planning walkable cameras, painting views with image models, projecting back onto geometry, and baking albedo maps.
-    zh: 为带 UV 的灰模 `.glb` 游戏关卡自动生成完整贴图的开源工具，通过规划可行走视角、图像模型绘制、几何回投并烘焙反照率贴图输出 glTF。
+  description: Textures entire UV-mapped `.glb` game levels from a gray blockout by planning walkable cameras, painting views with image models, projecting back onto geometry, and baking albedo maps.
   install: other
   tags:
   - level-design
@@ -239,9 +207,7 @@ entries:
 - id: potemkin-3d
   title: Potemkin 3D
   url: https://github.com/wrong-nebula/potemkin3D
-  description:
-    en: Extends [trompe](https://github.com/patch-gg/trompe) with automatic `xatlas` UV unwrapping, SAM/MoGe seam and geometry checks, surface relief, KTX2 GLB export, an MCP server, and Blender `dcc-sync`.
-    zh: 基于 [trompe](https://github.com/patch-gg/trompe) 的增强扩展，新增 `xatlas` 自动展 UV、SAM/MoGe 接缝与几何校验、表面浮雕、KTX2 GLB 导出、MCP 服务器及 Blender `dcc-sync` 同步。
+  description: Extends [trompe](https://github.com/patch-gg/trompe) with automatic `xatlas` UV unwrapping, SAM/MoGe seam and geometry checks, surface relief, KTX2 GLB export, an MCP server, and Blender `dcc-sync`.
   install: other
   tags:
   - uv-unwrapping
@@ -257,9 +223,7 @@ entries:
 - id: dream-textures
   title: Dream Textures
   url: https://github.com/carson-katri/dream-textures
-  description:
-    en: Stable Diffusion built-in to the Blender shader editor, image editor, and compositor.
-    zh: 内置于 Blender 着色器编辑器、图像编辑器和合成器中的 Stable Diffusion 插件。
+  description: Stable Diffusion built-in to the Blender shader editor, image editor, and compositor.
   license: gpl
   install: github-release
   blender:
@@ -273,9 +237,7 @@ entries:
 - id: ai-render
   title: AI Render
   url: https://github.com/benrugg/AI-Render
-  description:
-    en: Stable Diffusion in Blender. This add-on renders an AI generated image based on a text prompt and your scene.
-    zh: 在 Blender 中使用 Stable Diffusion，根据文本提示词与当前场景渲染 AI 生成图像。
+  description: Stable Diffusion in Blender. This add-on renders an AI generated image based on a text prompt and your scene.
   license: mit
   install: github-release
   blender:
@@ -287,9 +249,7 @@ entries:
 - id: pallaidium
   title: Pallaidium
   url: https://github.com/tin2tin/Pallaidium
-  description:
-    en: Generative AI movie studio integrated into the Blender Video Sequence Editor (VSE) for text, image, audio, and video generation.
-    zh: 集成在 Blender 视频序列编辑器 (VSE) 中的生成式 AI 影视工作室，支持文本、图像、音频和视频生成。
+  description: Generative AI movie studio integrated into the Blender Video Sequence Editor (VSE) for text, image, audio, and video generation.
   license: gpl
   install: zip
   blender:

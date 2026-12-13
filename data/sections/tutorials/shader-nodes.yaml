@@ -1,13 +1,10 @@
 id: shader-nodes
 emoji: 🔘
-title:
-  en: Shader Nodes
-  zh: 着色节点
+title: Shader Nodes
 entries:
 - id: shader-nodes-list
   media: doc
   title: Shader Nodes List
-  title_zh: 着色节点列表
   url: https://docs.blender.org/manual/en/latest/render/shader_nodes/index.html
   tags:
   - materials
@@ -15,7 +12,6 @@ entries:
 - id: blender-material-shader-design-patterns-by-dev-n
   media: doc
   title: Blender Material/Shader Design Patterns by Dev Null Productions
-  title_zh: Blender 材质/着色器设计模式 - Dev Null Productions
   url: https://docs.google.com/document/d/1hSVjUuQOEvJCHDx8JDGbgf_4Buv7kzVuT6wKdEY7U_g
   tags:
   - procedural
@@ -24,7 +20,6 @@ entries:
 - id: every-shader-node-you-need-to-know-in-blender-by
   media: video
   title: Every Shader Node You NEED to Know in Blender by SouthernShotty
-  title_zh: Blender 必备着色器节点全解析 - SouthernShotty
   url: https://www.youtube.com/watch?v=3-_zyiBk0JI
   tags:
   - materials
@@ -32,7 +27,6 @@ entries:
 - id: how-to-create-pro-materials-in-blender-by-kaizen
   media: video
   title: How to Create PRO Materials in Blender by Kaizen
-  title_zh: 如何在 Blender 中打造专业级材质 - Kaizen
   url: https://www.youtube.com/watch?v=RfPro3hlOMg
   tags:
   - texturing
@@ -41,7 +35,6 @@ entries:
 - id: real-time-motion-graphics-eevee-shading-by-midge
   media: playlist
   title: Real Time Motion Graphics (EEVEE & Shading) by Midge Sinnaeve
-  title_zh: 实时动态图形完整课程 (EEVEE 与着色) - Midge Sinnaeve
   url: https://www.youtube.com/playlist?list=PLw1DJ9P2rih_F1L6auhDbSkrBqHk1rn8V
   tags:
   - materials
@@ -50,7 +43,6 @@ entries:
 - id: blender-procedural-nodes-playlist-by-default-cub
   media: playlist
   title: Blender Procedural Nodes Playlist by Default Cube
-  title_zh: Blender 程序化节点播放列表 - Default Cube
   url: https://www.youtube.com/playlist?list=PLFaEpHfMsQ2uvtFjBDGwFlTm_QrnOzslc
   tags:
   - procedural
@@ -59,7 +51,6 @@ entries:
 - id: node-school-playlist-by-grant-abbitt
   media: playlist
   title: Node School Playlist by Grant Abbitt
-  title_zh: Node School 节点教学播放列表 - Grant Abbitt
   url: https://www.youtube.com/playlist?list=PLn3ukorJv4vsmEcCMDX-dpBceuv_GJFcB
   tags:
   - procedural
@@ -68,7 +59,6 @@ entries:
 - id: all-80-blender-material-nodes-explained-in-under
   media: video
   title: All 80+ Blender Material Nodes Explained in Under 30 Minutes by Daniel Krafft
-  title_zh: 30 分钟讲完 80+ 个 Blender 材质节点 - Daniel Krafft
   url: https://www.youtube.com/watch?v=cQ0qtcSymDI
   tags:
   - materials

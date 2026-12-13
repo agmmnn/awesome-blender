@@ -1,15 +1,11 @@
 id: simulation-physics
 emoji: 🌊
-title:
-  en: Simulation/Physics
-  zh: 模拟/物理
+title: Simulation/Physics
 entries:
 - id: flip-fluids
   title: FLIP Fluids
   url: https://github.com/rlguy/Blender-FLIP-Fluids
-  description:
-    en: Powerful liquid simulation plugin that gives you the ability to create high quality fluid effects all within Blender, the free and open source 3D creation suite.
-    zh: 是一个强大的液体模拟插件，让你能够在Blender这个免费且开源的3D创作套件中创建高质量的流体效果。
+  description: Powerful liquid simulation plugin that gives you the ability to create high quality fluid effects all within Blender, the free and open source 3D creation suite.
   market: https://superhivemarket.com/products/flipfluids
   license: gpl
   install: marketplace
@@ -22,9 +18,7 @@ entries:
 - id: molecularnodes
   title: MolecularNodes
   url: https://extensions.blender.org/add-ons/molecularnodes/
-  description:
-    en: Import, animate, and simulate molecular biology and structural data inside Blender using Geometry Nodes.
-    zh: 使用几何节点在 Blender 中导入、制作动画和模拟分子生物学与结构数据。
+  description: Import, animate, and simulate molecular biology and structural data inside Blender using Geometry Nodes.
   repo: https://github.com/BradyAJohnston/MolecularNodes
   license: gpl
   install: extensions
@@ -38,9 +32,7 @@ entries:
 - id: molecular
   title: Molecular+
   url: https://github.com/u3dreal/molecular-plus
-  description:
-    en: Modernized continuation of the [Molecular Script](https://github.com/scorpion81/Blender-Molecular-Script) add-on for particle collisions, linking, and physics simulations in Blender 4.x.
-    zh: 面向 Blender 4.x 的 [Molecular Script](https://github.com/scorpion81/Blender-Molecular-Script) 现代化延续分支，用于粒子碰撞、连接和物理模拟。
+  description: Modernized continuation of the [Molecular Script](https://github.com/scorpion81/Blender-Molecular-Script) add-on for particle collisions, linking, and physics simulations in Blender 4.x.
   license: gpl
   install: github-release
   blender:
@@ -52,9 +44,7 @@ entries:
 - id: cell-fracture
   title: Cell Fracture
   url: https://extensions.blender.org/add-ons/cell-fracture/
-  description:
-    en: Shatters meshes into Voronoi-based rigid-body fragments for destruction simulations in Blender.
-    zh: 基于 Voronoi 算法将网格破碎为刚体碎片，用于 Blender 破坏物理模拟。
+  description: Shatters meshes into Voronoi-based rigid-body fragments for destruction simulations in Blender.
   license: gpl
   install: extensions
   tags:
@@ -64,9 +54,7 @@ entries:
 - id: phobos
   title: Phobos
   url: https://github.com/dfki-ric/phobos
-  description:
-    en: Robotics modeling add-on for creating URDF, SDF, and SMURF robot descriptions in Blender.
-    zh: 用于在 Blender 中创建 URDF、SDF 与 SMURF 机器人模型的机器人建模插件。
+  description: Robotics modeling add-on for creating URDF, SDF, and SMURF robot descriptions in Blender.
   install: github-release
   blender:
     min: '3.3'
@@ -78,9 +66,7 @@ entries:
 - id: blender-optics-simulator
   title: Blender Optics Simulator
   url: https://github.com/emircbngl/blender-optics-simulator
-  description:
-    en: Turns Blender into a physics-checked optical bench with live beam tracing, polarization, Gaussian-beam propagation, opto-mechanical mounts, and a headless Python API.
-    zh: 将 Blender 变为经过物理校验的光学实验台，支持偏振与高斯光束传播的实时光线追踪、光机支架与无头 Python API。
+  description: Turns Blender into a physics-checked optical bench with live beam tracing, polarization, Gaussian-beam propagation, opto-mechanical mounts, and a headless Python API.
   license: gpl
   install: github-release
   blender:
@@ -93,9 +79,7 @@ entries:
 - id: stop-motion-obj
   title: Stop-motion-OBJ
   url: https://github.com/neverhood311/Stop-motion-OBJ
-  description:
-    en: Import sequences of `.obj`, `.ply`, or `.stl` mesh files (such as external fluid or particle simulations) as animated mesh sequences in Blender.
-    zh: 将 `.obj`、`.ply` 或 `.stl` 网格序列（如外部流体或粒子模拟结果）作为动画网格序列导入 Blender。
+  description: Import sequences of `.obj`, `.ply`, or `.stl` mesh files (such as external fluid or particle simulations) as animated mesh sequences in Blender.
   license: gpl
   install: github-release
   blender:

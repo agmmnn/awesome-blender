@@ -1,20 +1,14 @@
 id: texture-uv
 emoji: 🗺️
-title:
-  en: Texture/UV
-  zh: 纹理/UV
+title: Texture/UV
 entries:
 - id: uv-unwrapping-packing-texel-density
-  group:
-    en: UV Unwrapping, Packing & Texel Density
-    zh: UV 展开、打包与像素密度
+  group: UV Unwrapping, Packing & Texel Density
   entries:
   - id: textools
     title: TexTools
     url: https://blenderartists.org/t/textools-for-blender/700811
-    description:
-      en: TexTools is a Free addon for Blender 3D with a set of professional UV and Texturing tools.
-      zh: TexTools是Blender 3D的免费插件，包含一组专业的UV和纹理工具。
+    description: TexTools is a Free addon for Blender 3D with a set of professional UV and Texturing tools.
     repo: https://github.com/franMarz/TexTools-Blender
     license: gpl
     install: zip
@@ -28,9 +22,7 @@ entries:
   - id: magic-uv
     title: Magic UV
     url: https://extensions.blender.org/add-ons/magic-uv/
-    description:
-      en: This is a blender add-on Magic UV consisted of many UV manipulation features which Blender lack of. [[docs]](https://nutti.github.io/Magic-UV/)
-      zh: 这是一个Blender插件Magic UV，由许多UV操作功能组成，这些是Blender所缺乏的。[[文档]](https://nutti.github.io/Magic-UV/)
+    description: This is a blender add-on Magic UV consisted of many UV manipulation features which Blender lack of. [[docs]](https://nutti.github.io/Magic-UV/)
     repo: https://github.com/nutti/Magic-UV
     license: gpl
     install: extensions
@@ -44,9 +36,7 @@ entries:
   - id: dreamuv
     title: DreamUV
     url: https://github.com/leukbaars/DreamUV
-    description:
-      en: Collection of tools that allow you to manipulate UVs in the 3D viewport.
-      zh: 是一系列工具，允许您在3D视口中操作UV。
+    description: Collection of tools that allow you to manipulate UVs in the 3D viewport.
     install: zip
     blender:
       min: '2.90'
@@ -58,9 +48,7 @@ entries:
   - id: uv-packer
     title: UV-Packer
     url: https://www.uv-packer.com/blender/
-    description:
-      en: Automatic and free UV-Packer Add-on for Blender.
-      zh: 自动且免费的Blender UV-Packer插件。
+    description: Automatic and free UV-Packer Add-on for Blender.
     install: zip
     tags:
     - uv-unwrapping
@@ -70,9 +58,7 @@ entries:
   - id: uvgami
     title: UVgami
     url: https://extensions.blender.org/add-ons/uvgami/
-    description:
-      en: Automatic UV unwrapping add-on for Blender with minimal distortion.
-      zh: 低形变的 Blender 一键自动 UV 展开插件。
+    description: Automatic UV unwrapping add-on for Blender with minimal distortion.
     repo: https://github.com/danielboxer/UVgami
     license: gpl
     install: extensions
@@ -85,9 +71,7 @@ entries:
   - id: texel-density-checker
     title: Texel Density Checker
     url: https://extensions.blender.org/add-ons/texel-density-checker/
-    description:
-      en: Tools for calculate, set and copy texel density.
-      zh: 计算、设置和复制像素密度的工具。
+    description: Tools for calculate, set and copy texel density.
     repo: https://github.com/mrven/Blender-Texel-Density-Checker
     install: extensions
     blender:
@@ -98,16 +82,12 @@ entries:
     - optimization
     added: '2020-01-20'
 - id: texture-baking
-  group:
-    en: Texture Baking
-    zh: 纹理烘焙
+  group: Texture Baking
   entries:
   - id: bake-wrangler
     title: Bake Wrangler
     url: https://blenderartists.org/t/bake-wrangler-node-based-baking-tool-set/1187732
-    description:
-      en: Nodes based extension and replacement for the inbuilt baking system.
-      zh: 是基于节点的扩展，替代内置的烘焙系统。
+    description: Nodes based extension and replacement for the inbuilt baking system.
     install: marketplace
     tags:
     - texture-baking
@@ -117,9 +97,7 @@ entries:
   - id: bystedts-blender-baker
     title: Bystedts Blender Baker
     url: https://3dbystedt.gumroad.com/l/JAqLT
-    description:
-      en: Streamlines high-to-low-poly texture baking setup, cage creation, and batch map exports in Blender.
-      zh: 简化高模向低模烘焙设置、包裹笼生成与批量贴图导出流程的插件。
+    description: Streamlines high-to-low-poly texture baking setup, cage creation, and batch map exports in Blender.
     install: zip
     tags:
     - uv-unwrapping
@@ -127,16 +105,12 @@ entries:
     - batch-processing
     added: '2021-09-04'
 - id: material-libraries-layer-painting-bridges
-  group:
-    en: Material Libraries, Layer Painting & Bridges
-    zh: 材质库、绘制与外部桥接
+  group: Material Libraries, Layer Painting & Bridges
   entries:
   - id: ucupaint
     title: UcuPaint
     url: https://extensions.blender.org/add-ons/ucupaint/
-    description:
-      en: Layer-based texture painting and procedural channel manager for EEVEE and Cycles.
-      zh: 面向 EEVEE 与 Cycles 的基于图层的纹理绘制与程序化通道管理插件。
+    description: Layer-based texture painting and procedural channel manager for EEVEE and Cycles.
     repo: https://github.com/ucupumar/ucupaint
     license: gpl
     install: extensions
@@ -150,9 +124,7 @@ entries:
   - id: grungit
     title: Grungit
     url: https://abdoubouam.gumroad.com/l/grungit
-    description:
-      en: Adds controllable procedural edge wear, dirt, and surface damage to models with one click.
-      zh: 一键为模型添加可控的程序化边缘磨损、污垢与表面损伤效果。
+    description: Adds controllable procedural edge wear, dirt, and surface damage to models with one click.
     license: gpl
     install: zip
     tags:
@@ -165,9 +137,7 @@ entries:
     title: Sanctus Library
     url: https://superhivemarket.com/products/sanctus-library-addon---procedural-shaders-collection-for-blender/
     paid: true
-    description:
-      en: Ever-growing procedural material library for Blender.
-      zh: 持续扩充的 Blender 程序化材质资产库。
+    description: Ever-growing procedural material library for Blender.
     install: marketplace
     tags:
     - procedural
@@ -178,9 +148,7 @@ entries:
   - id: poliigon-blender-addon
     title: Poliigon Blender Addon
     url: https://help.poliigon.com/en/articles/6342599-poliigon-blender-addon
-    description:
-      en: Browse, download, and import Poliigon textures, models, and HDRIs inside Blender with Asset Browser support.
-      zh: 直接在 Blender 内浏览、下载并导入 Poliigon 纹理、模型与 HDRI，并支持生成资产浏览器目录。
+    description: Browse, download, and import Poliigon textures, models, and HDRIs inside Blender with Asset Browser support.
     install: zip
     blender:
       min: '2.83'
@@ -192,9 +160,7 @@ entries:
   - id: lily-surface-scraper
     title: Lily Surface Scraper
     url: https://github.com/eliemichel/LilySurfaceScraper
-    description:
-      en: Imports PBR shaders and textures directly into Blender from a single website URL.
-      zh: 仅凭单个网页 URL 直接向 Blender 导入 PBR 着色器与贴图。
+    description: Imports PBR shaders and textures directly into Blender from a single website URL.
     license: gpl
     install: github-release
     blender:

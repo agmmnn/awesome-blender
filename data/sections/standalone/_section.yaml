@@ -1,8 +1,6 @@
 id: standalone
 emoji: 🖥️
-title:
-  en: Standalone
-  zh: 独立
+title: Standalone
 before: |-
   <!-- Contributing Guidelines for Standalone:
   -->

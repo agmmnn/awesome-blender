@@ -2,36 +2,24 @@
     "$schema": "https://json-schema.org/draft/2020-12/schema",
     "$id": "https://awesome-blender.vercel.app/schema.json",
     "title": "Awesome Blender data files",
-    "description": "Schema for data/sections/<section>/_section.yaml and data/sections/<section>/<category>.yaml. README.md and docs/README.zh.md are generated from these files.",
+    "description": "Schema for data/sections/<section>/_section.yaml, data/sections/<section>/<category>.yaml, and data/i18n/<lang>.yaml. READMEs and web catalogs are generated from these files.",
     "oneOf": [
         { "$ref": "#/$defs/sectionFile" },
-        { "$ref": "#/$defs/categoryFile" }
+        { "$ref": "#/$defs/categoryFile" },
+        { "$ref": "#/$defs/i18nFile" }
     ],
     "$defs": {
         "id": {
             "type": "string",
             "pattern": "^[a-z0-9][a-z0-9-]*$"
         },
-        "localized": {
-            "description": "Text shared by both READMEs, or an object with per-language text.",
-            "oneOf": [
-                { "type": "string" },
-                {
-                    "type": "object",
-                    "properties": {
-                        "en": { "type": "string" },
-                        "zh": { "type": "string" }
-                    },
-                    "required": ["en", "zh"],
-                    "additionalProperties": false
-                }
-            ]
+        "text": {
+            "type": "string"
         },
         "perLang": {
             "type": "object",
-            "properties": {
-                "en": { "type": "string" },
-                "zh": { "type": "string" }
+            "patternProperties": {
+                "^[a-z]{2}(-[A-Z]{2})?$": { "type": "string" }
             },
             "minProperties": 1,
             "additionalProperties": false
@@ -63,7 +51,6 @@
             "type": "object",
             "properties": {
                 "title": { "type": "string", "minLength": 1 },
-                "title_zh": { "type": "string", "minLength": 1 },
                 "url": { "$ref": "#/$defs/url" }
             },
             "required": ["title", "url"],
@@ -82,11 +69,6 @@
                     "minLength": 1,
                     "description": "Link text (Markdown inline) in README.md."
                 },
-                "title_zh": {
-                    "type": "string",
-                    "minLength": 1,
-                    "description": "Link text in docs/README.zh.md when it differs."
-                },
                 "url": { "$ref": "#/$defs/url" },
                 "also": {
                     "description": "Companion links rendered after the title, e.g. `[A](…) & [B](…)`.",
@@ -94,24 +76,16 @@
                     "items": { "$ref": "#/$defs/link" },
                     "minItems": 1
                 },
-                "after": { "$ref": "#/$defs/localized" },
+                "after": { "$ref": "#/$defs/text" },
                 "paid": { "const": true },
-                "label": { "$ref": "#/$defs/localized" },
+                "label": { "$ref": "#/$defs/text" },
                 "links": {
                     "type": "array",
                     "items": { "$ref": "#/$defs/link" },
                     "minItems": 1
                 },
-                "description": {
-                    "type": "object",
-                    "properties": {
-                        "en": { "type": "string" },
-                        "zh": { "type": "string" }
-                    },
-                    "required": ["en", "zh"],
-                    "additionalProperties": false
-                },
-                "note": { "$ref": "#/$defs/localized" },
+                "description": { "$ref": "#/$defs/text" },
+                "note": { "$ref": "#/$defs/text" },
                 "repo": { "$ref": "#/$defs/url" },
                 "market": { "$ref": "#/$defs/url" },
                 "license": { "enum": ["gpl", "mit", "zero", "cc", "by", "nc"] },
@@ -232,7 +206,7 @@
             "type": "object",
             "properties": {
                 "id": { "$ref": "#/$defs/id" },
-                "group": { "$ref": "#/$defs/localized" },
+                "group": { "$ref": "#/$defs/text" },
                 "fmt": { "$ref": "#/$defs/fmt" },
                 "entries": {
                     "type": "array",
@@ -257,10 +231,10 @@
             "type": "object",
             "properties": {
                 "id": { "$ref": "#/$defs/id" },
-                "emoji": { "$ref": "#/$defs/localized" },
-                "title": { "$ref": "#/$defs/localized" },
-                "before": { "$ref": "#/$defs/localized" },
-                "intro": { "$ref": "#/$defs/localized" },
+                "emoji": { "$ref": "#/$defs/text" },
+                "title": { "$ref": "#/$defs/text" },
+                "before": { "$ref": "#/$defs/text" },
+                "intro": { "$ref": "#/$defs/text" },
                 "categories": {
                     "type": "array",
                     "items": { "$ref": "#/$defs/id" },
@@ -274,9 +248,9 @@
             "type": "object",
             "properties": {
                 "id": { "$ref": "#/$defs/id" },
-                "emoji": { "$ref": "#/$defs/localized" },
-                "title": { "$ref": "#/$defs/localized" },
-                "intro": { "$ref": "#/$defs/localized" },
+                "emoji": { "$ref": "#/$defs/text" },
+                "title": { "$ref": "#/$defs/text" },
+                "intro": { "$ref": "#/$defs/text" },
                 "fmt": { "$ref": "#/$defs/fmt" },
                 "accounts": {
                     "type": "array",
@@ -293,6 +267,64 @@
                 }
             },
             "required": ["id", "title"],
+            "additionalProperties": false
+        },
+        "i18nFile": {
+            "description": "Translation overlay file in data/i18n/<lang>.yaml. Missing keys fall back to English.",
+            "type": "object",
+            "properties": {
+                "sections": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "object",
+                        "properties": {
+                            "emoji": { "type": "string" },
+                            "title": { "type": "string" },
+                            "before": { "type": "string" },
+                            "intro": { "type": "string" }
+                        },
+                        "additionalProperties": false
+                    }
+                },
+                "categories": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "object",
+                        "properties": {
+                            "emoji": { "type": "string" },
+                            "title": { "type": "string" },
+                            "intro": { "type": "string" }
+                        },
+                        "additionalProperties": false
+                    }
+                },
+                "groups": {
+                    "type": "object",
+                    "additionalProperties": { "type": "string" }
+                },
+                "entries": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "object",
+                        "properties": {
+                            "title": { "type": "string" },
+                            "also": {
+                                "type": "array",
+                                "items": { "type": "string" }
+                            },
+                            "links": {
+                                "type": "array",
+                                "items": { "type": "string" }
+                            },
+                            "after": { "type": "string" },
+                            "label": { "type": "string" },
+                            "description": { "type": "string" },
+                            "note": { "type": "string" }
+                        },
+                        "additionalProperties": false
+                    }
+                }
+            },
             "additionalProperties": false
         }
     }

@@ -1,16 +1,12 @@
 id: fundamentals-cg
 emoji: 🧠
-title:
-  en: Fundamentals & CG
-  zh: 基础与计算机图形学
+title: Fundamentals & CG
 entries:
 - id: pixar-in-a-box
   media: course
   title: Pixar in a Box
   url: https://www.khanacademy.org/humanities/hass-storytelling/storytelling-pixar-in-a-box
-  description:
-    en: Pixar and Khan Academy have collaborated to create a series of learning tutorials demonstrating how math, science, and the arts power Pixar's filmmaking process.
-    zh: 皮克斯与可汗学院合作创建的一系列学习教程，展示数学、科学和艺术等学科在皮克斯电影制作流程中的核心作用。
+  description: Pixar and Khan Academy have collaborated to create a series of learning tutorials demonstrating how math, science, and the arts power Pixar's filmmaking process.
   tags:
   - animation
   - rendering
@@ -20,11 +16,8 @@ entries:
 - id: skilly-blender-fundamentals-curriculum
   media: doc
   title: Skilly Blender Fundamentals Curriculum
-  title_zh: Skilly Blender 基础课程
   url: https://github.com/tryskilly/skilly/tree/main/skills/blender-fundamentals
-  description:
-    en: Open-source markdown curriculum sourced from the official Blender Manual covering Object vs Edit mode, viewport navigation, Properties Editor, core modifiers, materials, lighting, and rendering.
-    zh: 源自官方 Blender 手册的开源 Markdown 课程，涵盖物体/编辑模式、视口导航、属性编辑器、核心修改器、材质、灯光与渲染。
+  description: Open-source markdown curriculum sourced from the official Blender Manual covering Object vs Edit mode, viewport navigation, Properties Editor, core modifiers, materials, lighting, and rendering.
   tags:
   - modeling
   - rendering
@@ -36,9 +29,7 @@ entries:
   media: doc
   title: Computer Graphics from scratch
   url: https://gabrielgambetta.com/computer-graphics-from-scratch/00-introduction.html
-  description:
-    en: Teaches how raytracing and rasterization work from first principles without relying on OpenGL or DirectX.
-    zh: 不依赖 OpenGL 或 DirectX，从零讲解光线追踪与光栅化的计算机图形学底层原理。
+  description: Teaches how raytracing and rasterization work from first principles without relying on OpenGL or DirectX.
   repo: https://github.com/ggambetta/computer-graphics-from-scratch
   tags:
   - rendering
@@ -48,18 +39,14 @@ entries:
 - id: tinyraytracer
   title: tinyraytracer
   url: https://github.com/ssloy/tinyraytracer/wiki
-  description:
-    en: Understandable raytracing implementation in 256 lines of bare C++.
-    zh: 仅用 256 行裸 C++ 实现的极简可理解光线追踪器。
+  description: Understandable raytracing implementation in 256 lines of bare C++.
   tags:
   - rendering
   added: '2020-01-20'
 - id: tinyrenderer
   title: tinyrenderer
   url: https://github.com/ssloy/tinyrenderer/wiki
-  description:
-    en: How OpenGL works under the hood via software rendering in 500 lines of C++.
-    zh: 通过 500 行 C++ 软件渲染代码理解 OpenGL 底层工作原理。
+  description: How OpenGL works under the hood via software rendering in 500 lines of C++.
   tags:
   - rendering
   added: '2020-01-20'

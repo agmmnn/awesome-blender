@@ -1,51 +1,39 @@
 id: communities
 emoji: 🌐
-title:
-  en: Communities
-  zh: 社区
+title: Communities
 entries:
 - id: blender-artists
   title: Blender Artists
   url: https://blenderartists.org/
-  description:
-    en: Official home of the Blender community for artwork, WIPs, add-ons, and technical support.
-    zh: Blender 社区大本营，汇集艺术作品、WIP 展示、插件发布与技术求助。
+  description: Official home of the Blender community for artwork, WIPs, add-ons, and technical support.
   tags:
   - community
   added: '2020-01-20'
 - id: blendernation
   title: BlenderNation
   url: https://www.blendernation.com/
-  description:
-    en: Daily Blender news, artwork showcases, add-on spotlights, and tutorials.
-    zh: Blender 每日新闻、作品精选、插件推荐与教程资讯。
+  description: Daily Blender news, artwork showcases, add-on spotlights, and tutorials.
   tags:
   - community
   added: '2020-01-20'
 - id: blender-chat
   title: Blender Chat
   url: https://blender.chat/
-  description:
-    en: Official real-time chat server for Blender artists and developers.
-    zh: 面向艺术家与开发者的官方实时聊天服务器。
+  description: Official real-time chat server for Blender artists and developers.
   tags:
   - community
   added: '2020-01-20'
 - id: blender-discord
   title: Blender Discord
   url: https://discord.gg/blender
-  description:
-    en: Community-managed Discord server for help, feedback, and showcases.
-    zh: 由社区管理的 Discord 服务器，用于交流、反馈与作品展示。
+  description: Community-managed Discord server for help, feedback, and showcases.
   tags:
   - community
   added: '2020-01-20'
 - id: blender-stack-exchange
   title: Blender Stack Exchange
   url: https://blender.stackexchange.com/
-  description:
-    en: Q&A forum for Blender modeling, shading, rigging, and Python scripting.
-    zh: 专注于 Blender 建模、着色、绑定与 Python 脚本的问答社区。
+  description: Q&A forum for Blender modeling, shading, rigging, and Python scripting.
   tags:
   - materials
   - rigging
@@ -54,24 +42,17 @@ entries:
 - id: blender-facebook-group
   title: Blender Facebook Group
   url: https://fb.com/groups/2207257375/
-  description:
-    en: Community Facebook group for sharing Blender renders and questions.
-    zh: 用于分享 Blender 渲染作品与日常问答的 Facebook 社区小组。
+  description: Community Facebook group for sharing Blender renders and questions.
   tags:
   - community
   added: '2020-04-26'
 - id: blender-developers
   kind: collection
-  label:
-    en: Blender Developers
-    zh: Blender 开发者官方资源
+  label: Blender Developers
   links:
   - title: Developer Portal
     url: https://developer.blender.org/
-    title_zh: 开发者门户
   - title: Developer Docs
     url: https://developer.blender.org/docs/
-    title_zh: 开发者文档
   - title: Developer Forum
     url: https://forum.blender.org/
-    title_zh: 开发者论坛

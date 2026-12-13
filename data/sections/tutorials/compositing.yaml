@@ -1,13 +1,10 @@
 id: compositing
 emoji: 📐
-title:
-  en: Compositing
-  zh: 合成
+title: Compositing
 entries:
 - id: compositing-nodes-list
   media: doc
   title: Compositing Nodes List
-  title_zh: 合成节点列表
   url: https://docs.blender.org/manual/en/latest/compositing/index.html#node-types
   tags:
   - compositing
@@ -15,7 +12,6 @@ entries:
 - id: blender-compositing-tutorials-by-ryan-king-art
   media: playlist
   title: Blender Compositing Tutorials by Ryan King Art
-  title_zh: Blender 合成器完整系列教程 - Ryan King Art
   url: https://www.youtube.com/playlist?list=PLQOoUHvRRAN8
   tags:
   - compositing
@@ -23,7 +19,6 @@ entries:
 - id: new-compositor-and-effects-tab-in-blender-53-by-
   media: video
   title: New Compositor and Effects Tab in Blender 5.3! by Ryan King Art
-  title_zh: Blender 5.3 全新合成器与特效标签页详解 - Ryan King Art
   url: https://www.youtube.com/watch?v=wprKPpSoz8s
   tags:
   - compositing
@@ -31,7 +26,6 @@ entries:
 - id: start-compositing-in-blender-50-in-16-minutes-by
   media: video
   title: Start COMPOSITING in Blender 5.0 in 16 Minutes by Pau the Hueman
-  title_zh: 16 分钟上手 Blender 5.0 合成器 - Pau the Hueman
   url: https://www.youtube.com/watch?v=kAWfjBKcgFc
   tags:
   - compositing
@@ -39,7 +33,6 @@ entries:
 - id: compositing-for-complete-beginners-in-blender-by
   media: video
   title: Compositing for Complete Beginners in Blender by Kaizen
-  title_zh: 面向初学者的 Blender 合成基础教程 - Kaizen
   url: https://www.youtube.com/watch?v=PYTXvo29AsY
   tags:
   - compositing

@@ -1,15 +1,11 @@
 id: related-awesome-lists
 emoji: 🔗
-title:
-  en: Related Awesome Lists
-  zh: 相关 Awesome 列表
+title: Related Awesome Lists
 entries:
 - id: 3d-resources
   title: 3D Resources
   url: https://github.com/devanshutak25/3d-resources
-  description:
-    en: Curated CC0 reference hub for 3D, VFX, and game development covering 3,400+ tools, assets, and tutorials.
-    zh: 面向 3D、VFX 和游戏开发的精选 CC0 参考中心，涵盖 3,400 多个工具、资产与教程。
+  description: Curated CC0 reference hub for 3D, VFX, and game development covering 3,400+ tools, assets, and tutorials.
   tags:
   - vfx
   - game-assets
@@ -17,18 +13,14 @@ entries:
 - id: awesome-3d-printing
   title: awesome-3d-printing
   url: https://github.com/ad-si/awesome-3d-printing
-  description:
-    en: Curated list of 3D printing tools, slicers, hardware, and resources.
-    zh: 精选的 3D 打印工具、切片软件、硬件与相关资源列表。
+  description: Curated list of 3D printing tools, slicers, hardware, and resources.
   tags:
   - 3d-printing
   added: '2020-01-20'
 - id: 3d-machine-learning
   title: 3D-Machine-Learning
   url: https://github.com/timzhang642/3D-Machine-Learning
-  description:
-    en: Resource repository for 3D machine learning and neural 3D reconstruction.
-    zh: 3D 机器学习与神经 3D 重建资源索引库。
+  description: Resource repository for 3D machine learning and neural 3D reconstruction.
   tags:
   - photogrammetry
   - ai-generation
@@ -36,9 +28,7 @@ entries:
 - id: photogrammetry-guide
   title: Photogrammetry Guide
   url: https://github.com/mikeroyal/Photogrammetry-Guide
-  description:
-    en: Guide covering photogrammetry applications, libraries, and 3D capture workflows.
-    zh: 涵盖摄影测量应用、开源库与三维重建流程的指南。
+  description: Guide covering photogrammetry applications, libraries, and 3D capture workflows.
   tags:
   - photogrammetry
   - 3d-scanning
@@ -46,9 +36,7 @@ entries:
 - id: awesome-gamedev
   title: Awesome Gamedev
   url: https://github.com/Calinou/awesome-gamedev
-  description:
-    en: Curated list of game development tools, engines, and resources.
-    zh: 精选游戏开发工具、引擎与相关技术资源列表。
+  description: Curated list of game development tools, engines, and resources.
   tags:
   - game-assets
   - game-engine
@@ -56,9 +44,7 @@ entries:
 - id: gamedev-resources
   title: GameDev Resources
   url: https://github.com/Kavex/GameDev-Resources
-  description:
-    en: Curated collection of game development assets, engines, and learning links.
-    zh: 面向游戏开发的精选资产、引擎与学习资源集合。
+  description: Curated collection of game development assets, engines, and learning links.
   tags:
   - game-assets
   - game-engine
@@ -66,15 +52,10 @@ entries:
 - id: awesome-stock-resources
   title: Awesome Stock Resources
   url: https://github.com/neutraltone/awesome-stock-resources
-  description:
-    en: Collection of free stock photography, video, audio, and illustration sites.
-    zh: 免费图库、视频、音频与插画素材网站精选集。
+  description: Collection of free stock photography, video, audio, and illustration sites.
   added: '2020-01-23'
 - id: usage-in-science-academia-and-industry
   title: Usage in Science, Academia, and Industry
-  title_zh: 科研、学术与工业界应用综述
   url: https://github.com/ichlubna/blenderSurvey
-  description:
-    en: Curated survey of Blender usage in science, academia, and industry.
-    zh: 关于 Blender 在科学、学术和工业界应用研究的精选资源列表。
+  description: Curated survey of Blender usage in science, academia, and industry.
   added: '2026-01-22'

@@ -82,6 +82,7 @@ def validate(fix: bool = False, strict_format: bool = True) -> list[str]:
     errors: list[str] = []
     section_validator = _validator("sectionFile")
     category_validator = _validator("categoryFile")
+    i18n_validator = _validator("i18nFile")
 
     index_path = rm.SECTIONS_DIR / "_index.yaml"
     index = rm.load_yaml(index_path)
@@ -92,6 +93,10 @@ def validate(fix: bool = False, strict_format: bool = True) -> list[str]:
 
     ids: Counter[str] = Counter()
     urls: Counter[str] = Counter()
+    valid_section_ids: set[str] = set()
+    valid_category_keys: set[str] = set()
+    valid_group_keys: set[str] = set()
+    valid_entry_ids: set[str] = set()
     files: list[tuple[Path, Any, str]] = []
 
     for sec_id in listed_sections:
@@ -100,6 +105,7 @@ def validate(fix: bool = False, strict_format: bool = True) -> list[str]:
         if not sec_path.exists():
             errors.append(f"{rel(sec_path)}: missing")
             continue
+        valid_section_ids.add(sec_id)
         sec = rm.load_yaml(sec_path)
         files.append((sec_path, sec, "section"))
         errors += _schema_errors(section_validator, sec, sec_path)
@@ -113,6 +119,8 @@ def validate(fix: bool = False, strict_format: bool = True) -> list[str]:
             cat_path = sec_dir / f"{cat_id}.yaml"
             if not cat_path.exists():
                 continue
+            cat_key = f"{sec_id}/{cat_id}"
+            valid_category_keys.add(cat_key)
             cat = rm.load_yaml(cat_path)
             files.append((cat_path, cat, "category"))
             if not strict_format:
@@ -127,18 +135,50 @@ def validate(fix: bool = False, strict_format: bool = True) -> list[str]:
             for node in cat.get("entries", []) or []:
                 if "group" in node:
                     ids[f"group:{node.get('id')}"] += 0  # group ids only need to be unique per category
+                    valid_group_keys.add(f"{cat_key}/{node.get('id')}")
             for entry in rm.iter_entries(cat.get("entries")):
                 ids[entry.get("id")] += 1
-                for lang, text in (entry.get("description") or {}).items():
-                    if BADGE_IN_TEXT_RE.search(text):
-                        errors.append(
-                            f"{rel(cat_path)}: {entry.get('id')}: description.{lang} contains a badge; "
-                            "use the `repo`, `market`, `license` fields instead"
-                        )
+                if entry.get("id"):
+                    valid_entry_ids.add(entry["id"])
+                desc = entry.get("description")
+                if isinstance(desc, str) and BADGE_IN_TEXT_RE.search(desc):
+                    errors.append(
+                        f"{rel(cat_path)}: {entry.get('id')}: description contains a badge; "
+                        "use the `repo`, `market`, `license` fields instead"
+                    )
                 if entry.get("url"):
                     urls[entry["url"]] += 1
             for acc in cat.get("accounts", []) or []:
                 ids[acc.get("id")] += 1
+
+    # Validate i18n translation overlay files in data/i18n/<lang>.yaml
+    for lang in rm.LANGS:
+        if lang == "en":
+            continue
+        i18n_file = rm.i18n_path(lang)
+        if not i18n_file.exists():
+            continue
+        tr = rm.load_yaml(i18n_file) or {}
+        files.append((i18n_file, tr, "i18n"))
+        errors += _schema_errors(i18n_validator, tr, i18n_file)
+        for sec_k in tr.get("sections") or {}:
+            if sec_k not in valid_section_ids:
+                errors.append(f"{rel(i18n_file)}: unknown section id {sec_k!r}")
+        for cat_k in tr.get("categories") or {}:
+            if cat_k not in valid_category_keys:
+                errors.append(f"{rel(i18n_file)}: unknown category id {cat_k!r}")
+        for grp_k in tr.get("groups") or {}:
+            if grp_k not in valid_group_keys:
+                errors.append(f"{rel(i18n_file)}: unknown group id {grp_k!r}")
+        for ent_k, etr in (tr.get("entries") or {}).items():
+            if ent_k not in valid_entry_ids:
+                errors.append(f"{rel(i18n_file)}: unknown entry id {ent_k!r}")
+            desc = (etr or {}).get("description")
+            if isinstance(desc, str) and BADGE_IN_TEXT_RE.search(desc):
+                errors.append(
+                    f"{rel(i18n_file)}: {ent_k}: description contains a badge; "
+                    "use the `repo`, `market`, `license` fields instead"
+                )
 
     # Tags come from the controlled vocabulary; enrichment values need evidence.
     errors += enrich.vocabulary_errors()
@@ -163,6 +203,8 @@ def validate(fix: bool = False, strict_format: bool = True) -> list[str]:
     for path, data, kind in files:
         if kind == "evidence":
             canonical = enrich.dump_evidence(data or {})
+        elif kind == "i18n":
+            canonical = rm.dump_yaml(rm.canonical_i18n(data or {}))
         else:
             canonical = rm.dump_yaml(rm.canonical_section(data) if kind == "section" else rm.canonical_category(data))
         if path.read_text(encoding="utf-8") != canonical:
@@ -234,6 +276,14 @@ def expected_outputs(site_url: str) -> list[tuple[Path, str]]:
         (out.OUTPUT_RECENT_MD, out.build_recent_md(catalog, site_url, readmes["en"])),
         (out.OUTPUT_LLMS_TXT, out.build_llms_txt(catalog, site_url)),
         (out.OUTPUT_LLMS_FULL_TXT, out.build_llms_full_txt(catalog, site_url)),
+    ]
+    outputs += [
+        (
+            out.OUTPUT_I18N_DIR / f"{lang}.json",
+            json.dumps(out.build_web_locale_bundle(catalog, lang), ensure_ascii=False, separators=(",", ":")) + "\n",
+        )
+        for lang in rm.LANGS
+        if lang != "en"
     ]
     outputs.append((SEARCH_LEXICON_JSON, json.dumps(search_lexicon(), ensure_ascii=False, separators=(",", ":")) + "\n"))
     outputs += [

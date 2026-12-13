@@ -1,15 +1,11 @@
 id: mcp-agents-skills
 emoji: 🔌
-title:
-  en: MCP, Agents & Skills
-  zh: MCP、智能体与技能
+title: MCP, Agents & Skills
 entries:
 - id: blendermcp
   title: BlenderMCP
   url: https://github.com/ahujasid/mcp-for-blender
-  description:
-    en: Connects Blender to Claude AI and other MCP clients through the Model Context Protocol for prompt-assisted 3D modeling, scene creation, and manipulation.
-    zh: 通过模型上下文协议 (MCP) 将 Blender 连接到 Claude AI 及其他 MCP 客户端，实现提示词辅助的 3D 建模、场景创建与操控。
+  description: Connects Blender to Claude AI and other MCP clients through the Model Context Protocol for prompt-assisted 3D modeling, scene creation, and manipulation.
   license: gpl
   install: pip
   blender:
@@ -25,9 +21,7 @@ entries:
 - id: fastmcp-for-blender
   title: FastMCP for Blender
   url: https://github.com/sandraschi/blender-mcp
-  description:
-    en: Headless Blender automation server via FastMCP with 41 tools covering mesh, VSE, Grease Pencil, and VRM workflows.
-    zh: 基于 FastMCP 的无头 Blender 自动化服务器，提供覆盖网格、VSE、蜡笔与 VRM 的 41 个工具。
+  description: Headless Blender automation server via FastMCP with 41 tools covering mesh, VSE, Grease Pencil, and VRM workflows.
   license: mit
   install: github-release
   blender:
@@ -44,9 +38,7 @@ entries:
 - id: blender-kiln
   title: blender-kiln
   url: https://github.com/elithril/blender-kiln
-  description:
-    en: A Claude Code plugin that drives Blender through an MCP server to build, texture, optimize, and export game-ready assets from a text brief or a photo.
-    zh: 通过 MCP 服务器驱动 Blender 的 Claude Code 插件，可根据文本简述或照片构建、贴图、优化并导出游戏级资产。
+  description: A Claude Code plugin that drives Blender through an MCP server to build, texture, optimize, and export game-ready assets from a text brief or a photo.
   license: mit
   install: other
   blender:
@@ -64,9 +56,7 @@ entries:
 - id: blender-agent-skills
   title: Blender Agent Skills
   url: https://github.com/EL4CTEO/blender-skills
-  description:
-    en: Professional Blender workflows packaged as Agent Skills for Claude Code, Cursor, Copilot, and Gemini CLI.
-    zh: 面向 Claude Code、Cursor、Copilot 与 Gemini CLI 打包的专业 Blender 智能体技能集。
+  description: Professional Blender workflows packaged as Agent Skills for Claude Code, Cursor, Copilot, and Gemini CLI.
   license: mit
   install: other
   blender:
@@ -83,9 +73,7 @@ entries:
 - id: designos-3d-blender
   title: DESIGN:OS 3D Blender
   url: https://github.com/jangtrinh/design-os-3d-blender
-  description:
-    en: Agent toolkit that lets AI coding agents build models in Blender with a `bpy` knowledge base, an execution contract, and a 3D-print production gate.
-    zh: 让 AI 编程智能体借助 `bpy` 知识库、执行契约和 3D 打印生产门禁在 Blender 中构建模型的智能体工具包。
+  description: Agent toolkit that lets AI coding agents build models in Blender with a `bpy` knowledge base, an execution contract, and a 3D-print production gate.
   install: other
   blender:
     min: '5.2'
@@ -102,9 +90,7 @@ entries:
 - id: anyscene
   title: AnyScene
   url: https://github.com/apekshik/anyscene
-  description:
-    en: Multi-agent pipeline that generates complete, photorealistic 3D Blender scenes from a text prompt, handling prop generation, room layout, atmosphere, and cinematic rendering. [[video demo]](https://x.com/apekshik/status/2116638903923073290)
-    zh: 通过多智能体协作从文本提示词生成完整、逼真的 Blender 3D 场景，涵盖道具生成、房间布局、环境氛围与电影级渲染。[[演示视频]](https://x.com/apekshik/status/2116638903923073290)
+  description: Multi-agent pipeline that generates complete, photorealistic 3D Blender scenes from a text prompt, handling prop generation, room layout, atmosphere, and cinematic rendering. [[video demo]](https://x.com/apekshik/status/2116638903923073290)
   license: mit
   install: other
   blender:
@@ -121,9 +107,7 @@ entries:
 - id: anymachine
   title: AnyMachine
   url: https://github.com/apekshik/anymachine
-  description:
-    en: Agent-driven Blender pipeline that builds articulated, working mechanical rigs (hinges, hydraulics, legs, and multi-part hard-surface assemblies) from references with normalized 0–1 controls and GLB export.
-    zh: 基于智能体的 Blender 管线，从参考图逐部件构建可动机械绑定（铰链、液压、多足与硬表面装配体），提供 0–1 参数化控制与 GLB 导出。
+  description: Agent-driven Blender pipeline that builds articulated, working mechanical rigs (hinges, hydraulics, legs, and multi-part hard-surface assemblies) from references with normalized 0–1 controls and GLB export.
   license: mit
   install: other
   blender:
@@ -141,9 +125,7 @@ entries:
 - id: ai-art-engine
   title: AI Art Engine
   url: https://github.com/Justin-sky/ai-art-engine
-  description:
-    en: Node-based game asset studio with a built-in Blender TCP bridge and 24 dedicated MCP tools for 3D mesh modeling, armature rigging, PBR baking, and glTF/FBX export to Unity, Godot, and Cocos.
-    zh: 基于节点的游戏资产工作室，内置 Blender TCP 桥接与 24 个专用 MCP 工具，支持 3D 网格建模、骨骼绑定、PBR 烘焙以及面向 Unity、Godot 和 Cocos 的 glTF/FBX 导出。
+  description: Node-based game asset studio with a built-in Blender TCP bridge and 24 dedicated MCP tools for 3D mesh modeling, armature rigging, PBR baking, and glTF/FBX export to Unity, Godot, and Cocos.
   license: gpl
   install: standalone
   tags:
@@ -160,9 +142,7 @@ entries:
 - id: construct-for-blender
   title: Construct for Blender
   url: https://github.com/rtmandreyev/construct/tree/main/hosts/blender
-  description:
-    en: Imports constructs written by AI agents (scene JSON, worlds or glTF) with their named parts, joints and assembly, with sidebar controls for build, opening, hologram to solid and finish, and keyframed reveals.
-    zh: 导入由 AI 智能体编写的构建体（场景 JSON、世界或 glTF）及其命名部件、关节与装配结构，并提供侧边栏控件以实现构建、展开、全息到实体完成切换及关键帧展示。
+  description: Imports constructs written by AI agents (scene JSON, worlds or glTF) with their named parts, joints and assembly, with sidebar controls for build, opening, hologram to solid and finish, and keyframed reveals.
   repo: https://github.com/rtmandreyev/construct
   license: gpl
   install: github-release
@@ -181,9 +161,7 @@ entries:
 - id: mixar
   title: Mixar
   url: https://www.mixar.app/
-  description:
-    en: AI-powered 3D suite built as a custom fork of Blender with an integrated chat agent (Mixie), layer-based texture painting, and generative 3D tools.
-    zh: 基于 Blender 定制开发的 AI 3D 创作套件，内置交互式聊天智能体 (Mixie)、图层化纹理绘制与生成式 3D 工具。
+  description: AI-powered 3D suite built as a custom fork of Blender with an integrated chat agent (Mixie), layer-based texture painting, and generative 3D tools.
   repo: https://github.com/Mixar-AI/mixar-app
   license: gpl
   install: standalone
@@ -200,9 +178,7 @@ entries:
 - id: blender-agent-studio
   title: Blender Agent Studio
   url: https://github.com/ifBars/blender-agent-studio
-  description:
-    en: Open-source Blender AI plugin and skill suite for Claude Code and Codex that produces editable `.blend` scenes, Python scripts, and visually reviewed renders locally.
-    zh: 面向 Claude Code 与 Codex 的开源 Blender AI 插件与技能套件，可在本地运行并生成可编辑的 `.blend` 场景、Python 脚本和经视觉审查的渲染图。
+  description: Open-source Blender AI plugin and skill suite for Claude Code and Codex that produces editable `.blend` scenes, Python scripts, and visually reviewed renders locally.
   license: mit
   install: other
   tags:
@@ -218,9 +194,7 @@ entries:
 - id: blender-mcp-bridge
   title: blender-mcp-bridge
   url: https://github.com/seehiong/blender-mcp-bridge
-  description:
-    en: MCP bridge with 93 tools for Blender modeling, sculpting, architecture/MEP, materials, and 3D-print prep, plus a visual record/replay session editor.
-    zh: 提供 93 个 Blender 建模、雕刻、建筑/MEP、材质与 3D 打印准备工具的 MCP 桥接插件，并内置可视化录制/回放会话编辑器。
+  description: MCP bridge with 93 tools for Blender modeling, sculpting, architecture/MEP, materials, and 3D-print prep, plus a visual record/replay session editor.
   license: mit
   install: pip
   blender:
@@ -237,9 +211,7 @@ entries:
 - id: bpy-dev-blender-mcp
   title: bpy-dev/blender-mcp
   url: https://github.com/bpy-dev/blender-mcp
-  description:
-    en: Enhanced Blender MCP distribution offering standalone `bpy` execution, runtime API documentation lookup, and benchmark tooling.
-    zh: 增强型 Blender MCP 发行版，提供独立 `bpy` 执行、运行时 API 文档检索及基准测试工具。
+  description: Enhanced Blender MCP distribution offering standalone `bpy` execution, runtime API documentation lookup, and benchmark tooling.
   license: gpl
   install: other
   blender:
@@ -255,9 +227,7 @@ entries:
 - id: blender-assembly-skill
   title: Blender Assembly Skill
   url: https://github.com/ProfRino/Blender-MCP-Assembly-Skill
-  description:
-    en: Geometry-planning agent skill for Blender MCP workflows that verifies connections, primitive scaling, rotations, and object overlaps to prevent common AI modeling errors.
-    zh: 专为 Blender MCP 工作流打造的几何装配规划智能体技能，可校验连接关系、基本体缩放、旋转和重叠问题以减少 AI 建模错误。
+  description: Geometry-planning agent skill for Blender MCP workflows that verifies connections, primitive scaling, rotations, and object overlaps to prevent common AI modeling errors.
   install: other
   tags:
   - modeling
@@ -266,9 +236,7 @@ entries:
 - id: dcc-mcp-blender
   title: dcc-mcp-blender
   url: https://github.com/dcc-mcp/dcc-mcp-blender
-  description:
-    en: Typed Blender MCP add-on in the multi-DCC `dcc-mcp` ecosystem enabling AI agents to model, edit UVs, rig, build materials, and render scenes.
-    zh: 隶属多 DCC 生态 `dcc-mcp` 的强类型 Blender MCP 插件，支持 AI 智能体完成建模、UV 编辑、绑定、材质构建和渲染。
+  description: Typed Blender MCP add-on in the multi-DCC `dcc-mcp` ecosystem enabling AI agents to model, edit UVs, rig, build materials, and render scenes.
   license: mit
   install: github-release
   blender:
@@ -288,9 +256,7 @@ entries:
 - id: sculta
   title: Sculta
   url: https://github.com/wrong-nebula/sculta
-  description:
-    en: Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender.
-    zh: 面向 AI 智能体的轻量级纯 Rust 无头 B-rep 3D 建模引擎、CLI 与 MCP 服务器，可作为无头 Blender 的独立替代或互补工具。
+  description: Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender.
   license: gpl
   install: standalone
   tags:
@@ -305,9 +271,7 @@ entries:
 - id: wrongsystems
   title: wrong.systems
   url: https://wrong.systems/
-  description:
-    en: Agent-ready open-source 3D stack with a unified MCP server and `llms.txt` to drive six lightweight Rust/WASM engines (CAD, mesh repair/UVs, rigging, path tracing, terrain, 2D vector).
-    zh: 面向 AI 智能体的开源 3D 技术栈，提供统一 MCP 服务器与 `llms.txt`，可驱动六个轻量级 Rust/WASM 引擎（CAD、网格修复/UV、绑定、路径追踪、地形、2D 矢量）。
+  description: Agent-ready open-source 3D stack with a unified MCP server and `llms.txt` to drive six lightweight Rust/WASM engines (CAD, mesh repair/UVs, rigging, path tracing, terrain, 2D vector).
   install: standalone
   tags:
   - cad

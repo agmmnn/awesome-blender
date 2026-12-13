@@ -505,7 +505,7 @@ export function search(
   const top = results.slice(0, limit);
   const confident = concepts.length
     ? (top[0]?.coverage ?? 0) >= CONFIDENT_COVERAGE
-    : top.length > 0;
+    : query.trim().length === 0 && top.length > 0;
   return {
     results: top,
     confident,

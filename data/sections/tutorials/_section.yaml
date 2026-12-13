@@ -1,8 +1,6 @@
 id: tutorials
 emoji: 🎓
-title:
-  en: Tutorials
-  zh: 教程
+title: Tutorials
 before: |-
   <!-- Contributing Guidelines for Tutorials:
   - The added video must have information appropriate to the category.

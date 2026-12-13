@@ -1,20 +1,14 @@
 id: pipeline-i-o-3d-scanning
 emoji: 📦
-title:
-  en: Pipeline, I/O & 3D Scanning
-  zh: 管线、导入导出与 3D 扫描
+title: Pipeline, I/O & 3D Scanning
 entries:
 - id: import-software-bridges
-  group:
-    en: Import & Software Bridges
-    zh: 导入与软件桥接
+  group: Import & Software Bridges
   entries:
   - id: vrm-add-on-for-blender
     title: VRM Add-on for Blender
     url: https://extensions.blender.org/add-ons/vrm/
-    description:
-      en: Adds VRM humanoid avatar import, export, shading, and rigging capabilities to Blender.
-      zh: 为 Blender 添加 VRM 人形虚拟形象导入、导出、材质和绑定功能。
+    description: Adds VRM humanoid avatar import, export, shading, and rigging capabilities to Blender.
     repo: https://github.com/saturday06/VRM-Addon-for-Blender
     license: mit
     install: extensions
@@ -29,9 +23,7 @@ entries:
   - id: sketchfab-blender-addon
     title: Sketchfab Blender Addon
     url: https://github.com/sketchfab/blender-plugin
-    description:
-      en: Browse, import, and upload 3D models directly between Sketchfab and Blender.
-      zh: 在 Blender 与 Sketchfab 之间直接浏览、导入和上传 3D 模型。
+    description: Browse, import, and upload 3D models directly between Sketchfab and Blender.
     install: github-release
     tags:
     - import-export
@@ -41,9 +33,7 @@ entries:
   - id: substance-3d-add-on-for-blender-by-adobe
     title: Substance 3D add-on for Blender by Adobe
     url: https://substance3d.adobe.com/magazine/the-substance-3d-add-on-for-blender-is-here/
-    description:
-      en: Load and tweak parametric Substance `.sbsar` materials directly inside Blender.
-      zh: 在 Blender 中直接加载并调整参数化 Substance `.sbsar` 材质。
+    description: Load and tweak parametric Substance `.sbsar` materials directly inside Blender.
     tags:
     - procedural
     - texturing
@@ -52,9 +42,7 @@ entries:
   - id: daz-to-blender-bridge
     title: Daz to Blender Bridge
     url: https://www.daz3d.com/daz-to-blender-bridge
-    description:
-      en: Transfers Genesis characters and rigs from Daz Studio directly into Blender.
-      zh: 将 Daz Studio 中的 Genesis 角色与绑定直接传输至 Blender。
+    description: Transfers Genesis characters and rigs from Daz Studio directly into Blender.
     install: other
     blender:
       min: '2.80'
@@ -67,9 +55,7 @@ entries:
   - id: libsm64-blender
     title: LibSM64-Blender
     url: https://github.com/libsm64/libsm64-blender
-    description:
-      en: Integrates `libsm64` physics and Mario 64 character workflows into Blender.
-      zh: 将 `libsm64` 物理与《超级马里奥 64》角色工作流集成至 Blender。
+    description: Integrates `libsm64` physics and Mario 64 character workflows into Blender.
     install: github-release
     blender:
       min: '2.80'
@@ -81,9 +67,7 @@ entries:
   - id: openskp-import-export
     title: OpenSKP Import/Export
     url: https://extensions.blender.org/add-ons/openskp-import-export/
-    description:
-      en: Imports and exports SketchUp `.skp` files without SketchUp or Trimble's SDK, placing repeated components as collection instances.
-      zh: 无需安装 SketchUp 或 Trimble SDK 即可导入/导出 SketchUp `.skp` 文件，并将重复组件放置为集合实例。
+    description: Imports and exports SketchUp `.skp` files without SketchUp or Trimble's SDK, placing repeated components as collection instances.
     repo: https://github.com/iamahsanmehmood/blender-openskp
     license: gpl
     install: extensions
@@ -96,9 +80,7 @@ entries:
     added: '2026-11-26'
   - id: format-importers
     kind: collection
-    label:
-      en: Format Importers
-      zh: 格式导入器
+    label: Format Importers
     links:
     - title: Daz Importer
       url: https://bitbucket.org/Diffeomorphic/import_daz
@@ -107,16 +89,12 @@ entries:
     - title: XPS/XNALara
       url: https://github.com/johnzero7/XNALaraMesh
 - id: export-format-converters
-  group:
-    en: Export & Format Converters
-    zh: 导出与格式转换
+  group: Export & Format Converters
   entries:
   - id: export-paper-model-from-blender
     title: Export Paper Model from Blender
     url: https://extensions.blender.org/add-ons/export-paper-model/
-    description:
-      en: Unfolds 3D meshes into printable SVG/PDF papercraft patterns. [[docs]](https://addam.github.io/Export-Paper-Model-from-Blender/)
-      zh: 将 3D 网格展开为可打印的 SVG/PDF 纸模图纸。[[文档]](https://addam.github.io/Export-Paper-Model-from-Blender/)
+    description: Unfolds 3D meshes into printable SVG/PDF papercraft patterns. [[docs]](https://addam.github.io/Export-Paper-Model-from-Blender/)
     repo: https://github.com/addam/Export-Paper-Model-from-Blender
     license: gpl
     install: extensions
@@ -130,9 +108,7 @@ entries:
   - id: batex
     title: Batex
     url: https://github.com/jayanam/batex
-    description:
-      en: Batch-exports selected objects as FBX compatible with Unity's coordinate and scaling system.
-      zh: 批量将所选物体导出为兼容 Unity 坐标系与缩放系统的 FBX 文件。
+    description: Batch-exports selected objects as FBX compatible with Unity's coordinate and scaling system.
     license: gpl
     install: zip
     blender:
@@ -145,9 +121,7 @@ entries:
   - id: export-object-dimensions
     title: Export Object Dimensions
     url: https://extensions.blender.org/add-ons/export-object-dimensions/
-    description:
-      en: Exports width, height, depth, and volume of selected objects to TXT, CSV, or JSON with unit conversion.
-      zh: 将所选物体的宽度、高度、深度和体积导出为 TXT、CSV 或 JSON，支持自定义标签与单位换算。
+    description: Exports width, height, depth, and volume of selected objects to TXT, CSV, or JSON with unit conversion.
     repo: https://github.com/rafaeloliveiraz/blender-dimexport
     license: gpl
     install: extensions
@@ -160,9 +134,7 @@ entries:
     added: '2026-10-31'
   - id: format-exporters
     kind: collection
-    label:
-      en: Format Exporters
-      zh: 格式导出器
+    label: Format Exporters
     links:
     - title: Bezier2SVG
       url: https://leomoon.com/store/plugins/leomoon-bezier2svg/
@@ -171,16 +143,12 @@ entries:
     - title: X-Ray Engine
       url: https://github.com/PavelBlend/blender-xray
 - id: photogrammetry-gaussian-splatting
-  group:
-    en: Photogrammetry & Gaussian Splatting
-    zh: 摄影测量与高斯泼溅 (3DGS)
+  group: Photogrammetry & Gaussian Splatting
   entries:
   - id: 3dgs-render-by-kiri-engine
     title: 3DGS Render by KIRI Engine
     url: https://github.com/Kiri-Innovation/3dgs-render-blender-addon
-    description:
-      en: Open-source add-on for importing, editing, deforming, and rendering 3D Gaussian Splatting (`.ply`) scenes directly inside Blender.
-      zh: 开源插件，支持在 Blender 中直接导入、编辑、变形和渲染 3D 高斯泼溅（3DGS `.ply`）场景。
+    description: Open-source add-on for importing, editing, deforming, and rendering 3D Gaussian Splatting (`.ply`) scenes directly inside Blender.
     license: gpl
     install: github-release
     blender:
@@ -193,9 +161,7 @@ entries:
   - id: gauss-cannon
     title: Gauss Cannon
     url: https://github.com/warpgatelabs/gauss-cannon
-    description:
-      en: Utilities for generating and managing 3D Gaussian Splats directly from Blender scenes.
-      zh: 直接从 Blender 场景生成与管理 3D 高斯泼溅 (3DGS) 的工具套件。
+    description: Utilities for generating and managing 3D Gaussian Splats directly from Blender scenes.
     license: gpl
     install: github-release
     blender:
@@ -208,9 +174,7 @@ entries:
   - id: gaussian-splat-to-nodes
     title: Gaussian Splat to Nodes
     url: https://github.com/gokayfem/gaussian-splat-to-blender-nodes
-    description:
-      en: Toolkit for reconstructing 3D Gaussian Splats as editable Geometry Nodes meshes and shader setups in Blender.
-      zh: 将 3D 高斯泼溅重构为可编辑的几何节点网格与着色器设置的工具包。
+    description: Toolkit for reconstructing 3D Gaussian Splats as editable Geometry Nodes meshes and shader setups in Blender.
     license: mit
     install: other
     blender:
@@ -228,9 +192,7 @@ entries:
   - id: photogrammetry-importer
     title: Photogrammetry Importer
     url: https://github.com/SBCV/Blender-Addon-Photogrammetry-Importer
-    description:
-      en: Imports reconstruction outputs from COLMAP, Meshroom, OpenMVG, and VisualSFM into Blender.
-      zh: 将 COLMAP、Meshroom、OpenMVG 和 VisualSFM 等摄影测量重建结果导入 Blender。
+    description: Imports reconstruction outputs from COLMAP, Meshroom, OpenMVG, and VisualSFM into Blender.
     license: mit
     blender:
       min: '5.0'
@@ -243,9 +205,7 @@ entries:
   - id: blenderkitti
     title: blender_kitti
     url: https://github.com/risteon/blender_kitti
-    description:
-      en: Renders large LiDAR point clouds and voxel grids in Blender.
-      zh: 在 Blender 中渲染大型 LiDAR 点云与体素网格。
+    description: Renders large LiDAR point clouds and voxel grids in Blender.
     install: pip
     blender:
       min: '4.5'
@@ -260,16 +220,12 @@ entries:
       headless: true
     added: '2020-03-20'
 - id: geographic-maps
-  group:
-    en: Geographic & Maps
-    zh: 地理与地图
+  group: Geographic & Maps
   entries:
   - id: blendergis
     title: BlenderGIS
     url: https://github.com/domlysz/BlenderGIS
-    description:
-      en: Bridges Blender with geographic data (shapefiles, DEM elevation, satellite imagery, and OpenStreetMap).
-      zh: 在 Blender 与地理空间数据（Shapefile、DEM 高程图、卫星影像与 OpenStreetMap）之间架起桥梁。
+    description: Bridges Blender with geographic data (shapefiles, DEM elevation, satellite imagery, and OpenStreetMap).
     license: gpl
     install: github-release
     blender:
@@ -283,9 +239,7 @@ entries:
   - id: maps-models-importer
     title: Maps Models Importer
     url: https://github.com/eliemichel/MapsModelsImporter
-    description:
-      en: Imports 3D city captures from Google Maps into Blender. [[more info]](https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps)
-      zh: 从 Google Maps 导入 3D 城市网格模型至 Blender。[更多信息](https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps)
+    description: Imports 3D city captures from Google Maps into Blender. [[more info]](https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps)
     license: gpl
     install: github-release
     blender:
@@ -299,9 +253,7 @@ entries:
   - id: blender-osm
     title: blender-osm
     url: https://gumroad.com/l/blender-osm
-    description:
-      en: One-click download and import of OpenStreetMap buildings and terrain for Blender.
-      zh: 一键下载并导入 OpenStreetMap 建筑与地形数据。
+    description: One-click download and import of OpenStreetMap buildings and terrain for Blender.
     tags:
     - architecture
     - terrain
@@ -311,9 +263,7 @@ entries:
   - id: ogc-3d-tiles-streaming
     title: OGC 3D Tiles Streaming
     url: https://blender-3dtiles.iconem.com/
-    description:
-      en: 'Streams OGC 3D Tiles into Blender with level of detail, for the viewport and renders: Google Photorealistic 3D Tiles, Cesium ion, photogrammetry meshes, point clouds and Gaussian splats.'
-      zh: 在视口和渲染中按 LOD 流式加载 OGC 3D Tiles，支持 Google Photorealistic 3D Tiles、Cesium ion、摄影测量网格、点云与 3D 高斯溅射。
+    description: 'Streams OGC 3D Tiles into Blender with level of detail, for the viewport and renders: Google Photorealistic 3D Tiles, Cesium ion, photogrammetry meshes, point clouds and Gaussian splats.'
     repo: https://github.com/Iconem/blender_ogc3dtiles
     license: mit
     install: github-release
@@ -326,16 +276,12 @@ entries:
     - gis
     added: '2026-11-27'
 - id: web-xr-collaboration
-  group:
-    en: Web, XR & Collaboration
-    zh: Web、XR 与实时协作
+  group: Web, XR & Collaboration
   entries:
   - id: needle-engine
     title: Needle Engine
     url: https://engine.needle.tools/docs/blender/
-    description:
-      en: Creates interactive, lightweight Three.js / WebXR web applications directly inside Blender.
-      zh: 直接在 Blender 中创建高交互性、轻量的 Three.js / WebXR 网页应用。
+    description: Creates interactive, lightweight Three.js / WebXR web applications directly inside Blender.
     install: zip
     tags:
     - import-export
@@ -348,9 +294,7 @@ entries:
   - id: verge3d
     title: Verge3D
     url: https://www.soft8soft.com/get-verge3d/
-    description:
-      en: Toolkit for creating interactive 3D web experiences and product configurators from Blender scenes.
-      zh: 将 Blender 场景转化为交互式 3D Web 体验与产品配置器的工具套件。
+    description: Toolkit for creating interactive 3D web experiences and product configurators from Blender scenes.
     install: zip
     blender:
       min: '4.5'
@@ -363,9 +307,7 @@ entries:
   - id: multi-user
     title: Multi-user
     url: https://extensions.blender.org/add-ons/multi-user/
-    description:
-      en: Enables real-time multi-user collaborative scene editing inside Blender. [[thread]](https://blenderartists.org/t/multi-user/1187118)
-      zh: 在 Blender 内实现多用户实时协同场景编辑。[[帖子]](https://blenderartists.org/t/multi-user/1187118)
+    description: Enables real-time multi-user collaborative scene editing inside Blender. [[thread]](https://blenderartists.org/t/multi-user/1187118)
     repo: https://gitlab.com/slumber/multi-user
     license: gpl
     install: extensions

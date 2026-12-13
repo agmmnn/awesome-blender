@@ -1,13 +1,10 @@
 id: modeling
 emoji: 🗿
-title:
-  en: Modeling
-  zh: 建模
+title: Modeling
 entries:
 - id: modeling-manual
   media: doc
   title: Modeling Manual
-  title_zh: 建模手册
   url: https://docs.blender.org/manual/en/latest/modeling/index.html
   tags:
   - modeling
@@ -15,7 +12,6 @@ entries:
 - id: blender-mesh-modeling-fundamentals-by-cg-cookie
   media: playlist
   title: Blender Mesh Modeling Fundamentals by CG Cookie
-  title_zh: Blender 网格建模基础完整课程 - CG Cookie
   url: https://www.youtube.com/playlist?list=PL3GeP3YLZn5hcjK8AtK-oyqd0nYYb5ZDX
   tags:
   - modeling
@@ -23,7 +19,6 @@ entries:
 - id: get-good-blender-modeling-exercises-by-grant-abb
   media: playlist
   title: Get Good @ Blender - Modeling Exercises by Grant Abbitt
-  title_zh: Get Good @ Blender - 建模实战练习 - Grant Abbitt
   url: https://www.youtube.com/playlist?list=PLn3ukorJv4vvv3ZpWJYvV5Tmvo7ISO-NN
   tags:
   - modeling
@@ -31,21 +26,17 @@ entries:
 - id: all-50-modifiers-in-blender-explained-in-30-minu
   media: video
   title: All 50+ Modifiers in Blender Explained in 30 Minutes by Daniel Krafft
-  title_zh: 30 分钟讲完 Blender 50+ 个修改器 - Daniel Krafft
   url: https://www.youtube.com/watch?v=8BQYAwDW6IE
   tags:
   - modeling
   - procedural
   added: '2020-04-26'
 - id: sculpting
-  group:
-    en: Sculpting
-    zh: 雕刻
+  group: Sculpting
   entries:
   - id: yansculpts-channel
     media: channel
     title: YanSculpts' Channel
-    title_zh: YanSculpts 频道
     url: https://www.youtube.com/channel/UCfjswDVU0XHyBN7UFG0Mi5Q/videos
     tags:
     - sculpting
@@ -56,7 +47,6 @@ entries:
   - id: julien-kaspars-channel
     media: channel
     title: Julien Kaspar's Channel
-    title_zh: Julien Kaspar 频道
     url: https://www.youtube.com/@JulienKaspart/videos
     tags:
     - modeling
@@ -68,7 +58,6 @@ entries:
   - id: introduction-to-sculpting-in-blender-sculpting-e
     media: video
     title: Introduction to Sculpting in Blender - Sculpting Essentials by FlippedNormals
-    title_zh: Blender 雕刻入门基础 - FlippedNormals
     url: https://www.youtube.com/watch?v=A-Wq8K8icpQ
     tags:
     - sculpting
@@ -76,7 +65,6 @@ entries:
   - id: the-speed-sculpting-guide-learn-from-limitation-
     media: video
     title: The Speed Sculpting Guide - Learn from Limitation by Blender
-    title_zh: 快速雕刻指南：在限制中学习 - Blender 官方
     url: https://www.youtube.com/watch?v=qnYA9kbPeLs
     tags:
     - sculpting
@@ -84,20 +72,16 @@ entries:
   - id: sculpting-in-blender-beginners-detailed-guide-ev
     media: video
     title: Sculpting in Blender - Beginners Detailed Guide - Every Brush by Grant Abbitt
-    title_zh: Blender 雕刻初学者全笔刷详解 - Grant Abbitt
     url: https://www.youtube.com/watch?v=L3XtAFUWNuk
     tags:
     - sculpting
     added: '2020-01-20'
 - id: character-modeling
-  group:
-    en: Character Modeling
-    zh: 角色建模
+  group: Character Modeling
   entries:
   - id: stylized-character-workflow-with-blender
     media: video
     title: Stylized Character Workflow with Blender
-    title_zh: Blender 风格化角色制作工作流
     url: https://www.youtube.com/watch?v=f-mx-Jfx9lA
     tags:
     - modeling
@@ -107,21 +91,17 @@ entries:
   - id: modeling-a-character-basemesh-in-blender
     media: video
     title: Modeling a Character BaseMesh in Blender
-    title_zh: 在 Blender 中建模角色基础网格
     url: https://www.youtube.com/watch?v=WlaMfIgS2ns
     tags:
     - modeling
     - character-creation
     added: '2020-01-20'
 - id: hard-surface
-  group:
-    en: Hard Surface
-    zh: 硬表面
+  group: Hard Surface
   entries:
   - id: hard-surface-modeling-in-blender-by-gleb-alexand
     media: playlist
     title: Hard-surface Modeling in Blender by Gleb Alexandrov
-    title_zh: Blender 硬表面建模系列 - Gleb Alexandrov
     url: https://www.youtube.com/playlist?list=PL2aDImegRwZHQsA5_N4DpaOQmUXaIsBdN
     tags:
     - modeling

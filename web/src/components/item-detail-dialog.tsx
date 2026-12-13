@@ -20,40 +20,25 @@ import {
 } from "@/components/directory-card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import type { DirectoryItem, Locale } from "@/lib/catalog";
+import {
+  getItemCategoryTitle,
+  getItemDescription,
+  getItemSecondaryLinkLabel,
+  getItemSectionTitle,
+  getItemSubgroupTitle,
+  getItemTitle,
+  type DirectoryItem,
+  type Locale,
+  type LocaleBundle,
+} from "@/lib/catalog";
+import { getCopy } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
-
-const LICENSE_DESCRIPTIONS: Record<string, { en: string; zh: string }> = {
-  gpl: {
-    en: "GPL — GNU General Public License (Free & Open Source)",
-    zh: "GPL — GNU 通用公共许可证（免费开源）",
-  },
-  mit: {
-    en: "MIT — Permissive Open Source License",
-    zh: "MIT — 宽松开源许可证",
-  },
-  zero: {
-    en: "CC0 — Creative Commons Zero (Public Domain)",
-    zh: "CC0 — 知识共享零（公共领域）",
-  },
-  cc: {
-    en: "CC — Creative Commons License",
-    zh: "CC — 知识共享许可证",
-  },
-  by: {
-    en: "CC-BY — Creative Commons Attribution",
-    zh: "CC-BY — 知识共享署名许可证",
-  },
-  nc: {
-    en: "CC-NC — Creative Commons Non-Commercial",
-    zh: "CC-NC — 知识共享非商业性使用",
-  },
-};
 
 interface ItemDetailDialogProps {
   dialogRef: React.RefObject<HTMLDialogElement | null>;
   item: DirectoryItem | null;
   lang: Locale;
+  localeBundle: LocaleBundle | null;
   isStarred: boolean;
   currentIndex?: number;
   totalCount?: number;
@@ -72,6 +57,7 @@ export function ItemDetailDialog({
   dialogRef,
   item,
   lang,
+  localeBundle,
   isStarred,
   currentIndex,
   totalCount,
@@ -82,12 +68,12 @@ export function ItemDetailDialog({
   onSelectCategory,
 }: ItemDetailDialogProps) {
   const [copied, setCopied] = React.useState(false);
+  const copy = getCopy(lang);
 
   React.useEffect(() => {
     setCopied(false);
   }, [item?.id]);
 
-  // Open modal automatically when item is set (works on initial lazy mount & hash load)
   React.useEffect(() => {
     const dialog = dialogRef.current;
     if (item && dialog && !dialog.open) {
@@ -96,7 +82,6 @@ export function ItemDetailDialog({
     }
   }, [dialogRef, item]);
 
-  // Keyboard ArrowLeft / ArrowRight navigation while dialog is open
   React.useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       const dialog = dialogRef.current;
@@ -125,7 +110,6 @@ export function ItemDetailDialog({
     });
   }, [item]);
 
-  // Fallback for browsers without native <dialog closedby="any"> support
   React.useEffect(() => {
     const dialog = dialogRef.current;
     if (!dialog) return;
@@ -159,16 +143,11 @@ export function ItemDetailDialog({
     };
   }, [dialogRef]);
 
-  const title = item ? item.title[lang] || item.title.en : "";
-  const description = item ? item.description[lang] || item.description.en : "";
-  const sectionName = item
-    ? item.sectionTitle[lang] || item.sectionTitle.en
-    : "";
-  const categoryName = item
-    ? item.categoryTitle[lang] || item.categoryTitle.en
-    : "";
-  const subgroupName =
-    item?.subgroup ? item.subgroup[lang] || item.subgroup.en : null;
+  const title = item ? getItemTitle(item, localeBundle) : "";
+  const description = item ? getItemDescription(item, localeBundle) : "";
+  const sectionName = item ? getItemSectionTitle(item, localeBundle) : "";
+  const categoryName = item ? getItemCategoryTitle(item, localeBundle) : "";
+  const subgroupName = item ? getItemSubgroupTitle(item, localeBundle) : null;
 
   const githubUrl = item?.githubRepo
     ? `https://github.com/${item.githubRepo}`
@@ -182,6 +161,7 @@ export function ItemDetailDialog({
   const updatedInfo = item
     ? formatUpdatedInfo(item.githubPushedAt, lang)
     : null;
+  const addedLabel = item?.addedAt ? formatAddedDate(item.addedAt, lang) : null;
   const hasPrev =
     typeof currentIndex === "number" && currentIndex > 0 && Boolean(onPrev);
   const hasNext =
@@ -201,7 +181,6 @@ export function ItemDetailDialog({
     >
       {item && (
         <>
-          {/* Header */}
           <div className="flex items-start justify-between gap-3 border-b border-border px-5 py-4">
             <div className="min-w-0 flex-1 space-y-1">
               <div className="flex items-center gap-2 flex-wrap">
@@ -225,13 +204,7 @@ export function ItemDetailDialog({
                       : "text-foreground/75"
                   )}
                 >
-                  {item.isPaid
-                    ? lang === "zh"
-                      ? "付费商业 (Paid)"
-                      : "Paid / Commercial"
-                    : lang === "zh"
-                      ? "免费 (Free)"
-                      : "Free"}
+                  {item.isPaid ? copy.paidBadgeFull : copy.freeBadgeFull}
                 </Badge>
                 {item.githubStars !== null && (
                   <Badge
@@ -252,13 +225,14 @@ export function ItemDetailDialog({
                   >
                     <Calendar className="size-3" />
                     <span>
-                      {lang === "zh"
-                        ? `${updatedInfo.monthYear} (${updatedInfo.relativeLabel})`
-                        : `Updated ${updatedInfo.monthYear} (${updatedInfo.relativeLabel})`}
+                      {copy.updatedBadge(
+                        updatedInfo.monthYear,
+                        updatedInfo.relativeLabel
+                      )}
                     </span>
                   </Badge>
                 )}
-                {item.addedAt && (
+                {addedLabel && (
                   <Badge
                     variant="outline"
                     className={cn(
@@ -268,9 +242,7 @@ export function ItemDetailDialog({
                         : "text-muted-foreground"
                     )}
                   >
-                    {lang === "zh"
-                      ? `收录于 ${formatAddedDate(item.addedAt, lang)}`
-                      : `Added ${formatAddedDate(item.addedAt, lang)}`}
+                    {copy.addedShort(addedLabel)}
                   </Badge>
                 )}
               </div>
@@ -312,7 +284,6 @@ export function ItemDetailDialog({
             </div>
 
             <div className="flex items-center gap-1 shrink-0">
-              {/* Prev / Next Card Navigation */}
               {(onPrev || onNext) && (
                 <div className="inline-flex items-center rounded-md border border-input bg-background mr-1">
                   <Button
@@ -321,10 +292,8 @@ export function ItemDetailDialog({
                     size="icon-sm"
                     disabled={!hasPrev}
                     onClick={onPrev}
-                    title={
-                      lang === "zh" ? "上一个项目 (←)" : "Previous item (←)"
-                    }
-                    aria-label="Previous item"
+                    title={copy.prevItem}
+                    aria-label={copy.prevItem}
                     className="size-7 rounded-r-none"
                   >
                     <ChevronLeft className="size-3.5" />
@@ -341,8 +310,8 @@ export function ItemDetailDialog({
                     size="icon-sm"
                     disabled={!hasNext}
                     onClick={onNext}
-                    title={lang === "zh" ? "下一个项目 (→)" : "Next item (→)"}
-                    aria-label="Next item"
+                    title={copy.nextItem}
+                    aria-label={copy.nextItem}
                     className="size-7 rounded-l-none"
                   >
                     <ChevronRight className="size-3.5" />
@@ -356,15 +325,9 @@ export function ItemDetailDialog({
                 size="icon-sm"
                 onClick={handleCopyLink}
                 title={
-                  copied
-                    ? lang === "zh"
-                      ? "链接已复制！"
-                      : "Link copied!"
-                    : lang === "zh"
-                      ? `复制分享链接 (#${item.slug})`
-                      : `Copy shareable link (#${item.slug})`
+                  copied ? copy.copiedExclaim : copy.copyShareLink(item.slug)
                 }
-                aria-label="Copy shareable link"
+                aria-label={copy.copyLink}
               >
                 {copied ? (
                   <Check className="size-3.5 text-emerald-500" />
@@ -379,8 +342,8 @@ export function ItemDetailDialog({
                 size="icon-sm"
                 onClick={() => onToggleStar(item.id)}
                 aria-pressed={isStarred}
-                title={isStarred ? "Remove from Saved" : "Save to Stack"}
-                aria-label={isStarred ? "Remove from Saved" : "Save to Stack"}
+                title={isStarred ? copy.removeFromSaved : copy.saveToStack}
+                aria-label={isStarred ? copy.removeFromSaved : copy.saveToStack}
               >
                 <Bookmark
                   className={cn("size-3.5", isStarred && "fill-current")}
@@ -392,7 +355,7 @@ export function ItemDetailDialog({
                   type="submit"
                   variant="ghost"
                   size="icon-sm"
-                  aria-label="Close detail dialog"
+                  aria-label={copy.close}
                   autoFocus
                 >
                   <X className="size-4" />
@@ -401,7 +364,6 @@ export function ItemDetailDialog({
             </div>
           </div>
 
-          {/* Body */}
           <div className="flex-1 overflow-y-auto px-5 py-4 space-y-4">
             {item.previewImageUrl && (
               <div className="overflow-hidden rounded-lg border border-border/70 bg-muted/35">
@@ -414,17 +376,15 @@ export function ItemDetailDialog({
               </div>
             )}
 
-            {/* Full Un-truncated Description */}
             <div className="space-y-1.5">
               <h3 className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
-                {lang === "zh" ? "简介与说明" : "Description"}
+                {copy.descriptionHeading}
               </h3>
               <p className="text-sm leading-relaxed text-foreground">
                 {description}
               </p>
             </div>
 
-            {/* Metadata & Licenses */}
             {(item.licenses.length > 0 ||
               extensionLink ||
               githubUrl ||
@@ -435,14 +395,12 @@ export function ItemDetailDialog({
                     <Scale className="size-4 text-muted-foreground shrink-0 mt-0.5" />
                     <div className="space-y-1">
                       <span className="font-medium text-foreground">
-                        {lang === "zh" ? "开源与使用协议：" : "License:"}
+                        {copy.licenseHeading}
                       </span>
                       <div className="flex flex-wrap gap-1.5">
                         {item.licenses.map((lic) => (
                           <Badge key={lic} variant="outline" className="text-xs">
-                            {LICENSE_DESCRIPTIONS[lic]
-                              ? LICENSE_DESCRIPTIONS[lic][lang]
-                              : lic.toUpperCase()}
+                            {copy.licenseLong[lic] ?? lic.toUpperCase()}
                           </Badge>
                         ))}
                       </div>
@@ -450,10 +408,9 @@ export function ItemDetailDialog({
                   </div>
                 )}
 
-                {/* Platform & Secondary Links */}
                 <div className="space-y-1.5">
                   <span className="text-xs font-medium text-muted-foreground">
-                    {lang === "zh" ? "相关链接与平台：" : "Links & Platforms:"}
+                    {copy.linksHeading}
                   </span>
                   <div className="flex flex-wrap gap-2">
                     {extensionLink && (
@@ -491,12 +448,11 @@ export function ItemDetailDialog({
                       </Button>
                     )}
 
-                    {item.secondaryLinks
-                      .filter(
-                        (l) =>
-                          l.url !== extensionLink && l.url !== githubUrl
-                      )
-                      .map((l, idx) => (
+                    {item.secondaryLinks.map((l, idx) => {
+                      if (l.url === extensionLink || l.url === githubUrl) {
+                        return null;
+                      }
+                      return (
                         <Button
                           key={`${l.url}-${idx}`}
                           asChild
@@ -508,23 +464,29 @@ export function ItemDetailDialog({
                             target="_blank"
                             rel="noopener noreferrer"
                           >
-                            <span>{l.label[lang] || l.label.en}</span>
+                            <span>
+                              {getItemSecondaryLinkLabel(
+                                item,
+                                idx,
+                                localeBundle
+                              )}
+                            </span>
                             <ExternalLink className="size-3 opacity-60" />
                           </a>
                         </Button>
-                      ))}
+                      );
+                    })}
                   </div>
                 </div>
               </div>
             )}
           </div>
 
-          {/* Footer with Copy Link & Primary External Link Button */}
           <div className="flex items-center justify-between gap-2 border-t border-border bg-muted/30 px-5 py-3.5 flex-wrap">
             <div className="flex items-center gap-2">
               <form method="dialog">
                 <Button type="submit" variant="outline" size="sm">
-                  {lang === "zh" ? "关闭" : "Close"}
+                  {copy.close}
                 </Button>
               </form>
 
@@ -537,12 +499,12 @@ export function ItemDetailDialog({
                 {copied ? (
                   <>
                     <Check className="size-3.5 text-emerald-500" />
-                    <span>{lang === "zh" ? "链接已复制" : "Copied!"}</span>
+                    <span>{copy.copied}</span>
                   </>
                 ) : (
                   <>
                     <Link2 className="size-3.5" />
-                    <span>{lang === "zh" ? "复制链接" : "Copy Link"}</span>
+                    <span>{copy.copyLink}</span>
                   </>
                 )}
               </Button>
@@ -555,9 +517,7 @@ export function ItemDetailDialog({
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  <span>
-                    {lang === "zh" ? "访问网站" : "Open Website"}
-                  </span>
+                  <span>{copy.openWebsite}</span>
                   <ArrowUpRight className="size-4" />
                 </a>
               </Button>

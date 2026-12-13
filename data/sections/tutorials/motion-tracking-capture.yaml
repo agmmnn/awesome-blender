@@ -1,13 +1,10 @@
 id: motion-tracking-capture
 emoji: 🤺
-title:
-  en: Motion Tracking/Capture
-  zh: 运动跟踪/捕捉
+title: Motion Tracking/Capture
 entries:
 - id: motion-tracking-manual
   media: doc
   title: Motion Tracking Manual
-  title_zh: 运动跟踪手册
   url: https://docs.blender.org/manual/en/latest/movie_clip/tracking/introduction.html
   tags:
   - vfx
@@ -16,7 +13,6 @@ entries:
 - id: 3d-tracking-with-colmap-blender-by-polyfjord
   media: video
   title: 3D Tracking with COLMAP & Blender by Polyfjord
-  title_zh: COLMAP 与 Blender 3D 摄像机跟踪新工作流 - Polyfjord
   url: https://www.youtube.com/watch?v=xx85eyN1Xc0
   tags:
   - motion-tracking
@@ -25,7 +21,6 @@ entries:
 - id: how-to-animate-in-blender-with-free-ai-mocap-too
   media: video
   title: How to Animate in Blender with Free AI Mocap Tools by ProductionCrate
-  title_zh: 使用免费 AI 动捕工具在 Blender 中制作动画 - ProductionCrate
   url: https://www.youtube.com/watch?v=mifGsXHitvs
   tags:
   - animation
@@ -34,7 +29,6 @@ entries:
 - id: blender-motion-tracking-series-by-cgmatter
   media: playlist
   title: Blender Motion Tracking Series by CGMatter
-  title_zh: Blender 运动跟踪系列教程 - CGMatter
   url: https://www.youtube.com/playlist?list=PL4EqKJjrgoVTCrjTOBHePGXHqFdqaPYyR
   tags:
   - vfx
@@ -43,7 +37,6 @@ entries:
 - id: add-vfx-to-cinematic-raw-and-log-footage-by-inli
   media: video
   title: Add VFX to Cinematic RAW and LOG Footage by InLightVFX
-  title_zh: 为电影 RAW 与 LOG 素材添加 VFX 特效 - InLightVFX
   url: https://www.youtube.com/watch?v=LssHxDCM7H4
   tags:
   - compositing

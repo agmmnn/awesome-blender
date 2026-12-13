@@ -1,13 +1,10 @@
 id: geometry-nodes
 emoji: 🌌
-title:
-  en: Geometry Nodes
-  zh: 几何节点
+title: Geometry Nodes
 entries:
 - id: geometry-nodes-manual
   media: doc
   title: Geometry Nodes Manual
-  title_zh: 几何节点手册
   url: https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/index.html
   tags:
   - procedural
@@ -16,15 +13,11 @@ entries:
 - id: simulation-nodes-manual
   media: doc
   title: Simulation Nodes Manual
-  title_zh: 模拟节点手册
   url: https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/simulation/index.html
   also:
   - title: Hair Nodes Manual
     url: https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/hair/index.html
-    title_zh: 毛发节点手册
-  after:
-    en: .
-    zh: 。
+  after: .
   tags:
   - geometry-nodes
   - physics
@@ -34,7 +27,6 @@ entries:
 - id: geometry-nodes-simulation-playlists-by-erindale
   media: playlist
   title: Geometry Nodes & Simulation Playlists by Erindale
-  title_zh: Erindale 的几何节点与模拟节点播放列表
   url: https://www.youtube.com/@Erindale/playlists
   tags:
   - procedural
@@ -44,7 +36,6 @@ entries:
 - id: geometry-nodes-for-beginners-complete-course-by-
   media: video
   title: Geometry Nodes for Beginners (Complete Course) by Ryan King Art
-  title_zh: Blender 几何节点零基础完整教程 - Ryan King Art
   url: https://www.youtube.com/watch?v=188IeRY-ch0
   tags:
   - procedural
@@ -53,7 +44,6 @@ entries:
 - id: the-only-geometry-nodes-tutorial-youll-ever-need
   media: video
   title: The ONLY Geometry Nodes Tutorial You'll Ever Need! by SharpWind
-  title_zh: 几何节点核心思维全解析 - SharpWind
   url: https://www.youtube.com/watch?v=aTeLyeVO0Dc
   tags:
   - procedural
@@ -62,7 +52,6 @@ entries:
 - id: poppin-heads-with-geometry-nodes-blender-52-by-j
   media: video
   title: Poppin' Heads with Geometry Nodes (Blender 5.2) by Joey Carlino
-  title_zh: 使用几何节点制作弹性角色头部 (Blender 5.2) - Joey Carlino
   url: https://www.youtube.com/watch?v=ARKadD7yZWA
   tags:
   - procedural
@@ -71,7 +60,6 @@ entries:
 - id: rigging-with-nodes-changes-everything-bcon-2025-
   media: video
   title: Rigging With Nodes Changes Everything! (BCon 2025) by Blender
-  title_zh: 用节点实现角色绑定：BCon 2025 官方演讲 - Blender
   url: https://www.youtube.com/watch?v=XS8gW_pBiBs
   tags:
   - geometry-nodes
@@ -80,7 +68,6 @@ entries:
 - id: geometry-nodes-technical-breakdowns-by-johnny-ma
   media: channel
   title: Geometry Nodes & Technical Breakdowns by Johnny Matthews
-  title_zh: Johnny Matthews 的几何节点与技术解析频道
   url: https://www.youtube.com/@JohnnyMatthews
   tags:
   - procedural
@@ -89,7 +76,6 @@ entries:
 - id: intro-to-simulation-nodes-by-erindale
   media: video
   title: Intro to Simulation Nodes by Erindale
-  title_zh: 模拟节点入门教程 - Erindale
   url: https://www.youtube.com/watch?v=gMOgB7Ds3ZI
   tags:
   - geometry-nodes
@@ -98,7 +84,6 @@ entries:
 - id: blender-simulation-nodes-beginner-tutorial-by-ba
   media: video
   title: Blender Simulation Nodes Beginner Tutorial by Bad Normals
-  title_zh: Blender 模拟节点新手教程 - Bad Normals
   url: https://www.youtube.com/watch?v=HMpKmzTGwiE
   tags:
   - geometry-nodes
@@ -107,7 +92,6 @@ entries:
 - id: geometry-nodes-design-patterns-by-dev-null-produ
   media: doc
   title: Geometry Nodes Design Patterns by Dev Null Productions
-  title_zh: 几何节点设计模式 - Dev Null Productions
   url: https://docs.google.com/document/d/10c84Mg8OojWg2O7LiruQ_Cgb4kpMxSL4XRTPuQQPuDI
   tags:
   - procedural

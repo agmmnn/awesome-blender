@@ -1,20 +1,14 @@
 id: workflow-ui-utilities
 emoji: ⚡
-title:
-  en: Workflow, UI & Utilities
-  zh: 工作流、界面与实用工具
+title: Workflow, UI & Utilities
 entries:
 - id: asset-scene-management
-  group:
-    en: Asset & Scene Management
-    zh: 资产与场景管理
+  group: Asset & Scene Management
   entries:
   - id: blenderkit
     title: BlenderKit
     url: https://www.blendkit.com/
-    description:
-      en: Download 3D models, PBR materials, HDRIs, and brushes directly into Blender.
-      zh: 一键将 3D 模型、PBR 材质、HDRI 和笔刷下载至 Blender 客户端。
+    description: Download 3D models, PBR materials, HDRIs, and brushes directly into Blender.
     license: gpl
     install: zip
     blender:
@@ -27,9 +21,7 @@ entries:
   - id: fontselector
     title: FontSelector
     url: https://extensions.blender.org/add-ons/font-selector/
-    description:
-      en: Visual font browsing and management inside Blender.
-      zh: 在 Blender 内部直观地浏览和管理字体。
+    description: Visual font browsing and management inside Blender.
     repo: https://github.com/samytichadou/FontSelector_blender_addon/
     license: gpl
     install: extensions
@@ -42,9 +34,7 @@ entries:
   - id: simple-renaming-panel
     title: Simple Renaming Panel
     url: https://extensions.blender.org/add-ons/simple-renaming-panel/
-    description:
-      en: Batch-rename objects, bones, materials, and data-blocks with prefix/suffix and regex rules.
-      zh: 支持前缀、后缀、查找替换与规则的批量物体/骨骼/材质重命名面板。
+    description: Batch-rename objects, bones, materials, and data-blocks with prefix/suffix and regex rules.
     repo: https://github.com/Weisl/simple_renaming
     license: gpl
     install: extensions
@@ -57,9 +47,7 @@ entries:
   - id: lodify
     title: Lodify
     url: https://extensions.blender.org/add-ons/lodify-optimizer/
-    description:
-      en: Level of Detail (LOD) and proxy mesh management system for Blender.
-      zh: Blender 细节层次 (LOD) 与代理网格管理系统。
+    description: Level of Detail (LOD) and proxy mesh management system for Blender.
     repo: https://github.com/DB3D/Lodify
     license: gpl
     install: extensions
@@ -73,24 +61,18 @@ entries:
   - id: powersave
     title: PowerSave
     url: https://gumroad.com/l/powersave
-    description:
-      en: Streamlined incremental saving and autosave management for Blender artists.
-      zh: 面向艺术家工作流的增量保存与自动保存管理工具。
+    description: Streamlined incremental saving and autosave management for Blender artists.
     install: zip
     tags:
     - workflow
     added: '2020-05-02'
 - id: viewport-nodes-ui
-  group:
-    en: Viewport, Nodes & UI
-    zh: 视口、节点与界面增强
+  group: Viewport, Nodes & UI
   entries:
   - id: modifier-list
     title: Modifier List
     url: https://extensions.blender.org/add-ons/modifier-list-fork/
-    description:
-      en: Enhanced compact UI layout, sidebar tab, and popup menu for managing modifier stacks. [[thread]](https://blenderartists.org/t/modifier-list-for-blender-4-2-addon-fork/1512291)
-      zh: 提供紧凑列表布局、侧边栏标签页和快捷弹出菜单的修改器堆栈增强插件。[[帖子]](https://blenderartists.org/t/modifier-list-for-blender-4-2-addon-fork/1512291)
+    description: Enhanced compact UI layout, sidebar tab, and popup menu for managing modifier stacks. [[thread]](https://blenderartists.org/t/modifier-list-for-blender-4-2-addon-fork/1512291)
     repo: https://github.com/Symstract/modifier_list
     license: gpl
     install: extensions
@@ -103,9 +85,7 @@ entries:
   - id: copy-attributes-menu
     title: Copy Attributes Menu
     url: https://extensions.blender.org/add-ons/copy-attributes-menu/
-    description:
-      en: Adds a `Ctrl+C` popup menu to copy transforms, modifiers, constraints, and properties between objects.
-      zh: 通过 `Ctrl+C` 快捷菜单快速在物体间复制变换、修改器、约束及各项属性。
+    description: Adds a `Ctrl+C` popup menu to copy transforms, modifiers, constraints, and properties between objects.
     license: gpl
     install: extensions
     blender:
@@ -117,9 +97,7 @@ entries:
   - id: amaranth
     title: Amaranth
     url: https://extensions.blender.org/add-ons/amaranth/
-    description:
-      en: Studio productivity tweaks, render helpers, and UI shortcuts maintained by Blender Studio.
-      zh: 由 Blender Studio 维护的生产力小工具集，包含界面快捷操作、渲染辅助与场景调试实用功能。
+    description: Studio productivity tweaks, render helpers, and UI shortcuts maintained by Blender Studio.
     license: gpl
     install: extensions
     blender:
@@ -131,9 +109,7 @@ entries:
   - id: screencast-keys
     title: Screencast-Keys
     url: https://extensions.blender.org/add-ons/screencast-keys/
-    description:
-      en: Displays keyboard and mouse inputs on-screen for tutorials and demos.
-      zh: 在视口中实时显示按键与鼠标操作，适合教程录制与演示。
+    description: Displays keyboard and mouse inputs on-screen for tutorials and demos.
     repo: https://github.com/nutti/Screencast-Keys
     license: gpl
     install: extensions
@@ -145,9 +121,7 @@ entries:
   - id: node-pie
     title: Node Pie
     url: https://extensions.blender.org/add-ons/nodepie/
-    description:
-      en: Fast pie menu for searching and adding new nodes in the Shader and Geometry Node editors.
-      zh: 用于在着色器和几何节点编辑器中快速搜索并添加节点的饼菜单插件。
+    description: Fast pie menu for searching and adding new nodes in the Shader and Geometry Node editors.
     repo: https://github.com/strike-digital/node_pie
     license: gpl
     install: extensions
@@ -161,9 +135,7 @@ entries:
   - id: nodetopython
     title: NodeToPython
     url: https://extensions.blender.org/add-ons/node-to-python/
-    description:
-      en: Converts Geometry, Shader, and Compositing node trees into clean, reusable Python scripts and add-ons.
-      zh: 将几何节点、着色器节点和合成节点转换为易读的 Python 脚本与插件。
+    description: Converts Geometry, Shader, and Compositing node trees into clean, reusable Python scripts and add-ons.
     repo: https://github.com/BrendanParmer/NodeToPython
     license: mit
     license_url: https://github.com/BrendanParmer/NodeToPython/blob/main/LICENSE

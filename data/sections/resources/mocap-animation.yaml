@@ -1,20 +1,14 @@
 id: mocap-animation
 emoji: 🤸🏾‍♀️
-title:
-  en: Mocap/Animation
-  zh: 动作捕捉/动画
+title: Mocap/Animation
 entries:
 - id: free-mocap-animation-libraries
-  group:
-    en: Free Mocap & Animation Libraries
-    zh: 免费动作捕捉与动画库
+  group: Free Mocap & Animation Libraries
   entries:
   - id: mixamo
     title: Mixamo
     url: https://www.mixamo.com/
-    description:
-      en: Free auto-rigging and thousands of downloadable character animations for games, film, and Blender workflows.
-      zh: 免费自动骨骼绑定与数千套可下载角色动画库，适用于游戏、影视与 Blender 工作流。
+    description: Free auto-rigging and thousands of downloadable character animations for games, film, and Blender workflows.
     tags:
     - character-creation
     - rigging
@@ -23,9 +17,7 @@ entries:
   - id: quaternius-universal-animation-library
     title: Quaternius Universal Animation Library
     url: https://quaternius.com/packs/universalanimationlibrary.html
-    description:
-      en: Free game-ready humanoid animation pack distributed in clean `FBX` and `GLB` formats.
-      zh: 提供干净的 `FBX` 与 `GLB` 格式免费游戏级人形角色动画包。
+    description: Free game-ready humanoid animation pack distributed in clean `FBX` and `GLB` formats.
     license: zero
     tags:
     - animation
@@ -34,45 +26,35 @@ entries:
   - id: cmu-motion-capture-database
     title: CMU Motion Capture Database
     url: https://sites.google.com/a/cgspeed.com/cgspeed/motion-capture
-    description:
-      en: 2,500+ free human motion capture animations in `.bvh` format from Carnegie Mellon University.
-      zh: 卡内基梅隆大学 2,500+ 组免费人类 `.bvh` 动作捕捉数据。
+    description: 2,500+ free human motion capture animations in `.bvh` format from Carnegie Mellon University.
     tags:
     - motion-capture
     added: '2020-01-20'
   - id: accad-open-motion-project
     title: ACCAD Open Motion Project
     url: https://accad.osu.edu/research/motion-lab/mocap-system-and-data
-    description:
-      en: Open motion capture archive (`.bvh` / `.c3d`) from Ohio State University covering locomotion, martial arts, and everyday motions.
-      zh: 俄亥俄州立大学开放动作捕捉档案馆（`.bvh` / `.c3d`），涵盖行走、武术和日常动作。
+    description: Open motion capture archive (`.bvh` / `.c3d`) from Ohio State University covering locomotion, martial arts, and everyday motions.
     tags:
     - motion-capture
     added: '2026-11-18'
   - id: bandai-namco-research-motiondataset
     title: Bandai Namco Research Motiondataset
     url: https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset
-    description:
-      en: Large stylized human motion-capture dataset released by Bandai Namco Research for personal and academic use.
-      zh: 万代南梦宫研发部门发布的大型风格化人体动作捕捉数据集，供研究与个人使用。
+    description: Large stylized human motion-capture dataset released by Bandai Namco Research for personal and academic use.
     tags:
     - motion-capture
     added: '2022-07-30'
   - id: amass
     title: AMASS
     url: https://amass.is.tue.mpg.de/
-    description:
-      en: Large-scale archive unifying 15+ optical motion capture datasets (including CMU) into a standard SMPL human skeleton representation.
-      zh: 将 15+ 光学动作捕捉数据集（含 CMU）统一为标准 SMPL 人体骨骼表示的大型研究档案库。
+    description: Large-scale archive unifying 15+ optical motion capture datasets (including CMU) into a standard SMPL human skeleton representation.
     tags:
     - motion-capture
     added: '2026-11-18'
   - id: rokoko-studio
     title: Rokoko Studio
     url: https://www.rokoko.com/products/studio/download
-    description:
-      en: Includes 150+ free animations in Rokoko's Motion Library alongside Blender retargeting workflows.
-      zh: Rokoko Motion Library 提供 150+ 免费动画资源及配套的 Blender 重定向工作流。
+    description: Includes 150+ free animations in Rokoko's Motion Library alongside Blender retargeting workflows.
     tags:
     - motion-capture
     - retargeting
@@ -80,9 +62,7 @@ entries:
   - id: actorcore
     title: ActorCore
     url: https://actorcore.reallusion.com/free
-    description:
-      en: Motion-capture animation library from Reallusion featuring free starter packs and commercial assets.
-      zh: Reallusion 推出的动作捕捉动画库，提供免费入门包与商业级动作资产。
+    description: Motion-capture animation library from Reallusion featuring free starter packs and commercial assets.
     tags:
     - animation
     - motion-capture
@@ -95,16 +75,12 @@ entries:
     - title: Sketchfab/animated
       url: https://sketchfab.com/3d-models?features=downloadable+animated&sort_by=-likeCount
 - id: ai-video-to-mocap-markerless-capture
-  group:
-    en: AI Video-to-Mocap & Markerless Capture
-    zh: AI 视频转动作捕捉与无标记采集
+  group: AI Video-to-Mocap & Markerless Capture
   entries:
   - id: freemocap
     title: FreeMocap
     url: https://freemocap.org/
-    description:
-      en: Free, open-source markerless 3D motion capture studio using standard cameras/webcams with built-in Blender scene and rig export.
-      zh: 基于普通摄像头或手机的免费开源无标记 3D 动作捕捉系统，原生支持导出至 Blender 场景与绑定骨骼。
+    description: Free, open-source markerless 3D motion capture studio using standard cameras/webcams with built-in Blender scene and rig export.
     repo: https://github.com/freemocap/freemocap
     tags:
     - motion-capture
@@ -113,9 +89,7 @@ entries:
   - id: gvhmr
     title: GVHMR
     url: https://github.com/zju3dv/GVHMR
-    description:
-      en: Gravity-aware AI 3D human motion recovery from single-camera monocular video for animation and SMPL/Blender pipelines.
-      zh: 基于单目视频的重力感知 AI 3D 人体动作恢复开源模型，适合动画制作与 SMPL/Blender 管线。
+    description: Gravity-aware AI 3D human motion recovery from single-camera monocular video for animation and SMPL/Blender pipelines.
     tags:
     - motion-capture
     - ai-generation
@@ -124,9 +98,7 @@ entries:
     title: DeepMotion
     url: https://www.deepmotion.com/
     paid: true
-    description:
-      en: Cloud AI video-to-mocap tool capturing full-body, hand, and facial motion with `FBX`, `BVH`, and `GLB` exports for Blender.
-      zh: 云端 AI 视频转动作捕捉平台，支持全身、手部与面部捕捉，并可导出 `FBX`、`BVH` 和 `GLB` 至 Blender。
+    description: Cloud AI video-to-mocap tool capturing full-body, hand, and facial motion with `FBX`, `BVH`, and `GLB` exports for Blender.
     tags:
     - motion-capture
     - import-export
@@ -136,9 +108,7 @@ entries:
     title: Move.ai
     url: https://www.move.ai/
     paid: true
-    description:
-      en: Markerless single- and multi-camera AI motion capture with production `FBX` export.
-      zh: 支持单机位与多机位的高精度无标记 AI 动作捕捉，提供生产级 `FBX` 导出。
+    description: Markerless single- and multi-camera AI motion capture with production `FBX` export.
     tags:
     - motion-capture
     - ai-generation
@@ -147,9 +117,7 @@ entries:
     title: Plask
     url: https://plask.ai/en-US
     paid: true
-    description:
-      en: Browser-based AI video-to-mocap and keyframe cleanup platform exporting `FBX` and `BVH` animations.
-      zh: 基于浏览器的 AI 视频动作捕捉与关键帧清理平台，支持导出 `FBX` 和 `BVH` 动画。
+    description: Browser-based AI video-to-mocap and keyframe cleanup platform exporting `FBX` and `BVH` animations.
     tags:
     - animation
     - motion-capture

@@ -1,11 +1,7 @@
 id: accounts
 emoji: 𝕏
-title:
-  en: Accounts
-  zh: 账号
-intro:
-  en: _Some accounts where you can find different kinds of content related to blender._
-  zh: _一些可以找到各种 Blender 相关内容的账号。_
+title: Accounts
+intro: _Some accounts where you can find different kinds of content related to blender._
 accounts:
 - id: pablodp606
   title: '@pablodp606'

@@ -14,10 +14,13 @@ from email.utils import format_datetime
 from pathlib import Path
 from typing import Any
 
+import readme_model as rm
+
 ROOT_DIR = Path(__file__).resolve().parent.parent
 WEB_DIR = ROOT_DIR / "web"
 OUTPUT_JSON = WEB_DIR / "src" / "data" / "catalog.json"
 OUTPUT_LITE_JSON = WEB_DIR / "src" / "data" / "directory_lite.json"
+OUTPUT_I18N_DIR = WEB_DIR / "src" / "data" / "i18n"
 OUTPUT_PUBLIC_JSON = WEB_DIR / "public" / "catalog.json"
 OUTPUT_SITEMAP = WEB_DIR / "public" / "sitemap.xml"
 OUTPUT_FEED_XML = WEB_DIR / "public" / "feed.xml"
@@ -80,16 +83,19 @@ def build_sitemap_xml(catalog: dict[str, Any], site_url: str) -> str:
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
     ]
     for url, changefreq, priority in entries:
-        zh_url = add_lang_param(url, "zh")
         esc_en = html.escape(url, quote=True)
-        esc_zh = html.escape(zh_url, quote=True)
+        alt_lines = [f'    <xhtml:link rel="alternate" hreflang="en" href="{esc_en}" />']
+        for lang in rm.LANGS:
+            if lang == "en":
+                continue
+            esc_lang = html.escape(add_lang_param(url, lang), quote=True)
+            alt_lines.append(f'    <xhtml:link rel="alternate" hreflang="{lang}" href="{esc_lang}" />')
+        alt_lines.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{esc_en}" />')
         lines.extend(
             [
                 "  <url>",
                 f"    <loc>{esc_en}</loc>",
-                f'    <xhtml:link rel="alternate" hreflang="en" href="{esc_en}" />',
-                f'    <xhtml:link rel="alternate" hreflang="zh" href="{esc_zh}" />',
-                f'    <xhtml:link rel="alternate" hreflang="x-default" href="{esc_en}" />',
+                *alt_lines,
                 f"    <changefreq>{changefreq}</changefreq>",
                 f"    <priority>{priority}</priority>",
                 "  </url>",
@@ -370,15 +376,15 @@ def _collect_recent_items(
                     {
                         "slug": slug,
                         "title": entry["title"]["en"],
-                        "titleZh": entry["title"]["zh"],
+                        "titleByLang": entry["title"],
                         "url": entry["url"],
                         "description": entry["description"]["en"],
-                        "descriptionZh": entry["description"]["zh"],
+                        "descriptionByLang": entry["description"],
                         "sectionEmoji": sec.get("emoji") or "",
                         "sectionTitle": sec["title"]["en"],
-                        "sectionTitleZh": sec["title"]["zh"],
+                        "sectionTitleByLang": sec["title"],
                         "categoryTitle": cat["title"]["en"],
-                        "categoryTitleZh": cat["title"]["zh"],
+                        "categoryTitleByLang": cat["title"],
                         "addedAt": entry.get("addedAt") or "",
                         "line": entry["line"],
                     }
@@ -399,8 +405,14 @@ def _extract_toc_anchors(text: str) -> dict[str, str]:
         if not m:
             continue
         href, label = m.group(1), html.unescape(m.group(2)).strip()
-        m_title = re.match(r"^[^A-Za-z0-9\u4e00-\u9fff\[\(\"`]+\s*(.+)$", label)
-        key_title = (m_title.group(1) if m_title else label).lower()
+        # Strip leading emoji/symbol prefixes while preserving letters/digits in any script
+        idx = 0
+        while idx < len(label) and (
+            unicodedata.category(label[idx])[0] not in ("L", "N")
+            and label[idx] not in "[(\"`"
+        ):
+            idx += 1
+        key_title = (label[idx:] or label).lower()
         indent = len(line) - len(line.lstrip())
         if indent <= 4:
             cur_sec = key_title
@@ -522,18 +534,18 @@ def build_feed_xml(
 
 
 def build_directory_lite(catalog: dict[str, Any]) -> dict[str, Any]:
-    """Build a minimal, minified subset of catalog.json for fast web UI bundling."""
-    entry_fields = (
+    """Build a minimal English-only subset of catalog.json for fast initial web UI bundling.
+
+    Non-English translations are emitted separately to `web/src/data/i18n/<lang>.json`
+    so adding more languages never inflates the initial client bundle.
+    """
+    scalar_fields = (
         "id",
         "line",
         "sectionId",
         "categoryId",
         "subgroupId",
-        "subgroup",
-        "title",
         "url",
-        "description",
-        "secondaryLinks",
         "isPaid",
         "isFree",
         "licenses",
@@ -551,18 +563,33 @@ def build_directory_lite(catalog: dict[str, Any]) -> dict[str, Any]:
         for cat in sec["categories"]:
             if cat["id"] in EXCLUDED_DIRECTORY_CATEGORIES:
                 continue
-            valid_entries = [
-                {k: e[k] for k in entry_fields if k in e}
-                for e in cat["entries"]
-                if e.get("kind") == "item" and e.get("url")
-            ]
+            valid_entries = []
+            for e in cat["entries"]:
+                if e.get("kind") != "item" or not e.get("url"):
+                    continue
+                item = {k: e[k] for k in scalar_fields if k in e}
+                item["title"] = e["title"]["en"]
+                item["description"] = e["description"]["en"]
+                if e.get("subgroup"):
+                    item["subgroup"] = e["subgroup"]["en"]
+                item["secondaryLinks"] = [
+                    {"label": sl["label"]["en"], "url": sl["url"], "type": sl["type"]}
+                    for sl in e.get("secondaryLinks", [])
+                ]
+                valid_entries.append(item)
             if not valid_entries:
                 continue
             active_sg_ids = {
                 e["subgroupId"] for e in valid_entries if e.get("subgroupId")
             }
             valid_subgroups = [
-                {"id": sg["id"], "line": sg["line"], "title": sg["title"], "url": sg.get("url"), "mediaType": sg.get("mediaType")}
+                {
+                    "id": sg["id"],
+                    "line": sg["line"],
+                    "title": sg["title"]["en"],
+                    "url": sg.get("url"),
+                    "mediaType": sg.get("mediaType"),
+                }
                 for sg in cat["subgroups"]
                 if sg["id"] in active_sg_ids
             ]
@@ -573,7 +600,7 @@ def build_directory_lite(catalog: dict[str, Any]) -> dict[str, Any]:
                     "sectionId": cat["sectionId"],
                     "line": cat["line"],
                     "emoji": cat["emoji"],
-                    "title": cat["title"],
+                    "title": cat["title"]["en"],
                     "subgroups": valid_subgroups,
                     "entries": valid_entries,
                 }
@@ -583,11 +610,63 @@ def build_directory_lite(catalog: dict[str, Any]) -> dict[str, Any]:
                 "id": sec["id"],
                 "line": sec["line"],
                 "emoji": sec["emoji"],
-                "title": sec["title"],
+                "title": sec["title"]["en"],
                 "categories": lite_categories,
             }
         )
     return {"sections": lite_sections}
+
+
+def build_web_locale_bundle(catalog: dict[str, Any], lang: str) -> dict[str, Any]:
+    """Build a compact per-locale overlay JSON for lazy loading in the web app."""
+    sections: dict[str, str] = {}
+    categories: dict[str, str] = {}
+    subgroups: dict[str, str] = {}
+    entries: dict[str, dict[str, Any]] = {}
+
+    for sec in catalog["sections"]:
+        if sec["id"] not in DIRECTORY_SECTION_IDS:
+            continue
+        sec_t = sec["title"].get(lang, "")
+        if sec_t and sec_t != sec["title"]["en"]:
+            sections[sec["id"]] = sec_t
+        for cat in sec["categories"]:
+            if cat["id"] in EXCLUDED_DIRECTORY_CATEGORIES:
+                continue
+            cat_t = cat["title"].get(lang, "")
+            if cat_t and cat_t != cat["title"]["en"]:
+                categories[cat["id"]] = cat_t
+            for sg in cat.get("subgroups", []):
+                sg_t = sg["title"].get(lang, "")
+                if sg_t and sg_t != sg["title"]["en"]:
+                    subgroups[f"{cat['id']}/{sg['id']}"] = sg_t
+            for e in cat["entries"]:
+                if e.get("kind") != "item" or not e.get("url"):
+                    continue
+                etr: dict[str, Any] = {}
+                t_val = e["title"].get(lang, "")
+                if t_val and t_val != e["title"]["en"]:
+                    etr["t"] = t_val
+                d_val = e["description"].get(lang, "")
+                if d_val and d_val != e["description"]["en"]:
+                    etr["d"] = d_val
+                sec_links = e.get("secondaryLinks", [])
+                if sec_links and any(
+                    sl["label"].get(lang, sl["label"]["en"]) != sl["label"]["en"]
+                    for sl in sec_links
+                ):
+                    etr["l"] = [
+                        sl["label"].get(lang, sl["label"]["en"]) for sl in sec_links
+                    ]
+                if etr:
+                    entries[e["id"]] = etr
+
+    return {
+        "sections": sections,
+        "categories": categories,
+        "subgroups": subgroups,
+        "entries": entries,
+    }
 
 
 def _visual_width(text: str) -> int:
@@ -616,20 +695,21 @@ def _truncate_text(text: str, max_width: int) -> str:
     return f"{cut}…"
 
 
-_SHORT_MONTHS = (
-    "Jan",
-    "Feb",
-    "Mar",
-    "Apr",
-    "May",
-    "Jun",
-    "Jul",
-    "Aug",
-    "Sep",
-    "Oct",
-    "Nov",
-    "Dec",
-)
+_SHORT_MONTHS_BY_LANG = {
+    "en": ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"),
+    "ru": ("янв", "фев", "мар", "апр", "май", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"),
+    "es": ("ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"),
+    "tr": ("Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"),
+}
+
+_RECENT_HEADERS = {
+    "en": "### [✨ Recently Added](docs/RECENT.md)",
+    "zh": "### [✨ 最近新增](RECENT.md)",
+    "ru": "### [✨ Недавно добавлено](RECENT.md)",
+    "ja": "### [✨ 新着](RECENT.md)",
+    "es": "### [✨ Añadidos recientemente](RECENT.md)",
+    "tr": "### [✨ Son Eklenenler](RECENT.md)",
+}
 
 
 def _format_short_month_day(iso_date: str, lang: str = "en") -> str:
@@ -643,9 +723,12 @@ def _format_short_month_day(iso_date: str, lang: str = "en") -> str:
         return iso_date
     if not (1 <= month <= 12):
         return iso_date
-    if lang == "zh":
+    if lang in ("zh", "ja"):
         return f"{month}月{day}日"
-    return f"{_SHORT_MONTHS[month - 1]} {day}"
+    months = _SHORT_MONTHS_BY_LANG.get(lang, _SHORT_MONTHS_BY_LANG["en"])
+    if lang in ("ru", "es", "tr"):
+        return f"{day} {months[month - 1]}"
+    return f"{months[month - 1]} {day}"
 
 
 def build_readme_recent_block(
@@ -655,26 +738,22 @@ def build_readme_recent_block(
     lang: str = "en",
     limit: int = README_RECENT_LIMIT,
 ) -> str:
-    """Build the compact auto-updated Recently Added section for README.md / docs/README.zh.md."""
+    """Build the compact auto-updated Recently Added section for README.md / docs/README.<lang>.md."""
     recent = _collect_recent_items(catalog, limit=limit)
-    header = (
-        "### [✨ 最近新增](RECENT.md)"
-        if lang == "zh"
-        else "### [✨ Recently Added](docs/RECENT.md)"
-    )
+    header = _RECENT_HEADERS.get(lang, _RECENT_HEADERS["en"])
 
     anchors = _extract_toc_anchors(readme_text)
     lines = [RECENT_START_MARKER, "", header, ""]
     for item in recent:
-        title = item["titleZh"] if lang == "zh" else item["title"]
-        sec_title = item["sectionTitleZh"] if lang == "zh" else item["sectionTitle"]
-        cat_title = item["categoryTitleZh"] if lang == "zh" else item["categoryTitle"]
+        title = item["titleByLang"].get(lang, item["title"])
+        sec_title = item["sectionTitleByLang"].get(lang, item["sectionTitle"])
+        cat_title = item["categoryTitleByLang"].get(lang, item["categoryTitle"])
         anchor = (
             anchors.get(f"{sec_title.lower()}|{cat_title.lower()}")
             or anchors.get(cat_title.lower())
             or _fallback_github_anchor(cat_title)
         )
-        desc_raw = item["descriptionZh"] if lang == "zh" else item["description"]
+        desc_raw = item["descriptionByLang"].get(lang, item["description"])
         dt_short = _format_short_month_day(item["addedAt"], lang) if item["addedAt"] else ""
         date_suffix = f" _({dt_short})_" if dt_short else ""
         # Budget description visual width (CJK=2, ASCII=1) so each bullet stays cleanly on one line

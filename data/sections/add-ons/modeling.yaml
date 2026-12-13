@@ -1,21 +1,15 @@
 id: modeling
 emoji: 🧊
-title:
-  en: Modeling
-  zh: 建模
+title: Modeling
 entries:
 - id: all-in-one-toolkits-interactive-creation
-  group:
-    en: All-in-One Toolkits & Interactive Creation
-    zh: 一体化工具包与交互式创建
+  group: All-in-One Toolkits & Interactive Creation
   entries:
   - id: machin3tools
     title: MACHIN3tools
     url: https://gumroad.com/l/MACHIN3tools
     paid: true
-    description:
-      en: Continuously evolving collection of Blender tools and pie menus in a single customizable package.
-      zh: 在一个可自定义的软件包中集成了持续演进的 Blender 实用工具与饼菜单集合。
+    description: Continuously evolving collection of Blender tools and pie menus in a single customizable package.
     market: https://superhivemarket.com/products/MACHIN3tools
     install: marketplace
     blender:
@@ -28,9 +22,7 @@ entries:
   - id: kekit
     title: KeKit
     url: https://ke-code.xyz/scripts/kekit
-    description:
-      en: Extensive production toolkit adding CAD-like snapping, selection, modeling, and pie menu utilities to Blender.
-      zh: 集成类 CAD 吸附、选择、建模及饼菜单的综合生产级工具包。
+    description: Extensive production toolkit adding CAD-like snapping, selection, modeling, and pie menu utilities to Blender.
     license: gpl
     install: marketplace
     blender:
@@ -44,9 +36,7 @@ entries:
   - id: maxivzs-interactive-tools
     title: Maxivz’s Interactive Tools
     url: https://gumroad.com/l/ynJmIV
-    description:
-      en: Context-sensitive modeling toolkit including smart selection, transformation, and Drop It surface alignment.
-      zh: 支持智能选择、变换以及 Drop It 表面贴合的上下文敏感建模工具套件。
+    description: Context-sensitive modeling toolkit including smart selection, transformation, and Drop It surface alignment.
     repo: https://github.com/maxivz/interactivetoolsblender
     license: gpl
     install: github-release
@@ -60,9 +50,7 @@ entries:
   - id: polyquilt
     title: PolyQuilt
     url: https://extensions.blender.org/add-ons/polyquilt-fork/
-    description:
-      en: Fast Edit Mode modeling and retopology tool using left-mouse gestures for creating faces, knife cuts, edge loops, and fans without menus or shortcuts. [[more info]](https://www.youtube.com/watch?v=VKLPHh3CYCU)
-      zh: 在编辑模式下全程仅用鼠标左键手势即可完成建面、切刀、扇形及循环边操作的高效重拓扑与建模插件。[[更多信息]](https://www.youtube.com/watch?v=VKLPHh3CYCU)
+    description: Fast Edit Mode modeling and retopology tool using left-mouse gestures for creating faces, knife cuts, edge loops, and fans without menus or shortcuts. [[more info]](https://www.youtube.com/watch?v=VKLPHh3CYCU)
     repo: https://github.com/Dangry98/PolyQuilt-for-Blender-4.0
     license: gpl
     install: extensions
@@ -76,9 +64,7 @@ entries:
   - id: fspy-blender
     title: fSpy-Blender
     url: https://github.com/perarnia/fSpy-Blender
-    description:
-      en: Official importer bringing fSpy camera-matching projects into Blender for modeling from reference images.
-      zh: 官方 Blender 导入插件，可将独立相机反求工具 fSpy 的工程文件直接导入 Blender 辅助参照建模。
+    description: Official importer bringing fSpy camera-matching projects into Blender for modeling from reference images.
     license: gpl
     install: github-release
     blender:
@@ -90,16 +76,12 @@ entries:
     - import-export
     added: '2026-11-13'
 - id: edit-mode-curves-modifiers
-  group:
-    en: Edit Mode, Curves & Modifiers
-    zh: 编辑模式、曲线与修改器
+  group: Edit Mode, Curves & Modifiers
   entries:
   - id: looptools
     title: LoopTools
     url: https://extensions.blender.org/add-ons/looptools/
-    description:
-      en: Essential Edit Mode mesh utilities including bridge, loft, circle, flatten, relax, and space tools.
-      zh: 必备的编辑模式网格工具集，包含桥接、放样、圆化、拍平、松弛与均分间距等功能。
+    description: Essential Edit Mode mesh utilities including bridge, loft, circle, flatten, relax, and space tools.
     license: gpl
     install: extensions
     blender:
@@ -112,9 +94,7 @@ entries:
   - id: f2
     title: F2
     url: https://extensions.blender.org/add-ons/f2/
-    description:
-      en: Extends single-vertex and edge face creation in Edit Mode for faster quad retopology and modeling.
-      zh: 扩展编辑模式下的单顶点与单边补面功能，大幅提升四边面重拓扑与建模速度。
+    description: Extends single-vertex and edge face creation in Edit Mode for faster quad retopology and modeling.
     license: gpl
     install: extensions
     blender:
@@ -126,9 +106,7 @@ entries:
   - id: tinycad-mesh-tools
     title: tinyCAD Mesh tools
     url: https://extensions.blender.org/add-ons/tinycad-mesh-tools/
-    description:
-      en: CAD-style edge intersection, bisector, XALL, and circle-from-points utilities for Edit Mode.
-      zh: 面向编辑模式的类 CAD 边线求交、平分、交叉分割与三点定圆实用工具集。
+    description: CAD-style edge intersection, bisector, XALL, and circle-from-points utilities for Edit Mode.
     license: gpl
     install: extensions
     blender:
@@ -141,9 +119,7 @@ entries:
   - id: auto-mirror
     title: Auto Mirror
     url: https://extensions.blender.org/add-ons/auto-mirror/
-    description:
-      en: Automates mesh bisection and Mirror modifier setup with clipping enabled. [[thread]](https://blenderartists.org/t/auto-mirror-ex/1151539)
-      zh: 一键执行网格半边切割并自动配置带裁切选项的镜像修改器。[[帖子]](https://blenderartists.org/t/auto-mirror-ex/1151539)
+    description: Automates mesh bisection and Mirror modifier setup with clipping enabled. [[thread]](https://blenderartists.org/t/auto-mirror-ex/1151539)
     license: gpl
     install: extensions
     blender:
@@ -155,9 +131,7 @@ entries:
   - id: mesh-align-plus
     title: Mesh Align Plus
     url: https://extensions.blender.org/add-ons/mesh-mesh-align-plus/
-    description:
-      en: Precisely align, move, and measure+match objects and mesh parts in 3D scenes.
-      zh: 精确对齐、移动和测量匹配 3D 场景中的对象和网格部件。
+    description: Precisely align, move, and measure+match objects and mesh parts in 3D scenes.
     repo: https://github.com/egtwobits/mesh_mesh_align_plus
     license: gpl
     install: extensions
@@ -172,9 +146,7 @@ entries:
   - id: bezierutility
     title: BezierUtility
     url: https://github.com/Shriinivas/blenderbezierutils
-    description:
-      en: Precision toolkit for editing, splitting, offsetting, and measuring Bezier curves in Blender.
-      zh: 用于精准编辑、拆分、偏移与测量贝塞尔曲线的工具包。
+    description: Precision toolkit for editing, splitting, offsetting, and measuring Bezier curves in Blender.
     license: gpl
     install: github-release
     blender:
@@ -186,9 +158,7 @@ entries:
   - id: tissue
     title: Tissue
     url: https://extensions.blender.org/add-ons/tissue/
-    description:
-      en: Computational design and tessellation toolkit for generating procedural mesh patterns.
-      zh: 用于计算设计与程序化网格嵌合图案生成的工具包。
+    description: Computational design and tessellation toolkit for generating procedural mesh patterns.
     repo: https://github.com/alessandro-zomparelli/tissue
     license: gpl
     install: extensions
@@ -202,9 +172,7 @@ entries:
   - id: by-gen
     title: BY-GEN
     url: https://gumroad.com/l/BY-GEN
-    description:
-      en: Simplifies creating non-destructive, procedural, and generative modeling styles with modifiers in Blender.
-      zh: 利用修改器堆栈简化非破坏性、程序化与生成式建模风格创建的插件。
+    description: Simplifies creating non-destructive, procedural, and generative modeling styles with modifiers in Blender.
     repo: https://github.com/curtisjamesholt/BY-GEN-public
     blender:
       min: '5.0'
@@ -216,9 +184,7 @@ entries:
   - id: modeling-cloth
     title: Modeling Cloth
     url: https://github.com/the3dadvantage/Modeling-Cloth
-    description:
-      en: Real-time cloth-like mesh deformation directly inside Blender.
-      zh: 在 Blender 中直接实现实时类布料网格变形的工具。
+    description: Real-time cloth-like mesh deformation directly inside Blender.
     license: mit
     blender:
       min: '2.78'
@@ -230,9 +196,7 @@ entries:
   - id: jewelcraft
     title: JewelCraft
     url: https://github.com/mrachinskiy/jewelcraft
-    description:
-      en: Jewelry design toolkit with gem placement, weights, and measurement tools.
-      zh: 集成宝石镶嵌、重量与尺寸测量功能的珠宝设计工具包。
+    description: Jewelry design toolkit with gem placement, weights, and measurement tools.
     license: gpl
     install: github-release
     blender:
@@ -247,11 +211,8 @@ entries:
   entries:
   - id: bonsai-formerly-blenderbim
     title: Bonsai (formerly BlenderBIM)
-    title_zh: Bonsai (原 BlenderBIM)
     url: https://extensions.blender.org/add-ons/bonsai/
-    description:
-      en: Native OpenBIM authoring and IFC management suite for creating architectural and structural data in Blender. [[website]](https://bonsaibim.org)
-      zh: 原生的 OpenBIM 创作与 IFC 数据管理套件，用于在 Blender 中构建高精度建筑结构数据。[[官网]](https://bonsaibim.org)
+    description: Native OpenBIM authoring and IFC management suite for creating architectural and structural data in Blender. [[website]](https://bonsaibim.org)
     repo: https://github.com/IfcOpenShell/IfcOpenShell
     license: gpl
     install: extensions
@@ -266,9 +227,7 @@ entries:
     title: Archipack
     url: https://gumroad.com/l/ZRMyP
     paid: true
-    description:
-      en: Parametric ArchViz primitives and real-time on-screen editing tools for walls, roofs, stairs, and windows.
-      zh: 建筑可视化参数化原语套装，支持实时屏幕内交互编辑墙体、屋顶、楼梯和门窗。
+    description: Parametric ArchViz primitives and real-time on-screen editing tools for walls, roofs, stairs, and windows.
     install: marketplace
     blender:
       min: '3.0'
@@ -280,9 +239,7 @@ entries:
   - id: building-tools
     title: Building Tools
     url: https://github.com/ranjian0/building_tools
-    description:
-      en: Procedural building and facade generation add-on for Blender.
-      zh: 面向 Blender 的程序化建筑与立面生成插件。
+    description: Procedural building and facade generation add-on for Blender.
     license: mit
     blender:
       min: '3.3'
@@ -294,9 +251,7 @@ entries:
   - id: sverchok
     title: Sverchok
     url: https://nortikin.github.io/sverchok/
-    description:
-      en: Node-based parametric visual programming system for computational architecture and geometry.
-      zh: 基于节点的参数化可视化编程系统，适用于计算架构与复杂几何生成。
+    description: Node-based parametric visual programming system for computational architecture and geometry.
     repo: https://github.com/nortikin/sverchok
     license: gpl
     install: zip
@@ -310,9 +265,7 @@ entries:
   - id: cad-sketcher
     title: CAD Sketcher
     url: https://extensions.blender.org/add-ons/cad-sketcher/
-    description:
-      en: Constraint-based 2D CAD sketching and precision modeling toolkit inside Blender. [[website]](https://www.cadsketcher.com)
-      zh: 为 Blender 带来基于几何约束的 2D CAD 草图与精密建模工作流。[[官网]](https://www.cadsketcher.com)
+    description: Constraint-based 2D CAD sketching and precision modeling toolkit inside Blender. [[website]](https://www.cadsketcher.com)
     repo: https://github.com/hlorus/CAD_Sketcher
     license: gpl
     install: extensions
@@ -326,9 +279,7 @@ entries:
   - id: cad-transform
     title: CAD Transform
     url: https://blenderartists.org/t/cad-like-transform/1226197
-    description:
-      en: Precise CAD-style move, rotate, and scale snapping with constraints in Object and Edit modes.
-      zh: 在物体与编辑模式下提供类似 CAD 的高精度移动、旋转与缩放吸附及约束工具。
+    description: Precise CAD-style move, rotate, and scale snapping with constraints in Object and Edit modes.
     repo: https://github.com/s-leger/blender_cad_transforms
     license: gpl
     install: marketplace
@@ -342,9 +293,7 @@ entries:
   - id: measureit-arch
     title: MeasureIt-ARCH
     url: https://github.com/kevancress/MeasureIt_ARCH
-    description:
-      en: Architectural drafting, dimensioning, and vector CAD drawing extension built on MeasureIt.
-      zh: 基于 MeasureIt 扩展的建筑制图、尺寸标注与矢量 CAD 绘图插件。
+    description: Architectural drafting, dimensioning, and vector CAD drawing extension built on MeasureIt.
     license: gpl
     install: github-release
     blender:
@@ -355,16 +304,12 @@ entries:
     - cad
     added: '2022-04-29'
 - id: 3d-printing-manufacturing-cam
-  group:
-    en: 3D Printing & Manufacturing/CAM
-    zh: 3D 打印与制造/CAM
+  group: 3D Printing & Manufacturing/CAM
   entries:
   - id: 3d-print-toolbox
     title: 3D Print Toolbox
     url: https://extensions.blender.org/add-ons/print3d-toolbox/
-    description:
-      en: Utilities to check, clean, and export manifold models for 3D printing in Blender.
-      zh: 在 Blender 中检查、清理并导出流形 3D 打印模型的必备工具集。
+    description: Utilities to check, clean, and export manifold models for 3D printing in Blender.
     license: gpl
     install: extensions
     blender:
@@ -377,9 +322,7 @@ entries:
   - id: snapsplit
     title: Snapsplit
     url: https://extensions.blender.org/add-ons/snapsplit/
-    description:
-      en: Automates splitting oversized 3D prints with glue-free precision snap-fit connectors.
-      zh: 为超出打印平台尺寸的复杂 3D 模型自动生成无胶水精密卡扣拼接结构。
+    description: Automates splitting oversized 3D prints with glue-free precision snap-fit connectors.
     repo: https://github.com/Betakontext/snapsplit
     license: gpl
     install: extensions
@@ -392,9 +335,7 @@ entries:
   - id: click-joints
     title: Click Joints
     url: https://extensions.blender.org/add-ons/click-joints/
-    description:
-      en: Cuts printable ball-and-socket or pin joints with millimeter clearance and collision-angle previews.
-      zh: 以毫米级间隙在网格中切割出可 3D 打印的球窝关节或销钉关节，并实时显示碰撞角度预览。
+    description: Cuts printable ball-and-socket or pin joints with millimeter clearance and collision-angle previews.
     repo: https://github.com/thijsduinhouwer2002-coder/click-joints
     license: gpl
     install: extensions
@@ -408,9 +349,7 @@ entries:
   - id: blendercam
     title: BlenderCAM
     url: https://blendercam.com
-    description:
-      en: Open-source CNC and CAM toolpath generation inside Blender.
-      zh: 直接在 Blender 内生成 CNC 加工与 CAM 刀具路径的开源方案。
+    description: Open-source CNC and CAM toolpath generation inside Blender.
     repo: https://github.com/vilemduha/blendercam
     license: gpl
     install: github-release
@@ -421,16 +360,12 @@ entries:
     - cad
     added: '2026-01-22'
 - id: retopology-sculpt
-  group:
-    en: Retopology & Sculpt
-    zh: 重拓扑与雕刻
+  group: Retopology & Sculpt
   entries:
   - id: retopoflow
     title: RetopoFlow
     url: https://github.com/CGCookie/retopoflow
-    description:
-      en: Interactive viewport retopology suite with contour, stroke, and poly-strip drawing tools for Blender.
-      zh: 集成轮廓线、描边与多边形条带绘制工具的交互式视口重拓扑套件。
+    description: Interactive viewport retopology suite with contour, stroke, and poly-strip drawing tools for Blender.
     market: https://superhivemarket.com/products/retopoflow
     license: gpl
     install: github-release
@@ -444,9 +379,7 @@ entries:
   - id: qremeshify
     title: QRemeshify
     url: https://github.com/ksami/QRemeshify
-    description:
-      en: Easy-to-use auto-remesher outputting clean quad topology.
-      zh: 生成高品质四边形拓扑的便捷 Blender 重网格扩展。
+    description: Easy-to-use auto-remesher outputting clean quad topology.
     license: gpl
     install: github-release
     blender:
@@ -458,9 +391,7 @@ entries:
   - id: gob
     title: GoB
     url: https://github.com/JoseConseco/GoB
-    description:
-      en: GoZ-compatible bridge for seamless ZBrush and Blender sculpting interchange.
-      zh: 兼容 GoZ 的桥接插件，用于 ZBrush 与 Blender 之间的无缝雕刻互导。
+    description: GoZ-compatible bridge for seamless ZBrush and Blender sculpting interchange.
     license: gpl
     install: github-release
     blender:
@@ -471,16 +402,12 @@ entries:
     - live-link
     added: '2020-03-29'
 - id: hard-surface
-  group:
-    en: Hard Surface
-    zh: 硬表面
+  group: Hard Surface
   entries:
   - id: bool-tool
     title: Bool Tool
     url: https://extensions.blender.org/add-ons/bool-tool/
-    description:
-      en: Streamlines non-destructive and destructive Boolean workflows with viewport shortcuts.
-      zh: 通过视口快捷键简化破坏性与非破坏性布尔运算工作流的必备插件。
+    description: Streamlines non-destructive and destructive Boolean workflows with viewport shortcuts.
     license: gpl
     install: extensions
     blender:
@@ -493,9 +420,7 @@ entries:
   - id: kit-ops
     title: KIT OPS
     url: https://gumroad.com/l/kitops
-    description:
-      en: Fast kitbashing and Boolean insert system for industrial and hard-surface scenes.
-      zh: 面向工业设计与硬表面场景的高速 Kitbash 资产拼装与布尔插件系统。
+    description: Fast kitbashing and Boolean insert system for industrial and hard-surface scenes.
     install: zip
     tags:
     - modeling
@@ -505,9 +430,7 @@ entries:
   - id: nd
     title: ND
     url: https://extensions.blender.org/add-ons/nd/
-    description:
-      en: Free non-destructive and interactive hard-surface toolkit with smart modifiers and Booleans.
-      zh: 免费的非破坏性与交互式硬表面工具包，集成智能修改器与布尔管理。
+    description: Free non-destructive and interactive hard-surface toolkit with smart modifiers and Booleans.
     repo: https://github.com/hugemenace/nd
     market: https://superhivemarket.com/products/nd-addon
     license: gpl
@@ -523,9 +446,7 @@ entries:
     title: HardOps/Boxcutter
     url: https://superhivemarket.com/products/hard-ops--boxcutter-ultimate-bundle
     paid: true
-    description:
-      en: Industry-standard hard-surface modeling assistant (`HardOps`) and interactive Boolean cutting suite (`Boxcutter`).
-      zh: 业界标准的硬表面建模辅助工具套件（`HardOps`）与交互式布尔切割系统（`Boxcutter`）。
+    description: Industry-standard hard-surface modeling assistant (`HardOps`) and interactive Boolean cutting suite (`Boxcutter`).
     install: marketplace
     tags:
     - modeling
@@ -534,9 +455,7 @@ entries:
   - id: edgeflow
     title: EdgeFlow
     url: https://extensions.blender.org/add-ons/edgeflow/
-    description:
-      en: Adjusts edge loop curvature and spacing to align cleanly with surrounding mesh topology.
-      zh: 自动平滑与调整循环边弧度和间距，使其顺滑贴合周围网格拓扑。
+    description: Adjusts edge loop curvature and spacing to align cleanly with surrounding mesh topology.
     repo: https://github.com/BenjaminSauder/EdgeFlow
     license: gpl
     install: extensions

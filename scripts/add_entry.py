@@ -12,8 +12,8 @@ The line may also come from stdin. Options:
     --after <id>   insert right after this entry instead of at the end
     --dry-run      print the YAML entry without writing
 
-The Chinese description starts as a copy of the English one; translate it in the YAML file
-when you can. Run `python3 scripts/build.py` afterwards to regenerate the READMEs.
+Run `python3 scripts/build.py` afterwards to regenerate the READMEs and web catalog.
+Translations live separately under `data/i18n/<lang>.yaml` and fall back to English until added.
 """
 
 from __future__ import annotations
@@ -80,7 +80,7 @@ def parse_line(line: str) -> dict[str, Any]:
     if paid:
         entry["paid"] = True
     if description:
-        entry["description"] = {"en": description, "zh": description}
+        entry["description"] = description
     if badges.get("repo"):
         entry["repo"] = badges["repo"]
     if badges.get("market"):

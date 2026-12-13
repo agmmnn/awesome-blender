@@ -1,8 +1,6 @@
 id: explore-artworks
 emoji: 🔍
-title:
-  en: Explore Artworks
-  zh: 探索艺术作品
+title: Explore Artworks
 intro: |-
   <p>
       <a href="https://www.reddit.com/r/blender/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Reddit-r%2Fblender.svg?logo=reddit&amp;variant=secondary&amp;size=xs&amp;mode=dark"><img alt="r/blender" src="https://www.shieldcn.dev/badge/Reddit-r%2Fblender.svg?logo=reddit&amp;variant=secondary&amp;size=xs&amp;mode=light"></picture></a>

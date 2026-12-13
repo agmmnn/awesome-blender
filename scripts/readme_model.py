@@ -21,6 +21,7 @@ import yaml
 ROOT_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT_DIR / "data"
 SECTIONS_DIR = DATA_DIR / "sections"
+I18N_DIR = DATA_DIR / "i18n"
 TEMPLATES_DIR = ROOT_DIR / "scripts" / "templates"
 
 LANGS = ("en", "zh")
@@ -77,12 +78,16 @@ SECTION_KEYS = ("id", "emoji", "title", "before", "intro", "categories")
 CATEGORY_KEYS = ("id", "emoji", "title", "intro", "fmt", "accounts", "entries")
 GROUP_KEYS = ("id", "group", "fmt", "entries")
 ENTRY_KEYS = (
-    "id", "kind", "media", "title", "title_zh", "url", "also", "after", "paid",
+    "id", "kind", "media", "title", "url", "also", "after", "paid",
     "label", "links", "description", "note",
     "repo", "market", "license", "license_url",
     "install", "blender", "tags", "engines", "agent",
     "added", "fmt",
 )
+I18N_TOP_KEYS = ("sections", "categories", "groups", "entries")
+I18N_SECTION_KEYS = ("emoji", "title", "before", "intro")
+I18N_CATEGORY_KEYS = ("emoji", "title", "intro")
+I18N_ENTRY_KEYS = ("title", "also", "links", "after", "label", "description", "note")
 
 
 def _ordered(obj: dict[str, Any], keys: tuple[str, ...]) -> dict[str, Any]:
@@ -114,12 +119,88 @@ def canonical_section(sec: dict[str, Any]) -> dict[str, Any]:
     return _ordered(sec, SECTION_KEYS)
 
 
+def canonical_i18n(data: dict[str, Any]) -> dict[str, Any]:
+    out: dict[str, Any] = {}
+    for top in I18N_TOP_KEYS:
+        if top not in data or not data[top]:
+            continue
+        block = data[top]
+        if top == "sections":
+            out[top] = {k: _ordered(v, I18N_SECTION_KEYS) for k, v in block.items()}
+        elif top == "categories":
+            out[top] = {k: _ordered(v, I18N_CATEGORY_KEYS) for k, v in block.items()}
+        elif top == "entries":
+            out[top] = {k: _ordered(v, I18N_ENTRY_KEYS) for k, v in block.items()}
+        else:
+            out[top] = dict(block)
+    return out
+
+
 def load_yaml(path: Path) -> Any:
     return yaml.safe_load(path.read_text(encoding="utf-8"))
 
 
+def i18n_path(lang: str) -> Path:
+    return I18N_DIR / f"{lang}.yaml"
+
+
+def load_i18n(lang: str) -> dict[str, Any]:
+    path = i18n_path(lang)
+    if not path.exists():
+        return {}
+    return load_yaml(path) or {}
+
+
+def _overlay_field(obj: dict[str, Any], field: str, lang: str, translated: str) -> None:
+    cur = obj.get(field)
+    if isinstance(cur, dict):
+        cur[lang] = translated
+    else:
+        obj[field] = {"en": cur if cur is not None else "", lang: translated}
+
+
+def _apply_i18n(sections: list[dict[str, Any]], lang: str, tr: dict[str, Any]) -> None:
+    sec_map = tr.get("sections") or {}
+    cat_map = tr.get("categories") or {}
+    grp_map = tr.get("groups") or {}
+    ent_map = tr.get("entries") or {}
+
+    for sec in sections:
+        if sec["id"] in sec_map:
+            for field, val in sec_map[sec["id"]].items():
+                _overlay_field(sec, field, lang, val)
+        for cat in sec["categories"]:
+            cat_key = f"{sec['id']}/{cat['id']}"
+            if cat_key in cat_map:
+                for field, val in cat_map[cat_key].items():
+                    _overlay_field(cat, field, lang, val)
+
+            def apply_nodes(nodes: list[dict[str, Any]] | None) -> None:
+                for node in nodes or []:
+                    if "group" in node:
+                        g_key = f"{cat_key}/{node['id']}"
+                        if g_key in grp_map:
+                            _overlay_field(node, "group", lang, grp_map[g_key])
+                        apply_nodes(node.get("entries"))
+                    else:
+                        etr = ent_map.get(node["id"])
+                        if not etr:
+                            continue
+                        if "title" in etr:
+                            _overlay_field(node, "title", lang, etr["title"])
+                        for list_field in ("also", "links"):
+                            if list_field in etr and list_field in node:
+                                for item, t_val in zip(node[list_field], etr[list_field]):
+                                    _overlay_field(item, "title", lang, t_val)
+                        for field in ("after", "label", "description", "note"):
+                            if field in etr:
+                                _overlay_field(node, field, lang, etr[field])
+
+            apply_nodes(cat.get("entries"))
+
+
 def load_data() -> list[dict[str, Any]]:
-    """Return sections with their categories loaded, in README order."""
+    """Return sections with their categories loaded and i18n overlays applied, in README order."""
     order = load_yaml(SECTIONS_DIR / "_index.yaml")["sections"]
     sections = []
     for sec_id in order:
@@ -127,6 +208,9 @@ def load_data() -> list[dict[str, Any]]:
         sec = load_yaml(sec_dir / "_section.yaml")
         sec["categories"] = [load_yaml(sec_dir / f"{cat_id}.yaml") for cat_id in sec["categories"]]
         sections.append(sec)
+    for lang in LANGS:
+        if lang != "en":
+            _apply_i18n(sections, lang, load_i18n(lang))
     return sections
 
 
@@ -208,9 +292,7 @@ def _badges(entry: dict[str, Any]) -> list[str]:
 
 
 def _title(item: dict[str, Any], lang: str) -> str:
-    if lang == "zh" and "title_zh" in item:
-        return item["title_zh"]
-    return item["title"]
+    return _t(item.get("title"), lang)
 
 
 def render_entry(entry: dict[str, Any], lang: str, indent: str = "") -> str:
@@ -231,7 +313,7 @@ def render_entry(entry: dict[str, Any], lang: str, indent: str = "") -> str:
     else:
         title = _title(entry, lang)
         if entry.get("media") and not (entry.get("fmt") or {}).get("no_period"):
-            title += "。" if lang == "zh" else "."
+            title += "。" if lang in ("zh", "ja") else "."
         head = _link(title, entry["url"])
         for extra in entry.get("also", []):
             head += _fmt(entry, "also", lang) + _link(_title(extra, lang), extra["url"])

@@ -1,10 +1,23 @@
 import {
   DIRECTORY_DATA,
+  getCategoryTitle,
+  getItemDescription,
+  getItemTitle,
+  getSectionTitle,
+  getSubgroupTitle,
+  itemMatchesQuery,
   type DirectoryItem,
   type DirectorySectionId,
   type DirectorySortId,
   type Locale,
+  type LocaleBundle,
 } from "@/lib/catalog";
+import {
+  getCopy,
+  LOCALE_META,
+  resolveLocale,
+  SUPPORTED_LOCALES,
+} from "@/lib/i18n";
 
 export const SITE_NAME = "Awesome Blender";
 export const SITE_URL = (
@@ -33,7 +46,8 @@ export interface SeoFilterInput {
 
 export function filterDirectoryItems(
   input: SeoFilterInput,
-  searchOverride?: string
+  searchOverride?: string,
+  bundle: LocaleBundle | null = null
 ): DirectoryItem[] {
   const activeSection = input.section ?? "all";
   const activeCategory = input.category ?? "all";
@@ -43,7 +57,6 @@ export function filterDirectoryItems(
   const activeLicense = input.license ?? "all";
   const activeRecent = Boolean(input.recent);
   const activeSort = input.sort ?? "added";
-  const lang: Locale = input.lang === "zh" ? "zh" : "en";
   const qLower = (searchOverride ?? input.q ?? "").trim().toLowerCase();
 
   const filtered = DIRECTORY_DATA.items.filter((item) => {
@@ -74,7 +87,7 @@ export function filterDirectoryItems(
       }
     }
 
-    if (qLower && !item.searchText.includes(qLower)) {
+    if (qLower && !itemMatchesQuery(item, qLower, bundle)) {
       return false;
     }
 
@@ -105,8 +118,8 @@ export function filterDirectoryItems(
       return a.line - b.line;
     }
     if (activeSort === "name") {
-      const aTitle = a.title[lang] || a.title.en;
-      const bTitle = b.title[lang] || b.title.en;
+      const aTitle = getItemTitle(a, bundle);
+      const bTitle = getItemTitle(b, bundle);
       return aTitle.localeCompare(bTitle);
     }
     if (activeSort === "free") {
@@ -147,15 +160,20 @@ function buildCanonicalQueryUrl(
     sp.set("category", params.category);
   }
   const effectiveLang = langOverride ?? params.lang;
-  if (effectiveLang === "zh") {
-    sp.set("lang", "zh");
+  if (effectiveLang && effectiveLang !== "en") {
+    sp.set("lang", effectiveLang);
   }
   const qs = sp.toString();
   return qs ? `${SITE_URL}/?${qs}` : `${SITE_URL}/`;
 }
 
-export function buildDirectorySeo(input: SeoFilterInput) {
-  const lang: Locale = input.lang === "zh" ? "zh" : "en";
+export function buildDirectorySeo(
+  input: SeoFilterInput,
+  bundle: LocaleBundle | null = null
+) {
+  const lang = resolveLocale(input.lang);
+  const copy = getCopy(lang);
+  const localeMeta = LOCALE_META[lang];
   const activeSection = input.section ?? "all";
   const activeCategory = input.category ?? "all";
   const activeSubgroup = input.subgroup ?? "all";
@@ -180,10 +198,9 @@ export function buildDirectorySeo(input: SeoFilterInput) {
       ? categoryObj.subgroups.find((sg) => sg.id === activeSubgroup) ?? null
       : null;
 
-  const matchedItems = filterDirectoryItems(input);
+  const matchedItems = filterDirectoryItems(input, undefined, bundle);
   const count = matchedItems.length;
 
-  // Determine whether this view should be indexed or marked noindex (search/multi-facet combinations)
   const hasFacetNoise =
     Boolean(q) ||
     Boolean(input.subgroup) ||
@@ -205,92 +222,51 @@ export function buildDirectorySeo(input: SeoFilterInput) {
     category: canonicalCategory,
     lang,
   });
-  const enAlternateUrl = buildCanonicalQueryUrl(
+  const alternateUrls = SUPPORTED_LOCALES.map((loc) => ({
+    hrefLang: loc,
+    href: buildCanonicalQueryUrl(
+      { section: canonicalSection, category: canonicalCategory },
+      loc
+    ),
+  }));
+  const defaultAlternateUrl = buildCanonicalQueryUrl(
     { section: canonicalSection, category: canonicalCategory },
     "en"
   );
-  const zhAlternateUrl = buildCanonicalQueryUrl(
-    { section: canonicalSection, category: canonicalCategory },
-    "zh"
-  );
 
-  // Page Title, H1 Heading & Description tailored to context
-  let heading =
-    lang === "zh"
-      ? "Awesome Blender 精选目录"
-      : "Awesome Blender Directory";
-  let subtitle =
-    lang === "zh"
-      ? "精心整理的 Blender 插件、AI & MCP 工具、3D 资产、HDRI、独立软件、教程与社区资源目录。"
-      : "Curated Blender add-ons, AI & MCP tools, 3D assets, HDRIs, standalone software, tutorials, and community hubs.";
-  let title =
-    lang === "zh"
-      ? `${SITE_NAME} — ${DIRECTORY_DATA.totalCount} 个精选 Blender 插件、AI & MCP 与 3D 资产目录`
-      : `${SITE_NAME} — ${DIRECTORY_DATA.totalCount} Curated Blender Add-ons, AI & MCP & 3D Tools`;
+  let heading = copy.seoDefaultHeading;
+  let subtitle = copy.seoDefaultSubtitle;
+  let title = copy.seoDefaultTitle(DIRECTORY_DATA.totalCount, SITE_NAME);
   let description = subtitle;
 
   if (q) {
-    heading =
-      lang === "zh" ? `“${q}” 的搜索结果` : `Search results for “${q}”`;
-    subtitle =
-      lang === "zh"
-        ? `在 Awesome Blender 目录中找到 ${count} 个匹配“${q}”的插件或资源。`
-        : `Found ${count} Blender add-ons, assets, or tools matching “${q}”.`;
-    title =
-      lang === "zh"
-        ? `搜索：${q} — ${SITE_NAME}`
-        : `Search “${q}” — ${SITE_NAME} Directory`;
+    heading = copy.seoSearchHeading(q);
+    subtitle = copy.seoSearchSubtitle(q, count);
+    title = copy.seoSearchTitle(q, SITE_NAME);
     description = subtitle;
   } else if (categoryObj) {
-    const catName = categoryObj.title[lang] || categoryObj.title.en;
-    const secName =
-      DIRECTORY_DATA.sections.find((s) => s.id === categoryObj.sectionId)
-        ?.title[lang] ?? "";
+    const catName = getCategoryTitle(categoryObj, bundle);
+    const parentSec = DIRECTORY_DATA.sections.find(
+      (s) => s.id === categoryObj.sectionId
+    );
+    const secName = parentSec ? getSectionTitle(parentSec, bundle) : "";
     const sgName = subgroupObj
-      ? subgroupObj.title[lang] || subgroupObj.title.en
+      ? getSubgroupTitle(categoryObj.id, subgroupObj, bundle)
       : null;
 
     heading = sgName ? `${catName} · ${sgName}` : catName;
-    subtitle =
-      lang === "zh"
-        ? `${secName}分类下精选的优质 Blender 资源、工具与指南。`
-        : `Curated Blender tools, assets, and guides in ${sgName ? `${sgName} (${catName})` : catName}.`;
-    title =
-      lang === "zh"
-        ? `${heading} (${count}) — ${secName} | ${SITE_NAME}`
-        : `${heading} (${count}) — Blender ${secName} | ${SITE_NAME}`;
+    subtitle = copy.seoCategorySubtitle(secName, catName, sgName);
+    title = copy.seoCategoryTitle(heading, count, secName, SITE_NAME);
     description = subtitle;
   } else if (sectionObj) {
-    const secName = sectionObj.title[lang] || sectionObj.title.en;
-    const isAiSection = sectionObj.id === "ai-mcp";
-    const isTutorialsSection = sectionObj.id === "tutorials";
-    const isSocialSection = sectionObj.id === "social";
-    heading = isAiSection
-      ? "Blender AI & MCP"
-      : `Blender ${secName}`;
-    subtitle = isAiSection
-      ? lang === "zh"
-        ? "精选 Blender AI、MCP 服务器、智能体、生成式 3D 与评测工具。"
-        : "Curated Blender AI, MCP server, agent, generative 3D, and benchmark tools."
-      : isTutorialsSection
-        ? lang === "zh"
-          ? "精选 Blender 入门指南、视频教程、播放列表、官方文档与进阶课程。"
-          : "Curated Blender getting-started guides, video tutorials, playlists, official documentation, and courses."
-        : isSocialSection
-          ? lang === "zh"
-            ? "精选 Blender 社区论坛、YouTube 频道、技术博客、3D 赛事挑战与艺术作品平台。"
-            : "Curated Blender communities, YouTube channels, technical blogs, challenges, and artwork showcases."
-          : lang === "zh"
-            ? `精选可下载的 Blender ${secName}。支持按开源协议、平台与价格筛选。`
-            : `Curated downloadable Blender ${secName.toLowerCase()}. Filter by license, platform, and pricing.`;
-    title =
-      lang === "zh"
-        ? `Blender ${secName} (${count}) — ${SITE_NAME}`
-        : `Blender ${secName} (${count}) — ${SITE_NAME} Directory`;
+    const secName = getSectionTitle(sectionObj, bundle);
+    heading =
+      sectionObj.id === "ai-mcp" ? "Blender AI & MCP" : `Blender ${secName}`;
+    subtitle = copy.seoSectionSubtitle(sectionObj.id, secName);
+    title = copy.seoSectionTitle(secName, count, SITE_NAME);
     description = subtitle;
   }
 
-  // Schema.org BreadcrumbList
   const breadcrumbItems: Array<{
     "@type": "ListItem";
     position: number;
@@ -301,7 +277,7 @@ export function buildDirectorySeo(input: SeoFilterInput) {
       "@type": "ListItem",
       position: 1,
       name: SITE_NAME,
-      item: enAlternateUrl === zhAlternateUrl ? enAlternateUrl : buildCanonicalQueryUrl({}, lang),
+      item: buildCanonicalQueryUrl({}, lang),
     },
   ];
 
@@ -311,7 +287,7 @@ export function buildDirectorySeo(input: SeoFilterInput) {
       breadcrumbItems.push({
         "@type": "ListItem",
         position: breadcrumbItems.length + 1,
-        name: sec.title[lang] || sec.title.en,
+        name: getSectionTitle(sec, bundle),
         item: buildCanonicalQueryUrl({ section: sec.id, lang }),
       });
     }
@@ -321,12 +297,11 @@ export function buildDirectorySeo(input: SeoFilterInput) {
     breadcrumbItems.push({
       "@type": "ListItem",
       position: breadcrumbItems.length + 1,
-      name: categoryObj.title[lang] || categoryObj.title.en,
+      name: getCategoryTitle(categoryObj, bundle),
       item: canonicalUrl,
     });
   }
 
-  // Schema.org JSON-LD Graph (WebSite + SearchAction, CollectionPage, ItemList, BreadcrumbList)
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -337,7 +312,7 @@ export function buildDirectorySeo(input: SeoFilterInput) {
         name: SITE_NAME,
         description:
           "Curated directory of downloadable Blender add-ons, official extensions, 3D assets, HDRIs, and standalone tools.",
-        inLanguage: ["en", "zh"],
+        inLanguage: [...SUPPORTED_LOCALES],
         potentialAction: {
           "@type": "SearchAction",
           target: {
@@ -353,7 +328,7 @@ export function buildDirectorySeo(input: SeoFilterInput) {
         url: canonicalUrl,
         name: heading,
         description,
-        inLanguage: lang === "zh" ? "zh-CN" : "en-US",
+        inLanguage: localeMeta.htmlLang,
         isPartOf: { "@id": `${SITE_URL}/#website` },
         mainEntity: {
           "@type": "ItemList",
@@ -361,8 +336,8 @@ export function buildDirectorySeo(input: SeoFilterInput) {
           itemListElement: matchedItems.slice(0, 24).map((item, idx) => ({
             "@type": "ListItem",
             position: idx + 1,
-            name: item.title[lang] || item.title.en,
-            description: item.description[lang] || item.description.en,
+            name: getItemTitle(item, bundle),
+            description: getItemDescription(item, bundle),
             url: item.url ?? canonicalUrl,
           })),
         },
@@ -376,14 +351,15 @@ export function buildDirectorySeo(input: SeoFilterInput) {
 
   return {
     lang,
+    ogLocale: localeMeta.ogLocale,
     heading,
     subtitle,
     title,
     description,
     robotsContent,
     canonicalUrl,
-    enAlternateUrl,
-    zhAlternateUrl,
+    alternateUrls,
+    defaultAlternateUrl,
     matchedItems,
     jsonLd,
   };
