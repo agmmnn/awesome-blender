@@ -632,6 +632,7 @@
 - Characters, Sculpting, Rigging & Animation:
     - [Nomad Sculpt](https://nomadsculpt.com/) 💰 : Popular portable sculpting and vertex-painting application for iPad, Android, and desktop with clean exports to Blender.
     - [Cascadeur](https://cascadeur.com/) : Physics-assisted standalone 3D keyframe animation software for humanoid and creature characters (free non-commercial tier and paid Pro plans).
+    - [Clayvoyant](https://xibbax.github.io/clayvoyant/) : Open-source Python and Blender 4.2+ CLI that sculpts signed-distance clay characters and films voiced stop-motion from YAML scripts. [![][repo]](https://github.com/xIBBAx/clayvoyant) ![][mit]
     - [VRoid Studio](https://vroid.com/en/studio) : Free 3D character creator specializing in anime-style avatars with direct `.vrm` export to Blender.
     - [AccuRIG](https://actorcore.reallusion.com/auto-rig) : Free standalone auto-rigging application for humanoid characters with FBX/Blender export presets.
 - Simulation, Camera, Lighting & Web 3D:
