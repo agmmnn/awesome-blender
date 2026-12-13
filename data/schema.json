@@ -257,7 +257,7 @@
             "type": "object",
             "properties": {
                 "id": { "$ref": "#/$defs/id" },
-                "emoji": { "type": "string" },
+                "emoji": { "$ref": "#/$defs/localized" },
                 "title": { "$ref": "#/$defs/localized" },
                 "before": { "$ref": "#/$defs/localized" },
                 "intro": { "$ref": "#/$defs/localized" },
@@ -274,7 +274,7 @@
             "type": "object",
             "properties": {
                 "id": { "$ref": "#/$defs/id" },
-                "emoji": { "type": "string" },
+                "emoji": { "$ref": "#/$defs/localized" },
                 "title": { "$ref": "#/$defs/localized" },
                 "intro": { "$ref": "#/$defs/localized" },
                 "fmt": { "$ref": "#/$defs/fmt" },

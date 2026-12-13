@@ -1,7 +1,10 @@
 id: mocap-animation
+emoji:
+  en: 🤸🏾‍♀️
+  zh: 🤸🏾‍♀ ️
 title:
-  en: 🤸🏾‍♀️ Mocap/Animation
-  zh: 🤸🏾‍♀ ️ 动作捕捉/动画
+  en: Mocap/Animation
+  zh: 动作捕捉/动画
 entries:
 - id: free-mocap-animation-libraries
   group:

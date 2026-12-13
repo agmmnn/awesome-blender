@@ -1,7 +1,10 @@
 id: art-reference
+emoji:
+  en: 🖼️
+  zh: 🖼 ️
 title:
-  en: 🖼️ Art/Reference
-  zh: 🖼 ️ 艺术/参考
+  en: Art/Reference
+  zh: 艺术/参考
 entries:
 - id: open-access-museums-art-archives
   group:

@@ -2,16 +2,15 @@
 """
 Build everything from the YAML source of truth in `data/`.
 
-    data/**/*.yaml ──► README.md, README_ZH.md ──► web/scripts/build_catalog.py
-                                                    (catalog.json, llms*.txt, RECENT.md, feed.xml, …)
+    data/**/*.yaml ──► README.md, README_ZH.md            (scripts/readme_model.py)
+                  └──► web catalog JSON                    (scripts/catalog.py)
+                       └──► sitemap, feed, RECENT.md, llms.txt bundle  (scripts/outputs.py)
 
 Steps:
-  1. Validate every data file against data/schema.json, plus cross-file rules
+  1. Stamp `added: <today>` on new entries that have a URL but no date.
+  2. Validate every data file against data/schema.json, plus cross-file rules
      (unique ids, category files match `_section.yaml`, canonical formatting).
-  2. Stamp `added: <today>` on new entries that have a URL but no date.
-  3. Render README.md and README_ZH.md from data/ + templates/.
-  4. Write web/src/data/added_dates.json from the `added` fields.
-  5. Run web/scripts/build_catalog.py, which derives every other output.
+  3. Render the READMEs, build the catalog from data/, and derive every other output.
 
 Usage:
     python3 scripts/build.py           # rebuild all outputs (also rewrites data/ in canonical YAML form)
@@ -25,7 +24,7 @@ from __future__ import annotations
 import argparse
 import copy
 import json
-import subprocess
+import os
 import sys
 from collections import Counter
 from datetime import date
@@ -33,11 +32,11 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import catalog as cat  # noqa: E402
+import outputs as out  # noqa: E402
 import readme_model as rm  # noqa: E402
 
 SCHEMA_PATH = rm.DATA_DIR / "schema.json"
-ADDED_DATES_JSON = rm.ROOT_DIR / "web" / "src" / "data" / "added_dates.json"
-BUILD_CATALOG = rm.ROOT_DIR / "web" / "scripts" / "build_catalog.py"
 
 
 def rel(path: Path) -> str:
@@ -172,30 +171,53 @@ def stamp_added_dates() -> int:
     return stamped
 
 
-def render_added_dates(sections: list[dict[str, Any]]) -> str:
-    dates = {}
-    for sec in sections:
-        for cat in sec["categories"]:
-            for entry in rm.iter_entries(cat.get("entries")):
-                if entry.get("url") and entry.get("added") and "kind" not in entry:
-                    dates[entry["url"]] = entry["added"]
-    ordered = {k: dates[k] for k in sorted(dates, key=str.lower)}
-    return json.dumps(ordered, ensure_ascii=False, indent=2) + "\n"
-
-
-def expected_outputs() -> list[tuple[Path, str]]:
+def expected_outputs(site_url: str) -> list[tuple[Path, str]]:
+    """Every generated file and its expected content, all derived from data/."""
     sections = rm.load_data()
-    outputs = []
-    for lang, path in rm.README_PATHS.items():
-        current = path.read_text(encoding="utf-8") if path.exists() else ""
-        outputs.append((path, rm.render_readme(sections, lang, current)))
-    outputs.append((ADDED_DATES_JSON, render_added_dates(sections)))
+    readmes = {lang: (path.read_text(encoding="utf-8") if path.exists() else "") for lang, path in rm.README_PATHS.items()}
+
+    # README line numbers feed the catalog (`line`), and the catalog feeds the README's
+    # "Recently Added" block, so iterate until the READMEs stop changing (normally twice).
+    for _ in range(4):
+        lines: dict[tuple, int] = {}
+        rendered = {
+            lang: rm.render_readme(sections, lang, readmes[lang], lines if lang == "en" else None)
+            for lang in rm.LANGS
+        }
+        catalog = cat.build_catalog(sections, lines)
+        updated = {
+            lang: out.apply_readme_recent_block(
+                rendered[lang], out.build_readme_recent_block(catalog, site_url, rendered[lang], lang=lang)
+            )
+            for lang in rm.LANGS
+        }
+        if updated == readmes:
+            break
+        readmes = updated
+    else:  # pragma: no cover - would mean the RECENT block never settles
+        raise RuntimeError("README rendering did not converge")
+
+    outputs: list[tuple[Path, str]] = [(rm.README_PATHS[lang], readmes[lang]) for lang in rm.LANGS]
+    outputs += [
+        (out.OUTPUT_JSON, json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"),
+        (out.OUTPUT_LITE_JSON, json.dumps(out.build_directory_lite(catalog), ensure_ascii=False, separators=(",", ":")) + "\n"),
+        (out.OUTPUT_PUBLIC_JSON, json.dumps(catalog, ensure_ascii=False, separators=(",", ":")) + "\n"),
+        (out.OUTPUT_SITEMAP, out.build_sitemap_xml(catalog, site_url)),
+        (out.OUTPUT_FEED_XML, out.build_feed_xml(catalog, site_url)),
+        (out.OUTPUT_RECENT_MD, out.build_recent_md(catalog, site_url, readmes["en"])),
+        (out.OUTPUT_LLMS_TXT, out.build_llms_txt(catalog, site_url)),
+        (out.OUTPUT_LLMS_FULL_TXT, out.build_llms_full_txt(catalog, site_url)),
+    ]
+    outputs += [
+        (out.OUTPUT_LLMS_DIR / f"{sec['id']}.md", out.build_llms_section_md(sec, site_url, heading_level=1))
+        for sec in catalog["sections"]
+    ]
     return outputs
 
 
-def run_build_catalog(check: bool) -> int:
-    cmd = [sys.executable, str(BUILD_CATALOG)] + (["--check"] if check else [])
-    return subprocess.call(cmd, cwd=rm.ROOT_DIR)
+def stale_llms_files(outputs: list[tuple[Path, str]]) -> list[Path]:
+    expected = {path for path, _ in outputs}
+    return [p for p in out.OUTPUT_LLMS_DIR.glob("*.md") if p not in expected]
 
 
 def main() -> int:
@@ -204,6 +226,11 @@ def main() -> int:
     group.add_argument("--check", action="store_true", help="validate and verify outputs without writing")
     group.add_argument("--fix", action="store_true", help="rewrite data files in canonical form before building")
     group.add_argument("--validate", action="store_true", help="only validate data/, write nothing")
+    parser.add_argument(
+        "--site-url",
+        default=os.environ.get("SITE_URL", "https://awesome-blender.vercel.app"),
+        help="base URL used in sitemap.xml, feed.xml and llms.txt",
+    )
     args = parser.parse_args()
 
     stamped = 0 if (args.check or args.validate) else stamp_added_dates()
@@ -222,22 +249,32 @@ def main() -> int:
         print("✅ data/ is valid.")
         return 0
 
-    if args.check:
-        for path, content in expected_outputs():
-            if not path.exists() or path.read_text(encoding="utf-8") != content:
-                print(
-                    f"❌ {rel(path)} is out of date with data/. Edit data/**/*.yaml (not the README) and run "
-                    "`python3 scripts/build.py`.",
-                    file=sys.stderr,
-                )
-                return 1
-        print("✅ data/ is valid and README.md, README_ZH.md, added_dates.json match it.")
-        return run_build_catalog(check=True)
+    outputs = expected_outputs(args.site_url)
 
-    for path, content in expected_outputs():
+    if args.check:
+        stale = [path for path, content in outputs if not path.exists() or path.read_text(encoding="utf-8") != content]
+        stale += stale_llms_files(outputs)
+        if stale:
+            print("❌ Generated files are out of date with data/:", file=sys.stderr)
+            for path in stale:
+                print(f"  - {rel(path)}", file=sys.stderr)
+            print("Edit data/**/*.yaml (not the generated files) and run `python3 scripts/build.py`.", file=sys.stderr)
+            return 1
+        print(f"✅ data/ is valid and all {len(outputs)} generated files match it.")
+        return 0
+
+    for path in stale_llms_files(outputs):
+        path.unlink()
+    for path, content in outputs:
+        path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(content, encoding="utf-8")
-    print("✅ Rendered README.md, README_ZH.md and added_dates.json from data/.")
-    return run_build_catalog(check=False)
+    catalog_stats = json.loads(out.OUTPUT_JSON.read_text(encoding="utf-8"))["stats"]
+    print(
+        f"✅ Built {len(outputs)} files from data/: {catalog_stats['totalEntries']} entries "
+        f"{catalog_stats['entryKinds']}, {catalog_stats['uniqueGithubRepos']} GitHub repos, "
+        f"{catalog_stats['uniqueBlenderExtensions']} Blender Extensions."
+    )
+    return 0
 
 
 if __name__ == "__main__":
