@@ -3,8 +3,7 @@ name: Maintenance
 on:
     schedule:
         - cron: "0 0 * * 0" # Run every Sunday at midnight UTC
-    pull_request:
-        branches: [main, master]
+    pull_request: # every base, so stacked pull requests are checked too
     workflow_dispatch:
 
 permissions:
