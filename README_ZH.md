@@ -446,7 +446,7 @@
     - [Three D Scans](https://threedscans.com/)：免费的3D扫描.stl，无版权限制。 [![][cc]](https://threedscans.com/info/)
     - [Scan the World](https://www.myminifactory.com/scantheworld/full-collection/)：是一个雄心勃勃的社区建设倡议，其使命是使用民主化的3D扫描技术分享3D可打印雕塑和文化艺术品，产生一个免费下载的数字文化遗产的广泛生态系统。[(混合许可)](https://www.myminifactory.com/scantheworld/faq/#licensing)
     - [Artec 3D](https://www.artec3d.com/3d-models)：下载高分辨率3D扫描，免费。 ![][by]
-    - 精选免费扫描合集：[Renderpeople Free 3D People](https://renderpeople.com/free-3d-people/), [3D Scan Store Free Head](https://www.3dscanstore.com/blog/Free-3D-Head-Model), [Public Domain 3D Cultural Heritage](https://sketchfab.com/nebulousflynn/collections/cc0-9e9b8c5442ab4b59ba16b6fa5e43b8da), [Phenome10K/Scans](https://phenome10k.org/scans/)。
+    - 精选免费扫描合集：[Renderpeople Free 3D People](https://renderpeople.com/free-3d-people/), [3D Scan Store Free Head](https://www.3dscanstore.com/blog/Free-3D-Head-Model), [Human Scan Repository Free Scans](https://humanscanrepository.com/free-3d-human-models/), [Public Domain 3D Cultural Heritage](https://sketchfab.com/nebulousflynn/collections/cc0-9e9b8c5442ab4b59ba16b6fa5e43b8da), [Phenome10K/Scans](https://phenome10k.org/scans/)。
 - 各类模型与测试网格：
     - [常见3D测试模型列表](https://en.wikipedia.org/wiki/List_of_common_3D_test_models) 与 [Awesome-3D-Meshes](https://github.com/jvm-graphics-labs/awesome-3d-meshes/)：经典的计算机图形学基准测试网格。
     - [Quaternius's Ultimate Low-Poly Models](https://quaternius.com/index.html), [First Animals by Oxford University](https://sketchfab.com/morethanadodo/collections/first-animals-f7736e90b06a49669e34356b65fb2659), [Wire Wheels Club: Free Car Models](https://wirewheelsclub.com/models/).
