@@ -225,10 +225,16 @@ function addTerms(
 ): number {
   if (!text) return 0;
   let n = 0;
+  let prev: string | null = null;
   for (const tok of rawTokens(text)) {
     const s = stem(tok);
     tf.set(s, (tf.get(s) ?? 0) + weight);
     n += weight;
+    if (prev) {
+      const bg = `${prev}_${s}`;
+      tf.set(bg, (tf.get(bg) ?? 0) + weight);
+    }
+    prev = s;
   }
   return n;
 }
@@ -274,13 +280,11 @@ export function buildIndex(
     for (const tag of entry.tags ?? []) {
       tf.set(`#${tag}`, (tf.get(`#${tag}`) ?? 0) + FIELD_WEIGHTS.tag);
       length += FIELD_WEIGHTS.tag;
-      length += addTerms(
-        tf,
-        `${tag} ${prepared.tags[tag]?.aliases.join(" ") ?? ""}`,
-        FIELD_WEIGHTS.tagWords,
-      );
+      for (const alias of [tag, ...(prepared.tags[tag]?.aliases ?? [])]) {
+        length += addTerms(tf, alias, FIELD_WEIGHTS.tagWords);
+      }
     }
-    const facts = [
+    const factItems = [
       ...(entry.engines ?? []),
       ...Object.entries(entry.agent ?? {})
         .filter(([, v]) => v)
@@ -290,8 +294,10 @@ export function buildIndex(
         ? "tutorial"
         : "",
       entry.isPaid ? "paid" : "free",
-    ].join(" ");
-    length += addTerms(tf, facts, FIELD_WEIGHTS.facts);
+    ];
+    for (const fact of factItems) {
+      length += addTerms(tf, fact, FIELD_WEIGHTS.facts);
+    }
     for (const term of tf.keys()) df.set(term, (df.get(term) ?? 0) + 1);
     docs.push({ entry, tf, length });
   }
@@ -320,8 +326,25 @@ function expandInto(
     const tagWeight = weight * (key === phraseKey(tag) ? 1.3 : 0.7);
     terms.set(`#${tag}`, Math.max(terms.get(`#${tag}`) ?? 0, tagWeight));
   }
-  for (const tok of key.split(" ")) {
-    if (!tok || STOPWORDS.has(tok)) continue;
+  const words = key.split(" ").filter((tok) => tok && !STOPWORDS.has(tok));
+  if (words.length >= 2) {
+    // Reward exact adjacent bigrams & joined compounds ("low_poly", "lowpoly");
+    // demote isolated split unigrams so "low poly" doesn't over-match "Poly Haven".
+    for (let j = 0; j < words.length - 1; j++) {
+      const bg = `${stem(words[j])}_${stem(words[j + 1])}`;
+      terms.set(bg, Math.max(terms.get(bg) ?? 0, weight * 1.6));
+    }
+    const joined = stem(words.join(""));
+    if (joined.length >= 4) {
+      terms.set(joined, Math.max(terms.get(joined) ?? 0, weight * 1.4));
+    }
+    for (const tok of words) {
+      const s = stem(tok);
+      terms.set(s, Math.max(terms.get(s) ?? 0, weight * 0.25));
+    }
+    return;
+  }
+  for (const tok of words) {
     const s = stem(tok);
     terms.set(s, Math.max(terms.get(s) ?? 0, weight));
   }
@@ -441,6 +464,7 @@ export function search(
       continue;
     }
     let score = 0;
+    let covered = 0;
     const matched: string[] = [];
     const norm = K1 * (1 - B + (B * doc.length) / index.avgLength);
     // Each document term counts for one concept only, so "hdri lighting" cannot score the
@@ -449,20 +473,26 @@ export function search(
     for (const c of concepts) {
       let best = 0;
       let bestTerm = "";
+      let bestWeight = 0;
       for (const [term, w] of c.terms) {
         const tf = doc.tf.get(term);
         if (!tf || used.has(term)) continue;
         const s = w * idf(term) * ((tf * (K1 + 1)) / (tf + norm));
-        if (s > best) ((best = s), (bestTerm = term));
+        if (s > best) ((best = s), (bestTerm = term), (bestWeight = w));
       }
       if (best > 0) {
         used.add(bestTerm);
         score += best;
-        matched.push(c.text);
+        if (bestWeight >= 0.5) {
+          covered += 1;
+          matched.push(c.text);
+        } else {
+          covered += 0.3;
+        }
       }
     }
-    if (!matched.length) continue;
-    const coverage = matched.length / concepts.length;
+    if (covered === 0) continue;
+    const coverage = covered / concepts.length;
     results.push({
       entry: doc.entry,
       score: score * (0.5 + 0.5 * coverage),
