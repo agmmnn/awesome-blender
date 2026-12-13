@@ -450,7 +450,7 @@
     - [Three D Scans](https://threedscans.com/)：著作権制限なしで使える無料の.stl形式3Dスキャンデータ。 [![][cc]](https://threedscans.com/info/)
     - [Scan the World](https://www.myminifactory.com/scantheworld/full-collection/)：一般化された3Dスキャン技術を用いて3Dプリント可能な彫刻や文化財を共有し、無料でダウンロードできるデジタル文化遺産の広大なエコシステムを構築するコミュニティ主導のプロジェクト。[[複合ライセンス]](https://www.myminifactory.com/scantheworld/faq/#licensing)
     - [Artec 3D](https://www.artec3d.com/3d-models)：高解像度3Dスキャンデータの無料ダウンロード。 ![][by]
-    - 注目の無料スキャンコレクション：[Renderpeople Free 3D People](https://renderpeople.com/free-3d-people/)、[3D Scan Store Free Head](https://www.3dscanstore.com/blog/Free-3D-Head-Model)、[Public Domain 3D Cultural Heritage](https://sketchfab.com/nebulousflynn/collections/cc0-9e9b8c5442ab4b59ba16b6fa5e43b8da)、[Phenome10K/Scans](https://phenome10k.org/scans/)。
+    - 注目の無料スキャンコレクション：[Renderpeople Free 3D People](https://renderpeople.com/free-3d-people/)、[3D Scan Store Free Head](https://www.3dscanstore.com/blog/Free-3D-Head-Model)、[Human Scan Repository Free Scans](https://humanscanrepository.com/free-3d-human-models/)、[Public Domain 3D Cultural Heritage](https://sketchfab.com/nebulousflynn/collections/cc0-9e9b8c5442ab4b59ba16b6fa5e43b8da)、[Phenome10K/Scans](https://phenome10k.org/scans/)。
 - 各種モデル・テスト用メッシュ：
     - [Common 3D Test Models](https://en.wikipedia.org/wiki/List_of_common_3D_test_models)・[Awesome-3D-Meshes](https://github.com/jvm-graphics-labs/awesome-3d-meshes/)：ベンチマークや研究で広く使われる定番3Dテストメッシュ集。
     - [Quaternius's Ultimate Low-Poly Models](https://quaternius.com/index.html)、[First Animals by Oxford University](https://sketchfab.com/morethanadodo/collections/first-animals-f7736e90b06a49669e34356b65fb2659)、[Wire Wheels Club: Free Car Models](https://wirewheelsclub.com/models/)。
