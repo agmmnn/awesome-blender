@@ -258,6 +258,11 @@ def build_llms_txt(catalog: dict[str, Any], site_url: str) -> str:
         "## Machine-Readable Catalog",
         "",
         (
+            f"- [MCP Server]({base}/api/mcp): Remote MCP endpoint (Streamable HTTP) with `search_resources`, "
+            "`get_resources` and `catalog_overview` tools: multilingual ranked search with filters for "
+            "license, price, game engine, install route, Blender version and agent support."
+        ),
+        (
             f"- [Full Catalog (Markdown)]({base}/llms-full.txt): Complete plain-Markdown dump of all "
             f"{st['totalSections']} sections, {st['totalCategories']} categories, and {st['totalEntries']} entries."
         ),

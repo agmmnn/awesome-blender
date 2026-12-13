@@ -46,6 +46,14 @@
 
 ---
 
+### 在 AI 代理中使用
+
+本目录也以远程 MCP 服务器的形式提供给 AI 代理：`https://awesome-blender.vercel.app/api/mcp`，支持多语言搜索，并可按许可证、价格、游戏引擎、安装方式和 Blender 版本筛选。在 Claude Code 中运行 `/plugin marketplace add agmmnn/awesome-blender` 即可安装，并附带一个用于规划 Blender 工作流程的技能。其他客户端可将该地址添加为 Streamable HTTP 服务器，或读取 [`llms.txt`](https://awesome-blender.vercel.app/llms.txt)。
+
+<p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
+
+---
+
 ### 贡献
 
 欢迎您的贡献！^\_^ 如果您想为这个列表做贡献，请提交 _pull request_（请编辑 `data/sections/` 下的 YAML 文件）、创建 _issue_ 或联系我 @agmmnn。请先阅读 _[贡献指南](https://github.com/agmmnn/awesome-blender/blob/master/CONTRIBUTING.md)_，部分章节也有注释形式的专属说明。

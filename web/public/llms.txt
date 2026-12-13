@@ -6,6 +6,7 @@ Use the section Markdown indexes or JSON catalog below to retrieve verified URLs
 
 ## Machine-Readable Catalog
 
+- [MCP Server](https://awesome-blender.vercel.app/api/mcp): Remote MCP endpoint (Streamable HTTP) with `search_resources`, `get_resources` and `catalog_overview` tools: multilingual ranked search with filters for license, price, game engine, install route, Blender version and agent support.
 - [Full Catalog (Markdown)](https://awesome-blender.vercel.app/llms-full.txt): Complete plain-Markdown dump of all 6 sections, 44 categories, and 601 entries.
 - [Structured Catalog (JSON)](https://awesome-blender.vercel.app/catalog.json): Lossless bilingual EN/ZH catalog JSON (aggregate `stats` plus structured `sections -> categories -> entries`).
 - [Interactive Web Directory](https://awesome-blender.vercel.app/): Searchable directory of downloadable add-ons, AI/MCP tools, 3D assets, and standalone apps.

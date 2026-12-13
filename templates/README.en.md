@@ -46,6 +46,14 @@
 
 ---
 
+### Use with AI Agents
+
+This catalog is also available to AI agents as a remote MCP server at `https://awesome-blender.vercel.app/api/mcp`, with multilingual search and filters for license, price, game engine, install route and Blender version. In Claude Code, `/plugin marketplace add agmmnn/awesome-blender` installs it together with a skill for planning Blender pipelines. Other clients can add the URL as a Streamable HTTP server, or read [`llms.txt`](https://awesome-blender.vercel.app/llms.txt).
+
+<p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
+
+---
+
 ### Contributing
 
 Your contributions are always welcome! ^\_^ If you want to contribute to this list, send a _pull request_, open an _issue_ or _contact with me_ @agmmnn. Please read the _[contributing guidelines](https://github.com/agmmnn/awesome-blender/blob/master/CONTRIBUTING.md)_ first, some sections have their own guidelines as a comment line.
