@@ -40,6 +40,8 @@ import outputs as out  # noqa: E402
 import readme_model as rm  # noqa: E402
 
 SCHEMA_PATH = rm.DATA_DIR / "schema.json"
+SYNONYMS_PATH = rm.DATA_DIR / "synonyms.yaml"
+SEARCH_LEXICON_JSON = rm.ROOT_DIR / "web" / "src" / "data" / "search_lexicon.json"
 BADGE_IN_TEXT_RE = re.compile(r"!\[\]\[\w+\]|\[!\[market\]\]")
 
 
@@ -140,6 +142,7 @@ def validate(fix: bool = False, strict_format: bool = True) -> list[str]:
 
     # Tags come from the controlled vocabulary; enrichment values need evidence.
     errors += enrich.vocabulary_errors()
+    errors += synonyms_errors()
     if not errors:
         sections = rm.load_data()
         errors += enrich.evidence_errors(sections, enrich.load_vocabulary())
@@ -232,11 +235,38 @@ def expected_outputs(site_url: str) -> list[tuple[Path, str]]:
         (out.OUTPUT_LLMS_TXT, out.build_llms_txt(catalog, site_url)),
         (out.OUTPUT_LLMS_FULL_TXT, out.build_llms_full_txt(catalog, site_url)),
     ]
+    outputs.append((SEARCH_LEXICON_JSON, json.dumps(search_lexicon(), ensure_ascii=False, separators=(",", ":")) + "\n"))
     outputs += [
         (out.OUTPUT_LLMS_DIR / f"{sec['id']}.md", out.build_llms_section_md(sec, site_url, heading_level=1))
         for sec in catalog["sections"]
     ]
     return outputs
+
+
+def search_lexicon() -> dict[str, Any]:
+    """Tag vocabulary + synonyms, for the catalog search (web/src/lib/search)."""
+    syn = rm.load_yaml(SYNONYMS_PATH) or {}
+    return {
+        "tags": {
+            tag: {"facet": v["facet"], "meaning": v["meaning"], "aliases": v["aliases"]}
+            for tag, v in enrich.load_vocabulary().items()
+        },
+        "tr": {str(k).lower(): list(v) for k, v in (syn.get("tr") or {}).items()},
+        "en": {str(k).lower(): list(v) for k, v in (syn.get("en") or {}).items()},
+    }
+
+
+def synonyms_errors() -> list[str]:
+    errors = []
+    syn = rm.load_yaml(SYNONYMS_PATH) or {}
+    for lang in syn:
+        if lang not in ("tr", "en"):
+            errors.append(f"data/synonyms.yaml: unknown language {lang!r}")
+            continue
+        for key, terms in (syn[lang] or {}).items():
+            if not isinstance(terms, list) or not all(isinstance(t, str) and t for t in terms):
+                errors.append(f"data/synonyms.yaml: {lang}.{key}: expected a list of terms")
+    return errors
 
 
 def stale_llms_files(outputs: list[tuple[Path, str]]) -> list[Path]:
