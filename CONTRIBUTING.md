@@ -61,7 +61,7 @@ Leave out `added`: the date is filled in automatically when your entry is merged
 
 - Start with a capital letter. **Do not** start with filler like `is a...`, `is an...` or `this add-on...`.
 - Avoid marketing buzzwords (`"revolutionary"`, `"ultimate"`, `"best"`).
-- Descriptions are Markdown: inline links such as `[[docs]](https://…)` are allowed at the end.
+- Descriptions are Markdown: inline links such as `[[docs]](https://example.com/docs)` are allowed at the end.
 - Tutorials: avoid hardcoding Blender version numbers unless the tutorial is version-specific.
 
 ### 3. Check Your Change (optional)
