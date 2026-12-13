@@ -14,7 +14,7 @@
         <a href="#コントリビュート"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/PRs-welcome.svg?logo=lu:GitPullRequest&amp;variant=secondary&amp;size=xs&amp;mode=dark"><img alt="PRs Welcome" src="https://www.shieldcn.dev/badge/PRs-welcome.svg?logo=lu:GitPullRequest&amp;variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
     </p>
     <p>厳選された <b>Blender</b> アドオン、AI・MCPツール、3Dアセット、チュートリアル、リソースのキュレーション一覧（多くがオープンソース・無料）。</p>
-    <p><a href="../README.md">English</a> &nbsp;·&nbsp; <a href="README.zh.md">简体中文</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp;·&nbsp; <b>日本語</b></p>
+    <p><a href="../README.md">English</a> &nbsp;·&nbsp; <a href="README.zh.md">简体中文</a> &nbsp;·&nbsp; <a href="README.ru.md">Русский</a> &nbsp;·&nbsp; <b>日本語</b> &nbsp;·&nbsp; <a href="README.es.md">Español</a> &nbsp;·&nbsp; <a href="README.fr.md">Français</a> &nbsp;·&nbsp; <a href="README.tr.md">Türkçe</a></p>
     <hr />
 {{NAV}}
 </div>

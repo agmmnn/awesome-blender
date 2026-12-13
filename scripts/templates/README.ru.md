@@ -14,7 +14,7 @@
         <a href="#вклад-в-проект"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/PRs-welcome.svg?logo=lu:GitPullRequest&amp;variant=secondary&amp;size=xs&amp;mode=dark"><img alt="PRs Welcome" src="https://www.shieldcn.dev/badge/PRs-welcome.svg?logo=lu:GitPullRequest&amp;variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
     </p>
     <p>Кураторский каталог аддонов <b>Blender</b>, инструментов AI и MCP, 3D-ассетов, туториалов и ресурсов — в основном с открытым исходным кодом и бесплатных.</p>
-    <p><a href="../README.md">English</a> &nbsp;·&nbsp; <a href="README.zh.md">简体中文</a> &nbsp;·&nbsp; <b>Русский</b> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a></p>
+    <p><a href="../README.md">English</a> &nbsp;·&nbsp; <a href="README.zh.md">简体中文</a> &nbsp;·&nbsp; <b>Русский</b> &nbsp;·&nbsp; <a href="README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="README.es.md">Español</a> &nbsp;·&nbsp; <a href="README.fr.md">Français</a> &nbsp;·&nbsp; <a href="README.tr.md">Türkçe</a></p>
     <hr />
 {{NAV}}
 </div>

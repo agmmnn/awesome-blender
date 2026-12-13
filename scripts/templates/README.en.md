@@ -14,7 +14,7 @@
         <a href="#contributing"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/PRs-welcome.svg?logo=lu:GitPullRequest&amp;variant=secondary&amp;size=xs&amp;mode=dark"><img alt="PRs Welcome" src="https://www.shieldcn.dev/badge/PRs-welcome.svg?logo=lu:GitPullRequest&amp;variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
     </p>
     <p>A curated directory of <b>Blender</b> add-ons, AI &amp; MCP tools, 3D assets, tutorials, and resources — mostly open-source and free.</p>
-    <p><b>English</b> &nbsp;·&nbsp; <a href="docs/README.zh.md">简体中文</a> &nbsp;·&nbsp; <a href="docs/README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="docs/README.ja.md">日本語</a></p>
+    <p><b>English</b> &nbsp;·&nbsp; <a href="docs/README.zh.md">简体中文</a> &nbsp;·&nbsp; <a href="docs/README.ru.md">Русский</a> &nbsp;·&nbsp; <a href="docs/README.ja.md">日本語</a> &nbsp;·&nbsp; <a href="docs/README.es.md">Español</a> &nbsp;·&nbsp; <a href="docs/README.fr.md">Français</a> &nbsp;·&nbsp; <a href="docs/README.tr.md">Türkçe</a></p>
     <hr />
 {{NAV}}
 </div>

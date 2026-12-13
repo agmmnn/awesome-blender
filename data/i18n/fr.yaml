@@ -1,0 +1,1263 @@
+sections:
+  resources:
+    title: Ressources
+  standalone:
+    title: Logiciels autonomes
+  tutorials:
+    title: Tutoriels
+    intro: '> _`▷` vidéo, `☰` playlist, `☷` chaîne, `🧾` doc._'
+categories:
+  add-ons/modeling:
+    title: Modélisation
+  add-ons/generator-builder:
+    title: Générateurs et constructeurs
+  add-ons/texture-uv:
+    title: Textures / UV
+  add-ons/lighting-camera-video:
+    title: Éclairage, caméra et vidéo
+  add-ons/render-engine:
+    title: Moteurs de rendu
+  add-ons/simulation-physics:
+    title: Simulation / Physique
+  add-ons/gamedev:
+    title: Développement de jeux
+  add-ons/pipeline-i-o-3d-scanning:
+    title: Pipeline, E/S et scan 3D
+  add-ons/workflow-ui-utilities:
+    title: Workflow, interface et utilitaires
+  ai-mcp/mcp-agents-skills:
+    title: MCP, agents et skills
+  ai-mcp/generative-3d-comfyui:
+    title: 3D générative et ComfyUI
+  ai-mcp/synthetic-data-benchmarks:
+    title: Données synthétiques et benchmarks
+  resources/3d-models:
+    title: Modèles 3D
+  resources/mocap-animation:
+    title: Mocap / Animation
+  resources/blender-scenes-files:
+    title: Scènes et fichiers Blender
+  resources/hdris:
+    title: HDRI
+  resources/art-reference:
+    title: Art/Références
+  resources/sound-music:
+    title: Son/Musique
+  resources/related-awesome-lists:
+    title: Listes Awesome associées
+  standalone/3d-tools:
+    title: Outils 3D
+  standalone/various-tools:
+    title: Outils divers
+  standalone/photogrammetry:
+    title: Photogrammétrie
+  standalone/texture-material:
+    title: Textures/Matériaux
+  standalone/terrain-gis-lidar:
+    title: Terrain, SIG et LiDAR
+  standalone/painting-audio-post-production:
+    title: Peinture, audio et post-production
+  tutorials/beginning:
+    title: Débuter
+  tutorials/modeling:
+    title: Modélisation
+  tutorials/uv-mapping:
+    title: Dépliage UV
+  tutorials/texture-painting:
+    title: Peinture de textures
+  tutorials/motion-tracking-capture:
+    title: Motion Tracking / Capture de mouvement
+  tutorials/fundamentals-cg:
+    title: Fondamentaux et CG
+  tutorials/scripting-extensions:
+    title: Scripting et extensions
+  social/explore-artworks:
+    title: Explorer les créations
+  social/communities:
+    title: Communautés
+  social/accounts:
+    title: Comptes
+    intro: _Quelques comptes où trouver différents types de contenus liés à Blender._
+  social/youtube-channels:
+    title: Chaînes YouTube
+  social/challenges-events:
+    title: Défis et événements
+groups:
+  add-ons/modeling/all-in-one-toolkits-interactive-creation: Boîtes à outils tout-en-un et création interactive
+  add-ons/modeling/edit-mode-curves-modifiers: Mode Édition, courbes et modificateurs
+  add-ons/modeling/cad: CAO
+  add-ons/modeling/3d-printing-manufacturing-cam: Impression 3D, fabrication et FAO
+  add-ons/modeling/retopology-sculpt: Retopologie et sculpture
+  add-ons/generator-builder/characters-faces: Personnages et visages
+  add-ons/generator-builder/environment-terrain-vegetation: Environnement, terrain et végétation
+  add-ons/generator-builder/architecture-props-data: Architecture, props et données
+  add-ons/generator-builder/scatter: Dispersion (Scatter)
+  add-ons/generator-builder/geometry-nodes-packs-presets: Packs et presets Geometry Nodes
+  add-ons/texture-uv/uv-unwrapping-packing-texel-density: Dépliage UV, packing et densité de texels
+  add-ons/texture-uv/texture-baking: Baking de textures
+  add-ons/texture-uv/material-libraries-layer-painting-bridges: Bibliothèques de matériaux, peinture par calques et passerelles
+  add-ons/lighting-camera-video/lighting-environment: Éclairage et environnement
+  add-ons/lighting-camera-video/camera-batch-rendering: Caméra et rendu par lots
+  add-ons/lighting-camera-video/video-sequence-editor-vse-audio: Éditeur de séquences vidéo (VSE) et audio
+  add-ons/animation/animation-motion: Animation et mouvement
+  add-ons/pipeline-i-o-3d-scanning/import-software-bridges: Import et passerelles logicielles
+  add-ons/pipeline-i-o-3d-scanning/export-format-converters: Export et convertisseurs de formats
+  add-ons/pipeline-i-o-3d-scanning/photogrammetry-gaussian-splatting: Photogrammétrie et Gaussian Splatting
+  add-ons/pipeline-i-o-3d-scanning/geographic-maps: Données géographiques et cartes
+  add-ons/pipeline-i-o-3d-scanning/web-xr-collaboration: Web, XR et collaboration
+  add-ons/workflow-ui-utilities/asset-scene-management: Gestion des assets et des scènes
+  add-ons/workflow-ui-utilities/viewport-nodes-ui: Viewport, nœuds et interface
+  ai-mcp/synthetic-data-benchmarks/synthetic-data-vision-ai: Données synthétiques et IA de vision
+  ai-mcp/synthetic-data-benchmarks/benchmarks-prompts: Benchmarks et prompts
+  resources/3d-models/free-cc0-3d-asset-libraries: Bibliothèques d'assets 3D gratuits et CC0
+  resources/3d-models/marketplaces-mixed-license-hubs: Marketplaces et plateformes à licences mixtes
+  resources/3d-models/scanned-models: Modèles scannés
+  resources/3d-models/various-models-test-meshes: Modèles divers et maillages de test
+  resources/3d-models/other-sites: Autres sites
+  resources/3d-models/cad-models: Modèles CAO
+  resources/3d-models/kitbash-models: Modèles Kitbash
+  resources/3d-models/vdb-models: Modèles VDB
+  resources/mocap-animation/free-mocap-animation-libraries: Bibliothèques gratuites de mocap et d'animation
+  resources/mocap-animation/ai-video-to-mocap-markerless-capture: Vidéo vers mocap par IA et capture sans marqueurs
+  resources/textures/cc0-open-pbr-texture-libraries: Bibliothèques de textures PBR CC0 et libres
+  resources/textures/freemium-commercial-specialized-libraries: Bibliothèques freemium, commerciales et spécialisées
+  resources/textures/other-collections: Autres collections
+  resources/blender-scenes-files/official-scenes-production-benchmarks: Scènes officielles et benchmarks de production
+  resources/blender-scenes-files/community-blend-libraries: Bibliothèques `.blend` communautaires
+  resources/blender-scenes-files/free-character-rigs: Rigs de personnages gratuits
+  resources/hdris/cc0-production-hdri-libraries: Bibliothèques HDRI CC0 et de production
+  resources/art-reference/open-access-museums-art-archives: Musées en libre accès et archives d'art
+  resources/art-reference/anatomy-nature-historical-concept-references: Références anatomiques, nature, historiques et conceptuelles
+  resources/sound-music/sound-effects-sfx: Effets sonores (SFX)
+  resources/sound-music/royalty-free-creative-commons-music: Musique libre de droits et Creative Commons
+  resources/sound-music/ai-foley-video-to-audio-synth-generators: Bruitage IA, vidéo vers audio et synthétiseurs
+  standalone/3d-tools/cad-modeling-blockout: CAO, modélisation et blockout
+  standalone/3d-tools/mesh-processing-retopology-voxels: Traitement de maillage, retopologie et voxels
+  standalone/3d-tools/characters-sculpting-rigging-animation: Personnages, sculpture, rigging et animation
+  standalone/3d-tools/simulation-camera-lighting-web-3d: Simulation, caméra, éclairage et 3D Web
+  standalone/various-tools/reference-boards-media-review: Planches de référence et revue de médias
+  standalone/various-tools/shaders-particles-3d-viewers: Shaders, particules et visionneuses 3D
+  standalone/various-tools/blender-tools-custom-builds: Outils Blender et builds personnalisés
+  standalone/terrain-gis-lidar/terrain-generators: Générateurs de terrain
+  standalone/terrain-gis-lidar/real-world-dem-lidar-data: Données DEM et LiDAR réelles
+  tutorials/modeling/sculpting: Sculpture
+  tutorials/modeling/character-modeling: Modélisation de personnages
+  tutorials/scripting-extensions/ai-assisted-extension-tutorials: Tutoriels assistés par IA et extensions
+  tutorials/scripting-extensions/core-developer-verification-tools: Développement core et outils de vérification
+  social/youtube-channels/general-official-beginners: Général, officiel et débutants
+  social/youtube-channels/modeling-hard-surface-sculpting-3d-printing: Modélisation, Hard-Surface, sculpture et impression 3D
+  social/youtube-channels/geometry-nodes-shading-technical-art: Geometry Nodes, shading et art technique
+  social/youtube-channels/animation-rigging-vfx-stylized: Animation, rigging, VFX et stylisé
+entries:
+  format-importers:
+    label: Importateurs de formats
+  format-exporters:
+    label: Exportateurs de formats
+  featured-free-scan-collections:
+    label: Collections de scans gratuits à la une
+  community-vdb-clouds:
+    label: Nuages VDB de la communauté
+  planetary-space-maps:
+    label: Cartes planétaires et spatiales
+  creator-gumroad-libraries:
+    label: Bibliothèques Gumroad de créateurs
+  other-free-hdri-libraries:
+    label: Autres bibliothèques HDRI gratuites
+  nasa-space-imagery:
+    label: Imagerie spatiale de la NASA
+  item:
+    note: Voir aussi la [section IA & MCP](#-ai--mcp) pour les serveurs MCP, les skills pour agents de code (`DESIGN:OS`, `Blender Agent Skills`) et les ponts headless.
+  blender-developers:
+    label: Développeurs Blender
+  blender-user-manual:
+    title: Manuel utilisateur de Blender
+  blender-donut-tutorial-2025-by-blender-guru:
+    title: Tutoriel Donut Blender (2025) par Blender Guru
+  learn-blender-5-by-grant-abbitt:
+    title: Apprendre Blender 5 par Grant Abbitt
+  blender-concepts-explained-core-52-lts-by-cg-coo:
+    title: Les concepts de Blender expliqués (CORE 5.2 LTS) par CG Cookie
+  the-right-way-to-learn-blender-in-2026-by-grant-:
+    title: La bonne méthode pour apprendre Blender en 2026 par Grant Abbitt
+  5-blender-mistakes-id-never-make-if-i-started-in:
+    title: 5 erreurs sur Blender que je ne ferais jamais si je débutais en 2026 par BlenderVitals
+  blender-fundamentals-by-dev-null-productions:
+    title: Fondamentaux de Blender par Dev Null Productions
+  modeling-manual:
+    title: Manuel de modélisation
+  blender-mesh-modeling-fundamentals-by-cg-cookie:
+    title: Fondamentaux de la modélisation polygonale sur Blender par CG Cookie
+  get-good-blender-modeling-exercises-by-grant-abb:
+    title: Progresser sur Blender - Exercices de modélisation par Grant Abbitt
+  all-50-modifiers-in-blender-explained-in-30-minu:
+    title: Tous les 50+ modificateurs de Blender expliqués en 30 minutes par Daniel Krafft
+  yansculpts-channel:
+    title: Chaîne de YanSculpts
+  julien-kaspars-channel:
+    title: Chaîne de Julien Kaspar
+  introduction-to-sculpting-in-blender-sculpting-e:
+    title: Introduction au sculpt sur Blender - L'essentiel du sculpt par FlippedNormals
+  the-speed-sculpting-guide-learn-from-limitation-:
+    title: Guide du speed sculpting - Apprendre par la contrainte par Blender
+  sculpting-in-blender-beginners-detailed-guide-ev:
+    title: Sculpt sur Blender - Guide détaillé pour débutants - Chaque brosse par Grant Abbitt
+  stylized-character-workflow-with-blender:
+    title: Workflow de personnage stylisé avec Blender
+  modeling-a-character-basemesh-in-blender:
+    title: Modéliser un BaseMesh de personnage dans Blender
+  hard-surface-modeling-in-blender-by-gleb-alexand:
+    title: Modélisation hard-surface dans Blender par Gleb Alexandrov
+  geometry-nodes-manual:
+    title: Manuel Geometry Nodes
+  simulation-nodes-manual:
+    title: Manuel Simulation Nodes
+  geometry-nodes-simulation-playlists-by-erindale:
+    title: Playlists Geometry Nodes et simulation par Erindale
+  geometry-nodes-for-beginners-complete-course-by-:
+    title: Geometry Nodes pour débutants (cours complet) par Ryan King Art
+  the-only-geometry-nodes-tutorial-youll-ever-need:
+    title: Le SEUL tutoriel Geometry Nodes dont vous aurez besoin ! par SharpWind
+  poppin-heads-with-geometry-nodes-blender-52-by-j:
+    title: Têtes animées avec Geometry Nodes (Blender 5.2) par Joey Carlino
+  rigging-with-nodes-changes-everything-bcon-2025-:
+    title: Le rigging nodal change tout ! (BCon 2025) par Blender
+  geometry-nodes-technical-breakdowns-by-johnny-ma:
+    title: Geometry Nodes et analyses techniques par Johnny Matthews
+  intro-to-simulation-nodes-by-erindale:
+    title: Introduction aux Simulation Nodes par Erindale
+  blender-simulation-nodes-beginner-tutorial-by-ba:
+    title: Tutoriel débutant Simulation Nodes sur Blender par Bad Normals
+  geometry-nodes-design-patterns-by-dev-null-produ:
+    title: Design patterns Geometry Nodes par Dev Null Productions
+  shader-nodes-list:
+    title: Liste des nœuds de shader
+  blender-material-shader-design-patterns-by-dev-n:
+    title: Design patterns de matériaux et shaders sur Blender par Dev Null Productions
+  every-shader-node-you-need-to-know-in-blender-by:
+    title: Tous les nœuds de shader essentiels dans Blender par SouthernShotty
+  how-to-create-pro-materials-in-blender-by-kaizen:
+    title: Comment créer des matériaux PRO dans Blender par Kaizen
+  real-time-motion-graphics-eevee-shading-by-midge:
+    title: Motion design en temps réel (EEVEE & shading) par Midge Sinnaeve
+  blender-procedural-nodes-playlist-by-default-cub:
+    title: Playlist nœuds procéduraux Blender par Default Cube
+  node-school-playlist-by-grant-abbitt:
+    title: Playlist Node School par Grant Abbitt
+  all-80-blender-material-nodes-explained-in-under:
+    title: Tous les 80+ nœuds de matériaux de Blender expliqués en moins de 30 minutes par Daniel Krafft
+  animation-rigging-manual:
+    title: Manuel d'animation et de rigging
+  grease-pencil-manual:
+    title: Manuel Grease Pencil
+  rigging-isnt-scary-complete-series-by-cgdive:
+    title: Le rigging sans frayeur (série complète) par CGDive
+  blender-50-new-rigging-and-animation-features-by:
+    title: 'Blender 5.0 : NOUVELLES fonctionnalités de rigging et d''animation par CGDive'
+  blender-52-new-rigging-and-animation-features-by:
+    title: 'Blender 5.2 : NOUVELLES fonctionnalités de rigging et d''animation par CGDive'
+  grease-pencil-beginners-guide-blender-44-by-gran:
+    title: Guide Grease Pencil pour débutants (Blender 4.4+) par Grant Abbitt
+  2d-blender-grease-pencil-basics-start-animating-:
+    title: 'Bases du Grease Pencil 2D sur Blender : animer en 10 minutes par Micah Buzan'
+  blender-character-animation-shape-keys-by-southe:
+    title: 'Animation de personnages sur Blender : les Shape Keys par SouthernShotty'
+  quick-smooth-camera-movements-by-polyfjord:
+    title: Mouvements de caméra fluides et rapides par Polyfjord
+  uv-editor-manual:
+    title: Manuel de l'éditeur UV
+  blender-5-uv-unwrapping-just-got-way-easier-by-g:
+    title: Blender 5 - Le dépliage UV devient BEAUCOUP plus simple par Grant Abbitt
+  how-to-uv-unwrap-anything-in-blender-by-ice-guy:
+    title: Comment déplier les UV de n'importe quel objet dans Blender par Ice Guy
+  uv-unwrap-and-add-product-labelling-in-blender-b:
+    title: Dépliage UV et étiquetage de produit dans Blender par Blender Express
+  texture-paint-manual:
+    title: Manuel de Texture Paint
+  texture-painting-quick-start-guide-for-beginners:
+    title: Guide de démarrage rapide de la peinture de textures pour débutants par Ryan King Art
+  how-to-texture-anything-in-5-minutes-by-on-mars-:
+    title: Comment texturer n'importe quoi en 5 minutes par On Mars 3D
+  compositing-nodes-list:
+    title: Liste des nœuds de compositing
+  blender-compositing-tutorials-by-ryan-king-art:
+    title: Tutoriels de compositing Blender par Ryan King Art
+  new-compositor-and-effects-tab-in-blender-53-by-:
+    title: Nouvel onglet Compositeur et Effets dans Blender 5.3 ! par Ryan King Art
+  start-compositing-in-blender-50-in-16-minutes-by:
+    title: Débuter le COMPOSITING dans Blender 5.0 en 16 minutes par Pau the Hueman
+  compositing-for-complete-beginners-in-blender-by:
+    title: Le compositing pour grands débutants dans Blender par Kaizen
+  motion-tracking-manual:
+    title: Manuel de Motion Tracking
+  3d-tracking-with-colmap-blender-by-polyfjord:
+    title: Tracking 3D avec COLMAP et Blender par Polyfjord
+  how-to-animate-in-blender-with-free-ai-mocap-too:
+    title: Comment animer dans Blender avec des outils de mocap IA gratuits par ProductionCrate
+  blender-motion-tracking-series-by-cgmatter:
+    title: Série sur le motion tracking dans Blender par CGMatter
+  add-vfx-to-cinematic-raw-and-log-footage-by-inli:
+    title: Ajouter des VFX à des rushs cinématiques RAW et LOG par InLightVFX
+  blender-42-extensions-vs-add-ons-explained-by-cg:
+    title: Extensions vs add-ons dans Blender 4.2 expliqués par CG Python
+  i-built-a-blender-add-on-using-a-100-free-ai-age:
+    title: J'ai créé un add-on Blender avec un agent IA 100 % GRATUIT par CG Python
+  ai-driven-blender-scripting-by-cg-python:
+    title: Scripting Blender assisté par IA par CG Python
+  how-to-setup-blender-mcp-with-claude-codex-gemin:
+    title: Comment configurer Blender MCP avec Claude, Codex et Gemini CLI par Building Aeon
+  machin3tools:
+    description: Collection d'outils et de menus radiaux (pie menus) pour Blender en constante évolution, regroupés dans un seul pack personnalisable.
+  kekit:
+    description: Boîte à outils de production complète ajoutant à Blender des outils d'accrochage de type CAD, de sélection, de modélisation et de menus radiaux.
+  maxivzs-interactive-tools:
+    description: Outils de modélisation contextuels incluant la sélection intelligente, la transformation et l'alignement de surface Drop It.
+  polyquilt:
+    description: Outil rapide de modélisation et de retopologie en Edit Mode par gestes au clic gauche pour créer des faces, découpes au couteau, edge loops et éventails sans menus ni raccourcis. [[plus d'infos]](https://www.youtube.com/watch?v=VKLPHh3CYCU)
+  fspy-blender:
+    description: Importateur officiel intégrant les projets de calibrage de caméra fSpy dans Blender pour modéliser à partir d'images de référence.
+  looptools:
+    description: Utilitaires de maillage essentiels en Edit Mode, incluant les outils Bridge, Loft, Circle, Flatten, Relax et Space.
+  f2:
+    description: Étend la création de faces à partir d'un seul sommet ou d'une arête en Edit Mode pour accélérer la retopologie en quads et la modélisation.
+  tinycad-mesh-tools:
+    description: 'Utilitaires de style CAD pour l''Edit Mode : intersection d''arêtes, bissectrice, XALL et cercle par points.'
+  auto-mirror:
+    description: Automatise la bissection de maillage et la configuration du modificateur Mirror avec l'option clipping activée. [[discussion]](https://blenderartists.org/t/auto-mirror-ex/1151539)
+  mesh-align-plus:
+    description: Aligne, déplace, mesure et ajuste avec précision des objets et parties de maillage dans les scènes 3D.
+  bezierutility:
+    description: Boîte à outils de précision pour éditer, diviser, décaler et mesurer les courbes de Bézier dans Blender.
+  tissue:
+    description: Outil de design computationnel et de tessellation pour générer des motifs de maillage procéduraux.
+  by-gen:
+    description: Simplifie la création de styles de modélisation non destructifs, procéduraux et génératifs via des modificateurs dans Blender.
+  modeling-cloth:
+    description: Déformation de maillage de type tissu en temps réel directement dans Blender.
+  jewelcraft:
+    description: Boîte à outils de joaillerie avec placement de gemmes, calcul de poids et outils de mesure.
+  bonsai-formerly-blenderbim:
+    description: Suite native de création OpenBIM et de gestion IFC pour produire des données architecturales et structurelles dans Blender. [[site web]](https://bonsaibim.org)
+  archipack:
+    description: Primitives ArchViz paramétriques et outils d'édition en temps réel à l'écran pour murs, toits, escaliers et fenêtres.
+  building-tools:
+    description: Add-on de génération procédurale de bâtiments et de façades pour Blender.
+  sverchok:
+    description: Système de programmation visuelle paramétrique nodale pour l'architecture computationnelle et la géométrie.
+  cad-sketcher:
+    description: Outil d'esquisse CAD 2D par contraintes et de modélisation de précision dans Blender. [[site web]](https://www.cadsketcher.com)
+  cad-transform:
+    description: Outils de déplacement, rotation et mise à l'échelle de précision de type CAD avec contraintes et accrochage en modes Object et Edit.
+  measureit-arch:
+    description: Extension de dessin architectural, cotation et tracé vectoriel CAD basée sur MeasureIt.
+  3d-print-toolbox:
+    description: Utilitaires pour vérifier, nettoyer et exporter des modèles manifold destinés à l'impression 3D dans Blender.
+  snapsplit:
+    description: Automatise la découpe d'impressions 3D grand format avec des connecteurs à encliquetage de précision sans colle.
+  click-joints:
+    description: Découpe des articulations imprimables à rotule ou à goupille avec jeu millimétrique et prévisualisation des angles de collision.
+  blendercam:
+    description: Génération open-source de parcours d'outils CNC et CAM directement dans Blender.
+  retopoflow:
+    description: Suite interactive de retopologie dans le viewport avec outils de tracé par contours, traits et bandes de polygones pour Blender.
+  qremeshify:
+    description: Auto-remesher simple d'utilisation produisant une topologie propre en quads.
+  gob:
+    description: Passerelle compatible GoZ pour des échanges fluides de sculpture entre ZBrush et Blender.
+  bool-tool:
+    description: Simplifie les workflows booléens destructifs et non destructifs grâce à des raccourcis dans le viewport.
+  kit-ops:
+    description: Système rapide de kitbashing et d'inserts booléens pour scènes industrielles et hard-surface.
+  nd:
+    description: Boîte à outils hard-surface interactive, gratuite et non destructive avec modificateurs intelligents et booléens.
+  hardops-boxcutter:
+    description: Assistant de modélisation hard-surface de référence (`HardOps`) et suite interactive de découpe booléenne (`Boxcutter`).
+  edgeflow:
+    description: Ajuste la courbure et l'espacement des edge loops pour les aligner proprement avec la topologie environnante.
+  charmorph:
+    description: Outil open-source de création de personnages pour Blender, conçu comme une réécriture moderne de MB-Lab.
+  mpfb:
+    description: Générateur d'humains open-source pour Blender et réécriture complète de MakeHuman sous forme d'add-on natif. [[docs]](https://static.makehumancommunity.org/mpfb.html)
+  facebuilder:
+    description: Crée des modèles 3D photoréalistes de visages et de têtes humaines à partir de quelques photos de référence. [[medium]](https://medium.com/keentools/facebuilder-for-blender-guide-cbb10c717f7c)
+  infinigen:
+    description: Générateur procédural de mondes 3D photoréalistes, de nature et de scènes d'intérieur en géométrie réelle, optimisé pour la vision par ordinateur et les données d'entraînement 3D.
+  the-grove-3d:
+    description: Simule la croissance naturelle des arbres, la ramification, l'élagage et les variations saisonnières pour la visualisation et le cinéma.
+  modular-tree:
+    description: Générateur nodal et procédural d'arbres et de végétation pour Blender.
+  sapling-tree-gen:
+    description: Arbres paramétriques Weber-Penn avec feuillage, élagage, armatures de rig et animation au vent.
+  ivygen:
+    description: Fait pousser de manière procédurale du lierre réaliste et de la végétation grimpante sur les surfaces de maillages dans Blender.
+  archimesh:
+    description: Génère des éléments architecturaux paramétriques incluant pièces, portes, fenêtres, escaliers et toitures.
+  buildify:
+    description: Bibliothèque Geometry Nodes pour la création modulaire et procédurale de bâtiments.
+  scenecity:
+    description: Génère des réseaux routiers à grande échelle et place des dizaines de milliers de bâtiments procéduraux et personnalisés.
+  bookgen:
+    description: Add-on gratuit de génération de livres pour étagères et scènes d'intérieur dans Blender.
+  bricker:
+    description: Convertit des maillages 3D et des simulations en modèles photoréalistes de briques Lego et Minecraft.
+  sprytile:
+    description: Construit des scènes low-poly à base de tuiles dans Blender avec des outils de peinture et d'édition de cartes. [[plus d'infos]](https://jeiel.itch.io/sprytile)
+  mesh-maze:
+    description: Génère des motifs de labyrinthes procéduraux sur n'importe quelle surface de maillage.
+  blender-data-visualisation:
+    description: Charge des données dans Blender et génère des graphiques et visualisations 3D.
+  geo-scatter:
+    description: Système professionnel de dispersion de biomes et d'instances pour Blender.
+  bagapie-modifier:
+    description: Boîte à outils de modificateurs et de préréglages Geometry Nodes incluant booléens, dispersion, réseaux et outils d'architecture.
+  higgsas-geometry-nodes:
+    description: Vaste collection de groupes de nœuds utilitaires et de déformateurs pour Geometry Nodes, plus [Mesh Tension Map](https://higgsas.gumroad.com/l/tnqal).
+  b3dsdf:
+    description: Plus de 170 groupes de nœuds de fonctions de distance signée (SDF), d'opérations vectorielles et d'utilitaires procéduraux pour le Shader Editor et Geometry Nodes dans Blender.
+  textools:
+    description: TexTools est un add-on gratuit pour Blender 3D offrant un ensemble d'outils professionnels de dépliage UV et de texturing.
+  magic-uv:
+    description: L'add-on Blender Magic UV propose de nombreuses fonctionnalités de manipulation UV qui font défaut à Blender. [[docs]](https://nutti.github.io/Magic-UV/)
+  dreamuv:
+    description: Collection d'outils permettant de manipuler les UV directement dans la vue 3D.
+  uv-packer:
+    description: Add-on UV-Packer automatique et gratuit pour Blender.
+  uvgami:
+    description: Add-on de dépliage UV automatique pour Blender avec distorsion minimale.
+  texel-density-checker:
+    description: Outils pour calculer, définir et copier la densité de texels.
+  bake-wrangler:
+    description: Extension nodale remplaçant le système de baking intégré.
+  bystedts-blender-baker:
+    description: Simplifie la configuration du baking high-to-low-poly, la création de cages et l'export par lots des textures dans Blender.
+  ucupaint:
+    description: Gestionnaire de peinture de textures par calques et de canaux procéduraux pour EEVEE et Cycles.
+  grungit:
+    description: Ajoute en un clic de l'usure procédurale des arêtes, de la salissure et des altérations de surface contrôlables.
+  sanctus-library:
+    description: Bibliothèque de matériaux procéduraux en constante évolution pour Blender.
+  poliigon-blender-addon:
+    description: Parcourez, téléchargez et importez des textures, modèles et HDRI Poliigon dans Blender avec prise en charge de l'Asset Browser.
+  lily-surface-scraper:
+    description: Importe des shaders et textures PBR directement dans Blender à partir d'une simple URL de site web.
+  gaffer:
+    description: Gestionnaire d'éclairage réunissant tous les paramètres de lumières et d'HDRI de la scène dans des panneaux épurés pour expérimenter rapidement.
+  extra-lights:
+    description: Ajoute des préréglages d'éclairage photométrique physiquement réalistes au menu Ajouter.
+  hdri-sun-aligner:
+    description: Oriente automatiquement une lampe Soleil ou un objet vers le point le plus lumineux d'une texture d'environnement HDRI.
+  leomoon-lightstudio:
+    description: Système interactif d'éclairage de studio pour Blender.
+  physical-starlight-and-atmosphere:
+    description: Simulateur procédural complet de ciel, lumière solaire et atmosphère assurant une cohérence visuelle entre les scènes.
+  sun-position:
+    description: Positionne avec précision la lampe Soleil et la texture Sky selon les coordonnées géographiques, la date et l'heure.
+  projectors:
+    description: Crée des projecteurs optiques physiquement plausibles avec textures gobo dans Cycles et EEVEE.
+  photographer-2:
+    description: Contrôles physiques d'exposition, de balance des blancs et d'autofocus pour caméra (v2 disponible gratuitement).
+  camera-shakify:
+    description: Ajoute des tremblements de caméra réalistes issus de capture de mouvement aux caméras Blender.
+  loom:
+    description: Simplifie le rendu de plages d'images spécifiques, le rendu par lots et l'encodage vidéo en arrière-plan.
+  power-sequencer:
+    description: Outils de productivité gratuits et open-source pour monter plus vite dans le Video Sequence Editor de Blender.
+  vseqf:
+    description: Refonte des Quick Functions pour le VSE de Blender, axée sur le retour en temps réel et le montage souris/clavier.
+  push-to-talk:
+    description: Enregistrez des voix témoins directement dans la timeline du VSE.
+  lut-exporter:
+    description: Exporte des fichiers LUT `.cube` depuis les calques de réglage du VSE.
+  pixars-renderman:
+    description: Moteur de rendu de production physiquement réaliste de Pixar avec pont Blender open-source (offre gratuite non commerciale ; licence propriétaire pour le moteur de rendu). [[docs]](https://rmanwiki-27.pixar.com/display/RFB27)
+  octanerender-prime-for-blender:
+    description: Octane Render entièrement intégré, version gratuite. [(manuel du plugin Blender)](https://docs.otoy.com/BlenderH/BlenderPluginManual.htm)
+  redshift-blender-integration:
+    description: Redshift de Maxon est un moteur de rendu accéléré par GPU conçu pour répondre aux exigences du rendu de production haut de gamme.
+  luxcore:
+    description: LuxCoreRender est un moteur de rendu physiquement réaliste et non biaisé offrant des fonctions avancées comme le rendu accéléré de l'éclairage indirect et le calcul efficace des caustiques. [(add-on Blender)](https://github.com/LuxCoreRender/BlendLuxCore)
+  malt:
+    description: Malt est un framework de rendu non photoréaliste (NPR) offrant un rendu temps réel entièrement personnalisable pour l'animation et l'illustration.
+  mitsuba-renderer:
+    description: Mitsuba 3 est un système de rendu orienté recherche pour la simulation directe et inverse du transport de la lumière. [(add-on Blender)](https://github.com/mitsuba-renderer/mitsuba-blender)
+  k-cycles:
+    description: Version personnalisée et optimisée de Blender Cycles offrant un rendu GPU plus rapide, des effets de post-traitement et des préréglages de performance.
+  pseudorenderingfarm:
+    description: Add-on Blender qui rend les animations EEVEE 1,3 à 2,4× plus vite sur un seul PC en lançant plusieurs instances en parallèle pour maximiser l'utilisation GPU. Multi-GPU via Vulkan.
+  commotion:
+    description: Boîte à outils motion design pour décaler les animations et gérer le timing multi-objets dans Blender.
+  animax:
+    description: Système d'animation procédurale pour animer de grands ensembles d'objets et créer des effets.
+  coa-tools:
+    description: Suite d'animation 2D par découpe offrant un workflow de sprites riggés façon Spine/Spriter dans Blender.
+  stop-mo:
+    description: Donne aux animations un rendu stop-motion artisanal avec un contrôle précis du timing en paliers.
+  blender-nla-midi-copier:
+    description: Crée des animations pilotées par MIDI directement dans l'éditeur d'animation non linéaire (NLA) de Blender.
+  cloudrig:
+    description: Ensemble de fonctions Rigify et générateur de rigs de qualité long-métrage officiel de Blender Studio pour Blender.
+  blenrig:
+    description: Système d'auto-rigging et de skinning fournissant des rigs de personnages de qualité cinéma, dont un rig facial avancé.
+  rig-on-the-fly:
+    description: Rig on the Fly est un outil de rigging dynamique pour Blender conçu pour simplifier et accélérer le workflow d'animation.
+  auto-rig-pro:
+    description: Auto-Rig Pro est un add-on pour Blender permettant de rigger des personnages, recibler des animations et exporter en FBX avec des préréglages pour Unity et Unreal Engine.
+  rigacar:
+    description: Génère rapidement un rig complet pour les modèles de voitures standard.
+  wiggle-bones:
+    description: Implémentation de jiggle bones pour Blender avec physique secondaire réaliste.
+  spring-bones:
+    description: Add-on Blender pour ajouter un effet dynamique de ressort/rebond aux os.
+  bone-widget:
+    description: Add-on Blender pour faciliter la création de formes d'os personnalisées.
+  flip-fluids:
+    description: Puissant plugin de simulation de liquides permettant de créer des effets fluides de haute qualité directement dans Blender, la suite de création 3D libre et open source.
+  molecularnodes:
+    description: Importez, animez et simulez des données de biologie moléculaire et structurelle dans Blender via Geometry Nodes.
+  molecular:
+    description: Suite modernisée de l'add-on [Molecular Script](https://github.com/scorpion81/Blender-Molecular-Script) pour les collisions de particules, les liaisons et les simulations physiques dans Blender 4.x.
+  cell-fracture:
+    description: Fragmente les maillages en morceaux de corps rigides basés sur Voronoï pour les simulations de destruction dans Blender.
+  phobos:
+    description: Add-on de modélisation robotique pour créer des descriptions de robots URDF, SDF et SMURF dans Blender.
+  blender-optics-simulator:
+    description: Transforme Blender en un banc optique vérifié physiquement avec lancer de faisceaux en temps réel, polarisation, propagation de faisceaux gaussiens, montures optomécaniques et API Python headless.
+  stop-motion-obj:
+    description: Importez des séquences de fichiers de maillage `.obj`, `.ply` ou `.stl` (comme des simulations externes de fluides ou de particules) sous forme de séquences de maillages animés dans Blender.
+  meshsync:
+    description: Plugin de synchronisation Live-Link reliant les maillages, caméras et animations de Blender vers Unity.
+  mr-mannequins-tools:
+    description: Exporte des animations et des maillages de personnages skinnés directement compatibles avec le mannequin par défaut d'Unreal Engine sans retargeting.
+  blender-for-unreal-engine:
+    description: Automatise l'exportation de maillages, rigs, animations, collisions et LOD depuis Blender vers Unreal Engine.
+  v-hacd:
+    description: Décompose les maillages 3D complexes en enveloppes de collision quasi-convexes pour la physique de jeu en temps réel.
+  blenvy:
+    description: Workflow centré sur Blender et éditeur de composants pour le moteur de jeu Bevy basé sur Rust.
+  asset-creation-toolset:
+    description: Utilitaires de préparation d'assets de jeu pour le placement d'origine, l'exportation par lots, le renommage d'UV et les outils de textures.
+  sourceio:
+    description: Importe les textures, modèles et cartes des moteurs Valve Source et Source 2 directement dans Blender.
+  cc-iclone-blender-tools:
+    description: Importe et configure automatiquement les personnages Reallusion Character Creator et iClone avec leurs matériaux et rigs dans Blender.
+  anvil-level-design:
+    description: Boîte à outils de level design inspirée de TrenchBroom pour Blender avec attribution automatisée de matériaux et gestion des UV.
+  armory3d:
+    description: Moteur de jeu 3D open source avec intégration complète au viewport Blender et aux nœuds logiques.
+  vrm-add-on-for-blender:
+    description: Ajoute à Blender des fonctionnalités d'import, d'export, de shading et de rigging pour les avatars humanoïdes VRM.
+  sketchfab-blender-addon:
+    description: Parcourez, importez et publiez des modèles 3D directement entre Sketchfab et Blender.
+  substance-3d-add-on-for-blender-by-adobe:
+    description: Chargez et ajustez des matériaux paramétriques Substance `.sbsar` directement dans Blender.
+  daz-to-blender-bridge:
+    description: Transfère les personnages Genesis et leurs rigs depuis Daz Studio directement vers Blender.
+  libsm64-blender:
+    description: Intègre la physique `libsm64` et les workflows du personnage de Mario 64 dans Blender.
+  openskp-import-export:
+    description: Importe et exporte des fichiers SketchUp `.skp` sans SketchUp ni le SDK de Trimble, en plaçant les composants répétés comme instances de collection.
+  export-paper-model-from-blender:
+    description: Déplie des maillages 3D en patrons de papercraft imprimables en SVG/PDF. [[doc]](https://addam.github.io/Export-Paper-Model-from-Blender/)
+  batex:
+    description: Exporte par lots les objets sélectionnés en FBX compatible avec le système de coordonnées et d'échelle d'Unity.
+  export-object-dimensions:
+    description: Exporte la largeur, la hauteur, la profondeur et le volume des objets sélectionnés en TXT, CSV ou JSON avec conversion d'unités.
+  3dgs-render-by-kiri-engine:
+    description: Add-on open source pour importer, éditer, déformer et rendre des scènes 3D Gaussian Splatting (`.ply`) directement dans Blender.
+  gauss-cannon:
+    description: Utilitaires pour générer et gérer des 3D Gaussian Splats directement depuis des scènes Blender.
+  gaussian-splat-to-nodes:
+    description: Boîte à outils pour reconstruire des 3D Gaussian Splats en maillages Geometry Nodes éditables et configurations de shaders dans Blender.
+  photogrammetry-importer:
+    description: Importe les résultats de reconstruction de COLMAP, Meshroom, OpenMVG et VisualSFM dans Blender.
+  blenderkitti:
+    description: Effectue le rendu de grands nuages de points LiDAR et grilles de voxels dans Blender.
+  blendergis:
+    description: Relie Blender aux données géographiques (shapefiles, élévation DEM, imagerie satellite et OpenStreetMap).
+  maps-models-importer:
+    description: Importe des captures 3D de villes depuis Google Maps dans Blender. [[plus d'infos]](https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps)
+  blender-osm:
+    description: Téléchargement et import en un clic de bâtiments et terrains OpenStreetMap pour Blender.
+  ogc-3d-tiles-streaming:
+    description: 'Diffuse des OGC 3D Tiles dans Blender avec niveaux de détail, pour le viewport et les rendus : Google Photorealistic 3D Tiles, Cesium ion, maillages de photogrammétrie, nuages de points et Gaussian splats.'
+  needle-engine:
+    description: Crée des applications web Three.js / WebXR interactives et légères directement dans Blender.
+  verge3d:
+    description: Boîte à outils pour créer des expériences web 3D interactives et des configurateurs de produits à partir de scènes Blender.
+  multi-user:
+    description: Permet l'édition collaborative de scènes en temps réel à plusieurs utilisateurs dans Blender. [[sujet]](https://blenderartists.org/t/multi-user/1187118)
+  blenderkit:
+    description: Téléchargez des modèles 3D, matériaux PBR, HDRI et pinceaux directement dans Blender.
+  fontselector:
+    description: Navigation et gestion visuelles des polices dans Blender.
+  simple-renaming-panel:
+    description: Renommage par lots d'objets, os, matériaux et blocs de données avec préfixes/suffixes et règles regex.
+  lodify:
+    description: Système de gestion des niveaux de détail (LOD) et des maillages proxy pour Blender.
+  powersave:
+    description: Sauvegarde incrémentielle et gestion des sauvegardes automatiques simplifiées pour les artistes Blender.
+  modifier-list:
+    description: Interface compacte améliorée, onglet de barre latérale et menu contextuel pour gérer les piles de modificateurs. [[sujet]](https://blenderartists.org/t/modifier-list-for-blender-4-2-addon-fork/1512291)
+  copy-attributes-menu:
+    description: Ajoute un menu contextuel `Ctrl+C` pour copier les transformations, modificateurs, contraintes et propriétés entre objets.
+  amaranth:
+    description: Améliorations de productivité en studio, assistants de rendu et raccourcis d'interface maintenus par Blender Studio.
+  screencast-keys:
+    description: Affiche les saisies clavier et souris à l'écran pour les tutoriels et démonstrations.
+  node-pie:
+    description: Menu circulaire rapide pour rechercher et ajouter de nouveaux nœuds dans les éditeurs de Shader et Geometry Nodes.
+  nodetopython:
+    description: Convertit les arborescences de nœuds Geometry Nodes, Shader et Compositing en scripts Python et add-ons propres et réutilisables.
+  blendermcp:
+    description: Connecte Blender à Claude AI et à d'autres clients MCP via le Model Context Protocol pour la modélisation 3D, la création et la manipulation de scènes assistées par prompt.
+  fastmcp-for-blender:
+    description: Serveur d'automatisation Blender headless via FastMCP proposant 41 outils couvrant les workflows de maillage, VSE, Grease Pencil et VRM.
+  blender-kiln:
+    description: Plugin Claude Code qui pilote Blender via un serveur MCP pour modéliser, texturer, optimiser et exporter des assets prêts pour le jeu à partir d'un brief textuel ou d'une photo.
+  blender-agent-skills:
+    description: Workflows Blender professionnels packagés sous forme d'Agent Skills pour Claude Code, Cursor, Copilot et Gemini CLI.
+  designos-3d-blender:
+    description: Boîte à outils pour agents permettant aux agents de codage IA de créer des modèles dans Blender grâce à une base de connaissances `bpy`, un contrat d'exécution et une étape de validation pour l'impression 3D.
+  anyscene:
+    description: Pipeline multi-agent générant des scènes 3D Blender complètes et photoréalistes à partir d'un prompt textuel, gérant la génération d'objets, l'agencement des pièces, l'atmosphère et le rendu cinématique. [[démo vidéo]](https://x.com/apekshik/status/2116638903923073290)
+  anymachine:
+    description: Pipeline Blender piloté par agents qui construit des rigs mécaniques articulés et fonctionnels (charnières, vérins hydrauliques, jambes et assemblages hard-surface multi-pièces) à partir de références avec contrôles normalisés de 0 à 1 et export GLB.
+  ai-art-engine:
+    description: Studio d'assets de jeu nodal doté d'un pont TCP Blender intégré et de 24 outils MCP dédiés pour la modélisation 3D, le rigging d'armatures, le baking PBR et l'export glTF/FBX vers Unity, Godot et Cocos.
+  construct-for-blender:
+    description: Importe des constructions générées par des agents IA (JSON de scène, mondes ou glTF) avec leurs pièces nommées, articulations et assemblages, incluant des contrôles dans le panneau latéral pour la construction, l'ouverture, la transition hologramme vers solide/finition et les animations de révélation par images clés.
+  mixar:
+    description: Suite 3D propulsée par l'IA basée sur un fork personnalisé de Blender avec un agent conversationnel intégré (Mixie), de la peinture de textures par calques et des outils de génération 3D.
+  blender-agent-studio:
+    description: Plugin IA open-source pour Blender et suite de skills pour Claude Code et Codex produisant localement des scènes `.blend` éditables, des scripts Python et des rendus vérifiés visuellement.
+  blender-mcp-bridge:
+    description: Pont MCP proposant 93 outils pour la modélisation, la sculpture, l'architecture/MEP, les matériaux et la préparation à l'impression 3D dans Blender, ainsi qu'un éditeur visuel d'enregistrement/relecture de session.
+  bpy-dev-blender-mcp:
+    description: Distribution Blender MCP enrichie offrant une exécution `bpy` autonome, la consultation de la documentation de l'API à l'exécution et des outils de benchmark.
+  blender-assembly-skill:
+    description: Skill d'agent dédié à la planification géométrique pour les workflows Blender MCP, vérifiant les connexions, la mise à l'échelle des primitives, les rotations et les chevauchements d'objets afin d'éviter les erreurs courantes de modélisation IA.
+  dcc-mcp-blender:
+    description: Add-on MCP Blender typé au sein de l'écosystème multi-DCC `dcc-mcp`, permettant aux agents IA de modéliser, éditer les UVs, rigger, créer des matériaux et effectuer des rendus.
+  sculta:
+    description: Moteur de modélisation 3D B-rep headless léger en pur Rust, avec CLI et serveur MCP pour agents IA, conçu comme alternative ou compagnon indépendant à Blender headless.
+  wrongsystems:
+    description: Pile 3D open-source prête pour les agents, avec un serveur MCP unifié et `llms.txt` pour piloter six moteurs légers en Rust/WASM (CAO, réparation de maillages/UVs, rigging, path tracing, terrain, vectoriel 2D).
+  comfyui-blenderai-node:
+    description: Intégration nodale populaire de ComfyUI dans Blender pour la génération de modèles IA, l'amélioration de textures et le rendu assisté par IA.
+  blenderaistudio:
+    description: Add-on studio de workflow IA nouvelle génération pour Blender, basé sur le framework Addon UI-Forge d'AIGODLIKE.
+  comfyui-blender:
+    description: Add-on Blender permettant d'exécuter des workflows ComfyUI directement dans Blender pour la génération IA de textures, d'images et d'assets 3D.
+  scenario-for-blender:
+    description: Génération IA d'images, de vidéos, d'assets 3D et de matériaux PBR directement dans le viewport, avec un serveur MCP local pour agents.
+  falai-for-blender:
+    description: Extension officielle de fal.ai pour Blender 4.2+ intégrant le Text/Image-to-3D (Meshy, Hunyuan3D, Tripo, Rodin), la synthèse de matériaux PBR, le rendu IA, la vidéo et l'audio dans le viewport 3D et le VSE (nécessite une clé API fal.ai).
+  unirig:
+    description: Framework universel de rigging squelettique et skinning automatique par IA (SIGGRAPH 2025) développé par Tsinghua & VAST avec workflow Blender et intégration de l'add-on VRM.
+  tripo-3d-for-blender:
+    description: Extension Blender officielle et open-source pour Tripo AI permettant la génération Text/Image-to-3D et l'import d'assets texturés prêts pour le rig depuis le panneau latéral du viewport.
+  meshy-for-blender:
+    description: Plugin officiel de pont local de Meshy AI pour envoyer des assets 3D statiques, riggés ou animés directement dans Blender, avec des outils de nettoyage de maillage et d'impression 3D.
+  trellisblender:
+    description: Intégration dans le panneau latéral de Blender des modèles [TRELLIS](https://github.com/microsoft/TRELLIS) et [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) de Microsoft pour la génération locale Text-to-3D et Image-to-3D.
+  hunyuan3d-2:
+    description: Système open-source de création d'assets 3D haute résolution (géométrie et textures PBR en Text/Image-to-3D) accompagné d'un add-on Blender officiel.
+  comfyui-hunyuan3d-2-1:
+    description: Wrapper ComfyUI pour [Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) apportant des workflows de synthèse de textures PBR entièrement open-source aux pipelines Blender + ComfyUI.
+  comfyui-lato2:
+    description: Nœud ComfyUI de remaillage low-poly conçu pour convertir des maillages denses générés par IA (`TRELLIS.2`, `Hunyuan3D`, scans 3D) en une topologie propre en quads/low-poly.
+  assetfurnace:
+    description: Pipeline complet et open-source Image-to-3D générant localement des personnages de jeu texturés, riggés et animés via TRELLIS.2 et Hunyuan3D.
+  anymove:
+    description: Pipeline de capture de mouvement par IA pour toute créature riggée (ailes, queues, rigs multipattes) utilisant la vidéo IA double vue, le suivi d'articulations DINOv2 et Blender 5.x pour caler le rig image par image et exporter en GLB.
+  trompe:
+    description: Texture des niveaux de jeu entiers en `.glb` dépliés UV à partir d'un blockout gris en planifiant des caméras praticables, en peignant les vues via des modèles d'image, en les projetant sur la géométrie et en bakant les cartes d'albédo.
+  potemkin-3d:
+    description: Étend [trompe](https://github.com/patch-gg/trompe) avec le dépliage UV automatique `xatlas`, la vérification des coutures et de la géométrie via SAM/MoGe, le relief de surface, l'export GLB KTX2, un serveur MCP et `dcc-sync` pour Blender.
+  dream-textures:
+    description: Stable Diffusion intégré directement dans l'éditeur de shaders, l'éditeur d'images et le compositeur de Blender.
+  ai-render:
+    description: Stable Diffusion dans Blender. Cet add-on génère une image par IA à partir d'un prompt textuel et de votre scène.
+  pallaidium:
+    description: Studio vidéo d'IA générative intégré au Video Sequence Editor (VSE) de Blender pour la génération de texte, d'images, d'audio et de vidéos.
+  blenderproc:
+    description: Pipeline procédural Blender pour la génération d'images d'entraînement photoréalistes.
+  blendersynth:
+    description: Scripting Blender pour la génération de jeux de données synthétiques à grande échelle.
+  kubric:
+    description: Pipeline de génération de données de Google Research pour créer des vidéos synthétiques semi-réalistes multi-objets avec des annotations terrain détaillées via Blender et PyBullet.
+  sceneweaver:
+    description: Framework d'agents extensible et auto-réflexif (NeurIPS 2025) pour la synthèse tout-en-un de scènes 3D, basé sur Infinigen et Blender.
+  blenderworld:
+    description: Benchmark d'agents visuels par QwenLM comprenant 223 tâches et 2 651 critères évaluant la création de scènes 3D Blender éditables à partir de références réelles.
+  blendergym:
+    description: Benchmark VLM (CVPR) évaluant l'édition graphique 3D par code dans Blender sur 245 scènes (géométrie procédurale, éclairage, matériaux, blend shapes et placement).
+  blenderalchemy:
+    description: Framework de recherche de Stanford (ECCV 2024) traitant l'édition de scènes 3D Blender pilotée par VLM comme des programmes visuels itératifs.
+  blender-ai-arena:
+    description: Benchmark communautaire, jeux de prompts et classement Elo/Glicko-2 à l'aveugle comparant les modèles d'IA générative 3D et les agents dans Blender.
+  awesome-astra-prompts:
+    description: Collection sélectionnée de prompts 3D et d'exemples pour modèles d'IA générative, jeux et scènes Blender.
+  awesome-3d-prompts:
+    description: Associe des prompts de scènes et d'animations Blender à des aperçus de rendu et des liens vers les créateurs originaux.
+  poly-haven-models:
+    description: Ressource d'assets 3D gratuits de haute qualité pour tous. Tous les modèles sont sous licence CC0.
+  thebasemeshcom:
+    description: Bibliothèque publique de plus de 600 maillages de base (base meshes). Tous les assets sont à l'échelle réelle et déjà dépliés UV.
+  kenney-3d-assets:
+    description: Des centaines de modèles 3D low-poly propres sous licence CC0, prêts pour Blender et les moteurs de jeu.
+  blender-boom:
+    description: Dépôt de modèles 3D. Modèles gratuits prêts à l'emploi.
+  chocofur-free:
+    description: Modèles et scènes 3D de qualité supérieure.
+  greeble-town:
+    description: Ressources 3D kitbash hard-surface et greebles sci-fi gratuites de qualité supérieure.
+  poly-pizza:
+    description: Modèles 3D low-poly gratuits sous licence CC0 et Creative Commons, prêts pour Blender, les jeux vidéo et le prototypage rapide.
+  rigmodels:
+    description: Modèles gratuits riggés, animés et low-poly.
+  nasa-3d-resources:
+    description: Collection croissante de modèles 3D, vaisseaux spatiaux, scans de terrain et textures gratuits de la NASA.
+  patch-toolbox:
+    description: Bibliothèque consultable de plus de 50 000 modèles 3D game-ready, textures et personnages riggés gratuits et open source, accessible via le web, CLI et MCP.
+  polyfork:
+    description: Bibliothèque de plus de 3 600 modèles 3D low-poly paramétriques et kits thématiques gratuits (usage commercial sans attribution), avec recoloration/remodelage dans le navigateur, export GLB/FBX/USDZ et serveur MCP.
+  grab3d:
+    description: Plus de 3 000 modèles 3D CC0 téléchargeables aux formats .blend, GLB, FBX, OBJ et USDZ, dont des kits thématiques à style et échelle uniformes et 90 personnages riggés. Certains modèles très détaillés sont générés par IA 3D puis nettoyés dans Blender.
+  mint-free-3d-models:
+    description: Bibliothèque de plus de 8 500 modèles 3D CC0 gratuits au format GLB répartis en 38 catégories, avec aperçu dans le navigateur, nombre de triangles, téléchargement direct sans compte et catalogue GitHub public.
+  fab-quixel-megascans:
+    description: Marketplace 3D unifiée d'Epic Games regroupant l'intégralité de la bibliothèque Quixel Megascans gratuite en permanence, ainsi que des ressources gratuites et commerciales pour Blender et d'autres outils DCC.
+  sofa3d-furniture-models:
+    description: Téléchargez des modèles de mobilier et de décoration aux dimensions réelles en GLB ou OBJ. Les fiches précisent les licences CC0 ou CC BY 4.0 et l'attribution.
+  sketchfab:
+    description: Modèles téléchargeables gratuitement depuis Sketchfab.
+  cgtrader:
+    description: Modèles 3D gratuits sur CGTrader.
+  turbosquid-free:
+    description: Modèles gratuits sur Turbosquid.
+  free3d:
+    description: Plateforme communautaire pour parcourir et télécharger des ressources 3D gratuites aux formats `.blend`, `.obj` et `.fbx`.
+  jaderealms:
+    description: Modèles GLB gratuits et fichiers sources Blender lorsqu'ils sont fournis, avec aperçu dans le navigateur. Les ressources JadeRealms assistées par IA ont des conditions d'usage commercial spécifiques ; les autres collections conservent leur licence CC0 ou CC BY. [Licences](https://3dmodelhub.io/license/)
+  3d-warehouse:
+    description: Téléchargez des modèles SketchUp.
+  renderhub-free:
+    description: Contenu Daz, modèles 3D, textures et matériaux.
+  flyingarchitecture:
+    description: Studio de visualisation architecturale et boutique en ligne dédiée aux modèles 3D, scènes, matériaux et tutoriels.
+  kitbash3d:
+    description: 'Crée des ressources 3D haut de gamme pour les VFX, le concept art et le design, adoptées par les plus grands artistes et studios de l''industrie. _Obtenez [Mini Kit: Neo City](https://kitbash3d.com/collections/kits/products/mini-kit-neo-city)_ gratuitement.'
+  3d-digitization-smithsonian:
+    description: Bibliothèque de photogrammétrie CC0 du Smithsonian. [(Collections)](https://3d.si.edu/collections)
+  three-d-scans:
+    description: Scans 3D gratuits au format .stl, libres de droits.
+  scan-the-world:
+    description: Initiative communautaire ambitieuse visant à partager des sculptures et artefacts culturels imprimables en 3D grâce à la numérisation 3D accessible, créant un vaste patrimoine culturel numérique téléchargeable gratuitement. [[licence mixte]](https://www.myminifactory.com/scantheworld/faq/#licensing)
+  artec-3d:
+    description: Téléchargez gratuitement des scans 3D haute résolution.
+  common-3d-test-models:
+    description: Maillages 3D de référence célèbres pour les benchmarks et la recherche.
+  free-vdb-simulations-by-jangafx:
+    description: Séquences VDB gratuites d'EmberGen (feu, fumée, explosions) prêtes à être importées dans Blender.
+  openvdb-sample-models:
+    description: Maillages volumétriques et jeux de simulation OpenVDB officiels de référence.
+  disney-animation-clouds:
+    description: Jeux de données VDB de nuages volumétriques de production publiés par Walt Disney Animation Studios.
+  mixamo:
+    description: Auto-rigging gratuit et milliers d'animations de personnages téléchargeables pour le jeu vidéo, le cinéma et les workflows Blender.
+  quaternius-universal-animation-library:
+    description: Pack gratuit d'animations humanoïdes game-ready distribué aux formats propres `FBX` et `GLB`.
+  cmu-motion-capture-database:
+    description: Plus de 2 500 animations de capture de mouvement humain gratuites au format `.bvh` de l'Université Carnegie-Mellon.
+  accad-open-motion-project:
+    description: Archive ouverte de capture de mouvement (`.bvh` / `.c3d`) de l'Université d'État de l'Ohio couvrant la locomotion, les arts martiaux et les gestes du quotidien.
+  bandai-namco-research-motiondataset:
+    description: Vaste jeu de données de capture de mouvement humain stylisé publié par Bandai Namco Research pour un usage personnel et académique.
+  amass:
+    description: Archive à grande échelle unifiant plus de 15 jeux de capture de mouvement optique (dont CMU) dans une représentation standard de squelette humain SMPL.
+  rokoko-studio:
+    description: Inclut plus de 150 animations gratuites dans la Motion Library de Rokoko ainsi que des workflows de retargeting pour Blender.
+  actorcore:
+    description: Bibliothèque d'animations en motion capture de Reallusion proposant des packs de démarrage gratuits et des ressources commerciales.
+  freemocap:
+    description: Studio de capture de mouvement 3D sans marqueurs, gratuit et open source, utilisant des caméras ou webcams standard avec export intégré de scène et de rig pour Blender.
+  gvhmr:
+    description: Reconstruction par IA de mouvements humains 3D tenant compte de la gravité à partir d'une vidéo monoculaire pour l'animation et les pipelines SMPL/Blender.
+  deepmotion:
+    description: Outil cloud d'IA vidéo-vers-mocap capturant les mouvements du corps entier, des mains et du visage avec export `FBX`, `BVH` et `GLB` pour Blender.
+  moveai:
+    description: Capture de mouvement par IA sans marqueurs à une ou plusieurs caméras avec export `FBX` prêt pour la production.
+  plask:
+    description: Plateforme navigateur d'IA vidéo-vers-mocap et de nettoyage d'images clés exportant des animations `FBX` et `BVH`.
+  poly-haven-textures:
+    description: Poly Haven/Textures est un site proposant gratuitement des textures scannées de haute qualité.
+  ambientcg:
+    description: Obtenez gratuitement des centaines de matériaux et textures PBR dans le domaine public.
+  cgbookcase:
+    description: Découvrez une bibliothèque de textures PBR de haute qualité, gratuites pour tout usage et pour toujours, avec quelques tutoriels Blender.
+  3dassetsone:
+    description: Moteur de recherche permettant d'explorer simultanément les plus grands sites gratuits de textures PBR, modèles et HDRI sous licence CC0.
+  3dtexturesme:
+    description: Textures PBR répétables (seamless) gratuites.
+  cc0-materials:
+    description: Matériaux PBR gratuits jusqu'en 4K avec normal maps OpenGL et DirectX et aperçu 3D.
+  freepbrcom:
+    description: Matériaux et fichiers de textures PBR gratuits.
+  twirl:
+    description: Bibliothèque gratuite de matériaux PBR de haute qualité. Téléchargements illimités sans inscription.
+  sharetextures:
+    description: Archive gratuite de matériaux haute qualité pour tous.
+  texturecan:
+    description: Textures PBR et cartes de matériaux CC0 gratuites pour le rendu 3D et le développement de jeux.
+  textureninja:
+    description: Textures photographiques, images de référence et détourages dans le domaine public.
+  3dtexel:
+    description: Plus de 1 000 matériaux PBR raccordables (seamless) faits main en 4K (certains jusqu'en 8K), dont des matériaux stylisés/peints à la main. Compte gratuit requis.
+  texture-box:
+    description: Textures gratuites créées pour les artistes 3D du monde entier, ainsi que des services de textures sur mesure.
+  matcaps:
+    description: Vaste bibliothèque de textures matcap au format PNG classées par couleur.
+  texturescom:
+    description: Site proposant des photos numériques de toutes sortes de matériaux. Inscrivez-vous gratuitement et téléchargez 15 images gratuites chaque jour !
+  lotpixel:
+    description: Textures issues de scans de matériaux d'intérieur et d'extérieur gratuites jusqu'en 8K. Pour usage commercial.
+  ies-library:
+    description: Téléchargez gratuitement des fichiers d'éclairage IES. Les fichiers IES décrivent la distribution lumineuse d'une lampe dans une pièce.
+  adobe-substance-3d-assets:
+    description: Bibliothèque officielle de matériaux PBR d'Adobe Substance 3D, accompagnée de [ressources communautaires](https://substance3d.adobe.com/community-assets/) gratuites.
+  scanslibrary:
+    description: Place de marché numérique proposant des milliers de scans du monde réel.
+  poliigon-freebies:
+    description: Bibliothèque de matériaux et de HDRI incluant des textures gratuites pour les artistes recherchant le photoréalisme.
+  texturingxyz:
+    description: Textures utilisées par les plus grands studios VFX de l'industrie pour accélérer leur production.
+  solar-textures:
+    description: Cartes planétaires réelles en projection équirectangulaire basées sur les données d'élévation et d'imagerie de la NASA.
+  blender-demo-files:
+    description: 'Scènes de démonstration `.blend` officielles : benchmarks, écrans d''accueil, Cycles, EEVEE et simulations.'
+  blender-studio-open-movies:
+    description: Fichiers `.blend` de production officiels, rigs et scènes décortiquées des films ouverts de Blender Studio.
+  blender-open-data:
+    description: Scènes `.blend` officielles de benchmark Cycles et matériel, avec base de données de tests ouverte.
+  nvidia-orca:
+    description: Archive ouverte de contenus de recherche hébergeant des scènes de benchmark PBR et ray-tracing à grande échelle, comme Amazon Lumberyard Bistro.
+  disney-moana-island-scene:
+    description: Jeu de données de production OpenUSD de l'île de Motunui publié par Walt Disney Animation Studios pour les tests d'instancing et d'éclairage à grande échelle.
+  blendernation-free-models:
+    description: Sélection de modèles et scènes `.blend` gratuits issus de la communauté.
+  mantissa-resources:
+    description: Scènes `.blend` procédurales et ressources d'environnement gratuites.
+  agora-community-assets:
+    description: Rigs de personnages de qualité studio gratuits pour l'étude de l'animation dans Blender (compte gratuit requis).
+  p2design-academy:
+    description: Rigs d'entraînement Blender gratuits (personnages et mécanique corporelle) créés par Pierrick Picaut (compte gratuit requis).
+  poly-haven-hdris:
+    description: Des centaines de ciels, studios intérieurs et environnements HDRI CC0 gratuits en haute résolution jusqu'en 16K+.
+  openhdri:
+    description: Bibliothèque sans publicité et sans compte de cartes d'environnement HDRI CC0 en ultra-haute résolution jusqu'en 29K.
+  ambientcg-hdris:
+    description: Cartes d'environnement HDRI CC0 gratuites dans le domaine public, disponibles en plusieurs résolutions jusqu'en 16K+.
+  pixar-hdri:
+    description: Environnements HDRI gratuits prêts pour la production, issus des ressources Pixar RenderMan.
+  hdrmaps-freebies:
+    description: Panoramas HDR et arrière-plans photogrammétriques gratuits.
+  dezoomify:
+    description: Téléchargez des images zoomables depuis [Google Arts & Culture](https://artsandculture.google.com/), [The National Gallery](https://www.nationalgallery.org.uk/), [Gallica](https://gallica.bnf.fr/), le [Van Gogh Museum](https://www.vangoghmuseum.nl/en/collection) et [plus encore](https://github.com/lovasoa/dezoomify#supported-zoomable-image-formats).
+  the-metropolitan-museum-of-art:
+    description: Parcourez plus de 406 000 images haute résolution d'œuvres du domaine public issues de la collection du Met, téléchargeables, partageables et réutilisables sans restriction.
+  smithsonian-open-access:
+    description: Téléchargez, partagez et réutilisez immédiatement des millions d'images du Smithsonian sans autorisation préalable.
+  rijksmuseum:
+    description: L'un des plus grands musées d'Europe dédiés aux arts et à l'histoire, avec des centaines de milliers d'œuvres consultables ou téléchargeables gratuitement en ligne.
+  wikimedia-commons-art:
+    description: Collection de fichiers multimédias librement réutilisables à laquelle chacun peut contribuer.
+  anatomy-360-free-reference:
+    description: Images de référence anatomiques issues de scans 3D humains.
+  wildlife-reference-photos:
+    description: Photos de référence d'animaux sauvages pour les artistes.
+  biodiversity-heritage-library:
+    description: Plus de 300 000 illustrations botaniques et animalières disponibles en téléchargement gratuit.
+  natural-history-museum-data-portal:
+    description: 'Explorez et téléchargez les données de recherche et des collections du musée : fiches de collection, images, sons, vidéos, résultats de recherche et scans 3D.'
+  mindat-mineral-database:
+    description: La plus grande base de données ouverte au monde sur les minéraux, roches, météorites et leurs gisements.
+  the-empire-university-weapons-library:
+    description: Ressource de référence gratuite pour de nombreux types d'armes.
+  old-maps-online:
+    description: Découvrez la cartographie du passé avec Old Maps Online, portail d'accès simple aux cartes historiques des bibliothèques du monde entier.
+  flickr-creative-commons:
+    description: De nombreux utilisateurs de Flickr proposent leurs œuvres sous licence Creative Commons.
+  freesoundorg:
+    description: Base de données collaborative de sons sous licence Creative Commons pour les musiciens et passionnés de son.
+  gameaudiogdc:
+    description: Archive d'effets sonores offerts chaque année à l'occasion de la Game Developers Conference. Tout est libre de droits et utilisable commercialement.
+  kenney-audio:
+    description: Packs propres d'effets sonores CC0 pour jeux et interfaces UI, prêts pour les jeux vidéo et animations.
+  pixabay-sound-effects:
+    description: Effets sonores et pistes d'ambiance libres de droits prêts pour les projets commerciaux, sans attribution requise.
+  sfxmint:
+    description: Bibliothèque CC0 de plus de 10 300 effets sonores pour jeux et vidéos ; sons générés par IA ou synthétisés.
+  99soundsorg:
+    description: Site proposant le téléchargement gratuit de contenus audio libres de droits créés par ses utilisateurs.
+  opengameartorg-sound:
+    description: Effets sonores issus d'OpenGameArt.
+  bbc-sound-effects:
+    description: Archive de plus de 33 000 effets sonores réels (gratuite pour un usage personnel, éducatif et de recherche sous licence RemArc).
+  free-music-archive:
+    description: La ressource de référence pour la musique gratuite et libre de droits pour la vidéo et les podcasts.
+  incompetech:
+    description: Bibliothèque classique de musiques libres de droits par Kevin MacLeod, très utilisée dans les courts-métrages, l'animation et les vidéos YouTube.
+  pixabay-music:
+    description: Musique libre de droits sur Pixabay.
+  mixkit:
+    description: Téléchargez gratuitement des musiques, effets sonores et séquences vidéo libres de droits, sans attribution requise.
+  musopenorg:
+    description: Bibliothèque en ligne de musique classique du domaine public, sans droits d'auteur.
+  ccmixterorg:
+    description: Site communautaire de remix géré par ArtisTech Media et créé par Creative Commons.
+  mmaudio:
+    description: Modèle open source multimodal Video-to-Audio (CVPR 2025) générant des bruitages et sons d'ambiance synchronisés à l'image à partir de rendus 3D et vidéos muettes.
+  hunyuanvideo-foley:
+    description: Framework open source Text-and-Video-to-Audio synthétisant des bruitages cinématiques haute fidélité à 48 kHz synchronisés avec les mouvements de la vidéo.
+  audiocraft:
+    description: Suite audio open source de deep learning par Meta incluant MusicGen et AudioGen pour la génération de musique et d'effets sonores à partir de texte.
+  jsfxr:
+    description: Synthétiseur d'effets sonores procédural open source sur navigateur, idéal pour les bruitages rétro, d'interface et de jeu vidéo.
+  elevenlabs-sound-effects:
+    description: Générateur d'effets sonores par IA à partir de texte pour créer bruitages, ambiances et impacts sur mesure (offre de départ gratuite).
+  3d-resources:
+    description: Hub de ressources CC0 pour la 3D, les VFX et le développement de jeux vidéo regroupant plus de 3 400 outils, assets et tutoriels.
+  awesome-3d-printing:
+    description: Liste de référence d'outils, trancheurs (slicers), matériel et ressources pour l'impression 3D.
+  3d-machine-learning:
+    description: Répertoire de ressources pour le machine learning 3D et la reconstruction 3D neuronale.
+  photogrammetry-guide:
+    description: Guide couvrant les applications, bibliothèques et workflows de capture 3D par photogrammétrie.
+  awesome-gamedev:
+    description: Liste de référence d'outils, moteurs et ressources pour le développement de jeux vidéo.
+  gamedev-resources:
+    description: Collection d'assets, moteurs de jeu et liens d'apprentissage pour le développement de jeux vidéo.
+  awesome-stock-resources:
+    description: Collection de sites gratuits de photos, vidéos, audio et illustrations libres de droits.
+  usage-in-science-academia-and-industry:
+    description: Recensement des usages de Blender dans la recherche scientifique, le milieu académique et l'industrie.
+  plasticity:
+    description: Outil de modélisation CAO NURBS conçu pour les concept artists et les workflows hard-surface en complément de Blender.
+  freecad:
+    description: Modeleur CAO 3D paramétrique open source adapté aux pièces mécaniques de précision et à l'impression 3D, avec export vers Blender.
+  blockbench:
+    description: Éditeur de modèles 3D low-poly et textures pixel-art open source avec workflows natifs glTF/OBJ pour Blender et les moteurs de jeu.
+  trenchbroom:
+    description: Éditeur de niveaux 3D par brosses open source, très utilisé pour le blockout architectural rapide et les environnements de jeux indés exportés vers Blender.
+  sweet-home-3d:
+    description: Application gratuite d'aménagement intérieur pour tracer des plans, disposer du mobilier et exporter des pièces en 3D.
+  meshlab:
+    description: Système open source pour le traitement, le nettoyage et la conversion de maillages triangulaires 3D.
+  cloudcompare:
+    description: Suite open source de traitement de nuages de points 3D et de maillages triangulaires pour l'alignement, l'inspection et la décimation de scans.
+  instant-meshes:
+    description: Outil interactif de retopologie automatique (remeshing) en quads ou triangles alignés sur le champ de courbure.
+  magicavoxel:
+    description: Éditeur gratuit et léger de voxel art 8 bits avec moteur de rendu interactif par path-tracing sur GPU.
+  goxel:
+    description: Éditeur de voxels 3D open source avec prise en charge de l'export `.obj`, `.ply`, `.gltf` et MagicaVoxel.
+  nomad-sculpt:
+    description: Application populaire de sculpture 3D et de vertex painting pour iPad, Android et ordinateur, avec exports propres vers Blender.
+  cascadeur:
+    description: Logiciel autonome d'animation 3D par images clés assistée par la physique pour personnages humanoïdes et créatures (version gratuite non commerciale et formules Pro payantes).
+  vroid-studio:
+    description: Créateur de personnages 3D gratuit spécialisé dans les avatars de style anime, avec export `.vrm` direct vers Blender.
+  accurig:
+    description: Application autonome gratuite d'auto-rigging pour personnages humanoïdes avec préréglages d'export FBX/Blender.
+  embergen:
+    description: 'Simulateur volumétrique temps réel de feu, fumée et explosions exportant des volumes `.vdb` et flipbooks pour Blender (simulateur de liquides temps réel associé : [LiquiGen](https://jangafx.com/software/liquigen)).'
+  fspy:
+    description: Application autonome open source de camera matching sur image fixe pour calibrer la perspective et la focale avant l'import dans Blender.
+  hdr-light-studio:
+    description: Logiciel interactif de création d'HDRI et d'éclairages de surface (area lights) avec connexion en direct pour Blender.
+  spline:
+    description: Outil de conception 3D et d'expériences web interactives sur navigateur.
+  pureref:
+    description: Outil simple pour afficher et organiser vos images de référence.
+  allusion:
+    description: Gestionnaire pour organiser toute votre collection d'images de référence, d'inspiration et visuels divers.
+  connecter:
+    description: Application de bureau de gestion d'assets numériques (DAM) visuelle pour modèles 3D, matériaux et bibliothèques AEC.
+  djv:
+    description: Logiciel professionnel de lecture de séquences d'images et de révision média pour les VFX, l'animation et le cinéma.
+  exr-io:
+    description: Solution fiable et précise pour manipuler les images EXR multicouches, avec prise en charge de Cryptomatte.
+  gametextureviewer:
+    description: Outil rapide, fiable et simple permettant aux artistes de prévisualiser à la volée des textures et animations de sprite sheets.
+  shadered:
+    description: Outil léger pour créer et tester des shaders HLSL et GLSL.
+  cineshader:
+    description: CineShader est un visualiseur de shaders 3D en temps réel qui s'appuie sur l'API _Shadertoy_ pour intégrer des milliers de shaders existants dans un environnement 3D cinématique.
+  glsl-studies:
+    description: Collection de 454 études graphiques procédurales en GLSL ES 3.00 / WebGL2 couvrant tissus, fourrure, terrains, volumes, optique et usure de surface, avec code source des shaders et aperçus de rendu.
+  light-tracer-render:
+    description: Offre tout le nécessaire pour créer des rendus photoréalistes de manière interactive, aussi bien dans les navigateurs web de bureau que via l'application Windows.
+  effekseer:
+    description: Outil open source de création d'effets de particules.
+  particle-illusion:
+    description: Générateur de particules 2D gratuit accéléré par GPU.
+  f3d:
+    description: Visionneuse 3D multiplateforme open source, rapide et minimaliste, prenant en charge de nombreux formats de fichiers et styles de rendu.
+  processing:
+    description: Carnet de croquis logiciel flexible et langage pour apprendre à coder dans le contexte des arts visuels.
+  goo-engine:
+    description: Build open-source personnalisé de Blender par DillonGoo Studios, conçu pour l'animation 3D et le rendu non photoréaliste (NPR).
+  upbge:
+    description: Moteur de jeu 3D autonome et open-source, forké de Blender et distribué sous forme de build personnalisé de Blender.
+  bforartists:
+    description: Fork open-source de Blender axé sur une ergonomie d'interface simplifiée, des menus clairs et des workflows intuitifs.
+  blenderupdater:
+    description: Téléchargez et installez les nightly builds en un clic.
+  blenderupdatercli:
+    description: Version en ligne de commande de BlenderUpdater.
+  blender-launcher-v2:
+    description: Client autonome pour gérer les builds officiels de Blender.
+  blender-manager:
+    description: Mise à jour automatique, gestion de projets et suivi du temps, contrôle des add-ons, gestion des versions et des rendus, et plus encore.
+  sheep-it-render-farm:
+    description: Ferme de rendu distribuée gratuite pour Blender.
+  meshroom:
+    description: Logiciel de photogrammétrie 3D gratuit et open-source.
+  colmap:
+    description: Reconstruisez automatiquement des modèles 3D à partir de séries d'images ordonnées ou non.
+  3df-zephyr-free:
+    description: Version gratuite du logiciel de photogrammétrie 3DF Zephyr pour un usage personnel, avec certaines limitations.
+  micmac:
+    description: Suite photogrammétrique gratuite et open-source utilisable dans divers scénarios de reconstruction 3D.
+  realityscan:
+    description: Suite unifiée de photogrammétrie desktop et mobile par Epic Games (anciennement RealityCapture), gratuite sous certains seuils de revenus pour les indépendants.
+  agisoft-metashape:
+    description: Logiciel autonome effectuant le traitement photogrammétrique d'images numériques pour générer des données spatiales 3D.
+  postshot:
+    description: Application desktop autonome pour l'entraînement et l'édition de scènes 3D Gaussian Splatting (`.ply`) et de champs de radiance prêtes pour Blender.
+  nerfstudio:
+    description: Studio open-source pour entraîner, éditer et exporter des scènes NeRF et 3D Gaussian Splatting.
+  supersplat:
+    description: Éditeur de 3D Gaussian Splatting gratuit dans le navigateur pour inspecter, recadrer, nettoyer et exporter des scènes de splats.
+  brush:
+    description: Moteur multiplateforme de reconstruction 3D et d'entraînement Gaussian Splatting prenant en charge le rendu en temps réel.
+  gsplat:
+    description: Bibliothèque open-source de rastérisation accélérée par CUDA pour l'entraînement et le rendu de 3D Gaussian Splats.
+  material-maker:
+    description: Application open-source de création nodale de matériaux PBR procéduraux et de peinture de textures sur modèles 3D, développée avec Godot.
+  armorpaint:
+    description: Application open-source de peinture de textures PBR 3D avec brosses nodales et baking GPU des maps.
+  instamat:
+    description: Suite de création nodale de matériaux, texturing 3D par calques et baking GPU de maillages (licence Pioneer gratuite pour les particuliers et indépendants sous 100 k$ de revenus).
+  materialize:
+    description: Outil open-source pour générer des maps de textures PBR raccordables (diffuse, height, normal, AO et metallic) à partir d'une seule image.
+  normal-map-bench:
+    description: Générateur de normal maps gratuit dans le navigateur à partir d'images avec contrôles en direct de force, lissage, bords et éclairage ; export OpenGL/DirectX.
+  agisoft-de-lighter:
+    description: Utilitaire autonome gratuit pour supprimer les ombres bakées et l'éclairage ambiant des textures de photogrammétrie. [[télécharger]](https://www.agisoft.com/downloads/installer/)
+  architextures:
+    description: Générateur dans le navigateur de textures architecturales raccordables, bump maps et motifs de hachures CAO.
+  nvidia-texture-tools-exporter:
+    description: Compresseur autonome accéléré par CUDA et générateur de mipmaps exportant des textures `.dds` et `.ktx2`.
+  agama-materials:
+    description: Outil desktop gratuit (freeware) pour créer des matériaux PBR procéduraux et peindre directement sur des modèles 3D.
+  terresculptor:
+    description: Logiciel gratuit (freeware) de création de terrains, édition de heightmaps et simulation d'érosion.
+  world-machine:
+    description: Générateur procédural de terrains, d'érosion, de heightmaps et de maillages pour les jeux et scènes 3D (édition Basic gratuite disponible).
+  terragen:
+    description: Générateur de terrains et d'atmosphères en ray-tracing (édition gratuite non commerciale disponible).
+  world-creator:
+    description: Générateur de terrains et de paysages en temps réel accéléré par GPU.
+  gaea:
+    description: Suite nodale de création de terrains et d'environnements pour les VFX et le jeu vidéo (édition Community gratuite disponible).
+  instant-terra:
+    description: Outil nodal de génération de terrains en temps réel pour les grands mondes, les jeux et les simulations.
+  tangram-heightmapper:
+    description: Navigateur interactif de heightmaps mondiales en niveaux de gris pour exporter des cartes d'élévation vers des applications 3D.
+  opentopography:
+    description: Portail collaboratif en sciences de la Terre fournissant des nuages de points LiDAR haute résolution et des jeux de données topographiques DEM.
+  copernicus-dem-esa:
+    description: Modèle numérique de surface (DSM) mondial de l'Agence spatiale européenne couvrant le relief, les bâtiments et la végétation.
+  noaa-data-access-viewer:
+    description: Recherchez et téléchargez des données LiDAR côtières, d'imagerie aérienne et de couverture terrestre.
+  usgs-national-map-lidar:
+    description: Outil de téléchargement d'élévation et de données LiDAR de l'U.S. Geological Survey, aux côtés d'[Earth Explorer](https://earthexplorer.usgs.gov/) et de la visionneuse web [USGS Entwine Point Cloud Viewer](https://usgs.entwine.io/).
+  artcraft:
+    description: Suite open-source développée en Rust comprenant 17 applications créatives natives comme alternatives gratuites à Adobe Creative Cloud et Substance (`PhotoCraft`, `VectorCraft`, `FilmCraft`, `EffectCraft`, `TextureCraft`, `MaterialCraft`, `SoundCraft`, `CADCraft`).
+  davinci-resolve:
+    description: Logiciel de montage non linéaire (NLE) de référence, d'étalonnage (ACES/AgX) et de compositing nodal Fusion, compagnon idéal pour les séquences EXR de Blender (éditions gratuite et Studio).
+  natron:
+    description: Logiciel de compositing nodal open-source pour les VFX et les workflows de rendu multipasse en motion design.
+  krita:
+    description: Application professionnelle gratuite et open-source de peinture numérique et d'édition de textures.
+  inkscape:
+    description: Éditeur de graphismes vectoriels open-source idéal pour préparer des profils `.svg`, courbes, decals et trim sheets pour Blender.
+  audacity:
+    description: Éditeur et enregistreur audio multipiste gratuit, open-source et multiplateforme.
+  pixar-in-a-box:
+    description: Pixar et Khan Academy ont collaboré pour créer une série de tutoriels démontrant comment les mathématiques, les sciences et les arts alimentent le processus de création des films Pixar.
+  skilly-blender-fundamentals-curriculum:
+    description: Programme open-source en Markdown tiré du manuel officiel de Blender, couvrant les modes Object et Edit, la navigation dans le viewport, le Properties Editor, les modificateurs essentiels, les matériaux, l'éclairage et le rendu.
+  computer-graphics-from-scratch:
+    description: Explique le fonctionnement du raytracing et de la rastérisation depuis les principes fondamentaux, sans s'appuyer sur OpenGL ni DirectX.
+  tinyraytracer:
+    description: Implémentation compréhensible d'un moteur de raytracing en 256 lignes de C++ pur.
+  tinyrenderer:
+    description: Fonctionnement interne d'OpenGL par rendu logiciel en 500 lignes de C++.
+  blender-python-api-documentation:
+    description: Référence officielle de l'API Python de Blender (`bpy`) ([Démarrage rapide](https://docs.blender.org/api/current/info_quickstart.html)).
+  creating-extensions-blender-42:
+    description: Manuel officiel sur l'empaquetage d'add-ons et de thèmes avec `blender_manifest.toml` pour la Blender Extensions Platform ([Arguments CLI](https://docs.blender.org/manual/en/latest/advanced/command_line/extension_arguments.html)).
+  fake-bpy-module:
+    description: Modules stub typés de l'API Python de Blender (`bpy`) pour l'autocomplétion, l'analyse statique et les agents de code IA dans VS Code, PyCharm et Cursor.
+  bpy-on-pypi:
+    description: Paquet officiel de Blender en tant que module Python pour les pipelines headless et les scripts automatisés dans des environnements Python.
+  blender-development-in-vs-code:
+    description: Extension VS Code pour compiler, exécuter et recharger à chaud les add-ons et extensions Blender.
+  blender-addon-tester:
+    description: Harnais Pytest pour exécuter des tests automatisés d'add-ons et d'extensions en CI sur des versions définies de Blender.
+  blender-artists:
+    description: Espace officiel de la communauté Blender pour les créations, WIP, add-ons et le support technique.
+  blendernation:
+    description: Actualités quotidiennes de Blender, galeries de créations, présentations d'add-ons et tutoriels.
+  blender-chat:
+    description: Serveur de discussion officiel en temps réel pour les artistes et développeurs Blender.
+  blender-discord:
+    description: Serveur Discord géré par la communauté pour l'entraide, les retours et le partage de créations.
+  blender-stack-exchange:
+    description: Forum de questions-réponses pour la modélisation, le shading, le rigging et le scripting Python sous Blender.
+  blender-facebook-group:
+    description: Groupe Facebook communautaire pour partager des rendus Blender et poser des questions.
+  blender:
+    description: Chaîne officielle de Blender proposant présentations de versions, lives Blender Today et conférences.
+  blender-guru:
+    description: Série culte du Donut pour débutants, éclairage photoréaliste et tutoriels d'environnements.
+  cg-cookie:
+    description: Cours structurés sur les fondamentaux, la modélisation polygonale, le sculpting et le rigging par [CG Cookie](https://cgcookie.com/).
+  cg-boost:
+    description: Guides pour débutants, astuces 3D, workflows d'environnements et leçons de sculpting.
+  grant-abbitt:
+    description: Cours Blender 5 accessibles aux débutants, Grease Pencil, sculpting et assets de jeu low-poly.
+  ryan-king-art:
+    description: Tutoriels quotidiens pour débutants, matériaux procéduraux, compositing et guides Geometry Nodes.
+  blendervitals:
+    description: Astuces de workflow concises, techniques de modélisation et résolution de problèmes pour débutants dans Blender.
+  cg-geek:
+    description: Scènes VFX d'envergure, environnements naturels, physique et présentations des nouveautés de Blender.
+  kaizen:
+    description: Modélisation, shading, compositing, interviews d'artistes et analyses de workflows.
+  crossmind-studio:
+    description: Fondamentaux complets de Blender, création procédurale, éclairage et animation.
+  3dgreenhorn:
+    description: Pièces isométriques pour débutants, scènes stylisées et tutoriels pas à pas sur Blender 4/5.
+  cg-fast-track:
+    description: Série structurée d'épée et d'environnement pour débutants et formation aux bases de Blender.
+  steven-scott:
+    description: Présentations d'add-ons, guides OctaneRender pour Blender et tests de ressources communautaires.
+  josh-blender-bros:
+    description: Modélisation hard-surface, booléens non destructifs, rendu et workflows à topologie propre.
+  polygon-runway:
+    description: Modélisation low-poly stylisée, illustrations isométriques et cours de création de scènes.
+  gleb-alexandrov:
+    description: Éclairage cinématographique, création d'environnements, modélisation hard-surface et analyses Creative Shrimp.
+  flippednormals:
+    description: Sculpting de personnages, retopologie, anatomie et décryptages de l'industrie 3D.
+  noggi:
+    description: Sculpting stylisé de têtes et personnages, shaders NPR et timelapses artistiques.
+  flycat:
+    description: Sculpting de personnages 3D anime et stylisés, modélisation de cheveux et préparation à l'impression 3D.
+  danny-mac-3d:
+    description: Sculpting de personnages stylisés, cheveux par courbes, retopologie et astuces de rigging.
+  jayanam:
+    description: Pipelines de modélisation hard-surface, développement d'add-ons et création d'assets pour jeux vidéo.
+  cdric-lepiller:
+    description: Sculpting hard-surface, workflows de decals et création d'add-ons.
+  cg-masters:
+    description: Modélisation automobile, topologie hard-surface de précision et cours de texturing.
+  derekelliott:
+    description: Visualisation produit, modélisation de design industriel et configurations d'éclairage studio.
+  imphenzia:
+    description: Modélisation low-poly rapide, rigging et workflows d'assets pour jeux indépendants.
+  kevandram:
+    description: Props 3D stylisés, figurines et workflows d'impression 3D multicolore depuis Blender.
+  erindale:
+    description: Geometry Nodes avancés, Simulation Nodes, shading procédural et analyses Nodevember.
+  cartesian-caramel:
+    description: Systèmes Geometry Nodes complexes, physique procédurale et expérimentations de technical art.
+  joey-carlino:
+    description: Rigs de personnages stylisés, setups Geometry Nodes et tutoriels pratiques de modélisation.
+  default-cube:
+    description: Shading procédural avancé, outils Geometry Nodes et workflows nodaux personnalisés.
+  ducky-3d:
+    description: Motion design temps réel, boucles abstraites, Geometry Nodes et shading EEVEE.
+  bad-normals:
+    description: Systèmes procéduraux, expérimentations Geometry Nodes, simulation de tissu et astuces de rendu stylisé.
+  sharpwind:
+    description: Bases des Geometry Nodes, matériaux procéduraux, baking de textures et tests d'add-ons.
+  curtis-holt:
+    description: Systèmes de particules procéduraux, architecture d'add-ons Blender et code créatif.
+  chris-p:
+    description: Geometry Nodes, Simulation Nodes et systèmes d'animation procédurale.
+  cg-python:
+    description: Scripting Python Blender (`bpy`), empaquetage d'extensions et workflows d'add-ons avec agents IA.
+  brady-johnston:
+    description: MolecularNodes, visualisation scientifique et parseurs de données pour Geometry Nodes.
+  midge-sinnaeve:
+    description: Motion design temps réel sous EEVEE (`RTMG`), modificateurs et streams d'art 3D expérimental.
+  cgdive:
+    description: Rigging, workflows modulaires avec Rigify, contraintes et nouveautés d'animation de Blender 5.x.
+  the-blenderender:
+    description: Rigging mécanique, contraintes hard-surface et analyses d'animation dans le style Pixar.
+  polyfjord:
+    description: Rigging mécanique et de personnages, animations en boucle et suivi de caméra 3D avec COLMAP.
+  dillongoo:
+    description: Production d'anime 3D, rendu NPR personnalisé et développement de Goo Engine.
+  southernshotty:
+    description: Personnages stylisés, actualités des fonctionnalités de Blender (DLSS, Gaussian Splats) et motion design.
+  cgmatter:
+    description: Suivi de caméra, boîtes à outils VFX, astuces Geometry Nodes et breakdowns rapides.
+  ianhubert:
+    description: Création d'univers cyberpunk, « lazy tutorials » par scan photo, compositing VFX et _Dynamo Dream_.
+  max-hay:
+    description: Environnements 3D dark fantasy photoréalistes, éclairage et décompositions de scènes.
+  martin-klekner:
+    description: Environnements CGI historiques, workflows de personnages et d'armures, et courts-métrages VFX.
+  peter-france:
+    description: Courts-métrages VFX photoréalistes, animation de personnages et coulisses de production.
+  cbaileyfilm:
+    description: Fondamentaux de l'animation, projets VFX de science-fiction et séries de modélisation étape par étape pour débutants.
+  royal-skies-llc:
+    description: Tutoriels rapides classiques sur Blender ainsi que workflows locaux avec ComfyUI et vidéo IA.
+  blender-developers-blog:
+    description: Blog technique officiel couvrant l'architecture cœur de Blender, les feuilles de route des versions et le développement de Geometry Nodes, EEVEE et Cycles.
+  blender-studio-blog:
+    description: Journaux de production, coulisses des films libres et notes de pipeline de l'équipe Blender Studio.
+  80-level-blender:
+    description: Interviews de professionnels et décompositions étape par étape d'environnements, de shaders et de Geometry Nodes par des artistes 3D sur Blender.
+  creative-shrimp:
+    description: Articles CG de référence, analyses d'art numérique et tutoriels d'éclairage par Gleb Alexandrov et Aidy Burrows.
+  interplanety:
+    description: Articles techniques régulièrement mis à jour, notes de scripting Python `bpy` et guides de workflows nodaux.
+  blender-3d-architect:
+    description: Actualités, tutoriels et formations dédiés à la visualisation architecturale et aux outils AEC open source dans Blender.
+  blenderaddonsorg:
+    description: Blog et répertoire sélectionnés d'add-ons Blender gratuits et payants, classés par catégorie et par tag.
+  blender-conference:
+    description: Conférence annuelle Blender à Amsterdam proposant conférences, ateliers et rencontres communautaires ([Bcon26](https://www.youtube.com/playlist?list=PLa1F2ddGya_-I9y1nXALrBqrZNdlUE012), [Bcon25](https://www.youtube.com/playlist?list=PLa1F2ddGya_8u-HEvmfCVuS_OImW8HaLd), [Bcon24](https://www.youtube.com/playlist?list=PLa1F2ddGya_-Ymw4YlOjqrdQxiRMJql5x), [Toutes les playlists](https://www.youtube.com/@blenderofficial/playlists)).
+  blender-artists-contests:
+    description: Weekend Challenges réguliers et concours Blender thématiques organisés par la communauté sur Blender Artists.
+  cg-boost-challenges:
+    description: Défis d'art 3D thématiques réguliers avec prix organisés par CG Boost pour les artistes Blender.
+  pwnisher:
+    description: Chaîne YouTube de Clinton Jones accueillant des défis communautaires de rendu 3D à grande échelle.
+  render-challenge:
+    description: Agrégateur hebdomadaire regroupant les concours d'art 3D et défis de rendu en cours.
+  the-rookies-contests:
+    description: Concours internationaux de 3D, VFX et game art destinés aux étudiants et artistes émergents.
+  artstation-challenges:
+    description: Défis de production thématiques d'envergure pour les artistes d'environnements, de personnages et de props.
+  nodevember:
+    description: Défi annuel tout au long du mois de novembre dédié à la création et au partage d'art 3D procédural et de montages nodaux.
+  sculptjanuary:
+    description: Défi annuel de sculpture de 31 jours en janvier avec des thèmes quotidiens pour gagner en rapidité et en maîtrise de l'anatomie.

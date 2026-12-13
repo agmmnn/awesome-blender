@@ -1,4 +1,4 @@
-export const SUPPORTED_LOCALES = ["en", "zh", "ru", "ja"] as const;
+export const SUPPORTED_LOCALES = ["en", "zh", "ru", "ja", "es", "fr", "tr"] as const;
 export type Locale = (typeof SUPPORTED_LOCALES)[number];
 
 export interface LocaleMeta {
@@ -38,6 +38,27 @@ export const LOCALE_META: Record<Locale, LocaleMeta> = {
     htmlLang: "ja",
     ogLocale: "ja_JP",
   },
+  es: {
+    code: "es",
+    shortLabel: "ES",
+    nativeLabel: "Español",
+    htmlLang: "es",
+    ogLocale: "es_ES",
+  },
+  fr: {
+    code: "fr",
+    shortLabel: "FR",
+    nativeLabel: "Français",
+    htmlLang: "fr",
+    ogLocale: "fr_FR",
+  },
+  tr: {
+    code: "tr",
+    shortLabel: "TR",
+    nativeLabel: "Türkçe",
+    htmlLang: "tr",
+    ogLocale: "tr_TR",
+  },
 };
 
 export function isSupportedLocale(value: unknown): value is Locale {
@@ -64,6 +85,9 @@ const LOCALE_LOADERS: Partial<
   zh: () => import("@/data/i18n/zh.json"),
   ru: () => import("@/data/i18n/ru.json"),
   ja: () => import("@/data/i18n/ja.json"),
+  es: () => import("@/data/i18n/es.json"),
+  fr: () => import("@/data/i18n/fr.json"),
+  tr: () => import("@/data/i18n/tr.json"),
 };
 
 const localeBundleCache = new Map<Locale, LocaleBundle>();
@@ -226,6 +250,51 @@ const RU_MONTHS = [
   "окт",
   "ноя",
   "дек",
+] as const;
+
+const ES_MONTHS = [
+  "ene",
+  "feb",
+  "mar",
+  "abr",
+  "may",
+  "jun",
+  "jul",
+  "ago",
+  "sep",
+  "oct",
+  "nov",
+  "dic",
+] as const;
+
+const FR_MONTHS = [
+  "janv",
+  "févr",
+  "mars",
+  "avr",
+  "mai",
+  "juin",
+  "juil",
+  "août",
+  "sept",
+  "oct",
+  "nov",
+  "déc",
+] as const;
+
+const TR_MONTHS = [
+  "Oca",
+  "Şub",
+  "Mar",
+  "Nis",
+  "May",
+  "Haz",
+  "Tem",
+  "Ağu",
+  "Eyl",
+  "Eki",
+  "Kas",
+  "Ara",
 ] as const;
 
 export const UI_COPY: Record<Locale, UiCopy> = {
@@ -806,6 +875,444 @@ export const UI_COPY: Record<Locale, UiCopy> = {
         return "Blender コミュニティ、YouTube チャンネル、技術ブログ、コンテスト、作品ギャラリー。";
       }
       return `ライセンス・配布元・価格で絞り込める厳選 Blender ${secName} 一覧。`;
+    },
+    seoSectionTitle: (secName, count, siteName) =>
+      `Blender ${secName} (${count}) — ${siteName}`,
+  },
+  es: {
+    all: "Todo",
+    allCategories: "Todas las categorías",
+    saved: "Guardados",
+    savedTooltip: "Ver y exportar tus elementos guardados",
+    rssTooltip: "Feed RSS — Suscribirse a nuevas incorporaciones",
+    githubTooltip: (stars) =>
+      `Repositorio en GitHub (agmmnn/awesome-blender${stars !== null ? ` · ★ ${stars.toLocaleString()}` : ""})`,
+    languageAria: "Idioma",
+    searchPlaceholder:
+      "Buscar add-ons, IA y MCP, recursos 3D, herramientas o repos de GitHub...",
+    pricingAll: "Todos los precios",
+    pricingFree: "Solo gratis",
+    pricingPaid: "De pago",
+    sourcesAll: "Todas las fuentes",
+    openSource: "Código abierto",
+    licensesAll: "Todas las licencias",
+    reset: "Restablecer",
+    resetAll: "Restablecer filtros",
+    showingCount: (count) => ({
+      prefix: "Mostrando ",
+      suffix: count === 1 ? " elemento" : " elementos",
+    }),
+    chipFree: "Solo gratis",
+    chipPaid: "De pago",
+    chipNew: "✨ Nuevo",
+    sortAdded: "Orden: Más recientes",
+    sortCurated: "Orden: Curado",
+    sortStars: "Orden: Más estrellas",
+    sortUpdated: "Orden: Actualizados",
+    sortExtensions: "Orden: Extensions primero",
+    sortFree: "Orden: Open Source y gratis",
+    sortName: "Orden: Nombre (A–Z)",
+    showMore: (remaining) => `Mostrar más (${remaining} restantes)`,
+    emptyTitle: "No se encontraron resultados",
+    emptySubtitle:
+      "Prueba ajustar los filtros o buscar con una palabra clave más general.",
+    footerTagline:
+      "Add-ons descargables, recursos 3D y herramientas independientes seleccionadas.",
+    footerRecent: "Recientes",
+    newBadge: "✨ Nuevo",
+    addedOn: (date) => `Añadido al directorio el ${date}`,
+    addedShort: (date) => `Añadido ${date}`,
+    extTooltip: "Extensión oficial de Blender (extensions.blender.org)",
+    extAria: "Abrir en Blender Extensions",
+    saveToStack: "Guardar en mi lista",
+    savedInStack: "Guardado (clic para quitar)",
+    removeFromSaved: "Quitar de guardados",
+    openWebsite: "Abrir sitio web",
+    openWebsiteShort: "Abrir sitio (↗)",
+    openWebsiteFor: (title) => `Abrir el sitio web de ${title} (↗)`,
+    openWebsiteAria: (title) => `Abrir ${title} en una nueva pestaña`,
+    paidBadge: "De pago",
+    paidBadgeFull: "De pago / Comercial",
+    paidTooltip: "Producto comercial de pago",
+    freeBadge: "Gratis",
+    freeBadgeFull: "Gratis",
+    freeTooltip: "Uso gratuito",
+    githubStarsTooltip: (stars, updated) =>
+      `${stars.toLocaleString()} ★ en GitHub${
+        updated
+          ? ` · Última actualización: ${updated.monthYear} (${updated.relativeLabel}${updated.isStale ? " — inactivo por más de 18 meses" : ""})`
+          : ""
+      }`,
+    updatedBadge: (monthYear, relativeLabel) =>
+      `Actualizado ${monthYear} (${relativeLabel})`,
+    prevItem: "Elemento anterior (←)",
+    nextItem: "Siguiente elemento (→)",
+    copyLink: "Copiar enlace",
+    copied: "¡Copiado!",
+    copiedExclaim: "¡Enlace copiado!",
+    copyShareLink: (slug) => `Copiar enlace para compartir (#${slug})`,
+    descriptionHeading: "Descripción",
+    licenseHeading: "Licencia:",
+    linksHeading: "Enlaces y plataformas:",
+    close: "Cerrar",
+    stackTitle: "Lista guardada de Blender",
+    stackEmpty:
+      "Aún no hay elementos guardados. Haz clic en el marcador de cualquier tarjeta para armar tu lista personal.",
+    clearAll: "Borrar todo",
+    copyMarkdown: "Copiar como Markdown",
+    copiedMarkdown: "Markdown copiado",
+    months: ES_MONTHS,
+    formatMonthYear: (year, _month, monthName) => `${monthName} ${year}`,
+    formatFullDate: (year, _month, day, monthName) =>
+      `${day} ${monthName} ${year}`,
+    relThisWeek: "esta semana",
+    relWeeksAgo: (n) => `hace ${n} sem`,
+    relMonthsAgo: (n) => `hace ${n} m`,
+    relYearsAgo: (n) => `hace ${n} a`,
+    licenseShort: {
+      gpl: { label: "GPL", tooltip: "GNU GPL — Software libre y abierto" },
+      mit: { label: "MIT", tooltip: "Licencia MIT — Código abierto permisivo" },
+      zero: {
+        label: "CC0",
+        tooltip: "Creative Commons Zero — Dominio público (sin atribución)",
+      },
+      cc: { label: "CC", tooltip: "Licencia Creative Commons" },
+      by: {
+        label: "CC-BY",
+        tooltip: "Creative Commons Atribución — Gratis con crédito",
+      },
+      nc: { label: "CC-NC", tooltip: "Creative Commons No Comercial" },
+    },
+    licenseLong: {
+      gpl: "GPL — GNU General Public License (Libre y Open Source)",
+      mit: "MIT — Licencia Open Source permisiva",
+      zero: "CC0 — Creative Commons Zero (Dominio público)",
+      cc: "CC — Licencia Creative Commons",
+      by: "CC-BY — Creative Commons Atribución",
+      nc: "CC-NC — Creative Commons No Comercial",
+    },
+    mediaLabels: {
+      video: "▷ Video",
+      playlist: "☰ Lista",
+      channel: "☷ Canal",
+      doc: "🧾 Docs",
+      course: "📦 Curso",
+    },
+    seoDefaultHeading: "Directorio Awesome Blender",
+    seoDefaultSubtitle:
+      "Directorio curado de add-ons de Blender, herramientas de IA y MCP, recursos 3D, HDRIs, software independiente, tutoriales y comunidades.",
+    seoDefaultTitle: (total, siteName) =>
+      `${siteName} — ${total} Add-ons de Blender, IA/MCP y Recursos 3D`,
+    seoSearchHeading: (q) => `Resultados para «${q}»`,
+    seoSearchSubtitle: (q, count) =>
+      `Se encontraron ${count} add-ons, recursos o herramientas de Blender para «${q}».`,
+    seoSearchTitle: (q, siteName) => `Buscar «${q}» — ${siteName}`,
+    seoCategorySubtitle: (secName, catName, sgName) =>
+      `Herramientas y recursos de Blender seleccionados en ${sgName ? `${sgName} (${catName})` : catName} (${secName}).`,
+    seoCategoryTitle: (heading, count, secName, siteName) =>
+      `${heading} (${count}) — ${secName} | ${siteName}`,
+    seoSectionSubtitle: (sectionId, secName) => {
+      if (sectionId === "ai-mcp") {
+        return "Herramientas curadas de IA, servidores MCP, agentes, 3D generativo y benchmarks para Blender.";
+      }
+      if (sectionId === "tutorials") {
+        return "Guías iniciales, videotutoriales, listas de reproducción, documentación oficial y cursos de Blender.";
+      }
+      if (sectionId === "social") {
+        return "Comunidades de Blender, canales de YouTube, blogs técnicos, retos y galerías de arte 3D.";
+      }
+      return `Selección curada de ${secName.toLowerCase()} para Blender con filtros por licencia, plataforma y precio.`;
+    },
+    seoSectionTitle: (secName, count, siteName) =>
+      `Blender ${secName} (${count}) — ${siteName}`,
+  },
+  fr: {
+    all: "Tout",
+    allCategories: "Toutes les catégories",
+    saved: "Favoris",
+    savedTooltip: "Afficher et exporter vos ressources enregistrées",
+    rssTooltip: "Flux RSS — S'abonner aux nouveaux ajouts",
+    githubTooltip: (stars) =>
+      `Dépôt GitHub (agmmnn/awesome-blender${stars !== null ? ` · ★ ${stars.toLocaleString()}` : ""})`,
+    languageAria: "Langue",
+    searchPlaceholder:
+      "Rechercher add-ons, IA & MCP, ressources 3D, logiciels ou dépôts GitHub...",
+    pricingAll: "Tous les tarifs",
+    pricingFree: "Gratuit uniquement",
+    pricingPaid: "Payant",
+    sourcesAll: "Toutes les sources",
+    openSource: "Open Source",
+    licensesAll: "Toutes les licences",
+    reset: "Réinitialiser",
+    resetAll: "Réinitialiser les filtres",
+    showingCount: (count) => ({
+      prefix: "",
+      suffix: count === 1 ? " élément affiché" : " éléments affichés",
+    }),
+    chipFree: "Gratuit",
+    chipPaid: "Payant",
+    chipNew: "✨ Nouveau",
+    sortAdded: "Tri : Récents",
+    sortCurated: "Tri : Sélection",
+    sortStars: "Tri : Étoiles GitHub",
+    sortUpdated: "Tri : Mis à jour",
+    sortExtensions: "Tri : Extensions d'abord",
+    sortFree: "Tri : Open Source & gratuit",
+    sortName: "Tri : Nom (A–Z)",
+    showMore: (remaining) => `Afficher plus (${remaining} restants)`,
+    emptyTitle: "Aucun résultat trouvé",
+    emptySubtitle:
+      "Essayez d'ajuster vos filtres ou d'utiliser un mot-clé plus général.",
+    footerTagline:
+      "Sélection d'add-ons téléchargeables, ressources 3D et outils indépendants.",
+    footerRecent: "Récents",
+    newBadge: "✨ Nouveau",
+    addedOn: (date) => `Ajouté au répertoire le ${date}`,
+    addedShort: (date) => `Ajouté ${date}`,
+    extTooltip: "Extension officielle Blender (extensions.blender.org)",
+    extAria: "Ouvrir sur Blender Extensions",
+    saveToStack: "Enregistrer dans la sélection",
+    savedInStack: "Enregistré (cliquer pour retirer)",
+    removeFromSaved: "Retirer des favoris",
+    openWebsite: "Ouvrir le site",
+    openWebsiteShort: "Ouvrir le site (↗)",
+    openWebsiteFor: (title) => `Ouvrir le site web de ${title} (↗)`,
+    openWebsiteAria: (title) => `Ouvrir ${title} dans un nouvel onglet`,
+    paidBadge: "Payant",
+    paidBadgeFull: "Payant / Commercial",
+    paidTooltip: "Produit commercial payant",
+    freeBadge: "Gratuit",
+    freeBadgeFull: "Gratuit",
+    freeTooltip: "Utilisation gratuite",
+    githubStarsTooltip: (stars, updated) =>
+      `${stars.toLocaleString()} ★ sur GitHub${
+        updated
+          ? ` · Mis à jour : ${updated.monthYear} (${updated.relativeLabel}${updated.isStale ? " — inactif depuis 18+ mois" : ""})`
+          : ""
+      }`,
+    updatedBadge: (monthYear, relativeLabel) =>
+      `MàJ ${monthYear} (${relativeLabel})`,
+    prevItem: "Élément précédent (←)",
+    nextItem: "Élément suivant (→)",
+    copyLink: "Copier le lien",
+    copied: "Copié !",
+    copiedExclaim: "Lien copié !",
+    copyShareLink: (slug) => `Copier le lien de partage (#${slug})`,
+    descriptionHeading: "Description",
+    licenseHeading: "Licence :",
+    linksHeading: "Liens et plateformes :",
+    close: "Fermer",
+    stackTitle: "Sélection Blender enregistrée",
+    stackEmpty:
+      "Aucun élément enregistré. Cliquez sur le signet d'une carte pour créer votre sélection personnelle.",
+    clearAll: "Tout effacer",
+    copyMarkdown: "Copier en Markdown",
+    copiedMarkdown: "Markdown copié",
+    months: FR_MONTHS,
+    formatMonthYear: (year, _month, monthName) => `${monthName} ${year}`,
+    formatFullDate: (year, _month, day, monthName) =>
+      `${day} ${monthName} ${year}`,
+    relThisWeek: "cette semaine",
+    relWeeksAgo: (n) => `il y a ${n} sem.`,
+    relMonthsAgo: (n) => `il y a ${n} mois`,
+    relYearsAgo: (n) => `il y a ${n} an${n > 1 ? "s" : ""}`,
+    licenseShort: {
+      gpl: { label: "GPL", tooltip: "GNU GPL — Libre et Open Source" },
+      mit: { label: "MIT", tooltip: "Licence MIT — Open Source permissive" },
+      zero: {
+        label: "CC0",
+        tooltip: "Creative Commons Zero — Domaine public (sans attribution)",
+      },
+      cc: { label: "CC", tooltip: "Licence Creative Commons" },
+      by: {
+        label: "CC-BY",
+        tooltip: "Creative Commons Attribution — Gratuit avec crédit",
+      },
+      nc: { label: "CC-NC", tooltip: "Creative Commons Pas d'Utilisation Commerciale" },
+    },
+    licenseLong: {
+      gpl: "GPL — GNU General Public License (Libre & Open Source)",
+      mit: "MIT — Licence Open Source permissive",
+      zero: "CC0 — Creative Commons Zero (Domaine public)",
+      cc: "CC — Licence Creative Commons",
+      by: "CC-BY — Creative Commons Attribution",
+      nc: "CC-NC — Creative Commons Pas d'Utilisation Commerciale",
+    },
+    mediaLabels: {
+      video: "▷ Vidéo",
+      playlist: "☰ Playlist",
+      channel: "☷ Chaîne",
+      doc: "🧾 Docs",
+      course: "📦 Cours",
+    },
+    seoDefaultHeading: "Répertoire Awesome Blender",
+    seoDefaultSubtitle:
+      "Répertoire sélectionné d'add-ons Blender, outils IA et MCP, ressources 3D, HDRI, logiciels indépendants, tutoriels et communautés.",
+    seoDefaultTitle: (total, siteName) =>
+      `${siteName} — ${total} Add-ons Blender, Outils IA/MCP & Ressources 3D`,
+    seoSearchHeading: (q) => `Résultats pour « ${q} »`,
+    seoSearchSubtitle: (q, count) =>
+      `${count} add-ons, ressources ou outils Blender trouvés pour « ${q} ».`,
+    seoSearchTitle: (q, siteName) => `Recherche « ${q} » — ${siteName}`,
+    seoCategorySubtitle: (secName, catName, sgName) =>
+      `Outils et ressources Blender sélectionnés dans ${sgName ? `${sgName} (${catName})` : catName} (${secName}).`,
+    seoCategoryTitle: (heading, count, secName, siteName) =>
+      `${heading} (${count}) — ${secName} | ${siteName}`,
+    seoSectionSubtitle: (sectionId, secName) => {
+      if (sectionId === "ai-mcp") {
+        return "Sélection d'outils IA, serveurs MCP, agents, 3D générative et benchmarks pour Blender.";
+      }
+      if (sectionId === "tutorials") {
+        return "Guides de démarrage, tutoriels vidéo, playlists, documentation officielle et cours Blender.";
+      }
+      if (sectionId === "social") {
+        return "Communautés Blender, chaînes YouTube, blogs techniques, défis et galeries d'œuvres 3D.";
+      }
+      return `Sélection de ${secName.toLowerCase()} Blender filtrables par licence, plateforme et tarif.`;
+    },
+    seoSectionTitle: (secName, count, siteName) =>
+      `Blender ${secName} (${count}) — ${siteName}`,
+  },
+  tr: {
+    all: "Tümü",
+    allCategories: "Tüm Kategoriler",
+    saved: "Kaydedilenler",
+    savedTooltip: "Kaydettiğin araç ve kaynakları görüntüle ve dışa aktar",
+    rssTooltip: "RSS Akışı — Yeni eklenenlere abone ol",
+    githubTooltip: (stars) =>
+      `GitHub Deposu (agmmnn/awesome-blender${stars !== null ? ` · ★ ${stars.toLocaleString()}` : ""})`,
+    languageAria: "Dil",
+    searchPlaceholder:
+      "Eklenti, AI & MCP, 3D varlık, bağımsız araç veya GitHub reposu ara...",
+    pricingAll: "Tüm Fiyatlar",
+    pricingFree: "Sadece Ücretsiz",
+    pricingPaid: "Ücretli",
+    sourcesAll: "Tüm Kaynaklar",
+    openSource: "Açık Kaynak",
+    licensesAll: "Tüm Lisanslar",
+    reset: "Sıfırla",
+    resetAll: "Filtreleri sıfırla",
+    showingCount: () => ({ prefix: "", suffix: " öğe gösteriliyor" }),
+    chipFree: "Ücretsiz",
+    chipPaid: "Ücretli",
+    chipNew: "✨ Yeni",
+    sortAdded: "Sırala: Son Eklenenler",
+    sortCurated: "Sırala: Önerilen",
+    sortStars: "Sırala: En Çok Yıldız",
+    sortUpdated: "Sırala: Son Güncellenen",
+    sortExtensions: "Sırala: Extensions Önce",
+    sortFree: "Sırala: Açık Kaynak & Ücretsiz",
+    sortName: "Sırala: Ad (A–Z)",
+    showMore: (remaining) => `Daha fazla göster (${remaining} kaldı)`,
+    emptyTitle: "Eşleşen sonuç bulunamadı",
+    emptySubtitle:
+      "Filtreleri temizlemeyi veya daha genel bir anahtar kelimeyle aramayı dene.",
+    footerTagline:
+      "Özenle seçilmiş indirilebilir Blender eklentileri, 3D varlıklar ve bağımsız araçlar.",
+    footerRecent: "Son Eklenenler",
+    newBadge: "✨ Yeni",
+    addedOn: (date) => `${date} tarihinde eklendi`,
+    addedShort: (date) => `${date} eklendi`,
+    extTooltip: "Resmi Blender Extensions Platformu (extensions.blender.org)",
+    extAria: "Blender Extensions üzerinde aç",
+    saveToStack: "Listeye Kaydet",
+    savedInStack: "Listede (kaldırmak için tıkla)",
+    removeFromSaved: "Kaydedilenlerden çıkar",
+    openWebsite: "Siteyi Aç",
+    openWebsiteShort: "Siteyi aç (↗)",
+    openWebsiteFor: (title) => `${title} sitesini aç (↗)`,
+    openWebsiteAria: (title) => `${title} sitesini yeni sekmede aç`,
+    paidBadge: "Ücretli",
+    paidBadgeFull: "Ücretli / Ticari",
+    paidTooltip: "Ücretli / Ticari ürün",
+    freeBadge: "Ücretsiz",
+    freeBadgeFull: "Ücretsiz",
+    freeTooltip: "Ücretsiz kullanım",
+    githubStarsTooltip: (stars, updated) =>
+      `${stars.toLocaleString()} GitHub yıldızı${
+        updated
+          ? ` · Son güncelleme: ${updated.monthYear} (${updated.relativeLabel}${updated.isStale ? " — 18+ aydır güncellenmedi" : ""})`
+          : ""
+      }`,
+    updatedBadge: (monthYear, relativeLabel) =>
+      `Güncellendi: ${monthYear} (${relativeLabel})`,
+    prevItem: "Önceki öğe (←)",
+    nextItem: "Sonraki öğe (→)",
+    copyLink: "Bağlantıyı Kopyala",
+    copied: "Kopyalandı!",
+    copiedExclaim: "Bağlantı kopyalandı!",
+    copyShareLink: (slug) => `Paylaşım bağlantısını kopyala (#${slug})`,
+    descriptionHeading: "Açıklama",
+    licenseHeading: "Lisans:",
+    linksHeading: "Bağlantılar ve Platformlar:",
+    close: "Kapat",
+    stackTitle: "Kaydedilen Blender Listesi",
+    stackEmpty:
+      "Henüz kaydedilen öğe yok. Kendi Blender araç setini oluşturmak için kartlardaki yer imi simgesine tıkla.",
+    clearAll: "Tümünü temizle",
+    copyMarkdown: "Markdown Olarak Kopyala",
+    copiedMarkdown: "Markdown Kopyalandı",
+    months: TR_MONTHS,
+    formatMonthYear: (year, _month, monthName) => `${monthName} ${year}`,
+    formatFullDate: (year, _month, day, monthName) =>
+      `${day} ${monthName} ${year}`,
+    relThisWeek: "bu hafta",
+    relWeeksAgo: (n) => `${n} hf önce`,
+    relMonthsAgo: (n) => `${n} ay önce`,
+    relYearsAgo: (n) => `${n} yıl önce`,
+    licenseShort: {
+      gpl: { label: "GPL", tooltip: "GNU GPL — Özgür ve Açık Kaynak" },
+      mit: { label: "MIT", tooltip: "MIT Lisansı — İzin verici Açık Kaynak" },
+      zero: {
+        label: "CC0",
+        tooltip: "Creative Commons Zero — Kamu Malı (Atıf gerekmez)",
+      },
+      cc: { label: "CC", tooltip: "Creative Commons Lisansı" },
+      by: {
+        label: "CC-BY",
+        tooltip: "Creative Commons Atıf — Kaynak belirterek ücretsiz",
+      },
+      nc: { label: "CC-NC", tooltip: "Creative Commons Ticari Olmayan" },
+    },
+    licenseLong: {
+      gpl: "GPL — GNU Genel Kamu Lisansı (Ücretsiz ve Açık Kaynak)",
+      mit: "MIT — İzin Verici Açık Kaynak Lisansı",
+      zero: "CC0 — Creative Commons Zero (Kamu Malı)",
+      cc: "CC — Creative Commons Lisansı",
+      by: "CC-BY — Creative Commons Atıf",
+      nc: "CC-NC — Creative Commons Ticari Olmayan",
+    },
+    mediaLabels: {
+      video: "▷ Video",
+      playlist: "☰ Oynatma Listesi",
+      channel: "☷ Kanal",
+      doc: "🧾 Doküman",
+      course: "📦 Kurs",
+    },
+    seoDefaultHeading: "Awesome Blender Dizini",
+    seoDefaultSubtitle:
+      "Özenle seçilmiş Blender eklentileri, AI ve MCP araçları, 3D varlıklar, HDRI'lar, bağımsız yazılımlar, eğitimler ve topluluklar.",
+    seoDefaultTitle: (total, siteName) =>
+      `${siteName} — ${total} Seçkin Blender Eklentisi, AI/MCP ve 3D Aracı`,
+    seoSearchHeading: (q) => `“${q}” için arama sonuçları`,
+    seoSearchSubtitle: (q, count) =>
+      `Awesome Blender dizininde “${q}” ile eşleşen ${count} Blender eklentisi veya kaynağı bulundu.`,
+    seoSearchTitle: (q, siteName) => `Arama: “${q}” — ${siteName}`,
+    seoCategorySubtitle: (secName, catName, sgName) =>
+      `${secName} içindeki ${sgName ? `${sgName} (${catName})` : catName} için seçilmiş Blender araçları ve kaynakları.`,
+    seoCategoryTitle: (heading, count, secName, siteName) =>
+      `${heading} (${count}) — ${secName} | ${siteName}`,
+    seoSectionSubtitle: (sectionId, secName) => {
+      if (sectionId === "ai-mcp") {
+        return "Blender için seçkin yapay zekâ, MCP sunucuları, ajanlar, üretken 3D ve kıyaslama araçları.";
+      }
+      if (sectionId === "tutorials") {
+        return "Blender başlangıç rehberleri, video eğitimler, oynatma listeleri, resmi dokümantasyon ve kurslar.";
+      }
+      if (sectionId === "social") {
+        return "Blender toplulukları, YouTube kanalları, teknik bloglar, yarışmalar ve 3D sanat vitrinleri.";
+      }
+      return `Lisans, platform ve fiyata göre filtrelenebilir seçkin Blender ${secName.toLowerCase()} koleksiyonu.`;
     },
     seoSectionTitle: (secName, count, siteName) =>
       `Blender ${secName} (${count}) — ${siteName}`,

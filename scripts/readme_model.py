@@ -24,12 +24,15 @@ SECTIONS_DIR = DATA_DIR / "sections"
 I18N_DIR = DATA_DIR / "i18n"
 TEMPLATES_DIR = ROOT_DIR / "scripts" / "templates"
 
-LANGS = ("en", "zh", "ru", "ja")
+LANGS = ("en", "zh", "ru", "ja", "es", "fr", "tr")
 README_PATHS = {
     "en": ROOT_DIR / "README.md",
     "zh": ROOT_DIR / "docs" / "README.zh.md",
     "ru": ROOT_DIR / "docs" / "README.ru.md",
     "ja": ROOT_DIR / "docs" / "README.ja.md",
+    "es": ROOT_DIR / "docs" / "README.es.md",
+    "fr": ROOT_DIR / "docs" / "README.fr.md",
+    "tr": ROOT_DIR / "docs" / "README.tr.md",
 }
 
 MEDIA_SYMBOLS = {"video": "▷", "playlist": "☰", "channel": "☷", "doc": "🧾", "course": "📦"}
@@ -40,6 +43,9 @@ BACK_TO_TOP = {
     "zh": '<p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>',
     "ru": '<p align="right"><sub><a href="#table">↑ Наверх</a></sub></p>',
     "ja": '<p align="right"><sub><a href="#table">↑ トップへ戻る</a></sub></p>',
+    "es": '<p align="right"><sub><a href="#table">↑ Volver arriba</a></sub></p>',
+    "fr": '<p align="right"><sub><a href="#table">↑ Haut de page</a></sub></p>',
+    "tr": '<p align="right"><sub><a href="#table">↑ Yukarı çık</a></sub></p>',
 }
 RECENT_START = "<!-- RECENT:START -->"
 RECENT_END = "<!-- RECENT:END -->"
@@ -50,6 +56,9 @@ DEFAULTS = {
     "zh": {"sep": "：", "group_sep": "：", "gap": "", "also": " 与 ", "end": "。", "list_sep": ", "},
     "ru": {"sep": " : ", "group_sep": ":", "gap": " ", "also": " и ", "end": ".", "list_sep": ", "},
     "ja": {"sep": "：", "group_sep": "：", "gap": " ", "also": "・", "end": "。", "list_sep": "、"},
+    "es": {"sep": " : ", "group_sep": ":", "gap": " ", "also": " y ", "end": ".", "list_sep": ", "},
+    "fr": {"sep": " : ", "group_sep": " :", "gap": " ", "also": " et ", "end": ".", "list_sep": ", "},
+    "tr": {"sep": " : ", "group_sep": ":", "gap": " ", "also": " ve ", "end": ".", "list_sep": ", "},
 }
 
 

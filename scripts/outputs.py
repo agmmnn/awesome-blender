@@ -699,6 +699,7 @@ _SHORT_MONTHS_BY_LANG = {
     "en": ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"),
     "ru": ("янв", "фев", "мар", "апр", "май", "июн", "июл", "авг", "сен", "окт", "ноя", "дек"),
     "es": ("ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"),
+    "fr": ("janv", "févr", "mars", "avr", "mai", "juin", "juil", "août", "sept", "oct", "nov", "déc"),
     "tr": ("Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"),
 }
 
@@ -708,6 +709,7 @@ _RECENT_HEADERS = {
     "ru": "### [✨ Недавно добавлено](RECENT.md)",
     "ja": "### [✨ 新着](RECENT.md)",
     "es": "### [✨ Añadidos recientemente](RECENT.md)",
+    "fr": "### [✨ Récemment ajoutés](RECENT.md)",
     "tr": "### [✨ Son Eklenenler](RECENT.md)",
 }
 
@@ -726,7 +728,7 @@ def _format_short_month_day(iso_date: str, lang: str = "en") -> str:
     if lang in ("zh", "ja"):
         return f"{month}月{day}日"
     months = _SHORT_MONTHS_BY_LANG.get(lang, _SHORT_MONTHS_BY_LANG["en"])
-    if lang in ("ru", "es", "tr"):
+    if lang in ("ru", "es", "fr", "tr"):
         return f"{day} {months[month - 1]}"
     return f"{months[month - 1]} {day}"
 
