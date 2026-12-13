@@ -76,6 +76,12 @@ python3 scripts/build.py              # regenerate README.md, README_ZH.md and t
 
 Indentation and key order do not need to be perfect: the build rewrites `data/` into its canonical YAML layout.
 
+Already have a README-style line? `scripts/add_entry.py` converts it into a YAML entry in the right file:
+
+```bash
+python3 scripts/add_entry.py add-ons/gamedev "- [Tool Name](https://example.com) : Concise description. ![][mit]"
+```
+
 ---
 
 ## 🔄 Pull Request Checklist
