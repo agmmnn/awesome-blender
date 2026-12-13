@@ -52,6 +52,15 @@ jobs:
                       echo "Only source files changed; generated files are rebuilt on master after merge."
                   fi
 
+    search-eval:
+        if: github.event_name == 'pull_request'
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v4
+            - uses: oven-sh/setup-bun@v2
+            - name: Catalog search must still find the expected entries
+              run: bun evals/run.ts --split all --min-hit5 0.85
+
     pr-link-check:
         if: github.event_name == 'pull_request'
         runs-on: ubuntu-latest
