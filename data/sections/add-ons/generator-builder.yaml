@@ -17,9 +17,6 @@ entries:
       zh: Blender 的开源角色创建工具，是已停止维护的 MB-Lab 的现代化重写版本。
     repo: https://github.com/Upliner/CharMorph
     added: '2022-05-07'
-    fmt:
-      gap:
-        zh: ' '
   - id: mpfb
     title: MPFB
     url: https://extensions.blender.org/add-ons/mpfb/
@@ -28,9 +25,6 @@ entries:
       zh: Blender 的开源人体生成器，作为原生插件完整重写了 MakeHuman。[[文档]](https://static.makehumancommunity.org/mpfb.html)
     repo: https://github.com/makehumancommunity/mpfb2
     added: '2023-07-07'
-    fmt:
-      gap:
-        zh: ' '
   - id: facebuilder
     title: FaceBuilder
     url: https://keentools.io/download/facebuilder-for-blender
@@ -52,9 +46,6 @@ entries:
       zh: 使用真实几何体生成无限逼真自然与室内 3D 世界的程序化生成器，针对计算机视觉研究与 3D 训练数据进行了优化。
     repo: https://github.com/princeton-vl/infinigen
     added: '2023-07-07'
-    fmt:
-      gap:
-        zh: ' '
   - id: the-grove-3d
     title: The Grove 3D
     url: https://www.thegrove3d.com/
@@ -71,9 +62,6 @@ entries:
       zh: 基于节点的程序化树木与植被生成插件。
     repo: https://github.com/GoodPie/modular_tree
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: sapling-tree-gen
     title: Sapling Tree Gen
     url: https://extensions.blender.org/add-ons/sapling-tree-gen/
@@ -148,9 +136,6 @@ entries:
       zh: 在任意网格表面生成程序化迷宫图案。
     repo: https://github.com/elfnor/mesh_maze
     added: '2020-02-12'
-    fmt:
-      gap:
-        zh: ' '
   - id: blender-data-visualisation
     title: Blender Data Visualisation
     url: https://github.com/Griperis/BlenderDataVis
@@ -179,9 +164,6 @@ entries:
       zh: 集成布尔、散布、曲线阵列与建筑工具的修改器与几何节点预设工具包。
     license: gpl
     added: '2021-08-22'
-    fmt:
-      gap:
-        zh: ' '
 - id: geometry-nodes-packs-presets
   group:
     en: Geometry Nodes Packs & Presets

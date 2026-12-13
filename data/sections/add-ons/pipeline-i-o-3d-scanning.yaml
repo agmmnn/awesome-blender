@@ -80,9 +80,6 @@ entries:
       zh: 将 3D 网格展开为可打印的 SVG/PDF 纸模图纸。[[文档]](https://addam.github.io/Export-Paper-Model-from-Blender/)
     repo: https://github.com/addam/Export-Paper-Model-from-Blender
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: batex
     title: Batex
     url: https://github.com/jayanam/batex
@@ -216,6 +213,3 @@ entries:
       zh: 在 Blender 内实现多用户实时协同场景编辑。[[帖子]](https://blenderartists.org/t/multi-user/1187118)
     repo: https://gitlab.com/slumber/multi-user
     added: '2020-05-28'
-    fmt:
-      gap:
-        zh: ' '

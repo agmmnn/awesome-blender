@@ -41,9 +41,6 @@ entries:
       zh: 在编辑模式下全程仅用鼠标左键手势即可完成建面、切刀、扇形及循环边操作的高效重拓扑与建模插件。[[更多信息]](https://www.youtube.com/watch?v=VKLPHh3CYCU)
     repo: https://github.com/Dangry98/PolyQuilt-for-Blender-4.0
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: fspy-blender
     title: fSpy-Blender
     url: https://github.com/perarnia/fSpy-Blender
@@ -145,9 +142,6 @@ entries:
     repo: https://github.com/IfcOpenShell/IfcOpenShell
     license: gpl
     added: '2026-10-31'
-    fmt:
-      gap:
-        zh: ' '
   - id: archipack
     title: Archipack
     url: https://gumroad.com/l/ZRMyP
@@ -181,9 +175,6 @@ entries:
     repo: https://github.com/hlorus/CAD_Sketcher
     license: gpl
     added: '2023-03-16'
-    fmt:
-      gap:
-        zh: ' '
   - id: cad-transform
     title: CAD Transform
     url: https://blenderartists.org/t/cad-like-transform/1226197

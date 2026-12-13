@@ -55,7 +55,7 @@ Optional fields:
 - `license_url: https://example.com/license` — links the license badge.
 - `media: video | playlist | channel | doc | course` — tutorials (rendered as `▷`, `☰`, `☷`, `🧾`, `📦`). For tutorials, write the title without a trailing period, e.g. `title: Blender Donut Tutorial by Blender Guru`.
 
-Leave out `added`: the date is filled in automatically when your entry is merged. Do not add or change `fmt` (it only preserves legacy punctuation).
+Leave out `added`: the date is filled in automatically when your entry is merged. `fmt` is rarely needed: `fmt: {no_period: true}` keeps a tutorial title such as a channel name without the trailing period.
 
 ### 2. Description Style
 

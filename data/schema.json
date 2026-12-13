@@ -45,7 +45,7 @@
             "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
         },
         "fmt": {
-            "description": "Punctuation overrides kept only so the generated README matches the original byte for byte.",
+            "description": "Rare punctuation overrides for README rendering. `no_period: true` keeps a tutorial title (e.g. a channel name) without the trailing period; the other keys override the per-language separators.",
             "type": "object",
             "properties": {
                 "sep": { "$ref": "#/$defs/perLang" },

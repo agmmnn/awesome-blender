@@ -3,9 +3,6 @@ emoji: 🎨
 title:
   en: Generative 3D & ComfyUI
   zh: 生成式 3D 与 ComfyUI
-fmt:
-  toc_anchor:
-    zh: -%E7%94%9F%E6%88%90%E5%BC%8F-3d-%E4%B8%8E-comfyui
 entries:
 - id: comfyui-blenderai-node
   title: ComfyUI-BlenderAI-node

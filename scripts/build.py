@@ -25,6 +25,7 @@ import argparse
 import copy
 import json
 import os
+import re
 import sys
 from collections import Counter
 from datetime import date
@@ -37,6 +38,7 @@ import outputs as out  # noqa: E402
 import readme_model as rm  # noqa: E402
 
 SCHEMA_PATH = rm.DATA_DIR / "schema.json"
+BADGE_IN_TEXT_RE = re.compile(r"!\[\]\[\w+\]|\[!\[market\]\]")
 
 
 def rel(path: Path) -> str:
@@ -123,6 +125,12 @@ def validate(fix: bool = False, strict_format: bool = True) -> list[str]:
                     ids[f"group:{node.get('id')}"] += 0  # group ids only need to be unique per category
             for entry in rm.iter_entries(cat.get("entries")):
                 ids[entry.get("id")] += 1
+                for lang, text in (entry.get("description") or {}).items():
+                    if BADGE_IN_TEXT_RE.search(text):
+                        errors.append(
+                            f"{rel(cat_path)}: {entry.get('id')}: description.{lang} contains a badge; "
+                            "use the `repo`, `market`, `license` fields instead"
+                        )
                 if entry.get("url"):
                     urls[entry["url"]] += 1
             for acc in cat.get("accounts", []) or []:

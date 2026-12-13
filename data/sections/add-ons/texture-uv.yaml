@@ -17,9 +17,6 @@ entries:
       zh: TexTools是Blender 3D的免费插件，包含一组专业的UV和纹理工具。
     repo: https://github.com/franMarz/TexTools-Blender
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: magic-uv
     title: Magic UV
     url: https://extensions.blender.org/add-ons/magic-uv/
@@ -28,9 +25,6 @@ entries:
       zh: 这是一个Blender插件Magic UV，由许多UV操作功能组成，这些是Blender所缺乏的。[[文档]](https://nutti.github.io/Magic-UV/)
     repo: https://github.com/nutti/Magic-UV
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: dreamuv
     title: DreamUV
     url: https://github.com/leukbaars/DreamUV
@@ -62,9 +56,6 @@ entries:
       zh: 计算、设置和复制像素密度的工具。
     repo: https://github.com/mrven/Blender-Texel-Density-Checker
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
 - id: texture-baking
   group:
     en: Texture Baking

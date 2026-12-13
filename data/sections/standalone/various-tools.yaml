@@ -24,9 +24,6 @@ entries:
       zh: 您的整个参考收藏、灵感和其他类型的图像的组织者。
     repo: https://github.com/allusion-app/Allusion
     added: '2023-05-25'
-    fmt:
-      gap:
-        zh: ' '
   - id: connecter
     title: Connecter
     url: https://connecterapp.com/
@@ -112,9 +109,6 @@ entries:
       zh: 快速且简约的开源跨平台3D查看器。支持许多文件格式和渲染风格。
     repo: https://github.com/f3d-app/f3d
     added: '2023-05-25'
-    fmt:
-      gap:
-        zh: ' '
   - id: processing
     title: Processing
     url: https://processing.org/
@@ -123,9 +117,6 @@ entries:
       zh: 一个灵活的软件素描本和一个在视觉艺术背景下学习如何编码的语言。
     repo: https://github.com/processing/processing
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
 - id: blender-tools-custom-builds
   group:
     en: Blender Tools & Custom Builds

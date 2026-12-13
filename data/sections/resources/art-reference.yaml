@@ -1,7 +1,5 @@
 id: art-reference
-emoji:
-  en: 🖼️
-  zh: 🖼 ️
+emoji: 🖼️
 title:
   en: Art/Reference
   zh: 艺术/参考
@@ -19,9 +17,6 @@ entries:
       zh: 从 [Google Arts & Culture](https://artsandculture.google.com/)、[The National Gallery](https://www.nationalgallery.org.uk/)、[Gallica](https://gallica.bnf.fr/)、[Van Gogh Museum](https://www.vangoghmuseum.nl/en/collection) 及[更多网站](https://github.com/lovasoa/dezoomify#supported-zoomable-image-formats)下载可缩放的高清图像。
     repo: https://github.com/lovasoa/dezoomify
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: the-metropolitan-museum-of-art
     title: The Metropolitan Museum of Art
     url: https://www.metmuseum.org/art/collection/search#!?searchField=All&showOnly=openAccess&sortBy=Relevance&offset=0&pageSize=0
@@ -38,9 +33,6 @@ entries:
     license: zero
     license_url: https://www.si.edu/termsofuse
     added: '2020-04-03'
-    fmt:
-      gap:
-        zh: ' '
   - id: rijksmuseum
     title: Rijksmuseum
     url: https://www.rijksmuseum.nl/en/collection/search
@@ -56,9 +48,6 @@ entries:
       zh: 一个自由使用的媒体文件集合，任何人都可以贡献。
     license: cc
     added: '2020-01-22'
-    fmt:
-      gap:
-        zh: ' '
 - id: anatomy-nature-historical-concept-references
   group:
     en: Anatomy, Nature, Historical & Concept References
@@ -86,9 +75,6 @@ entries:
       zh: 300,000+植物和动物插图可供免费下载。
     license: zero
     added: '2020-04-03'
-    fmt:
-      gap:
-        zh: ' '
   - id: natural-history-museum-data-portal
     title: Natural History Museum, Data Portal
     url: https://data.nhm.ac.uk/

@@ -1,7 +1,5 @@
 id: mocap-animation
-emoji:
-  en: 🤸🏾‍♀️
-  zh: 🤸🏾‍♀ ️
+emoji: 🤸🏾‍♀️
 title:
   en: Mocap/Animation
   zh: 动作捕捉/动画
@@ -75,9 +73,6 @@ entries:
       url: https://www.turbosquid.com/Search/Motion-Capture/free/
     - title: Sketchfab/animated
       url: https://sketchfab.com/3d-models?features=downloadable+animated&sort_by=-likeCount
-    fmt:
-      end:
-        zh: .
 - id: ai-video-to-mocap-markerless-capture
   group:
     en: AI Video-to-Mocap & Markerless Capture

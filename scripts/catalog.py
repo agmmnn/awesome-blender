@@ -19,8 +19,6 @@ HTML_BADGE_RE = re.compile(r'<a\s+href="(https?://[^"]+)"[^>]*>.*?<img\s+alt="([
 GH_REPO_RE = re.compile(r"https?://github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+?)(?:[/?#]|$)")
 EXT_ID_RE = re.compile(r"https?://extensions\.blender\.org/(?:add-ons|themes)/([A-Za-z0-9_.-]+?)(?:[/?#]|$)")
 
-INLINE_REPO_RE = re.compile(r"\s*\[!\[\]\[repo\]\]\((https?://[^)\s]+)\)")
-
 LINK_TYPES = {
     "docs": ("docs", "doc", "manual", "documentation", "wiki"),
     "website": ("website", "site", "homepage"),
@@ -125,7 +123,6 @@ def build_entry(entry: dict[str, Any], ctx: dict[str, Any]) -> dict[str, Any]:
     en_line = rm.render_entry(entry, "en")[2:]
     zh_line = rm.render_entry(entry, "zh")[2:]
     secondary: list[dict[str, Any]] = []
-    inline_repo = None
     kind = entry.get("kind", "item")
     url = None
     desc_md = {"en": "", "zh": ""}
@@ -168,11 +165,6 @@ def build_entry(entry: dict[str, Any], ctx: dict[str, Any]) -> dict[str, Any]:
         desc = entry.get("description")
         if desc:
             title = {"en": strip_markdown_to_text(t["en"]), "zh": strip_markdown_to_text(t["zh"])}
-            # A repo badge written inside the description still counts as the repo link.
-            m = INLINE_REPO_RE.search(desc["en"])
-            if m and not entry.get("repo"):
-                inline_repo = m.group(1)
-            desc = {lang: INLINE_REPO_RE.sub("", desc[lang]) for lang in ("en", "zh")}
             desc_md = {"en": desc["en"].strip(), "zh": desc["zh"].strip()}
         else:
             title = {"en": strip_markdown_to_text(t["en"]).rstrip("."), "zh": strip_markdown_to_text(t["zh"]).rstrip("。.")}
@@ -190,13 +182,17 @@ def build_entry(entry: dict[str, Any], ctx: dict[str, Any]) -> dict[str, Any]:
                 lbl_e, lbl_z = lbl_e.strip("[]"), lbl_z.strip("[]")
                 secondary.append({"label": {"en": lbl_e, "zh": lbl_z}, "url": u_e, "type": _link_type(lbl_e)})
 
-    if inline_repo:
-        secondary.append({"label": {"en": "Repository", "zh": "源码仓库"}, "url": inline_repo, "type": "repo"})
     secondary += _badge_links(entry)
     all_urls = URL_RE.findall(en_line)
     licenses = [entry["license"]] if entry.get("license") else []
-    open_source_hint = bool(entry.get("repo") or inline_repo or any(c in ("gpl", "mit") for c in licenses))
+    open_source_hint = bool(entry.get("repo") or any(c in ("gpl", "mit") for c in licenses))
+    # The entry's own link, then its repo badge, decide the primary repository.
     platforms, gh_repo, ext_id = classify_platforms(all_urls, open_source_hint)
+    for candidate in (url, entry.get("repo")):
+        m = GH_REPO_RE.search(candidate or "")
+        if m:
+            gh_repo = m.group(1)[:-4] if m.group(1).endswith(".git") else m.group(1)
+            break
     paid = bool(entry.get("paid"))
     return {
         "id": entry["id"],

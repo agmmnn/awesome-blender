@@ -18,9 +18,6 @@ entries:
     license: cc
     license_url: https://freesound.org/help/faq/#licenses
     added: '2020-04-03'
-    fmt:
-      gap:
-        zh: ' '
   - id: gameaudiogdc
     title: GameAudioGDC
     url: https://sonniss.com/gameaudiogdc/
@@ -116,9 +113,6 @@ entries:
       zh: 是一个在线古典音乐库，提供版权免费、公共领域的音乐。
     license: cc
     added: '2020-01-20'
-    fmt:
-      gap:
-        zh: ' '
   - id: ccmixterorg
     title: ccMixter.org
     url: https://dig.ccmixter.org/
@@ -128,9 +122,6 @@ entries:
     license: cc
     license_url: https://dig.ccmixter.org/licenses
     added: '2020-04-13'
-    fmt:
-      gap:
-        zh: ' '
 - id: ai-foley-video-to-audio-synth-generators
   group:
     en: AI Foley, Video-to-Audio & Synth Generators
