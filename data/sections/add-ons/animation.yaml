@@ -1,0 +1,191 @@
+id: animation
+emoji: 🌠
+title: Animation
+entries:
+- id: animation-motion
+  group: Animation & Motion
+  entries:
+  - id: commotion
+    title: Commotion
+    url: https://extensions.blender.org/add-ons/commotion/
+    description: Motion-graphics toolset for offset animations and multi-object timing in Blender.
+    repo: https://github.com/mrachinskiy/commotion
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.4'
+    tags:
+    - animation
+    - vfx
+    - workflow
+    added: '2020-01-20'
+  - id: animax
+    title: Animax
+    url: https://superhivemarket.com/products/animax---procedural-animation-system-
+    paid: true
+    description: Procedural animation system for animating large object arrays and effects.
+    license: gpl
+    install: marketplace
+    blender:
+      min: '2.79'
+    tags:
+    - procedural
+    - animation
+    - particles
+    added: '2020-01-20'
+  - id: coa-tools
+    title: COA Tools
+    url: https://github.com/ndee85/coa_tools
+    description: 2D cutout animation suite offering a Spine/Spriter-style rigged sprite workflow inside Blender.
+    license: gpl
+    install: zip
+    blender:
+      min: '4.0'
+    tags:
+    - rigging
+    - animation
+    - 2d-animation
+    - import-export
+    engines:
+    - godot
+    added: '2020-01-20'
+  - id: stop-mo
+    title: Stop-Mo
+    url: https://superhivemarket.com/products/stop-mo
+    description: Transforms animations into a hand-crafted stop-motion look with stepped timing controls.
+    license: gpl
+    install: marketplace
+    blender:
+      min: '3.4'
+    tags:
+    - animation
+    - npr
+    - workflow
+    added: '2023-05-01'
+  - id: blender-nla-midi-copier
+    title: Blender NLA Midi Copier
+    url: https://extensions.blender.org/add-ons/nla-midi-copier/
+    description: Creates MIDI-driven animations directly inside Blender's Nonlinear Animation (NLA) editor.
+    repo: https://github.com/Cornerback24/Blender-NLA-Midi-Copier
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - animation
+    - workflow
+    added: '2021-04-26'
+- id: rigging
+  group: Rigging
+  entries:
+  - id: cloudrig
+    title: CloudRig
+    url: https://extensions.blender.org/add-ons/cloudrig/
+    description: Blender Studio's official feature-film quality Rigify feature set and rig generator for Blender.
+    repo: https://projects.blender.org/extensions/cloudrig
+    license: gpl
+    install: extensions
+    blender:
+      min: '5.0'
+    tags:
+    - character-creation
+    - rigging
+    - animation
+    added: '2026-11-01'
+  - id: blenrig
+    title: BlenRig
+    url: https://github.com/jpbouza/BlenRig
+    description: Auto-rigging and skinning system delivering feature-film character rigs, including an advanced facial system.
+    market: https://superhivemarket.com/products/blenrig
+    license: gpl
+    install: zip
+    blender:
+      min: '5.0'
+    tags:
+    - character-creation
+    - rigging
+    - facial-animation
+    added: '2023-04-15'
+  - id: rig-on-the-fly
+    title: Rig on the Fly
+    url: https://gitlab.com/dypsloom/rigonthefly
+    description: Rig on the Fly is a Blender dynamic rigging tool used to simplify and speed up animation workflow.
+    license: mit
+    install: zip
+    blender:
+      min: '4.2'
+    tags:
+    - rigging
+    - animation
+    added: '2020-11-13'
+  - id: auto-rig-pro
+    title: Auto-Rig Pro
+    url: https://superhivemarket.com/products/auto-rig-pro
+    paid: true
+    description: Auto-Rig Pro is an addon for Blender to rig characters, retarget animations, and provide Fbx export, with presets for Unity and Unreal Engine.
+    license: gpl
+    install: marketplace
+    blender:
+      min: '2.93'
+    tags:
+    - rigging
+    - retargeting
+    - import-export
+    - game-assets
+    engines:
+    - unity
+    - unreal
+    - godot
+    added: '2022-10-30'
+  - id: rigacar
+    title: Rigacar
+    url: https://digicreatures.net/articles/rigacar.html
+    description: Generate a complete rig as quickly as possible for standard car models.
+    repo: https://github.com/digicreatures/rigacar
+    license: gpl
+    blender:
+      min: '2.83'
+    tags:
+    - rigging
+    - animation
+    - game-assets
+    added: '2020-01-20'
+  - id: wiggle-bones
+    title: Wiggle Bones
+    url: https://extensions.blender.org/add-ons/wiggle-bones/
+    description: Jiggle bone implementation for Blender with realistic secondary physics.
+    repo: https://github.com/Hans-xwh/wiggle-bones
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.5'
+    tags:
+    - rigging
+    - animation
+    - physics
+    added: '2023-04-15'
+  - id: spring-bones
+    title: Spring Bones
+    url: https://github.com/artellblender/springbones
+    description: Blender addon to add spring/bouncy dynamic effect to bones.
+    install: zip
+    blender:
+      min: '2.8'
+    tags:
+    - rigging
+    - animation
+    - physics
+    added: '2023-04-15'
+  - id: bone-widget
+    title: Bone Widget
+    url: https://extensions.blender.org/add-ons/bone-widget/
+    description: Blender addon to assist with making custom bone shapes.
+    repo: https://github.com/waylow/boneWidget
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - rigging
+    - animation
+    added: '2023-05-01'

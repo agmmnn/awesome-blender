@@ -1,0 +1,345 @@
+ai-art-engine:
+  agent:
+    value:
+      mcp: true
+    source: https://github.com/Justin-sky/ai-art-engine/blob/HEAD/docs/MCP.md
+    quote: 全部 102 个实时工具（`/mcp` 93 个 + `/mcp/blender` 9 个）
+    checked: '2026-12-13'
+    confidence: high
+  engines:
+    value:
+    - unity
+    - godot
+    source: https://github.com/Justin-sky/ai-art-engine/blob/HEAD/README.en.md
+    quote: Unity UI Toolkit (`.uxml/.uss`), Unity UGUI (C#), Godot 4 (`.tscn`), and HTML5
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: standalone
+    source: https://github.com/Justin-sky/ai-art-engine/blob/HEAD/README.en.md
+    quote: Download the installer for your OS from GitHub Releases
+    checked: '2026-12-13'
+    confidence: high
+anymachine:
+  agent:
+    value:
+      headless: true
+      python_api: true
+    source: https://github.com/apekshik/anymachine/blob/HEAD/README.md
+    quote: plain headless Blender Python, needs no add-ons, and every operation is a function call
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '5.2'
+    source: https://github.com/apekshik/anymachine/blob/HEAD/README.md
+    quote: '**Stilt** (Blender 5.2). The build needs nothing but the script:'
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: other
+    source: https://github.com/apekshik/anymachine/blob/HEAD/README.md
+    quote: blender --background --python stilt/build_stilt.py
+    checked: '2026-12-13'
+    confidence: medium
+anyscene:
+  agent:
+    value:
+      headless: true
+    source: https://github.com/apekshik/anyscene/blob/HEAD/SKILL.md
+    quote: Background mode (`-b`) for everything; the GUI is only for a human to look.
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '5.0'
+    source: https://github.com/apekshik/anyscene/blob/HEAD/README.md
+    quote: '[Blender](https://www.blender.org/) 5.0 or newer.'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: other
+    source: https://github.com/apekshik/anyscene/blob/HEAD/README.md
+    quote: Then open the repo in Claude Code and ask for a scene
+    checked: '2026-12-13'
+    confidence: medium
+blender-agent-skills:
+  agent:
+    value:
+      cli: true
+      headless: true
+    source: https://github.com/EL4CTEO/blender-skills/blob/HEAD/README.md
+    quote: Work on a saved file in the background with Python 3.9+ and Blender.
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '5.2'
+    source: https://github.com/EL4CTEO/blender-skills/blob/HEAD/README.md
+    quote: '**Blender 5.2 LTS and 5.3** are supported.'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: other
+    source: https://github.com/EL4CTEO/blender-skills/blob/HEAD/README.md
+    quote: /plugin marketplace add EL4CTEO/blender-skills
+    checked: '2026-12-13'
+    confidence: high
+blender-agent-studio:
+  agent:
+    value:
+      mcp: true
+      headless: true
+    source: https://github.com/ifBars/blender-agent-studio/blob/HEAD/README.md
+    quote: Blender runs locally to build or inspect the saved scene
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: other
+    source: https://github.com/ifBars/blender-agent-studio/blob/HEAD/README.md
+    quote: claude plugin install blender-agent-studio@blender-agent-studio
+    checked: '2026-12-13'
+    confidence: high
+blender-assembly-skill:
+  install:
+    value: other
+    source: https://github.com/ProfRino/Blender-MCP-Assembly-Skill/blob/HEAD/README.md
+    quote: add `SKILL.md` to your AI agent's skill or prompt library
+    checked: '2026-12-13'
+    confidence: high
+blender-kiln:
+  agent:
+    value:
+      mcp: true
+      headless: true
+    source: https://github.com/elithril/blender-kiln/blob/HEAD/README.md
+    quote: kiln builds in a background Blender instead
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '4.4'
+    source: https://github.com/elithril/blender-kiln/blob/HEAD/README.md
+    quote: '| **Blender** | **4.4 or newer** | hard floor'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: other
+    source: https://github.com/elithril/blender-kiln/blob/HEAD/README.md
+    quote: /plugin marketplace add elithril/blender-kiln
+    checked: '2026-12-13'
+    confidence: high
+blender-mcp-bridge:
+  agent:
+    value:
+      mcp: true
+    source: https://github.com/seehiong/blender-mcp-bridge/blob/HEAD/README.md
+    quote: 98 tools over the Model Context Protocol
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '4.0'
+    source: https://github.com/seehiong/blender-mcp-bridge/blob/HEAD/blender_mcp_addon/__init__.py
+    quote: '"blender": (4, 0, 0),'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: pip
+    source: https://github.com/seehiong/blender-mcp-bridge/blob/HEAD/README.md
+    quote: uvx blender-mcp-bridge serve
+    checked: '2026-12-13'
+    confidence: high
+blendermcp:
+  agent:
+    value:
+      mcp: true
+    source: https://github.com/ahujasid/mcp-for-blender/blob/HEAD/README.md
+    quote: claude mcp add blender uvx mcp-for-blender
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '3.0'
+    source: https://github.com/ahujasid/mcp-for-blender/blob/HEAD/README.md
+    quote: '**Blender** 3.0 or newer'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: pip
+    source: https://github.com/ahujasid/mcp-for-blender/blob/HEAD/README.md
+    quote: Already have uv? Run `uvx mcp-for-blender setup` instead.
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://github.com/ahujasid/mcp-for-blender/blob/HEAD/README.md
+    quote: licensed under the GNU General Public License v3.0 or later
+    checked: '2026-12-13'
+    confidence: high
+bpy-dev-blender-mcp:
+  agent:
+    value:
+      mcp: true
+      headless: true
+    source: https://github.com/bpy-dev/blender-mcp/blob/HEAD/readme.md
+    quote: adds saved-file/headless execution, selectable command-line backends, runtime Blender Python API lookup
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '5.1'
+    source: https://github.com/bpy-dev/blender-mcp/blob/HEAD/addon/blender_mcp_addon/blender_manifest.toml
+    quote: blender_version_min = "5.1.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: other
+    source: https://github.com/bpy-dev/blender-mcp/blob/HEAD/readme.md
+    quote: 'Replace both absolute placeholders for your installation:'
+    checked: '2026-12-13'
+    confidence: medium
+construct-for-blender:
+  agent:
+    value:
+      mcp: true
+      cli: true
+      headless: true
+    source: https://github.com/rtmandreyev/construct/blob/HEAD/hosts/blender/README.md
+    quote: Headless, to a film, Construct's command line runs Blender for you
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/rtmandreyev/construct/blob/HEAD/scripts/build_blender_extension.py
+    quote: blender_version_min = "4.2.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/rtmandreyev/construct/releases/tag/v1.4.0
+    quote: construct-blender-1.4.0.zip
+    checked: '2026-12-13'
+    confidence: medium
+  license:
+    value: gpl
+    source: https://github.com/rtmandreyev/construct/blob/HEAD/hosts/blender/README.md
+    quote: GPL-3.0-or-later ([LICENSE](LICENSE)), as Blender's extensions platform requires
+    checked: '2026-12-13'
+    confidence: high
+dcc-mcp-blender:
+  agent:
+    value:
+      mcp: true
+      cli: true
+      python_api: true
+      headless: true
+    source: https://github.com/dcc-mcp/dcc-mcp-blender/blob/HEAD/README.md
+    quote: blender --background --python src/dcc_mcp_blender/blender_bootstrap.py
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '4.5'
+    source: https://github.com/dcc-mcp/dcc-mcp-blender/blob/HEAD/packaging/addon_entry/blender_manifest.toml
+    quote: blender_version_min = "4.5.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/dcc-mcp/dcc-mcp-blender/blob/HEAD/README.md
+    quote: Option 1 — Install as Blender Extension (ZIP, recommended)
+    checked: '2026-12-13'
+    confidence: high
+designos-3d-blender:
+  agent:
+    value:
+      mcp: true
+      headless: true
+    source: https://github.com/jangtrinh/design-os-3d-blender/blob/HEAD/README.md
+    quote: A typical pass validates a `spec.json`, runs a headless bpy script
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '5.2'
+    source: https://github.com/jangtrinh/design-os-3d-blender/blob/HEAD/README.md
+    quote: '**An MCP server and agent skill for Blender 5.2.**'
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: other
+    source: https://github.com/jangtrinh/design-os-3d-blender/blob/HEAD/README.md
+    quote: /plugin marketplace add jangtrinh/design-os-3d-blender
+    checked: '2026-12-13'
+    confidence: high
+fastmcp-for-blender:
+  agent:
+    value:
+      mcp: true
+      headless: true
+    source: https://github.com/sandraschi/blender-mcp/blob/HEAD/README.md
+    quote: '**Headless (default)** | `blender --background` subprocess'
+    checked: '2026-12-13'
+    confidence: high
+  blender:
+    value:
+      min: '3.0'
+    source: https://github.com/sandraschi/blender-mcp/blob/HEAD/README.md
+    quote: '**Blender 3.0+** — installed separately, never bundled'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/sandraschi/blender-mcp/blob/HEAD/README.md
+    quote: Download the `.mcpb` from [Releases](https://github.com/sandraschi/blender-mcp/releases/latest)
+    checked: '2026-12-13'
+    confidence: high
+mixar:
+  agent:
+    value:
+      mcp: true
+      headless: true
+    source: https://github.com/Mixar-AI/mixar-app/blob/HEAD/src/scripts/mixar/modules/mcp_bridge/README.md
+    quote: Open your profile menu (top right) → **Connect MCP** and pick your app
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: standalone
+    source: https://github.com/Mixar-AI/mixar-app/blob/HEAD/README.md
+    quote: AI-powered 3D content creation tool built as a custom fork of Blender 5.3
+    checked: '2026-12-13'
+    confidence: high
+sculta:
+  agent:
+    value:
+      mcp: true
+      cli: true
+      headless: true
+    source: https://github.com/wrong-nebula/sculta/blob/HEAD/README.md
+    quote: headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: standalone
+    source: https://github.com/wrong-nebula/sculta/blob/HEAD/README.md
+    quote: Option 1 — Zero-Install via npm (Cross-Platform WASM)
+    checked: '2026-12-13'
+    confidence: high
+wrongsystems:
+  agent:
+    value:
+      mcp: true
+      cli: true
+      headless: true
+    source: https://wrong.systems/llms.txt
+    quote: All six 3D Stack engines run headlessly on CPU and WebAssembly without Blender
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: standalone
+    source: https://wrong.systems/llms.txt
+    quote: A 3D Stack of six zero-dependency pure-Rust and WebAssembly engines
+    checked: '2026-12-13'
+    confidence: medium

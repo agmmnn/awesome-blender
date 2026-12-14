@@ -1,1 +1,6 @@
 web/
+# Canonical form is enforced by `python3 scripts/build.py --check` instead.
+data/sections/
+data/i18n/
+scripts/templates/
+data/evidence/

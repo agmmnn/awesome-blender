@@ -1,0 +1,102 @@
+id: render-engine
+emoji: 🗜
+title: Render Engine
+entries:
+- id: pixars-renderman
+  title: Pixar's RenderMan
+  url: https://renderman.pixar.com/
+  description: Physically-based production renderer from Pixar with an open-source Blender bridge (free non-commercial tier; proprietary renderer license applies). [[docs]](https://rmanwiki-27.pixar.com/display/RFB27)
+  repo: https://github.com/prman-pixar/RenderManForBlender
+  license: mit
+  install: github-release
+  blender:
+    min: '4.5'
+  tags:
+  - materials
+  - lighting
+  - rendering
+  added: '2021-09-04'
+- id: octanerender-prime-for-blender
+  title: OctaneRender Prime for Blender
+  url: https://home.otoy.com/render/octane-render/demo/#prime
+  description: Fully integrated Octane Render, free tier. [(blender plugin manual)](https://docs.otoy.com/BlenderH/BlenderPluginManual.htm)
+  tags:
+  - materials
+  - lighting
+  - rendering
+  added: '2022-04-29'
+- id: redshift-blender-integration
+  title: Redshift Blender Integration
+  url: https://www.maxon.net/en/redshift
+  paid: true
+  description: Redshift by Maxon is a GPU-accelerated renderer built to meet the specific demands of contemporary high-end production rendering.
+  tags:
+  - materials
+  - lighting
+  - rendering
+  added: '2022-04-29'
+- id: luxcore
+  title: LuxCore
+  url: https://luxcorerender.org/
+  description: LuxCoreRender is a physically based and unbiased rendering engine. It offers advanced features like accelerated rendering of indirect light and efficient rendering of caustics. [(blender addon)](https://github.com/LuxCoreRender/BlendLuxCore)
+  repo: https://github.com/LuxCoreRender/LuxCore
+  license: gpl
+  install: github-release
+  blender:
+    min: '4.5'
+  tags:
+  - materials
+  - lighting
+  - rendering
+  added: '2020-01-20'
+- id: malt
+  title: Malt
+  url: https://malt3d.com/
+  description: Malt is a non photorealistic rendering (NPR) framework. It offers fully customizable real-time rendering framework for animation and illustration.
+  repo: https://github.com/bnpr/Malt
+  license: mit
+  install: github-release
+  blender:
+    min: '5.1'
+  tags:
+  - materials
+  - rendering
+  - npr
+  added: '2023-03-11'
+- id: mitsuba-renderer
+  title: Mitsuba Renderer
+  url: https://www.mitsuba-renderer.org/
+  description: Mitsuba 3 is a research-oriented retargetable rendering system for forward and inverse light transport simulation. [(blender addon)](https://github.com/mitsuba-renderer/mitsuba-blender)
+  repo: https://github.com/mitsuba-renderer/mitsuba3
+  install: github-release
+  blender:
+    min: '4.2'
+  tags:
+  - lighting
+  - rendering
+  - import-export
+  added: '2023-03-16'
+- id: k-cycles
+  title: K-Cycles
+  url: https://superhivemarket.com/products/k-cycles
+  paid: true
+  description: Optimized custom Cycles build of Blender featuring faster GPU rendering, post-processing effects, and performance presets.
+  tags:
+  - lighting
+  - rendering
+  - optimization
+  added: '2021-06-29'
+- id: pseudorenderingfarm
+  title: PseudoRenderingFarm
+  url: https://extensions.blender.org/add-ons/pseudo-rendering-farm/
+  description: Blender add-on that renders EEVEE animations 1.3–2.4× faster on one PC by running several render instances in parallel, raising GPU utilisation. Multi-GPU via Vulkan.
+  repo: https://github.com/MKlimenko/PseudoRenderingFarm
+  license: gpl
+  install: extensions
+  blender:
+    min: '4.2'
+  tags:
+  - rendering
+  - batch-processing
+  - optimization
+  added: '2026-11-28'

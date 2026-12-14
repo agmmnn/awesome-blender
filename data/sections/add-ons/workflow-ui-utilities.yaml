@@ -1,0 +1,150 @@
+id: workflow-ui-utilities
+emoji: ⚡
+title: Workflow, UI & Utilities
+entries:
+- id: asset-scene-management
+  group: Asset & Scene Management
+  entries:
+  - id: blenderkit
+    title: BlenderKit
+    url: https://www.blendkit.com/
+    description: Download 3D models, PBR materials, HDRIs, and brushes directly into Blender.
+    license: gpl
+    install: zip
+    blender:
+      min: '3.0'
+    tags:
+    - materials
+    - asset-management
+    - workflow
+    added: '2020-01-20'
+  - id: fontselector
+    title: FontSelector
+    url: https://extensions.blender.org/add-ons/font-selector/
+    description: Visual font browsing and management inside Blender.
+    repo: https://github.com/samytichadou/FontSelector_blender_addon/
+    license: gpl
+    install: extensions
+    blender:
+      min: '5.0'
+    tags:
+    - asset-management
+    - workflow
+    added: '2020-01-20'
+  - id: simple-renaming-panel
+    title: Simple Renaming Panel
+    url: https://extensions.blender.org/add-ons/simple-renaming-panel/
+    description: Batch-rename objects, bones, materials, and data-blocks with prefix/suffix and regex rules.
+    repo: https://github.com/Weisl/simple_renaming
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - batch-processing
+    - workflow
+    added: '2020-01-20'
+  - id: lodify
+    title: Lodify
+    url: https://extensions.blender.org/add-ons/lodify-optimizer/
+    description: Level of Detail (LOD) and proxy mesh management system for Blender.
+    repo: https://github.com/DB3D/Lodify
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - optimization
+    - workflow
+    - game-assets
+    added: '2020-05-02'
+  - id: powersave
+    title: PowerSave
+    url: https://gumroad.com/l/powersave
+    description: Streamlined incremental saving and autosave management for Blender artists.
+    install: zip
+    tags:
+    - workflow
+    added: '2020-05-02'
+- id: viewport-nodes-ui
+  group: Viewport, Nodes & UI
+  entries:
+  - id: modifier-list
+    title: Modifier List
+    url: https://extensions.blender.org/add-ons/modifier-list-fork/
+    description: Enhanced compact UI layout, sidebar tab, and popup menu for managing modifier stacks. [[thread]](https://blenderartists.org/t/modifier-list-for-blender-4-2-addon-fork/1512291)
+    repo: https://github.com/Symstract/modifier_list
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - workflow
+    added: '2020-01-20'
+  - id: copy-attributes-menu
+    title: Copy Attributes Menu
+    url: https://extensions.blender.org/add-ons/copy-attributes-menu/
+    description: Adds a `Ctrl+C` popup menu to copy transforms, modifiers, constraints, and properties between objects.
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - workflow
+    added: '2026-11-18'
+  - id: amaranth
+    title: Amaranth
+    url: https://extensions.blender.org/add-ons/amaranth/
+    description: Studio productivity tweaks, render helpers, and UI shortcuts maintained by Blender Studio.
+    license: gpl
+    install: extensions
+    blender:
+      min: '5.3'
+    tags:
+    - rendering
+    - workflow
+    added: '2026-11-18'
+  - id: screencast-keys
+    title: Screencast-Keys
+    url: https://extensions.blender.org/add-ons/screencast-keys/
+    description: Displays keyboard and mouse inputs on-screen for tutorials and demos.
+    repo: https://github.com/nutti/Screencast-Keys
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - workflow
+    added: '2020-01-20'
+  - id: node-pie
+    title: Node Pie
+    url: https://extensions.blender.org/add-ons/nodepie/
+    description: Fast pie menu for searching and adding new nodes in the Shader and Geometry Node editors.
+    repo: https://github.com/strike-digital/node_pie
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - geometry-nodes
+    - materials
+    - workflow
+    added: '2026-11-01'
+  - id: nodetopython
+    title: NodeToPython
+    url: https://extensions.blender.org/add-ons/node-to-python/
+    description: Converts Geometry, Shader, and Compositing node trees into clean, reusable Python scripts and add-ons.
+    repo: https://github.com/BrendanParmer/NodeToPython
+    license: mit
+    license_url: https://github.com/BrendanParmer/NodeToPython/blob/main/LICENSE
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - procedural
+    - geometry-nodes
+    - scripting
+    - workflow
+    added: '2026-01-22'

@@ -1,0 +1,13 @@
+{
+    "name": "awesome-blender",
+    "description": "Recommend vetted Blender add-ons, AI/MCP tools, assets and tutorials from the curated Awesome Blender catalog, and plan Blender and game-art pipelines around them.",
+    "version": "1.0.0",
+    "author": {
+        "name": "agmmnn",
+        "url": "https://github.com/agmmnn"
+    },
+    "homepage": "https://awesome-blender.vercel.app",
+    "repository": "https://github.com/agmmnn/awesome-blender",
+    "license": "CC0-1.0",
+    "keywords": ["blender", "3d", "gamedev", "add-ons", "mcp"]
+}

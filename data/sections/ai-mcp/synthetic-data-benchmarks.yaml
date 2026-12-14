@@ -1,0 +1,136 @@
+id: synthetic-data-benchmarks
+emoji: 🔬
+title: Synthetic Data & Benchmarks
+entries:
+- id: synthetic-data-vision-ai
+  group: Synthetic Data & Vision AI
+  entries:
+  - id: blenderproc
+    title: BlenderProc
+    url: https://github.com/DLR-RM/BlenderProc
+    description: A procedural Blender pipeline for photorealistic training image generation.
+    license: gpl
+    install: pip
+    blender:
+      min: '4.2'
+    tags:
+    - procedural
+    - rendering
+    - scripting
+    - synthetic-data
+    agent:
+      cli: true
+      python_api: true
+      headless: true
+    added: '2022-04-29'
+  - id: blendersynth
+    title: BlenderSynth
+    url: https://github.com/OllieBoyne/BlenderSynth
+    description: Blender scripting for generating synthetic datasets at scale.
+    license: mit
+    install: pip
+    blender:
+      min: '3.0'
+    tags:
+    - rendering
+    - scripting
+    - synthetic-data
+    agent:
+      python_api: true
+    added: '2023-10-30'
+  - id: kubric
+    title: Kubric
+    url: https://github.com/google-research/kubric
+    description: Data generation pipeline by Google Research for creating semi-realistic synthetic multi-object videos with rich ground-truth annotations using Blender and PyBullet.
+    install: other
+    blender:
+      min: '2.93'
+    tags:
+    - physics
+    - rendering
+    - synthetic-data
+    agent:
+      python_api: true
+      headless: true
+    added: '2026-11-01'
+  - id: sceneweaver
+    title: SceneWeaver
+    url: https://github.com/Scene-Weaver/SceneWeaver
+    description: NeurIPS 2025 extensible, self-reflective agent framework for all-in-one 3D scene synthesis built on Infinigen and Blender.
+    install: other
+    blender:
+      min: '3.6'
+    tags:
+    - procedural
+    - ai-generation
+    - llm-agent
+    agent:
+      headless: true
+    added: '2026-11-18'
+- id: benchmarks-prompts
+  group: Benchmarks & Prompts
+  entries:
+  - id: blenderworld
+    title: BlenderWorld
+    url: https://github.com/QwenLM/BlenderWorld
+    description: Visual agent benchmark by QwenLM containing 223 tasks and 2,651 criteria evaluating editable 3D Blender scene creation from real-world references.
+    license: mit
+    install: pip
+    blender:
+      min: '4.2'
+    tags:
+    - llm-agent
+    - benchmark
+    agent:
+      cli: true
+    added: '2026-11-18'
+  - id: blendergym
+    title: BlenderGym
+    url: https://github.com/richard-guyunqi/BlenderGym-Open
+    description: CVPR VLM benchmark evaluating code-based 3D graphics editing in Blender across 245 scenes (procedural geometry, lighting, materials, blend shapes, and placement).
+    install: other
+    tags:
+    - scripting
+    - llm-agent
+    - benchmark
+    added: '2026-11-18'
+  - id: blenderalchemy
+    title: BlenderAlchemy
+    url: https://github.com/ianhuang0630/BlenderAlchemyOfficial
+    description: ECCV 2024 Stanford research framework treating VLM-driven 3D Blender scene edits as iterative visual programs.
+    install: other
+    tags:
+    - materials
+    - scripting
+    - llm-agent
+    added: '2026-11-18'
+  - id: blender-ai-arena
+    title: Blender AI Arena
+    url: https://blenderai.org/
+    description: Community-driven benchmark, prompt sets, and blind Elo/Glicko-2 leaderboard comparing 3D generative AI models and agents in Blender.
+    install: web
+    tags:
+    - ai-generation
+    - llm-agent
+    - benchmark
+    added: '2026-11-01'
+  - id: awesome-astra-prompts
+    title: Awesome Astra Prompts
+    url: https://github.com/TripoGrowthLab/awesome-astra-prompts
+    description: Curated 3D prompt collection and examples for generative AI models, games, and Blender scenes.
+    license: mit
+    install: other
+    tags:
+    - ai-generation
+    - text-to-3d
+    added: '2026-11-01'
+  - id: awesome-3d-prompts
+    title: Awesome 3D Prompts
+    url: https://github.com/BeatAPI/awesome-3d-prompts
+    description: Pairs Blender scene and animation prompts with render previews and links to the original creators.
+    license: mit
+    install: other
+    tags:
+    - ai-generation
+    - text-to-3d
+    added: '2026-12-13'

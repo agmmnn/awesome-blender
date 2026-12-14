@@ -1,0 +1,42 @@
+artcraft:
+  install:
+    value: standalone
+    source: https://getartcraft.com/
+    quote: Download Launcher
+    checked: '2026-12-13'
+    confidence: medium
+audacity:
+  install:
+    value: standalone
+    source: https://www.audacityteam.org/
+    quote: Cross-platform Runs on all major operating systems
+    checked: '2026-12-13'
+    confidence: high
+davinci-resolve:
+  install:
+    value: standalone
+    source: https://www.blackmagicdesign.com/products/davinciresolve
+    quote: Free Download Now
+    checked: '2026-12-13'
+    confidence: high
+inkscape:
+  install:
+    value: standalone
+    source: https://inkscape.org/
+    quote: Download Now!
+    checked: '2026-12-13'
+    confidence: high
+krita:
+  install:
+    value: standalone
+    source: https://krita.org/en/
+    quote: Krita is a professional FREE and open source painting program.
+    checked: '2026-12-13'
+    confidence: high
+natron:
+  install:
+    value: standalone
+    source: https://natrongithub.github.io/
+    quote: Download Natron
+    checked: '2026-12-13'
+    confidence: high

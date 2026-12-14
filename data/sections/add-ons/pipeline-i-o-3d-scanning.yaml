@@ -1,0 +1,320 @@
+id: pipeline-i-o-3d-scanning
+emoji: 📦
+title: Pipeline, I/O & 3D Scanning
+entries:
+- id: import-software-bridges
+  group: Import & Software Bridges
+  entries:
+  - id: vrm-add-on-for-blender
+    title: VRM Add-on for Blender
+    url: https://extensions.blender.org/add-ons/vrm/
+    description: Adds VRM humanoid avatar import, export, shading, and rigging capabilities to Blender.
+    repo: https://github.com/saturday06/VRM-Addon-for-Blender
+    license: mit
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - character-creation
+    - rigging
+    - import-export
+    - xr
+    added: '2026-11-01'
+  - id: sketchfab-blender-addon
+    title: Sketchfab Blender Addon
+    url: https://github.com/sketchfab/blender-plugin
+    description: Browse, import, and upload 3D models directly between Sketchfab and Blender.
+    install: github-release
+    tags:
+    - import-export
+    - asset-management
+    - web-3d
+    added: '2020-04-13'
+  - id: substance-3d-add-on-for-blender-by-adobe
+    title: Substance 3D add-on for Blender by Adobe
+    url: https://substance3d.adobe.com/magazine/the-substance-3d-add-on-for-blender-is-here/
+    description: Load and tweak parametric Substance `.sbsar` materials directly inside Blender.
+    tags:
+    - procedural
+    - texturing
+    - materials
+    added: '2021-09-04'
+  - id: daz-to-blender-bridge
+    title: Daz to Blender Bridge
+    url: https://www.daz3d.com/daz-to-blender-bridge
+    description: Transfers Genesis characters and rigs from Daz Studio directly into Blender.
+    install: other
+    blender:
+      min: '2.80'
+    tags:
+    - character-creation
+    - rigging
+    - import-export
+    - live-link
+    added: '2020-08-30'
+  - id: libsm64-blender
+    title: LibSM64-Blender
+    url: https://github.com/libsm64/libsm64-blender
+    description: Integrates `libsm64` physics and Mario 64 character workflows into Blender.
+    install: github-release
+    blender:
+      min: '2.80'
+    tags:
+    - level-design
+    - physics
+    - game-assets
+    added: '2022-04-29'
+  - id: openskp-import-export
+    title: OpenSKP Import/Export
+    url: https://extensions.blender.org/add-ons/openskp-import-export/
+    description: Imports and exports SketchUp `.skp` files without SketchUp or Trimble's SDK, placing repeated components as collection instances.
+    repo: https://github.com/iamahsanmehmood/blender-openskp
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - architecture
+    - cad
+    - import-export
+    added: '2026-11-26'
+  - id: format-importers
+    kind: collection
+    label: Format Importers
+    links:
+    - title: Daz Importer
+      url: https://bitbucket.org/Diffeomorphic/import_daz
+    - title: Rhinoceros 3D (`.3dm`)
+      url: https://blenderartists.org/t/import-rhinoceros-3d-files-into-blender/1136070
+    - title: XPS/XNALara
+      url: https://github.com/johnzero7/XNALaraMesh
+- id: export-format-converters
+  group: Export & Format Converters
+  entries:
+  - id: export-paper-model-from-blender
+    title: Export Paper Model from Blender
+    url: https://extensions.blender.org/add-ons/export-paper-model/
+    description: Unfolds 3D meshes into printable SVG/PDF papercraft patterns. [[docs]](https://addam.github.io/Export-Paper-Model-from-Blender/)
+    repo: https://github.com/addam/Export-Paper-Model-from-Blender
+    license: gpl
+    install: extensions
+    blender:
+      min: '5.0'
+    tags:
+    - uv-unwrapping
+    - import-export
+    - 3d-printing
+    added: '2020-01-20'
+  - id: batex
+    title: Batex
+    url: https://github.com/jayanam/batex
+    description: Batch-exports selected objects as FBX compatible with Unity's coordinate and scaling system.
+    license: gpl
+    install: zip
+    blender:
+      min: '2.80'
+    tags:
+    - import-export
+    - batch-processing
+    - game-assets
+    added: '2020-05-28'
+  - id: export-object-dimensions
+    title: Export Object Dimensions
+    url: https://extensions.blender.org/add-ons/export-object-dimensions/
+    description: Exports width, height, depth, and volume of selected objects to TXT, CSV, or JSON with unit conversion.
+    repo: https://github.com/rafaeloliveiraz/blender-dimexport
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - import-export
+    - workflow
+    - 3d-printing
+    added: '2026-10-31'
+  - id: format-exporters
+    kind: collection
+    label: Format Exporters
+    links:
+    - title: Bezier2SVG
+      url: https://leomoon.com/store/plugins/leomoon-bezier2svg/
+    - title: Panda3D (`blend2bam`)
+      url: https://github.com/Moguri/blend2bam
+    - title: X-Ray Engine
+      url: https://github.com/PavelBlend/blender-xray
+- id: photogrammetry-gaussian-splatting
+  group: Photogrammetry & Gaussian Splatting
+  entries:
+  - id: 3dgs-render-by-kiri-engine
+    title: 3DGS Render by KIRI Engine
+    url: https://github.com/Kiri-Innovation/3dgs-render-blender-addon
+    description: Open-source add-on for importing, editing, deforming, and rendering 3D Gaussian Splatting (`.ply`) scenes directly inside Blender.
+    license: gpl
+    install: github-release
+    blender:
+      min: '5.1'
+    tags:
+    - rendering
+    - gaussian-splatting
+    - import-export
+    added: '2026-11-01'
+  - id: gauss-cannon
+    title: Gauss Cannon
+    url: https://github.com/warpgatelabs/gauss-cannon
+    description: Utilities for generating and managing 3D Gaussian Splats directly from Blender scenes.
+    license: gpl
+    install: github-release
+    blender:
+      min: '5.0'
+    tags:
+    - camera
+    - gaussian-splatting
+    - import-export
+    added: '2026-11-01'
+  - id: gaussian-splat-to-nodes
+    title: Gaussian Splat to Nodes
+    url: https://github.com/gokayfem/gaussian-splat-to-blender-nodes
+    description: Toolkit for reconstructing 3D Gaussian Splats as editable Geometry Nodes meshes and shader setups in Blender.
+    license: mit
+    install: other
+    blender:
+      min: '5.0'
+    tags:
+    - geometry-nodes
+    - 3d-scanning
+    - gaussian-splatting
+    - agent-skill
+    agent:
+      cli: true
+      python_api: true
+      headless: true
+    added: '2026-11-01'
+  - id: photogrammetry-importer
+    title: Photogrammetry Importer
+    url: https://github.com/SBCV/Blender-Addon-Photogrammetry-Importer
+    description: Imports reconstruction outputs from COLMAP, Meshroom, OpenMVG, and VisualSFM into Blender.
+    license: mit
+    blender:
+      min: '5.0'
+    tags:
+    - motion-tracking
+    - photogrammetry
+    - 3d-scanning
+    - import-export
+    added: '2020-03-20'
+  - id: blenderkitti
+    title: blender_kitti
+    url: https://github.com/risteon/blender_kitti
+    description: Renders large LiDAR point clouds and voxel grids in Blender.
+    install: pip
+    blender:
+      min: '4.5'
+    tags:
+    - rendering
+    - 3d-scanning
+    - scripting
+    - synthetic-data
+    agent:
+      cli: true
+      python_api: true
+      headless: true
+    added: '2020-03-20'
+- id: geographic-maps
+  group: Geographic & Maps
+  entries:
+  - id: blendergis
+    title: BlenderGIS
+    url: https://github.com/domlysz/BlenderGIS
+    description: Bridges Blender with geographic data (shapefiles, DEM elevation, satellite imagery, and OpenStreetMap).
+    license: gpl
+    install: github-release
+    blender:
+      min: '2.83'
+    tags:
+    - architecture
+    - terrain
+    - gis
+    - import-export
+    added: '2020-01-20'
+  - id: maps-models-importer
+    title: Maps Models Importer
+    url: https://github.com/eliemichel/MapsModelsImporter
+    description: Imports 3D city captures from Google Maps into Blender. [[more info]](https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps)
+    license: gpl
+    install: github-release
+    blender:
+      min: '4.1'
+    tags:
+    - photogrammetry
+    - gis
+    - import-export
+    - game-assets
+    added: '2020-01-20'
+  - id: blender-osm
+    title: blender-osm
+    url: https://gumroad.com/l/blender-osm
+    description: One-click download and import of OpenStreetMap buildings and terrain for Blender.
+    tags:
+    - architecture
+    - terrain
+    - gis
+    - import-export
+    added: '2020-03-20'
+  - id: ogc-3d-tiles-streaming
+    title: OGC 3D Tiles Streaming
+    url: https://blender-3dtiles.iconem.com/
+    description: 'Streams OGC 3D Tiles into Blender with level of detail, for the viewport and renders: Google Photorealistic 3D Tiles, Cesium ion, photogrammetry meshes, point clouds and Gaussian splats.'
+    repo: https://github.com/Iconem/blender_ogc3dtiles
+    license: mit
+    install: github-release
+    blender:
+      min: '4.2'
+    tags:
+    - photogrammetry
+    - 3d-scanning
+    - gaussian-splatting
+    - gis
+    added: '2026-11-27'
+- id: web-xr-collaboration
+  group: Web, XR & Collaboration
+  entries:
+  - id: needle-engine
+    title: Needle Engine
+    url: https://engine.needle.tools/docs/blender/
+    description: Creates interactive, lightweight Three.js / WebXR web applications directly inside Blender.
+    install: zip
+    tags:
+    - import-export
+    - game-engine
+    - web-3d
+    - xr
+    agent:
+      mcp: true
+    added: '2026-01-22'
+  - id: verge3d
+    title: Verge3D
+    url: https://www.soft8soft.com/get-verge3d/
+    description: Toolkit for creating interactive 3D web experiences and product configurators from Blender scenes.
+    install: zip
+    blender:
+      min: '4.5'
+    tags:
+    - import-export
+    - game-engine
+    - web-3d
+    - xr
+    added: '2020-03-20'
+  - id: multi-user
+    title: Multi-user
+    url: https://extensions.blender.org/add-ons/multi-user/
+    description: Enables real-time multi-user collaborative scene editing inside Blender. [[thread]](https://blenderartists.org/t/multi-user/1187118)
+    repo: https://gitlab.com/slumber/multi-user
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.5'
+    tags:
+    - live-link
+    - asset-management
+    - workflow
+    added: '2020-05-28'

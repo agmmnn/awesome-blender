@@ -1,0 +1,25 @@
+id: tutorials
+emoji: 🎓
+title: Tutorials
+before: |-
+  <!-- Contributing Guidelines for Tutorials:
+  - The added video must have information appropriate to the category.
+  - Please do not add for advertising purposes.
+  - Use "symbols", before square brackets.
+  - Make the "link text" as simple as possible.
+      - Don't use "version number", if it doesn't specifically point to it.
+      - Don't use symbols other than "-" and parentheses.
+  -->
+intro: '> _`▷` video, `☰` playlist, `☷` channel, `🧾` doc._'
+categories:
+- beginning
+- modeling
+- geometry-nodes
+- shader-nodes
+- animation
+- uv-mapping
+- texture-painting
+- compositing
+- motion-tracking-capture
+- fundamentals-cg
+- scripting-extensions

@@ -1,0 +1,122 @@
+id: art-reference
+emoji: 🖼️
+title: Art/Reference
+entries:
+- id: open-access-museums-art-archives
+  group: Open-Access Museums & Art Archives
+  entries:
+  - id: dezoomify
+    title: Dezoomify
+    url: https://dezoomify.ophir.dev/
+    description: Download zoomable images from [Google Arts & Culture](https://artsandculture.google.com/), [The National Gallery](https://www.nationalgallery.org.uk/), [Gallica](https://gallica.bnf.fr/), [Van Gogh Museum](https://www.vangoghmuseum.nl/en/collection) and [more](https://github.com/lovasoa/dezoomify#supported-zoomable-image-formats).
+    repo: https://github.com/lovasoa/dezoomify
+    tags:
+    - reference
+    added: '2020-01-20'
+  - id: the-metropolitan-museum-of-art
+    title: The Metropolitan Museum of Art
+    url: https://www.metmuseum.org/art/collection/search#!?searchField=All&showOnly=openAccess&sortBy=Relevance&offset=0&pageSize=0
+    description: Browse more than 406,000 hi-res images of public-domain works in The Met collection that can be downloaded, shared, and remixed without restriction.
+    tags:
+    - reference
+    added: '2020-01-22'
+  - id: smithsonian-open-access
+    title: Smithsonian Open Access
+    url: https://www.si.edu/openaccess
+    description: Download, share, and reuse millions of the Smithsonian’s images right now, without asking.
+    license: zero
+    license_url: https://www.si.edu/termsofuse
+    tags:
+    - reference
+    added: '2020-04-03'
+  - id: rijksmuseum
+    title: Rijksmuseum
+    url: https://www.rijksmuseum.nl/en/collection/search
+    description: One of the largest museums in Europe dedicated to arts and history, with hundreds of thousands of works available for free online viewing or download.
+    tags:
+    - reference
+    added: '2020-01-22'
+  - id: wikimedia-commons-art
+    title: Wikimedia Commons/Art
+    url: https://commons.wikimedia.org/wiki/Category:Art
+    description: A collection of freely usable media files to which anyone can contribute.
+    license: cc
+    tags:
+    - reference
+    added: '2020-01-22'
+- id: anatomy-nature-historical-concept-references
+  group: Anatomy, Nature, Historical & Concept References
+  entries:
+  - id: anatomy-360-free-reference
+    title: Anatomy 360, Free Reference
+    url: https://anatomy360.info/anatomy-scan-reference-dump/
+    description: 3D scanned human reference images.
+    tags:
+    - character-creation
+    - 3d-scanning
+    - reference
+    added: '2020-11-13'
+  - id: wildlife-reference-photos
+    title: Wildlife Reference Photos
+    url: https://wildlifereferencephotos.com/gallery.php?mode=newest-media&page=1
+    description: Wildlife reference photos for artists.
+    tags:
+    - character-creation
+    - reference
+    added: '2020-11-13'
+  - id: biodiversity-heritage-library
+    title: Biodiversity Heritage Library
+    url: https://www.flickr.com/photos/biodivlibrary/
+    description: 300,000+ Botanical and Animal Illustrations available for free download.
+    license: zero
+    tags:
+    - reference
+    added: '2020-04-03'
+  - id: natural-history-museum-data-portal
+    title: Natural History Museum, Data Portal
+    url: https://data.nhm.ac.uk/
+    description: Explore and download the Museum’s research and collections data. Collection information, images, sounds, videos, research results, 3D scans.
+    tags:
+    - 3d-scanning
+    - reference
+    added: '2020-04-13'
+  - id: mindat-mineral-database
+    title: Mindat, Mineral Database
+    url: https://www.mindat.org/
+    description: Is the world's largest open database of minerals, rocks, meteorites and the localities they come from.
+    tags:
+    - reference
+    added: '2020-11-13'
+  - id: the-empire-university-weapons-library
+    title: The Empire University, Weapons Library
+    url: https://dinustyempire.notion.site/6-1-Weapons-library-0ab1d28137e749f0abfca738d93a9222
+    description: Free reference resource for many types of weapons.
+    tags:
+    - hard-surface
+    - reference
+    added: '2021-09-27'
+  - id: old-maps-online
+    title: Old Maps Online
+    url: https://www.oldmapsonline.org/
+    description: Discovering the Cartography of the Past. Welcome to Old Maps Online, the easy-to-use gateway to historical maps in libraries around the world.
+    tags:
+    - gis
+    - reference
+    added: '2022-10-30'
+  - id: flickr-creative-commons
+    title: Flickr, Creative Commons
+    url: https://www.flickr.com/creativecommons/
+    description: Many Flickr users have chosen to offer their work under a Creative Commons license.
+    tags:
+    - reference
+    added: '2020-11-13'
+  - id: nasa-space-imagery
+    kind: collection
+    label: NASA Space Imagery
+    links:
+    - title: James Webb Images
+      url: https://science.nasa.gov/mission/webb/multimedia/images/
+    - title: Hubble Image Gallery
+      url: https://science.nasa.gov/mission/hubble/multimedia/hubble-images/
+    - title: Astronomy Picture of the Day
+      url: https://science.nasa.gov/apod/archive/

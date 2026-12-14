@@ -1,0 +1,64 @@
+id: painting-audio-post-production
+emoji: 📹
+title: Painting, Audio & Post-Production
+entries:
+- id: artcraft
+  title: ArtCraft
+  url: https://getartcraft.com/
+  description: Open-source, Rust-built suite of 17 native creative apps serving as free alternatives to Adobe Creative Cloud and Substance (`PhotoCraft`, `VectorCraft`, `FilmCraft`, `EffectCraft`, `TextureCraft`, `MaterialCraft`, `SoundCraft`, `CADCraft`).
+  repo: https://github.com/storytold/craft-launcher
+  license: mit
+  install: standalone
+  tags:
+  - texturing
+  - materials
+  - video-editing
+  added: '2026-11-18'
+- id: davinci-resolve
+  title: DaVinci Resolve
+  url: https://www.blackmagicdesign.com/products/davinciresolve
+  description: Industry-standard NLE, color grading (ACES/AgX), and Fusion node compositing companion for Blender EXR sequences (free & Studio editions).
+  install: standalone
+  tags:
+  - compositing
+  - video-editing
+  added: '2026-11-18'
+- id: natron
+  title: Natron
+  url: https://natrongithub.github.io/
+  description: Open-source node-based compositing software for VFX and motion-graphics multi-pass rendering workflows.
+  repo: https://github.com/NatronGitHub/Natron
+  license: gpl
+  install: standalone
+  tags:
+  - compositing
+  - vfx
+  added: '2020-01-20'
+- id: krita
+  title: Krita
+  url: https://krita.org/en/
+  description: Professional free and open-source digital painting and texture editing application.
+  repo: https://github.com/KDE/krita
+  license: gpl
+  install: standalone
+  tags:
+  - texturing
+  added: '2020-01-20'
+- id: inkscape
+  title: Inkscape
+  url: https://inkscape.org/
+  description: Open-source vector graphics editor ideal for preparing `.svg` profiles, curves, decals, and trim sheets for Blender.
+  repo: https://gitlab.com/inkscape/inkscape
+  license: gpl
+  install: standalone
+  tags:
+  - import-export
+  added: '2026-11-18'
+- id: audacity
+  title: Audacity
+  url: https://www.audacityteam.org/
+  description: Free, open-source, cross-platform multi-track audio editor and recorder.
+  repo: https://github.com/audacity/audacity
+  license: gpl
+  install: standalone
+  added: '2020-04-26'

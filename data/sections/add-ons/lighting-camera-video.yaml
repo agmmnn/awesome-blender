@@ -1,0 +1,193 @@
+id: lighting-camera-video
+emoji: 🎬
+title: Lighting, Camera & Video
+entries:
+- id: lighting-environment
+  group: Lighting & Environment
+  entries:
+  - id: gaffer
+    title: Gaffer
+    url: https://github.com/gregzaal/Gaffer
+    description: Light manager that presents all scene lighting and HDRI settings in streamlined panels for quick experimentation.
+    market: https://superhivemarket.com/products/gaffer-light-manager/
+    license: gpl
+    install: marketplace
+    blender:
+      min: '3.4'
+    tags:
+    - lighting
+    - rendering
+    - workflow
+    added: '2020-01-20'
+  - id: extra-lights
+    title: Extra Lights
+    url: https://github.com/jlampel/extra_lights
+    description: Adds physically based, photometric lighting presets to the Add menu.
+    market: https://superhivemarket.com/products/extra-lights
+    license: gpl
+    install: marketplace
+    blender:
+      min: '4.2'
+    tags:
+    - lighting
+    - rendering
+    added: '2020-03-28'
+  - id: hdri-sun-aligner
+    title: HDRI Sun Aligner
+    url: https://github.com/akej74/hdri-sun-aligner
+    description: Automatically rotates a sun lamp or object to match the brightest point in an HDRI environment texture.
+    license: gpl
+    install: github-release
+    blender:
+      min: '2.80'
+    tags:
+    - lighting
+    - rendering
+    added: '2020-01-20'
+  - id: leomoon-lightstudio
+    title: LeoMoon LightStudio
+    url: https://leomoon.com/store/plugins/leomoon-lightstudio/
+    description: Interactive studio lighting system for Blender.
+    market: https://superhivemarket.com/products/leomoon-lightstudio
+    license: gpl
+    install: marketplace
+    blender:
+      min: '3.2'
+    tags:
+    - lighting
+    - rendering
+    - workflow
+    added: '2020-01-20'
+  - id: physical-starlight-and-atmosphere
+    title: Physical Starlight and Atmosphere
+    url: https://superhivemarket.com/products/physical-starlight-and-atmosphere
+    paid: true
+    description: Full procedural sky, sunlight, and atmosphere simulator for visual consistency across scenes.
+    license: gpl
+    install: marketplace
+    blender:
+      min: '2.81'
+    tags:
+    - procedural
+    - lighting
+    - rendering
+    added: '2020-03-25'
+  - id: sun-position
+    title: Sun Position
+    url: https://extensions.blender.org/add-ons/sun-position/
+    description: Positions the sun lamp and Sky texture accurately by geographic coordinates, date, and time.
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - lighting
+    - gis
+    added: '2026-11-18'
+  - id: projectors
+    title: Projectors
+    url: https://extensions.blender.org/add-ons/eevee-projectors/
+    description: Creates physically plausible optical projectors with gobo textures in Cycles and EEVEE.
+    repo: https://github.com/Ocupe/Projectors
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - lighting
+    - rendering
+    added: '2020-01-20'
+- id: camera-batch-rendering
+  group: Camera & Batch Rendering
+  entries:
+  - id: photographer-2
+    title: Photographer 2
+    url: https://gumroad.com/chafouin#FWQf
+    description: Physical camera exposure, white balance, and autofocus controls (v2 available for free).
+    install: zip
+    tags:
+    - lighting
+    - rendering
+    - camera
+    added: '2021-06-29'
+  - id: camera-shakify
+    title: Camera Shakify
+    url: https://extensions.blender.org/add-ons/camera-shakify/
+    description: Adds realistic, motion-captured camera shake to Blender cameras.
+    repo: https://github.com/EatTheFuture/camera_shakify
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.4'
+    tags:
+    - animation
+    - motion-capture
+    - camera
+    added: '2021-10-21'
+  - id: loom
+    title: Loom
+    url: https://github.com/p2or/blender-loom
+    description: Simplifies rendering specific frame ranges, batch rendering, and background video encoding.
+    license: gpl
+    install: github-release
+    blender:
+      min: '3.6'
+    tags:
+    - rendering
+    - video-editing
+    - batch-processing
+    added: '2023-07-20'
+- id: video-sequence-editor-vse-audio
+  group: Video Sequence Editor (VSE) & Audio
+  entries:
+  - id: power-sequencer
+    title: Power Sequencer
+    url: https://extensions.blender.org/add-ons/power-sequencer/
+    description: Free and open-source productivity tools for faster editing in Blender's Video Sequence Editor.
+    repo: https://github.com/GDQuest/blender-power-sequencer
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.4'
+    tags:
+    - video-editing
+    - workflow
+    added: '2020-01-20'
+  - id: vseqf
+    title: VSEQF
+    url: https://github.com/snuq/VSEQF
+    description: Quick Functions overhaul for Blender VSE focused on real-time feedback and mouse/keyboard editing.
+    license: gpl
+    install: github-release
+    blender:
+      min: '5.1'
+    tags:
+    - video-editing
+    - workflow
+    added: '2020-02-11'
+  - id: push-to-talk
+    title: Push to Talk
+    url: https://github.com/britalmeida/push_to_talk
+    description: Record scratch dialogue directly into the VSE timeline.
+    license: gpl
+    install: github-release
+    blender:
+      min: '4.2'
+    tags:
+    - video-editing
+    - workflow
+    added: '2020-08-11'
+  - id: lut-exporter
+    title: LUT Exporter
+    url: https://extensions.blender.org/add-ons/blender-lut-exporter/
+    description: Exports `.cube` LUT files from VSE adjustment layers.
+    repo: https://github.com/ichlubna/BlenderLUTExporter
+    license: mit
+    install: extensions
+    blender:
+      min: '5.0'
+    tags:
+    - compositing
+    - video-editing
+    - import-export
+    added: '2026-01-22'

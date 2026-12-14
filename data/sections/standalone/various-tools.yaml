@@ -1,0 +1,227 @@
+id: various-tools
+emoji: 🧰
+title: Various Tools
+entries:
+- id: reference-boards-media-review
+  group: Reference Boards & Media Review
+  entries:
+  - id: pureref
+    title: PureRef
+    url: https://www.pureref.com/
+    description: Simple way to view and organize your reference images.
+    install: standalone
+    tags:
+    - asset-management
+    - workflow
+    added: '2020-01-20'
+  - id: allusion
+    title: Allusion
+    url: https://allusion-app.github.io/
+    description: Organizer for your entire collection of references, inspiration and any other kinds of images.
+    repo: https://github.com/allusion-app/Allusion
+    license: gpl
+    install: github-release
+    tags:
+    - asset-management
+    - workflow
+    added: '2023-05-25'
+  - id: connecter
+    title: Connecter
+    url: https://connecterapp.com/
+    paid: true
+    description: Visual digital asset management (DAM) desktop application for 3D models, materials, and AEC libraries.
+    install: standalone
+    tags:
+    - asset-management
+    - workflow
+    added: '2022-02-13'
+  - id: djv
+    title: DJV
+    url: https://grizzlypeak3d.github.io/DJV/
+    description: Professional image sequence, media review software for VFX, animation, and film production.
+    repo: https://github.com/grizzlypeak3d/DJV
+    install: standalone
+    tags:
+    - rendering
+    - compositing
+    - vfx
+    added: '2020-01-20'
+  - id: exr-io
+    title: Exr-IO
+    url: https://www.exr-io.com/
+    description: Robust and exact solution for dealing with multi-layer EXR pictures. It supports Cryptomatte.
+    install: standalone
+    tags:
+    - compositing
+    - import-export
+    added: '2021-04-26'
+  - id: gametextureviewer
+    title: GameTextureViewer
+    url: https://jangafx.com/software/gametextureviewer/
+    description: Fast, reliable, and simple tool for artists to preview textures and sprite sheet animations on the fly.
+    tags:
+    - texturing
+    - game-assets
+    added: '2022-09-27'
+- id: shaders-particles-3d-viewers
+  group: Shaders, Particles & 3D Viewers
+  entries:
+  - id: shadered
+    title: SHADERed
+    url: https://github.com/dfranx/SHADERed
+    description: Lightweight tool for creating and testing HLSL and GLSL shaders.
+    license: mit
+    install: standalone
+    tags:
+    - materials
+    - rendering
+    added: '2020-03-01'
+  - id: cineshader
+    title: CineShader
+    url: https://cineshader.com/editor
+    description: CineShader is a real-time 3D shader visualiser. It leverages the _Shadertoy_ API to bring thousands of existing shader artworks into a cinematic 3D environment.
+    install: web
+    tags:
+    - rendering
+    - web-3d
+    - xr
+    added: '2020-02-12'
+  - id: glsl-studies
+    title: GLSL Studies
+    url: https://github.com/gokayfem/glsl-studies
+    description: Collection of 454 procedural graphics studies in GLSL ES 3.00 / WebGL2 covering cloth, fur, terrain, volumes, optics, and surface wear with shader source and rendered previews.
+    license: mit
+    install: other
+    tags:
+    - procedural
+    - texturing
+    - materials
+    - web-3d
+    added: '2026-12-01'
+  - id: light-tracer-render
+    title: Light Tracer Render
+    url: https://lighttracer.org/
+    description: Provides you with everything you need to create photorealistic renderings interactively, in both desktop Web browsers and Windows application.
+    install: standalone
+    tags:
+    - lighting
+    - rendering
+    added: '2020-02-12'
+  - id: effekseer
+    title: Effekseer
+    url: https://effekseer.github.io/en/
+    description: Open source particle effect creating tool.
+    license: mit
+    install: standalone
+    tags:
+    - particles
+    - vfx
+    - game-assets
+    - game-engine
+    added: '2020-03-27'
+  - id: particle-illusion
+    title: Particle Illusion
+    url: https://borisfx.com/products/particle-illusion/
+    description: Free GPU-accelerated 2D particle generator.
+    install: standalone
+    tags:
+    - particles
+    - vfx
+    added: '2020-06-25'
+  - id: f3d
+    title: F3D
+    url: https://f3d.app
+    description: Fast and minimalist open source cross-platform 3D viewer. Support many fileformats and rendering style.
+    repo: https://github.com/f3d-app/f3d
+    install: standalone
+    tags:
+    - import-export
+    - workflow
+    agent:
+      cli: true
+      python_api: true
+    added: '2023-05-25'
+  - id: processing
+    title: Processing
+    url: https://processing.org/
+    description: Flexible software sketchbook and a language for learning how to code within the context of the visual arts.
+    repo: https://github.com/processing/processing
+    license: gpl
+    tags:
+    - procedural
+    - scripting
+    added: '2020-01-20'
+- id: blender-tools-custom-builds
+  group: Blender Tools & Custom Builds
+  entries:
+  - id: goo-engine
+    title: Goo Engine
+    url: https://github.com/dillongoostudios/goo-engine
+    description: Custom open-source build of Blender by DillonGoo Studios tailored for 3D anime and Non-Photorealistic Rendering (NPR).
+    license: gpl
+    install: other
+    tags:
+    - rendering
+    - npr
+    added: '2026-11-01'
+  - id: upbge
+    title: UPBGE
+    url: https://upbge.org/
+    description: Open-source standalone 3D game engine forked from Blender and distributed as a custom Blender build.
+    repo: https://github.com/UPBGE/upbge
+    tags:
+    - game-assets
+    - game-engine
+    added: '2020-01-20'
+  - id: bforartists
+    title: Bforartists
+    url: https://www.bforartists.de/
+    description: Open-source Blender fork focused on streamlined UI ergonomics, menus, and discoverable workflows.
+    repo: https://github.com/Bforartists/Bforartists
+    tags:
+    - workflow
+    added: '2020-01-20'
+  - id: blenderupdater
+    title: BlenderUpdater
+    url: https://github.com/overmindstudios/BlenderUpdater
+    description: Download and install nightly builds with one click.
+    license: gpl
+    install: github-release
+    tags:
+    - workflow
+    added: '2020-01-20'
+  - id: blenderupdatercli
+    title: BlenderUpdaterCLI
+    url: https://github.com/overmindstudios/BlenderUpdaterCLI
+    description: Command line version of BlenderUpdater.
+    tags:
+    - batch-processing
+    - workflow
+    added: '2020-01-20'
+  - id: blender-launcher-v2
+    title: Blender Launcher V2
+    url: https://github.com/Victor-IX/Blender-Launcher-V2
+    description: Standalone client for managing official builds of Blender.
+    license: gpl
+    install: github-release
+    tags:
+    - workflow
+    added: '2026-11-13'
+  - id: blender-manager
+    title: Blender Manager
+    url: https://github.com/verlorengest/BlenderManager
+    description: Auto-Update, Project Management and Time Tracking, Addon Control, Version Handling, Render Management, and More.
+    license: nc
+    install: github-release
+    tags:
+    - asset-management
+    - workflow
+    added: '2026-01-22'
+  - id: sheep-it-render-farm
+    title: Sheep it Render Farm
+    url: https://www.sheepit-renderfarm.com/
+    description: Free distributed render farm for Blender.
+    tags:
+    - rendering
+    - batch-processing
+    added: '2020-01-20'

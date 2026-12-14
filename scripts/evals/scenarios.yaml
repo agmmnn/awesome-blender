@@ -1,0 +1,348 @@
+# Retrieval eval set for the catalog search used by the MCP server and the agent skill.
+#
+# Each scenario is a request a person (or an agent acting for one) might make. The search must
+# put a relevant entry near the top.
+#
+#   relevant  entry ids that are good answers (any of them counts as a hit)
+#   filters   structured constraints the caller passes along with the query (see scripts/search.py)
+#   negative  true when nothing in the catalog fits: the search should return no confident match
+#
+# `split: dev` scenarios may be looked at while tuning synonyms and weights. `split: holdout`
+# scenarios are only run to report results: do not tune against them, or they stop measuring
+# anything. Add new scenarios to dev unless the holdout set is being refreshed as a whole.
+
+scenarios:
+    # ------------------------------------------------------------------ modeling
+    - id: retopo-scan-tr
+      split: dev
+      lang: tr
+      query: taranmış yüksek poligonlu modeli oyun için temiz quad topolojiye çevirmek istiyorum
+      relevant: [retopoflow, qremeshify, instant-meshes]
+
+    - id: hard-surface-en
+      split: dev
+      lang: en
+      query: boolean workflow add-on for hard surface sci-fi panels
+      relevant: [hardops-boxcutter, bool-tool, kit-ops, nd]
+
+    - id: cad-precision-en
+      split: holdout
+      lang: en
+      query: parametric CAD style sketching with constraints inside Blender
+      relevant: [cad-sketcher, cad-transform]
+
+    - id: archviz-bim-tr
+      split: dev
+      lang: tr
+      query: mimari proje için BIM ve IFC desteği olan eklenti
+      relevant: [bonsai-formerly-blenderbim]
+
+    - id: buildings-procedural-en
+      split: holdout
+      lang: en
+      query: generate procedural buildings and a whole city quickly
+      relevant: [buildify, scenecity, building-tools, archipack]
+
+    - id: trees-tr
+      split: dev
+      lang: tr
+      query: prosedürel ağaç ve bitki üretmek
+      relevant: [the-grove-3d, modular-tree, sapling-tree-gen, ivygen]
+
+    - id: scatter-en
+      split: dev
+      lang: en
+      query: scatter grass rocks and vegetation over a terrain
+      relevant: [geo-scatter, bagapie-modifier]
+
+    - id: human-character-tr
+      split: holdout
+      lang: tr
+      query: hızlıca insan karakteri oluşturup riglemek
+      relevant: [mpfb, charmorph, facebuilder, auto-rig-pro]
+
+    # ------------------------------------------------------------------ surfacing
+    - id: uv-pack-en
+      split: dev
+      lang: en
+      query: pack UV islands efficiently with good texel density
+      relevant: [uv-packer, uvgami, texel-density-checker, textools]
+
+    - id: baking-tr
+      split: dev
+      lang: tr
+      query: normal map ve AO bake etmeyi kolaylaştıran eklenti
+      relevant: [bake-wrangler, bystedts-blender-baker, textools]
+
+    - id: layer-painting-en
+      split: holdout
+      lang: en
+      query: layer based texture painting like Substance but free inside Blender
+      relevant: [ucupaint, armorpaint]
+
+    - id: free-pbr-textures-tr
+      split: dev
+      lang: tr
+      query: ücretsiz CC0 PBR doku kütüphanesi
+      relevant:
+          [
+              poly-haven-textures,
+              ambientcg,
+              cgbookcase,
+              sharetextures,
+              cc0-materials,
+          ]
+
+    - id: hdri-en
+      split: dev
+      lang: en
+      query: free HDRI maps for lighting a product render
+      relevant: [poly-haven-hdris, openhdri, ambientcg-hdris, hdrmaps-freebies]
+
+    # ------------------------------------------------------------------ animation & simulation
+    - id: auto-rig-en
+      split: dev
+      lang: en
+      query: automatic character rigging with game engine export
+      relevant: [auto-rig-pro, cloudrig, blenrig, accurig]
+
+    - id: mocap-data-tr
+      split: dev
+      lang: tr
+      query: animasyon için ücretsiz motion capture verisi
+      relevant:
+          [
+              mixamo,
+              cmu-motion-capture-database,
+              bandai-namco-research-motiondataset,
+              accad-open-motion-project,
+              quaternius-universal-animation-library,
+          ]
+
+    - id: video-mocap-en
+      split: holdout
+      lang: en
+      query: extract body motion capture from a normal video without a suit
+      relevant: [freemocap, gvhmr, deepmotion, moveai, plask]
+
+    - id: fluids-tr
+      split: dev
+      lang: tr
+      query: gerçekçi sıvı ve su simülasyonu
+      relevant: [flip-fluids]
+
+    - id: destruction-en
+      split: holdout
+      lang: en
+      query: break objects into pieces for a destruction effect
+      relevant: [cell-fracture]
+
+    - id: grease-pencil-tr
+      split: holdout
+      lang: tr
+      query: grease pencil ile 2D animasyon öğrenmek
+      relevant:
+          [
+              grease-pencil-manual,
+              grease-pencil-beginners-guide-blender-44-by-gran,
+              2d-blender-grease-pencil-basics-start-animating-,
+          ]
+
+    # ------------------------------------------------------------------ gamedev & pipeline
+    - id: unreal-export-en
+      split: dev
+      lang: en
+      query: export meshes rigs and animations to Unreal Engine
+      relevant: [blender-for-unreal-engine, mr-mannequins-tools]
+      filters: { engines: [unreal] }
+
+    - id: godot-unity-tr
+      split: dev
+      lang: tr
+      query: Blender'dan Unity'ye canlı senkronizasyon
+      relevant: [meshsync]
+
+    - id: collision-en
+      split: dev
+      lang: en
+      query: generate convex collision meshes for game physics
+      relevant: [v-hacd]
+
+    - id: bevy-en
+      split: holdout
+      lang: en
+      query: use Blender as a level editor for the Bevy engine
+      relevant: [blenvy]
+
+    - id: web-3d-tr
+      split: dev
+      lang: tr
+      query: Blender sahnesini web sitesinde interaktif 3D olarak yayınlamak
+      relevant: [needle-engine, verge3d]
+
+    - id: gis-osm-en
+      split: dev
+      lang: en
+      query: import real world map data and OpenStreetMap buildings
+      relevant: [blendergis, blender-osm, maps-models-importer]
+
+    - id: splats-tr
+      split: holdout
+      lang: tr
+      query: gaussian splat dosyalarını Blender'da render etmek
+      relevant:
+          [3dgs-render-by-kiri-engine, gauss-cannon, gaussian-splat-to-nodes]
+
+    - id: photogrammetry-free-en
+      split: dev
+      lang: en
+      query: free open source photogrammetry software to make a model from photos
+      relevant: [meshroom, colmap, micmac, 3df-zephyr-free]
+
+    - id: terrain-en
+      split: holdout
+      lang: en
+      query: terrain generator for large realistic landscapes
+      relevant: [world-machine, gaea, world-creator, terragen, instant-terra]
+
+    # ------------------------------------------------------------------ AI & agents
+    - id: mcp-claude-tr
+      split: dev
+      lang: tr
+      query: Claude ile Blender'ı MCP üzerinden kontrol etmek
+      relevant:
+          [
+              blendermcp,
+              fastmcp-for-blender,
+              blender-mcp-bridge,
+              dcc-mcp-blender,
+              bpy-dev-blender-mcp,
+          ]
+
+    - id: mcp-headless-filter-en
+      split: dev
+      lang: en
+      query: MCP server that can run Blender headless in CI
+      relevant:
+          [
+              fastmcp-for-blender,
+              dcc-mcp-blender,
+              bpy-dev-blender-mcp,
+              blender-agent-studio,
+          ]
+      filters: { agent: [mcp, headless] }
+
+    - id: text-to-3d-en
+      split: dev
+      lang: en
+      query: generate a 3D model from a text prompt
+      relevant:
+          [
+              tripo-3d-for-blender,
+              meshy-for-blender,
+              hunyuan3d-2,
+              trellisblender,
+              comfyui-hunyuan3d-2-1,
+          ]
+
+    - id: image-to-3d-tr
+      split: holdout
+      lang: tr
+      query: tek bir fotoğraftan 3D model üretmek
+      relevant:
+          [
+              hunyuan3d-2,
+              trellisblender,
+              tripo-3d-for-blender,
+              comfyui-hunyuan3d-2-1,
+              meshy-for-blender,
+          ]
+
+    - id: synthetic-data-en
+      split: dev
+      lang: en
+      query: render labeled synthetic training data for computer vision
+      relevant: [blenderproc, blendersynth, kubric, infinigen]
+
+    - id: agent-skill-tr
+      split: holdout
+      lang: tr
+      query: kodlama ajanı için Blender skill paketi
+      relevant:
+          [
+              blender-agent-skills,
+              blender-kiln,
+              blender-assembly-skill,
+              designos-3d-blender,
+              blender-agent-studio,
+          ]
+
+    # ------------------------------------------------------------------ learning
+    - id: learn-beginner-en
+      split: dev
+      lang: en
+      query: complete beginner course to learn Blender
+      relevant:
+          [
+              blender-donut-tutorial-2025-by-blender-guru,
+              learn-blender-5-by-grant-abbitt,
+              blender-fundamentals-by-dev-null-productions,
+              blender-concepts-explained-core-52-lts-by-cg-coo,
+          ]
+
+    - id: learn-geonodes-tr
+      split: dev
+      lang: tr
+      query: geometry nodes öğrenmek için başlangıç eğitimi
+      relevant:
+          [
+              geometry-nodes-for-beginners-complete-course-by-,
+              the-only-geometry-nodes-tutorial-youll-ever-need,
+              geometry-nodes-manual,
+              geometry-nodes-design-patterns-by-dev-null-produ,
+          ]
+
+    - id: addon-dev-en
+      split: holdout
+      lang: en
+      query: how to write and package a Blender extension in Python
+      relevant:
+          [
+              creating-extensions-blender-42,
+              blender-python-api-documentation,
+              blender-development-in-vs-code,
+              fake-bpy-module,
+          ]
+
+    # ------------------------------------------------------------------ filters
+    - id: free-gpl-retopo-filter-en
+      split: dev
+      lang: en
+      query: retopology
+      filters: { free: true }
+      relevant: [retopoflow, qremeshify, instant-meshes]
+
+    # ------------------------------------------------------------------ negatives
+    - id: neg-cooking-tr
+      split: dev
+      lang: tr
+      query: makarna tarifi nasıl yapılır
+      negative: true
+
+    - id: neg-maya-plugin-en
+      split: dev
+      lang: en
+      query: Autodesk Maya MEL script for XGen hair caching
+      negative: true
+
+    - id: neg-crypto-en
+      split: holdout
+      lang: en
+      query: best cryptocurrency exchange with low fees
+      negative: true
+
+    - id: neg-excel-tr
+      split: holdout
+      lang: tr
+      query: Excel pivot tablosu formülleri
+      negative: true

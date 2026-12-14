@@ -1,0 +1,61 @@
+id: hdris
+emoji: ⛅
+title: HDRIs
+entries:
+- id: cc0-production-hdri-libraries
+  group: CC0 & Production HDRI Libraries
+  entries:
+  - id: poly-haven-hdris
+    title: Poly Haven/HDRIs
+    url: https://polyhaven.com/hdris
+    description: Hundreds of free CC0 high-resolution HDRI skies, indoor studios, and environments up to 16K+.
+    license: zero
+    license_url: https://polyhaven.com/license
+    tags:
+    - lighting
+    added: '2021-09-04'
+  - id: openhdri
+    title: OpenHDRI
+    url: https://openhdri.org/
+    description: Ad-free, account-free library of ultra-high-resolution CC0 HDRI environment maps up to 29K.
+    license: zero
+    tags:
+    - lighting
+    added: '2026-11-18'
+  - id: ambientcg-hdris
+    title: ambientCG/HDRIs
+    url: https://ambientcg.com/list?type=hdri
+    description: Free CC0 public-domain HDRI environment maps in multiple resolutions up to 16K+.
+    license: zero
+    license_url: https://docs.ambientcg.com/license/
+    tags:
+    - lighting
+    added: '2026-11-13'
+  - id: pixar-hdri
+    title: Pixar/HDRI
+    url: https://renderman.pixar.com/category/111-hdri
+    description: Free production-ready HDRI environments from Pixar RenderMan resources.
+    tags:
+    - lighting
+    added: '2020-03-27'
+  - id: hdrmaps-freebies
+    title: HDRMaps/Freebies
+    url: https://hdrmaps.com/freebies/
+    description: Free high-dynamic-range panoramas and photogrammetry backgrounds.
+    tags:
+    - lighting
+    added: '2020-01-20'
+- id: other-free-hdri-libraries
+  kind: collection
+  label: Other Free HDRI Libraries
+  links:
+  - title: Openfootage
+    url: https://www.openfootage.net/hdri-panorama/
+  - title: HDRI-Skies
+    url: https://hdri-skies.com/free-hdris/
+  - title: HDRI-Hub
+    url: https://www.hdri-hub.com/shop/free-samples/free-hdri-downloads
+  - title: Viz-People
+    url: https://www.viz-people.com/portfolio/free-hdri-maps/
+  - title: Noah Witchell
+    url: https://www.noahwitchell.com/freebies

@@ -1,0 +1,131 @@
+id: photogrammetry
+emoji: 📷
+title: Photogrammetry
+entries:
+- id: meshroom
+  title: Meshroom
+  url: https://alicevision.org/#meshroom
+  description: Free, open-source 3D Photogrammetry Software.
+  repo: https://github.com/alicevision/meshroom
+  install: standalone
+  tags:
+  - photogrammetry
+  - 3d-scanning
+  - gaussian-splatting
+  added: '2020-01-20'
+- id: colmap
+  title: COLMAP
+  url: https://colmap.github.io/
+  description: Reconstruct 3D models from ordered or unordered image collections automatically.
+  repo: https://github.com/colmap/colmap
+  install: standalone
+  tags:
+  - photogrammetry
+  - 3d-scanning
+  - gaussian-splatting
+  agent:
+    cli: true
+    python_api: true
+  added: '2020-01-20'
+- id: 3df-zephyr-free
+  title: 3DF Zephyr Free
+  url: https://www.3dflow.net/3df-zephyr-free/
+  description: Is free version of 3DF Zephyr photogrammetry software for personal use. It comes with some limitations.
+  install: standalone
+  tags:
+  - photogrammetry
+  - 3d-scanning
+  added: '2020-01-20'
+- id: micmac
+  title: MicMac
+  url: https://github.com/micmacIGN/micmac
+  description: Free open-source photogrammetric suite that can be used in a variety of 3D reconstruction scenarios.
+  install: standalone
+  tags:
+  - photogrammetry
+  - 3d-scanning
+  - gis
+  added: '2020-01-20'
+- id: realityscan
+  title: RealityScan
+  url: https://www.realityscan.com/
+  description: Unified desktop and mobile photogrammetry suite by Epic Games (formerly RealityCapture), free under indie/small-revenue thresholds.
+  install: standalone
+  tags:
+  - photogrammetry
+  - 3d-scanning
+  agent:
+    cli: true
+  added: '2022-04-29'
+- id: agisoft-metashape
+  title: Agisoft Metashape
+  url: https://www.agisoft.com/
+  paid: true
+  description: Stand-alone software product that performs photogrammetric processing of digital images and generates 3D spatial data.
+  install: standalone
+  tags:
+  - photogrammetry
+  - 3d-scanning
+  - gis
+  agent:
+    python_api: true
+  added: '2020-08-12'
+- id: postshot
+  title: Postshot
+  url: https://www.jawset.com/
+  description: Standalone desktop application for training and editing 3D Gaussian Splatting (`.ply`) and radiance field scenes ready for Blender.
+  install: standalone
+  tags:
+  - photogrammetry
+  - 3d-scanning
+  - gaussian-splatting
+  added: '2026-11-18'
+- id: nerfstudio
+  title: Nerfstudio
+  url: https://github.com/nerfstudio-project/nerfstudio
+  description: Open-source studio for training, editing, and exporting NeRF and 3D Gaussian Splatting scenes.
+  install: pip
+  tags:
+  - photogrammetry
+  - gaussian-splatting
+  - ai-generation
+  agent:
+    cli: true
+  added: '2026-11-18'
+- id: supersplat
+  title: SuperSplat
+  url: https://superspl.at/editor
+  description: Free browser-based 3D Gaussian Splat editor for inspecting, cropping, cleaning, and exporting splat scenes.
+  repo: https://github.com/playcanvas/supersplat
+  license: mit
+  install: web
+  tags:
+  - 3d-scanning
+  - gaussian-splatting
+  - web-3d
+  added: '2026-11-13'
+- id: brush
+  title: Brush
+  url: https://github.com/ArthurBrussee/brush
+  description: Cross-platform 3D reconstruction and Gaussian Splatting training engine supporting real-time rendering.
+  install: standalone
+  tags:
+  - photogrammetry
+  - 3d-scanning
+  - gaussian-splatting
+  agent:
+    cli: true
+  added: '2026-11-13'
+- id: gsplat
+  title: gsplat
+  url: https://docs.gsplat.studio/main/
+  description: Open-source CUDA-accelerated rasterization library for training and rendering 3D Gaussian Splats.
+  repo: https://github.com/nerfstudio-project/gsplat
+  install: pip
+  tags:
+  - rendering
+  - gaussian-splatting
+  - ai-generation
+  agent:
+    python_api: true
+  added: '2026-11-13'

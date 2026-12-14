@@ -1,0 +1,125 @@
+id: mocap-animation
+emoji: 🤸🏾‍♀️
+title: Mocap/Animation
+entries:
+- id: free-mocap-animation-libraries
+  group: Free Mocap & Animation Libraries
+  entries:
+  - id: mixamo
+    title: Mixamo
+    url: https://www.mixamo.com/
+    description: Free auto-rigging and thousands of downloadable character animations for games, film, and Blender workflows.
+    tags:
+    - character-creation
+    - rigging
+    - animation
+    added: '2020-01-20'
+  - id: quaternius-universal-animation-library
+    title: Quaternius Universal Animation Library
+    url: https://quaternius.com/packs/universalanimationlibrary.html
+    description: Free game-ready humanoid animation pack distributed in clean `FBX` and `GLB` formats.
+    license: zero
+    tags:
+    - animation
+    - game-assets
+    added: '2026-11-18'
+  - id: cmu-motion-capture-database
+    title: CMU Motion Capture Database
+    url: https://sites.google.com/a/cgspeed.com/cgspeed/motion-capture
+    description: 2,500+ free human motion capture animations in `.bvh` format from Carnegie Mellon University.
+    tags:
+    - motion-capture
+    added: '2020-01-20'
+  - id: accad-open-motion-project
+    title: ACCAD Open Motion Project
+    url: https://accad.osu.edu/research/motion-lab/mocap-system-and-data
+    description: Open motion capture archive (`.bvh` / `.c3d`) from Ohio State University covering locomotion, martial arts, and everyday motions.
+    tags:
+    - motion-capture
+    added: '2026-11-18'
+  - id: bandai-namco-research-motiondataset
+    title: Bandai Namco Research Motiondataset
+    url: https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset
+    description: Large stylized human motion-capture dataset released by Bandai Namco Research for personal and academic use.
+    tags:
+    - motion-capture
+    added: '2022-07-30'
+  - id: amass
+    title: AMASS
+    url: https://amass.is.tue.mpg.de/
+    description: Large-scale archive unifying 15+ optical motion capture datasets (including CMU) into a standard SMPL human skeleton representation.
+    tags:
+    - motion-capture
+    added: '2026-11-18'
+  - id: rokoko-studio
+    title: Rokoko Studio
+    url: https://www.rokoko.com/products/studio/download
+    description: Includes 150+ free animations in Rokoko's Motion Library alongside Blender retargeting workflows.
+    tags:
+    - motion-capture
+    - retargeting
+    added: '2020-04-13'
+  - id: actorcore
+    title: ActorCore
+    url: https://actorcore.reallusion.com/free
+    description: Motion-capture animation library from Reallusion featuring free starter packs and commercial assets.
+    tags:
+    - animation
+    - motion-capture
+    added: '2021-04-26'
+  - id: turbosquid-motion-capture-sketchfab-animated
+    kind: collection
+    links:
+    - title: turbosquid/motion-capture
+      url: https://www.turbosquid.com/Search/Motion-Capture/free/
+    - title: Sketchfab/animated
+      url: https://sketchfab.com/3d-models?features=downloadable+animated&sort_by=-likeCount
+- id: ai-video-to-mocap-markerless-capture
+  group: AI Video-to-Mocap & Markerless Capture
+  entries:
+  - id: freemocap
+    title: FreeMocap
+    url: https://freemocap.org/
+    description: Free, open-source markerless 3D motion capture studio using standard cameras/webcams with built-in Blender scene and rig export.
+    repo: https://github.com/freemocap/freemocap
+    tags:
+    - motion-capture
+    - import-export
+    added: '2026-11-18'
+  - id: gvhmr
+    title: GVHMR
+    url: https://github.com/zju3dv/GVHMR
+    description: Gravity-aware AI 3D human motion recovery from single-camera monocular video for animation and SMPL/Blender pipelines.
+    tags:
+    - motion-capture
+    - ai-generation
+    added: '2026-11-18'
+  - id: deepmotion
+    title: DeepMotion
+    url: https://www.deepmotion.com/
+    paid: true
+    description: Cloud AI video-to-mocap tool capturing full-body, hand, and facial motion with `FBX`, `BVH`, and `GLB` exports for Blender.
+    tags:
+    - motion-capture
+    - import-export
+    - ai-generation
+    added: '2026-11-18'
+  - id: moveai
+    title: Move.ai
+    url: https://www.move.ai/
+    paid: true
+    description: Markerless single- and multi-camera AI motion capture with production `FBX` export.
+    tags:
+    - motion-capture
+    - ai-generation
+    added: '2026-11-18'
+  - id: plask
+    title: Plask
+    url: https://plask.ai/en-US
+    paid: true
+    description: Browser-based AI video-to-mocap and keyframe cleanup platform exporting `FBX` and `BVH` animations.
+    tags:
+    - animation
+    - motion-capture
+    - ai-generation
+    added: '2026-11-18'

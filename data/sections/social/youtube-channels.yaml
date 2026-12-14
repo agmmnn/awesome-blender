@@ -1,0 +1,448 @@
+id: youtube-channels
+emoji: 📢
+title: YouTube Channels
+entries:
+- id: general-official-beginners
+  group: General, Official & Beginners
+  entries:
+  - id: blender
+    title: Blender
+    url: https://www.youtube.com/@blenderofficial/videos
+    description: Official Blender channel featuring release overviews, Blender Today livestreams, and conference talks.
+    tags:
+    - workflow
+    added: '2026-11-18'
+  - id: blender-guru
+    title: Blender Guru
+    url: https://www.youtube.com/user/AndrewPPrice/videos
+    description: Flagship beginner Donut series, photorealistic lighting, and environment tutorials.
+    tags:
+    - modeling
+    - lighting
+    - rendering
+    added: '2020-01-20'
+  - id: cg-cookie
+    title: CG Cookie
+    url: https://www.youtube.com/user/blendercookie/videos
+    description: Structured fundamentals, mesh modeling, sculpting, and rigging courses from [CG Cookie](https://cgcookie.com/).
+    tags:
+    - modeling
+    - sculpting
+    - rigging
+    added: '2020-01-20'
+  - id: cg-boost
+    title: CG Boost
+    url: https://www.youtube.com/channel/UCWWybvw9jnpOdJq_6wTHryA/videos
+    description: Beginner guides, 3D tips, environment workflows, and sculpting lessons.
+    tags:
+    - modeling
+    - sculpting
+    added: '2020-01-20'
+  - id: grant-abbitt
+    title: Grant Abbitt
+    url: https://www.youtube.com/user/mediagabbitt/videos
+    description: Beginner-friendly Blender 5 courses, Grease Pencil, sculpting, and low-poly game assets.
+    tags:
+    - sculpting
+    - 2d-animation
+    - game-assets
+    added: '2020-01-20'
+  - id: ryan-king-art
+    title: Ryan King Art
+    url: https://www.youtube.com/@RyanKingArt/videos
+    description: Daily beginner tutorials, procedural materials, compositing, and Geometry Nodes guides.
+    tags:
+    - geometry-nodes
+    - materials
+    - compositing
+    added: '2026-11-01'
+  - id: blendervitals
+    title: BlenderVitals
+    url: https://www.youtube.com/@blendervitals/videos
+    description: Concise workflow tips, modeling tricks, and beginner problem-solving in Blender.
+    tags:
+    - modeling
+    - workflow
+    added: '2026-11-18'
+  - id: cg-geek
+    title: CG Geek
+    url: https://www.youtube.com/user/Blenderfan93/videos
+    description: Large-scale VFX scenes, nature environments, physics, and Blender feature overviews.
+    tags:
+    - terrain
+    - physics
+    - vfx
+    added: '2020-01-20'
+  - id: kaizen
+    title: Kaizen
+    url: https://www.youtube.com/@KaizenTutorials/videos
+    description: Modeling, shading, compositing, artist interviews, and workflow breakdowns.
+    tags:
+    - modeling
+    - materials
+    - compositing
+    added: '2026-11-01'
+  - id: crossmind-studio
+    title: CrossMind Studio
+    url: https://www.youtube.com/channel/UCHihootMqyGz175gqOPahtw/videos
+    description: Comprehensive Blender fundamentals, procedural creation, lighting, and animation.
+    tags:
+    - procedural
+    - animation
+    - lighting
+    added: '2020-03-15'
+  - id: 3dgreenhorn
+    title: 3DGreenhorn
+    url: https://www.youtube.com/c/3DGreenhorn/videos
+    description: Beginner isometric rooms, stylized scenes, and step-by-step Blender 4/5 tutorials.
+    tags:
+    - modeling
+    - npr
+    added: '2022-02-13'
+  - id: cg-fast-track
+    title: CG Fast Track
+    url: https://www.youtube.com/c/CGFastTrack/videos
+    description: Structured beginner sword/environment series and foundational Blender training.
+    tags:
+    - modeling
+    added: '2020-11-13'
+  - id: steven-scott
+    title: Steven Scott
+    url: https://www.youtube.com/channel/UCiy-QcXrvu9hhe4arymNcfw/videos
+    description: Add-on spotlights, OctaneRender for Blender guides, and community resource reviews.
+    tags:
+    - rendering
+    - workflow
+    added: '2020-01-20'
+- id: modeling-hard-surface-sculpting-3d-printing
+  group: Modeling, Hard-Surface, Sculpting & 3D Printing
+  entries:
+  - id: josh-blender-bros
+    title: Josh - Blender Bros
+    url: https://www.youtube.com/c/JoshGambrell/videos
+    description: Hard-surface modeling, non-destructive Booleans, rendering, and clean topology workflows.
+    tags:
+    - modeling
+    - hard-surface
+    - rendering
+    added: '2020-08-30'
+  - id: polygon-runway
+    title: Polygon Runway
+    url: https://www.youtube.com/channel/UCGSJevmBuDyxjLLOBNaYMGA/videos
+    description: Stylized low-poly modeling, isometric illustrations, and scene courses.
+    tags:
+    - modeling
+    - game-assets
+    added: '2020-01-20'
+  - id: gleb-alexandrov
+    title: Gleb Alexandrov
+    url: https://www.youtube.com/user/GlebAlexandrov/videos
+    description: Cinematic lighting, environment art, hard-surface modeling, and Creative Shrimp breakdowns.
+    tags:
+    - hard-surface
+    - lighting
+    added: '2020-01-20'
+  - id: flippednormals
+    title: FlippedNormals
+    url: https://www.youtube.com/user/FlippedNormalsTuts/videos
+    description: Character sculpting, retopology, anatomy, and 3D industry commentary.
+    tags:
+    - sculpting
+    - retopology
+    - character-creation
+    added: '2020-01-20'
+  - id: noggi
+    title: Noggi
+    url: https://www.youtube.com/c/Noggi_Video/videos
+    description: Stylized head/character sculpting, NPR shaders, and art timelapses.
+    tags:
+    - sculpting
+    - character-creation
+    - npr
+    added: '2022-02-13'
+  - id: flycat
+    title: FlyCat
+    url: https://www.youtube.com/channel/UCnXU0MjnApXHZkf3uGYbLSA/videos
+    description: Anime and stylized 3D character sculpting, hair modeling, and 3D print prep.
+    tags:
+    - sculpting
+    - character-creation
+    - hair
+    - 3d-printing
+    added: '2020-08-30'
+  - id: danny-mac-3d
+    title: Danny Mac 3D
+    url: https://www.youtube.com/user/djmccabie/videos
+    description: Stylized character sculpting, hair curves, retopology, and rigging tips.
+    tags:
+    - sculpting
+    - retopology
+    - rigging
+    - hair
+    added: '2020-01-20'
+  - id: jayanam
+    title: Jayanam
+    url: https://www.youtube.com/user/jayanamgames/videos
+    description: Hard-surface modeling pipelines, add-on development, and game asset creation.
+    tags:
+    - hard-surface
+    - scripting
+    - game-assets
+    added: '2020-01-20'
+  - id: cdric-lepiller
+    title: Cédric Lepiller
+    url: https://www.youtube.com/c/pitiwazou/videos
+    description: Hard-surface sculpting, decal workflows, and add-on creation.
+    tags:
+    - hard-surface
+    - sculpting
+    - scripting
+    added: '2020-08-30'
+  - id: cg-masters
+    title: CG Masters
+    url: https://www.youtube.com/user/blengine/videos
+    description: Automotive modeling, precision hard-surface topology, and texturing courses.
+    tags:
+    - hard-surface
+    - texturing
+    added: '2020-01-20'
+  - id: derekelliott
+    title: DerekElliott
+    url: https://www.youtube.com/c/DerekElliott/videos
+    description: Product visualization, industrial design modeling, and studio lighting setups.
+    tags:
+    - hard-surface
+    - lighting
+    - rendering
+    added: '2022-11-11'
+  - id: imphenzia
+    title: Imphenzia
+    url: https://www.youtube.com/user/ImphenziaMusic/videos
+    description: Rapid low-poly modeling, rigging, and indie game asset workflows.
+    tags:
+    - modeling
+    - rigging
+    - game-assets
+    added: '2020-03-15'
+  - id: kevandram
+    title: Kevandram
+    url: https://www.youtube.com/user/kevandram/videos
+    description: Stylized 3D props, miniatures, and multi-color 3D printing workflows from Blender.
+    tags:
+    - modeling
+    - 3d-printing
+    added: '2022-02-13'
+- id: geometry-nodes-shading-technical-art
+  group: Geometry Nodes, Shading & Technical Art
+  entries:
+  - id: erindale
+    title: Erindale
+    url: https://www.youtube.com/@Erindale/videos
+    description: Advanced Geometry Nodes, Simulation Nodes, procedural shading, and Nodevember breakdowns.
+    tags:
+    - procedural
+    - geometry-nodes
+    - materials
+    added: '2021-04-26'
+  - id: cartesian-caramel
+    title: Cartesian Caramel
+    url: https://www.youtube.com/@CartesianCaramel/videos
+    description: Complex Geometry Nodes systems, procedural physics, and technical art experiments.
+    tags:
+    - procedural
+    - geometry-nodes
+    - physics
+    added: '2026-11-01'
+  - id: joey-carlino
+    title: Joey Carlino
+    url: https://www.youtube.com/@joeycarlino/videos
+    description: Stylized character rigs, Geometry Nodes setups, and practical modeling tutorials.
+    tags:
+    - modeling
+    - geometry-nodes
+    - rigging
+    added: '2026-11-18'
+  - id: default-cube
+    title: Default Cube
+    url: https://www.youtube.com/channel/UCdpWKLNfbROyoGPV46-zaUQ/videos
+    description: Deep-dive procedural shading, Geometry Nodes tools, and custom node workflows.
+    tags:
+    - procedural
+    - geometry-nodes
+    - materials
+    added: '2020-01-20'
+  - id: ducky-3d
+    title: Ducky 3D
+    url: https://www.youtube.com/channel/UCuNhGhbemBkdflZ1FGJ0lUQ/videos
+    description: Real-time motion graphics, abstract loops, Geometry Nodes, and EEVEE shading.
+    tags:
+    - geometry-nodes
+    - animation
+    - rendering
+    added: '2020-01-20'
+  - id: bad-normals
+    title: Bad Normals
+    url: https://www.youtube.com/c/BadNormals/videos
+    description: Procedural systems, Geometry Nodes experiments, cloth, and stylized rendering tricks.
+    tags:
+    - procedural
+    - geometry-nodes
+    - cloth
+    - npr
+    added: '2022-02-13'
+  - id: sharpwind
+    title: SharpWind
+    url: https://www.youtube.com/@sharpwind/videos
+    description: Geometry Nodes foundations, procedural materials, texture baking, and add-on reviews.
+    tags:
+    - geometry-nodes
+    - materials
+    - texture-baking
+    added: '2026-11-18'
+  - id: curtis-holt
+    title: Curtis Holt
+    url: https://www.youtube.com/channel/UCzghqpGuEmk4YdVewxA79GA/videos
+    description: Procedural particle systems, Blender add-on architecture, and creative coding.
+    tags:
+    - procedural
+    - particles
+    - scripting
+    added: '2020-01-20'
+  - id: chris-p
+    title: Chris P
+    url: https://www.youtube.com/user/chrisprenn/videos
+    description: Geometry Nodes, Simulation Nodes, and procedural animation systems.
+    tags:
+    - procedural
+    - geometry-nodes
+    - animation
+    added: '2020-01-20'
+  - id: cg-python
+    title: CG Python
+    url: https://www.youtube.com/@CGPython
+    description: Blender Python (`bpy`) scripting, Extension packaging, and AI-agent add-on workflows.
+    tags:
+    - scripting
+    - llm-agent
+    added: '2023-05-09'
+  - id: brady-johnston
+    title: Brady Johnston
+    url: https://www.youtube.com/@BradyJohnston/videos
+    description: MolecularNodes, scientific visualization, and Geometry Nodes data parsers.
+    tags:
+    - geometry-nodes
+    added: '2026-11-01'
+  - id: midge-sinnaeve
+    title: Midge Sinnaeve
+    url: https://www.youtube.com/channel/UCChYCkbgArLsCl5DWlxuKhQ/videos
+    description: Real-time EEVEE motion graphics (`RTMG`), modifiers, and experimental 3D art streams.
+    tags:
+    - animation
+    - rendering
+    added: '2020-01-20'
+- id: animation-rigging-vfx-stylized
+  group: Animation, Rigging, VFX & Stylized
+  entries:
+  - id: cgdive
+    title: CGDive
+    url: https://www.youtube.com/@cgdive/videos
+    description: Rigging, Rigify modular workflows, constraints, and Blender 5.x animation updates.
+    tags:
+    - rigging
+    - animation
+    added: '2026-11-18'
+  - id: the-blenderender
+    title: The Blenderender
+    url: https://www.youtube.com/@theblenderender/videos
+    description: Mechanical rigging, hard-surface constraints, and Pixar-style animation breakdowns.
+    tags:
+    - hard-surface
+    - rigging
+    - animation
+    added: '2026-11-18'
+  - id: polyfjord
+    title: Polyfjord
+    url: https://www.youtube.com/c/Polyfjord/videos
+    description: Mechanical and character rigging, looping animations, and COLMAP 3D camera tracking.
+    tags:
+    - rigging
+    - animation
+    - motion-tracking
+    added: '2020-08-30'
+  - id: dillongoo
+    title: DillonGoo
+    url: https://www.youtube.com/@dillongoo/videos
+    description: 3D anime production, custom NPR rendering, and Goo Engine development.
+    tags:
+    - animation
+    - rendering
+    - npr
+    added: '2026-11-01'
+  - id: southernshotty
+    title: SouthernShotty
+    url: https://www.youtube.com/channel/UCOWrbryuVEPUMSSgayuLURg/videos
+    description: Stylized character art, Blender feature news (DLSS, Gaussian Splats), and motion graphics.
+    tags:
+    - character-creation
+    - animation
+    - npr
+    added: '2020-01-20'
+  - id: cgmatter
+    title: CGMatter
+    url: https://www.youtube.com/channel/UCy1f4m64dwCwk8CBZ_vHfPg/videos
+    description: Camera tracking, VFX toolkits, Geometry Nodes tips, and fast breakdowns.
+    tags:
+    - geometry-nodes
+    - vfx
+    - motion-tracking
+    added: '2020-01-20'
+  - id: ianhubert
+    title: IanHubert
+    url: https://www.youtube.com/user/mrdodobird/videos
+    description: Cyberpunk worldbuilding, photo-scanned lazy tutorials, VFX compositing, and _Dynamo Dream_.
+    tags:
+    - compositing
+    - vfx
+    - photogrammetry
+    added: '2020-01-20'
+  - id: max-hay
+    title: Max Hay
+    url: https://www.youtube.com/@MaxHayArt/videos
+    description: Photorealistic dark-fantasy 3D environments, lighting, and scene breakdowns.
+    tags:
+    - lighting
+    - rendering
+    added: '2026-11-01'
+  - id: martin-klekner
+    title: Martin Klekner
+    url: https://www.youtube.com/user/CamperCz/videos
+    description: Historical CGI environments, character/armor workflows, and VFX short films.
+    tags:
+    - character-creation
+    - vfx
+    added: '2020-01-20'
+  - id: peter-france
+    title: Peter France
+    url: https://www.youtube.com/c/PeterFrance/videos
+    description: Photorealistic VFX short films, character animation, and behind-the-scenes breakdowns.
+    tags:
+    - animation
+    - vfx
+    added: '2020-08-30'
+  - id: cbaileyfilm
+    title: CBaileyFilm
+    url: https://www.youtube.com/channel/UCXguhzOm29mBTYDuxKjxn5A/videos
+    description: Animation fundamentals, sci-fi VFX projects, and step-by-step beginner modeling series.
+    tags:
+    - modeling
+    - animation
+    - vfx
+    added: '2020-05-02'
+  - id: royal-skies-llc
+    title: Royal Skies LLC
+    url: https://www.youtube.com/channel/UC2U5mRfclG1Rrr1ztNkpGKA/videos
+    description: Legacy Blender speed tutorials alongside local ComfyUI and AI video workflows.
+    tags:
+    - modeling
+    - ai-generation
+    added: '2020-01-20'

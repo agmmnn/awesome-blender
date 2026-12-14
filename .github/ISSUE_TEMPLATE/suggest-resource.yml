@@ -6,9 +6,9 @@ body:
     - type: markdown
       attributes:
           value: |
-              Before suggesting, please read the [Contributing Guidelines](https://github.com/agmmnn/awesome-blender/blob/master/CONTRIBUTING.md#-scope--quality-standards).
+              Before suggesting, please read the [Contributing Guidelines](https://github.com/agmmnn/awesome-blender/blob/master/.github/CONTRIBUTING.md#-scope--quality-standards).
               Day-0 repositories, promotional SaaS links, and tools incompatible with modern Blender will not be accepted.
-              Comfortable with Markdown? Opening a pull request directly is even faster!
+              Comfortable with YAML? Opening a pull request against `data/sections/` directly is even faster!
     - type: input
       id: name
       attributes:
@@ -41,14 +41,13 @@ body:
               - "Add-ons: Render Engine"
               - "Add-ons: Texture/UV"
               - "Add-ons: GameDev"
-              - "Add-ons: AI/MCP"
               - "Add-ons: Lighting, Camera & Video"
               - "Add-ons: Pipeline, I/O & 3D Scanning"
               - "Add-ons: Workflow, UI & Utilities"
+              - "AI & MCP (MCP Servers, Agents, Generative 3D, Benchmarks)"
               - "Resources (Models, Textures, HDRIs, References...)"
               - "Standalone Tools"
               - "Tutorials"
-              - "Development"
               - "Social (Channels, Blogs, Challenges, Events)"
               - "Other / Not sure"
       validations:

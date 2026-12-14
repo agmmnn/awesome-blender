@@ -1,0 +1,91 @@
+id: simulation-physics
+emoji: 🌊
+title: Simulation/Physics
+entries:
+- id: flip-fluids
+  title: FLIP Fluids
+  url: https://github.com/rlguy/Blender-FLIP-Fluids
+  description: Powerful liquid simulation plugin that gives you the ability to create high quality fluid effects all within Blender, the free and open source 3D creation suite.
+  market: https://superhivemarket.com/products/flipfluids
+  license: gpl
+  install: marketplace
+  blender:
+    min: '4.5'
+  tags:
+  - physics
+  - fluids
+  added: '2020-01-20'
+- id: molecularnodes
+  title: MolecularNodes
+  url: https://extensions.blender.org/add-ons/molecularnodes/
+  description: Import, animate, and simulate molecular biology and structural data inside Blender using Geometry Nodes.
+  repo: https://github.com/BradyAJohnston/MolecularNodes
+  license: gpl
+  install: extensions
+  blender:
+    min: '5.2'
+  tags:
+  - geometry-nodes
+  - vfx
+  - import-export
+  added: '2026-11-01'
+- id: molecular
+  title: Molecular+
+  url: https://github.com/u3dreal/molecular-plus
+  description: Modernized continuation of the [Molecular Script](https://github.com/scorpion81/Blender-Molecular-Script) add-on for particle collisions, linking, and physics simulations in Blender 4.x.
+  license: gpl
+  install: github-release
+  blender:
+    min: '5.1'
+  tags:
+  - physics
+  - particles
+  added: '2026-11-01'
+- id: cell-fracture
+  title: Cell Fracture
+  url: https://extensions.blender.org/add-ons/cell-fracture/
+  description: Shatters meshes into Voronoi-based rigid-body fragments for destruction simulations in Blender.
+  license: gpl
+  install: extensions
+  tags:
+  - modeling
+  - physics
+  added: '2026-11-18'
+- id: phobos
+  title: Phobos
+  url: https://github.com/dfki-ric/phobos
+  description: Robotics modeling add-on for creating URDF, SDF, and SMURF robot descriptions in Blender.
+  install: github-release
+  blender:
+    min: '3.3'
+  tags:
+  - physics
+  - import-export
+  - scripting
+  added: '2020-01-20'
+- id: blender-optics-simulator
+  title: Blender Optics Simulator
+  url: https://github.com/emircbngl/blender-optics-simulator
+  description: Turns Blender into a physics-checked optical bench with live beam tracing, polarization, Gaussian-beam propagation, opto-mechanical mounts, and a headless Python API.
+  license: gpl
+  install: github-release
+  blender:
+    min: '4.2'
+  tags:
+  - physics
+  - scripting
+  - mcp-server
+  added: '2026-10-31'
+- id: stop-motion-obj
+  title: Stop-motion-OBJ
+  url: https://github.com/neverhood311/Stop-motion-OBJ
+  description: Import sequences of `.obj`, `.ply`, or `.stl` mesh files (such as external fluid or particle simulations) as animated mesh sequences in Blender.
+  license: gpl
+  install: github-release
+  blender:
+    min: '4.0'
+  tags:
+  - animation
+  - fluids
+  - import-export
+  added: '2026-10-31'

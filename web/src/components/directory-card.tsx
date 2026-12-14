@@ -16,31 +16,25 @@ import {
   TooltipContent,
   TooltipTrigger,
 } from "@/components/ui/tooltip";
-import type { DirectoryItem, Locale } from "@/lib/catalog";
+import {
+  getItemCategoryTitle,
+  getItemDescription,
+  getItemSubgroupTitle,
+  getItemTitle,
+  type DirectoryItem,
+  type Locale,
+  type LocaleBundle,
+} from "@/lib/catalog";
+import { getCopy } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
 export function formatCompactStars(stars: number): string {
   if (stars >= 1000) {
     const k = stars / 1000;
-    return `${k >= 10 ? k.toFixed(1).replace(/\.0$/, "") : k.toFixed(1).replace(/\.0$/, "")}k`;
+    return `${k.toFixed(1).replace(/\.0$/, "")}k`;
   }
   return String(stars);
 }
-
-const EN_MONTHS = [
-  "Jan",
-  "Feb",
-  "Mar",
-  "Apr",
-  "May",
-  "Jun",
-  "Jul",
-  "Aug",
-  "Sep",
-  "Oct",
-  "Nov",
-  "Dec",
-];
 
 export interface UpdatedDateInfo {
   shortLabel: string;
@@ -65,28 +59,23 @@ export function formatUpdatedInfo(
   const diffMonths = Math.floor(diffDays / 30.44);
   const diffYears = Math.floor(diffDays / 365.25);
 
-  const monthName = EN_MONTHS[month - 1] ?? String(month);
-  const monthYear =
-    lang === "zh" ? `${year}年${month}月` : `${monthName} ${year}`;
+  const copy = getCopy(lang);
+  const monthName = copy.months[month - 1] ?? String(month);
+  const monthYear = copy.formatMonthYear(year, month, monthName);
 
   let relativeLabel: string;
   if (diffDays < 7) {
-    relativeLabel = lang === "zh" ? "本周" : "this week";
+    relativeLabel = copy.relThisWeek;
   } else if (diffDays < 31) {
-    const weeks = Math.max(1, Math.floor(diffDays / 7));
-    relativeLabel = lang === "zh" ? `${weeks}周前` : `${weeks}w ago`;
+    relativeLabel = copy.relWeeksAgo(Math.max(1, Math.floor(diffDays / 7)));
   } else if (diffMonths < 12) {
-    const m = Math.max(1, diffMonths);
-    relativeLabel = lang === "zh" ? `${m}个月前` : `${m}mo ago`;
+    relativeLabel = copy.relMonthsAgo(Math.max(1, diffMonths));
   } else {
-    const y = Math.max(1, diffYears);
-    relativeLabel = lang === "zh" ? `${y}年前` : `${y}y ago`;
+    relativeLabel = copy.relYearsAgo(Math.max(1, diffYears));
   }
 
-  // Show relative time ("2mo ago", "3w ago") when updated within the past year,
-  // and readable Month Year ("Mar 2024") when older than a year
   const shortLabel = diffMonths < 12 ? relativeLabel : monthYear;
-  const isStale = diffDays > 540; // > ~18 months without commits
+  const isStale = diffDays > 540;
 
   return {
     shortLabel,
@@ -104,62 +93,15 @@ export function formatAddedDate(
   const parts = isoDate.split("-").map(Number);
   if (parts.length < 3 || parts.some(Number.isNaN)) return isoDate;
   const [year, month, day] = parts;
-  const monthName = EN_MONTHS[month - 1] ?? String(month);
-  return lang === "zh"
-    ? `${year}年${month}月${day}日`
-    : `${monthName} ${day}, ${year}`;
+  const copy = getCopy(lang);
+  const monthName = copy.months[month - 1] ?? String(month);
+  return copy.formatFullDate(year, month, day, monthName);
 }
-
-const LICENSE_INFO: Record<
-  string,
-  { label: string; tooltipEn: string; tooltipZh: string }
-> = {
-  gpl: {
-    label: "GPL",
-    tooltipEn: "GNU General Public License — Free & Open Source",
-    tooltipZh: "GNU 通用公共许可证 — 免费且开源",
-  },
-  mit: {
-    label: "MIT",
-    tooltipEn: "MIT License — Permissive Free & Open Source",
-    tooltipZh: "MIT 许可证 — 宽松免费开源",
-  },
-  zero: {
-    label: "CC0",
-    tooltipEn: "Creative Commons Zero — Public Domain (No Attribution Required)",
-    tooltipZh: "CC0 公共领域 — 可免费用于任何商业或个人用途",
-  },
-  cc: {
-    label: "CC",
-    tooltipEn: "Creative Commons License",
-    tooltipZh: "知识共享 (Creative Commons) 许可证",
-  },
-  by: {
-    label: "CC-BY",
-    tooltipEn: "Creative Commons Attribution — Free to use with credit",
-    tooltipZh: "CC-BY 署名许可 — 署名即可免费使用",
-  },
-  nc: {
-    label: "CC-NC",
-    tooltipEn: "Creative Commons Non-Commercial",
-    tooltipZh: "CC-NC 非商业性使用许可",
-  },
-};
-
-const MEDIA_TYPE_INFO: Record<
-  NonNullable<DirectoryItem["mediaType"]>,
-  { labelEn: string; labelZh: string }
-> = {
-  video: { labelEn: "▷ Video", labelZh: "▷ 视频" },
-  playlist: { labelEn: "☰ Playlist", labelZh: "☰ 播放列表" },
-  channel: { labelEn: "☷ Channel", labelZh: "☷ 频道" },
-  doc: { labelEn: "🧾 Docs", labelZh: "🧾 文档" },
-  course: { labelEn: "📦 Course", labelZh: "📦 课程" },
-};
 
 interface DirectoryCardProps {
   item: DirectoryItem;
   lang: Locale;
+  localeBundle: LocaleBundle | null;
   isStarred: boolean;
   activeCategory?: string;
   onToggleStar: (id: string) => void;
@@ -174,6 +116,7 @@ interface DirectoryCardProps {
 export const DirectoryCard = React.memo(function DirectoryCard({
   item,
   lang,
+  localeBundle,
   isStarred,
   activeCategory,
   onToggleStar,
@@ -182,13 +125,12 @@ export const DirectoryCard = React.memo(function DirectoryCard({
 }: DirectoryCardProps) {
   const [avatarError, setAvatarError] = React.useState(false);
   const [previewError, setPreviewError] = React.useState(false);
+  const copy = getCopy(lang);
 
-  const title = item.title[lang] || item.title.en;
-  const description = item.description[lang] || item.description.en;
-  const categoryName = item.categoryTitle[lang] || item.categoryTitle.en;
-  const subgroupName = item.subgroup
-    ? item.subgroup[lang] || item.subgroup.en
-    : null;
+  const title = getItemTitle(item, localeBundle);
+  const description = getItemDescription(item, localeBundle);
+  const categoryName = getItemCategoryTitle(item, localeBundle);
+  const subgroupName = getItemSubgroupTitle(item, localeBundle);
   const isCategoryAlreadyActive =
     Boolean(activeCategory) &&
     activeCategory !== "all" &&
@@ -212,10 +154,11 @@ export const DirectoryCard = React.memo(function DirectoryCard({
     item.secondaryLinks.find((l) => l.url.includes("extensions.blender.org"))
       ?.url ??
     (item.url?.includes("extensions.blender.org") ? item.url : null);
-  const mediaInfo = item.mediaType ? MEDIA_TYPE_INFO[item.mediaType] : null;
+  const mediaLabel = item.mediaType ? copy.mediaLabels[item.mediaType] : null;
   const showAvatar = Boolean(item.avatarUrl) && !avatarError;
   const showPreview = Boolean(item.previewImageUrl) && !previewError;
   const updatedInfo = formatUpdatedInfo(item.githubPushedAt, lang);
+  const addedLabel = item.addedAt ? formatAddedDate(item.addedAt, lang) : null;
 
   return (
     <Card
@@ -267,9 +210,8 @@ export const DirectoryCard = React.memo(function DirectoryCard({
           </div>
         </div>
 
-        {/* Action bar: Blender Extensions + GitHub + Bookmark + Direct External Link */}
+        {/* Action bar */}
         <CardAction onClick={(e) => e.stopPropagation()}>
-          {/* Blender Extensions Platform (rendered only when available) */}
           {extensionLink && (
             <Tooltip>
               <TooltipTrigger asChild>
@@ -283,30 +225,17 @@ export const DirectoryCard = React.memo(function DirectoryCard({
                     href={extensionLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    title={
-                      lang === "zh"
-                        ? "Blender 官方扩展平台 (extensions.blender.org)"
-                        : "Official Blender Extension (extensions.blender.org)"
-                    }
-                    aria-label={
-                      lang === "zh"
-                        ? "在 Blender 官方扩展平台打开"
-                        : "Open on Blender Extensions Platform"
-                    }
+                    title={copy.extTooltip}
+                    aria-label={copy.extAria}
                   >
                     <Blocks className="size-3.5" />
                   </a>
                 </Button>
               </TooltipTrigger>
-              <TooltipContent>
-                {lang === "zh"
-                  ? "Blender 官方扩展平台 (extensions.blender.org)"
-                  : "Official Blender Extension (extensions.blender.org)"}
-              </TooltipContent>
+              <TooltipContent>{copy.extTooltip}</TooltipContent>
             </Tooltip>
           )}
 
-          {/* GitHub Repository (rendered only when available) */}
           {githubUrl && (
             <Tooltip>
               <TooltipTrigger asChild>
@@ -338,7 +267,6 @@ export const DirectoryCard = React.memo(function DirectoryCard({
             </Tooltip>
           )}
 
-          {/* Bookmark / Save */}
           <Tooltip>
             <TooltipTrigger asChild>
               <Button
@@ -347,24 +275,8 @@ export const DirectoryCard = React.memo(function DirectoryCard({
                 size="icon-sm"
                 onClick={() => onToggleStar(item.id)}
                 aria-pressed={isStarred}
-                title={
-                  isStarred
-                    ? lang === "zh"
-                      ? "已收藏（点击移除）"
-                      : "Saved in Stack (click to remove)"
-                    : lang === "zh"
-                      ? "保存到收藏夹"
-                      : "Save to Stack"
-                }
-                aria-label={
-                  isStarred
-                    ? lang === "zh"
-                      ? "取消收藏"
-                      : "Remove from Saved"
-                    : lang === "zh"
-                      ? "加入收藏夹"
-                      : "Save to Stack"
-                }
+                title={isStarred ? copy.savedInStack : copy.saveToStack}
+                aria-label={isStarred ? copy.removeFromSaved : copy.saveToStack}
                 className={cn(
                   "text-foreground/75 hover:text-foreground",
                   isStarred && "text-foreground"
@@ -376,17 +288,10 @@ export const DirectoryCard = React.memo(function DirectoryCard({
               </Button>
             </TooltipTrigger>
             <TooltipContent>
-              {isStarred
-                ? lang === "zh"
-                  ? "已收藏（点击移除）"
-                  : "Saved in Stack (click to remove)"
-                : lang === "zh"
-                  ? "保存到收藏夹"
-                  : "Save to Stack"}
+              {isStarred ? copy.savedInStack : copy.saveToStack}
             </TooltipContent>
           </Tooltip>
 
-          {/* Direct External Link (distinct from card detail click) */}
           <Tooltip>
             <TooltipTrigger asChild>
               <Button
@@ -399,29 +304,18 @@ export const DirectoryCard = React.memo(function DirectoryCard({
                   href={item.url ?? "#"}
                   target="_blank"
                   rel="noopener noreferrer"
-                  title={
-                    lang === "zh"
-                      ? `直接访问 ${title} (↗)`
-                      : `Open ${title} website directly (↗)`
-                  }
-                  aria-label={
-                    lang === "zh"
-                      ? `在新标签页打开 ${title}`
-                      : `Open ${title} website in new tab`
-                  }
+                  title={copy.openWebsiteFor(title)}
+                  aria-label={copy.openWebsiteAria(title)}
                 >
                   <ArrowUpRight className="size-4" />
                 </a>
               </Button>
             </TooltipTrigger>
-            <TooltipContent>
-              {lang === "zh" ? "访问网站 (↗)" : "Open website (↗)"}
-            </TooltipContent>
+            <TooltipContent>{copy.openWebsiteShort}</TooltipContent>
           </Tooltip>
         </CardAction>
       </CardHeader>
 
-      {/* Optional Thumbnail Preview + Description */}
       <CardContent className="space-y-2.5">
         {showPreview && (
           <div className="relative h-32 w-full overflow-hidden rounded-lg border border-border/60 bg-muted/35">
@@ -440,9 +334,7 @@ export const DirectoryCard = React.memo(function DirectoryCard({
         </CardDescription>
       </CardContent>
 
-      {/* Two-row Footer: Row 1 = Clickable Category Tag, Row 2 = Trust & Metadata Badges */}
       <CardFooter>
-        {/* Row 1: Interactive Category & Subgroup Pill */}
         <div className="w-full min-w-0">
           <Badge
             asChild={Boolean(onSelectCategory)}
@@ -478,47 +370,34 @@ export const DirectoryCard = React.memo(function DirectoryCard({
           </Badge>
         </div>
 
-        {/* Row 2: Metadata & Trust Badges */}
         <div className="flex items-center justify-between gap-1.5 flex-wrap w-full">
           <div className="flex items-center gap-1.5 flex-wrap">
             {item.isNew && (
               <Badge
                 variant="outline"
-                title={
-                  item.addedAt
-                    ? lang === "zh"
-                      ? `收录于 ${formatAddedDate(item.addedAt, lang)}`
-                      : `Added to directory on ${formatAddedDate(item.addedAt, lang)}`
-                    : undefined
-                }
+                title={addedLabel ? copy.addedOn(addedLabel) : undefined}
                 className="text-[11px] px-1.5 py-0 font-medium border-violet-500/35 bg-violet-500/10 text-violet-600 dark:text-violet-400 cursor-help"
               >
-                {lang === "zh" ? "✨ 新增" : "✨ New"}
+                {copy.newBadge}
               </Badge>
             )}
 
-            {mediaInfo && (
+            {mediaLabel && (
               <Badge
                 variant="outline"
                 className="text-[11px] px-1.5 py-0 font-normal border-sky-500/30 bg-sky-500/10 text-sky-600 dark:text-sky-400"
               >
-                {lang === "zh" ? mediaInfo.labelZh : mediaInfo.labelEn}
+                {mediaLabel}
               </Badge>
             )}
 
             {item.licenses.map((lic) => {
-              const info = LICENSE_INFO[lic];
+              const info = copy.licenseShort[lic];
               return (
                 <Badge
                   key={lic}
                   variant="outline"
-                  title={
-                    info
-                      ? lang === "zh"
-                        ? info.tooltipZh
-                        : info.tooltipEn
-                      : lic.toUpperCase()
-                  }
+                  title={info ? info.tooltip : lic.toUpperCase()}
                   className="text-[11px] px-1.5 py-0 font-medium border-emerald-500/30 bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 cursor-help"
                 >
                   {info ? info.label : lic.toUpperCase()}
@@ -526,7 +405,6 @@ export const DirectoryCard = React.memo(function DirectoryCard({
               );
             })}
 
-            {/* GitHub Stars & Last Updated Trust Signal */}
             {item.githubStars !== null && githubUrl && (
               <Badge
                 asChild
@@ -538,19 +416,7 @@ export const DirectoryCard = React.memo(function DirectoryCard({
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={(e) => e.stopPropagation()}
-                  title={
-                    lang === "zh"
-                      ? `GitHub: ${item.githubStars.toLocaleString()} 星${
-                          updatedInfo
-                            ? ` · 最近更新：${updatedInfo.monthYear} (${updatedInfo.relativeLabel}${updatedInfo.isStale ? "，较久未更新" : ""})`
-                            : ""
-                        }`
-                      : `${item.githubStars.toLocaleString()} GitHub stars${
-                          updatedInfo
-                            ? ` · Last updated ${updatedInfo.monthYear} (${updatedInfo.relativeLabel}${updatedInfo.isStale ? " — inactive for 18+ months" : ""})`
-                            : ""
-                        }`
-                  }
+                  title={copy.githubStarsTooltip(item.githubStars, updatedInfo)}
                 >
                   <Star className="size-2.5 fill-amber-400 text-amber-400 shrink-0" />
                   <span>{formatCompactStars(item.githubStars)}</span>
@@ -571,15 +437,7 @@ export const DirectoryCard = React.memo(function DirectoryCard({
 
           <Badge
             variant="outline"
-            title={
-              item.isPaid
-                ? lang === "zh"
-                  ? "商业付费产品"
-                  : "Paid / Commercial product"
-                : lang === "zh"
-                  ? "免费使用"
-                  : "Free to use"
-            }
+            title={item.isPaid ? copy.paidTooltip : copy.freeTooltip}
             className={cn(
               "text-[11px] px-1.5 py-0 cursor-help ml-auto font-normal",
               item.isPaid
@@ -587,13 +445,7 @@ export const DirectoryCard = React.memo(function DirectoryCard({
                 : "text-foreground/75"
             )}
           >
-            {item.isPaid
-              ? lang === "zh"
-                ? "付费"
-                : "Paid"
-              : lang === "zh"
-                ? "免费"
-                : "Free"}
+            {item.isPaid ? copy.paidBadge : copy.freeBadge}
           </Badge>
         </div>
       </CardFooter>

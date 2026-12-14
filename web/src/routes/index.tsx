@@ -3,6 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import {
   ArrowUpDown,
   Bookmark,
+  Globe,
   RotateCcw,
   Rss,
   Search,
@@ -11,30 +12,28 @@ import {
 } from "lucide-react";
 import {
   DIRECTORY_DATA,
+  getCategoryTitle,
+  getSectionTitle,
+  getSubgroupTitle,
   REPO_STARS,
   type DirectoryItem,
   type DirectorySectionId,
   type DirectorySortId,
   type Locale,
 } from "@/lib/catalog";
+import {
+  getCachedLocaleBundle,
+  getCopy,
+  isSupportedLocale,
+  loadLocaleBundle,
+  LOCALE_META,
+  resolveLocale,
+  SUPPORTED_LOCALES,
+} from "@/lib/i18n";
 import { buildDirectorySeo, filterDirectoryItems } from "@/lib/seo";
 import { DirectoryCard } from "@/components/directory-card";
 import { ScrollablePillBar } from "@/components/scrollable-pill-bar";
 import { ThemeToggle } from "@/components/theme-toggle";
-
-const ItemDetailDialog = React.lazy(() =>
-  import("@/components/item-detail-dialog").then((m) => ({
-    default: m.ItemDetailDialog,
-  }))
-);
-const StackDialog = React.lazy(() =>
-  import("@/components/stack-dialog").then((m) => ({
-    default: m.StackDialog,
-  }))
-);
-
-const INITIAL_VISIBLE_COUNT = 36;
-const VISIBLE_INCREMENT = 36;
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -52,6 +51,20 @@ import {
   TooltipProvider,
   TooltipTrigger,
 } from "@/components/ui/tooltip";
+
+const ItemDetailDialog = React.lazy(() =>
+  import("@/components/item-detail-dialog").then((m) => ({
+    default: m.ItemDetailDialog,
+  }))
+);
+const StackDialog = React.lazy(() =>
+  import("@/components/stack-dialog").then((m) => ({
+    default: m.StackDialog,
+  }))
+);
+
+const INITIAL_VISIBLE_COUNT = 36;
+const VISIBLE_INCREMENT = 36;
 
 export interface DirectorySearchParams {
   section?: "all" | DirectorySectionId;
@@ -130,7 +143,10 @@ export const Route = createFileRoute("/")({
       search.sort === "extensions"
         ? search.sort
         : undefined;
-    const lang = search.lang === "zh" ? "zh" : undefined;
+    const lang =
+      isSupportedLocale(search.lang) && search.lang !== "en"
+        ? search.lang
+        : undefined;
 
     return {
       section,
@@ -145,8 +161,15 @@ export const Route = createFileRoute("/")({
       lang,
     };
   },
-  head: ({ match }) => {
-    const seo = buildDirectorySeo(match.search);
+  loaderDeps: ({ search }) => ({ lang: search.lang }),
+  loader: async ({ deps }) => {
+    const localeBundle = await loadLocaleBundle(resolveLocale(deps.lang));
+    return { localeBundle };
+  },
+  head: ({ match, loaderData }) => {
+    const lang = resolveLocale(match.search.lang);
+    const bundle = loaderData?.localeBundle ?? getCachedLocaleBundle(lang);
+    const seo = buildDirectorySeo(match.search, bundle);
     return {
       meta: [
         { title: seo.title },
@@ -155,19 +178,23 @@ export const Route = createFileRoute("/")({
         { property: "og:title", content: seo.title },
         { property: "og:description", content: seo.description },
         { property: "og:url", content: seo.canonicalUrl },
-        {
-          property: "og:locale",
-          content: seo.lang === "zh" ? "zh_CN" : "en_US",
-        },
+        { property: "og:locale", content: seo.ogLocale },
         { name: "twitter:title", content: seo.title },
         { name: "twitter:description", content: seo.description },
         { "script:ld+json": seo.jsonLd },
       ],
       links: [
         { rel: "canonical", href: seo.canonicalUrl },
-        { rel: "alternate", hrefLang: "en", href: seo.enAlternateUrl },
-        { rel: "alternate", hrefLang: "zh", href: seo.zhAlternateUrl },
-        { rel: "alternate", hrefLang: "x-default", href: seo.enAlternateUrl },
+        ...seo.alternateUrls.map((alt) => ({
+          rel: "alternate",
+          hrefLang: alt.hrefLang,
+          href: alt.href,
+        })),
+        {
+          rel: "alternate",
+          hrefLang: "x-default",
+          href: seo.defaultAlternateUrl,
+        },
       ],
     };
   },
@@ -177,6 +204,7 @@ export const Route = createFileRoute("/")({
 function DirectoryPage() {
   const search = Route.useSearch();
   const navigate = Route.useNavigate();
+  const { localeBundle } = Route.useLoaderData();
 
   const activeSection = search.section ?? "all";
   const activeCategory = search.category ?? "all";
@@ -186,7 +214,8 @@ function DirectoryPage() {
   const activeLicense = search.license ?? "all";
   const activeRecent = Boolean(search.recent);
   const activeSort: DirectorySortId = search.sort ?? "added";
-  const lang: Locale = search.lang ?? "en";
+  const lang: Locale = resolveLocale(search.lang);
+  const copy = getCopy(lang);
   const query = search.q ?? "";
 
   const [searchInput, setSearchInput] = React.useState(query);
@@ -217,7 +246,7 @@ function DirectoryPage() {
     };
   }, []);
 
-  // Saved / bookmarked items in localStorage
+  // Saved / bookmarked items in localStorage (migrates legacy `L123-slug` IDs)
   const [starredIds, setStarredIds] = React.useState<string[]>([]);
 
   React.useEffect(() => {
@@ -225,7 +254,20 @@ function DirectoryPage() {
       const raw = localStorage.getItem("awesome-blender-stack");
       if (raw) {
         const parsed = JSON.parse(raw);
-        if (Array.isArray(parsed)) setStarredIds(parsed);
+        if (Array.isArray(parsed)) {
+          const validIds = new Set(DIRECTORY_DATA.items.map((i) => i.id));
+          const normalized = Array.from(
+            new Set(
+              parsed
+                .filter((x): x is string => typeof x === "string")
+                .map((id) =>
+                  validIds.has(id) ? id : id.replace(/^L\d+-/, "")
+                )
+                .filter((id) => validIds.has(id))
+            )
+          );
+          setStarredIds(normalized);
+        }
       }
     } catch {}
   }, []);
@@ -264,7 +306,6 @@ function DirectoryPage() {
     });
   }, []);
 
-  // Ensure lazy-loaded ItemDetailDialog opens once mounted
   React.useEffect(() => {
     if (detailItem) {
       openDetailModalIfReady();
@@ -312,7 +353,6 @@ function DirectoryPage() {
     }
   }, []);
 
-  // Open detail dialog automatically when URL has a matching #slug hash
   React.useEffect(() => {
     const syncFromHash = () => {
       const rawHash = decodeURIComponent(
@@ -341,7 +381,6 @@ function DirectoryPage() {
     return () => window.removeEventListener("hashchange", syncFromHash);
   }, [openDetailModalIfReady]);
 
-  // Keyboard shortcut `/` or `Cmd/Ctrl + K` to focus search
   React.useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (
@@ -387,7 +426,10 @@ function DirectoryPage() {
             recent: next.recent ? true : undefined,
             sort:
               next.sort && next.sort !== "added" ? next.sort : undefined,
-            lang: next.lang === "zh" ? "zh" : undefined,
+            lang:
+              isSupportedLocale(next.lang) && next.lang !== "en"
+                ? next.lang
+                : undefined,
           };
         },
         replace: true,
@@ -442,7 +484,8 @@ function DirectoryPage() {
           q: deferredSearchInput,
           lang,
         },
-        deferredSearchInput
+        deferredSearchInput,
+        localeBundle
       ),
     [
       activeSection,
@@ -455,10 +498,10 @@ function DirectoryPage() {
       activeSort,
       deferredSearchInput,
       lang,
+      localeBundle,
     ]
   );
 
-  // Reset rendered card batch when filters/search/sort change
   React.useEffect(() => {
     setVisibleCount(INITIAL_VISIBLE_COUNT);
   }, [
@@ -479,7 +522,6 @@ function DirectoryPage() {
   );
   const hasMoreItems = visibleCount < filteredItems.length;
 
-  // Progressively load next batch of cards as user scrolls near bottom
   React.useEffect(() => {
     const sentinel = loadMoreSentinelRef.current;
     if (!sentinel || !hasMoreItems) return;
@@ -516,18 +558,21 @@ function DirectoryPage() {
 
   const seo = React.useMemo(
     () =>
-      buildDirectorySeo({
-        section: activeSection,
-        category: activeCategory,
-        subgroup: activeSubgroup,
-        price: activePrice,
-        platform: activePlatform,
-        license: activeLicense,
-        recent: activeRecent,
-        sort: activeSort,
-        q: deferredSearchInput,
-        lang,
-      }),
+      buildDirectorySeo(
+        {
+          section: activeSection,
+          category: activeCategory,
+          subgroup: activeSubgroup,
+          price: activePrice,
+          platform: activePlatform,
+          license: activeLicense,
+          recent: activeRecent,
+          sort: activeSort,
+          q: deferredSearchInput,
+          lang,
+        },
+        localeBundle
+      ),
     [
       activeSection,
       activeCategory,
@@ -539,6 +584,7 @@ function DirectoryPage() {
       activeSort,
       deferredSearchInput,
       lang,
+      localeBundle,
     ]
   );
 
@@ -572,10 +618,12 @@ function DirectoryPage() {
     });
   };
 
+  const countLabel = copy.showingCount(filteredItems.length);
+
   return (
     <TooltipProvider delayDuration={0}>
       <div className="min-h-screen w-full flex flex-col items-center overflow-x-clip">
-        {/* Sticky Minimal Navbar (Centered) */}
+        {/* Sticky Minimal Navbar */}
         <header className="sticky top-0 z-30 w-full border-b border-border bg-background/90 backdrop-blur-md">
           <div className="mx-auto flex h-16 sm:h-18 w-full max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
             {/* Brand */}
@@ -612,7 +660,7 @@ function DirectoryPage() {
               >
                 <TabsList className="h-8 p-0.5">
                   <TabsTrigger value="all" className="px-2.5 gap-1">
-                    <span>{lang === "zh" ? "全部" : "All"}</span>
+                    <span>{copy.all}</span>
                     <span className="rounded bg-foreground/10 px-1 py-0.2 text-[10px] font-semibold text-foreground/85 tabular-nums">
                       {DIRECTORY_DATA.totalCount}
                     </span>
@@ -623,7 +671,7 @@ function DirectoryPage() {
                       value={sec.id}
                       className="px-2.5 gap-1"
                     >
-                      <span>{sec.title[lang] || sec.title.en}</span>
+                      <span>{getSectionTitle(sec, localeBundle)}</span>
                       <span className="rounded bg-foreground/10 px-1 py-0.2 text-[10px] font-semibold text-foreground/85 tabular-nums">
                         {sec.itemCount}
                       </span>
@@ -635,35 +683,30 @@ function DirectoryPage() {
 
             {/* Right Actions */}
             <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-              {/* Language Switcher */}
-              <div
-                className="inline-flex h-8 items-center rounded-md border border-input bg-background p-0.5 text-xs"
-                role="group"
-                aria-label="Language"
+              {/* Language Switcher Dropdown */}
+              <Select
+                value={lang}
+                onValueChange={(val) => {
+                  if (isSupportedLocale(val)) {
+                    updateSearch({ lang: val });
+                  }
+                }}
               >
-                <button
-                  type="button"
-                  onClick={() => updateSearch({ lang: "en" })}
-                  className={`px-2 py-1 rounded-xs font-medium transition-colors cursor-pointer ${
-                    lang === "en"
-                      ? "bg-secondary text-secondary-foreground"
-                      : "text-foreground/75 hover:text-foreground"
-                  }`}
+                <SelectTrigger
+                  aria-label={copy.languageAria}
+                  className="h-8 px-2.5 gap-1.5 text-xs font-medium bg-background"
                 >
-                  EN
-                </button>
-                <button
-                  type="button"
-                  onClick={() => updateSearch({ lang: "zh" })}
-                  className={`px-2 py-1 rounded-xs font-medium transition-colors cursor-pointer ${
-                    lang === "zh"
-                      ? "bg-secondary text-secondary-foreground"
-                      : "text-foreground/75 hover:text-foreground"
-                  }`}
-                >
-                  中文
-                </button>
-              </div>
+                  <Globe className="size-3.5 text-muted-foreground shrink-0" />
+                  <SelectValue>{LOCALE_META[lang].shortLabel}</SelectValue>
+                </SelectTrigger>
+                <SelectContent align="end">
+                  {SUPPORTED_LOCALES.map((loc) => (
+                    <SelectItem key={loc} value={loc}>
+                      {LOCALE_META[loc].nativeLabel}
+                    </SelectItem>
+                  ))}
+                </SelectContent>
+              </Select>
 
               {/* Saved Stack Button */}
               <Tooltip>
@@ -677,7 +720,7 @@ function DirectoryPage() {
                   >
                     <Bookmark className="size-3.5" />
                     <span className="hidden sm:inline xl:hidden 2xl:inline">
-                      {lang === "zh" ? "收藏夹" : "Saved"}
+                      {copy.saved}
                     </span>
                     <Badge
                       variant="secondary"
@@ -687,11 +730,7 @@ function DirectoryPage() {
                     </Badge>
                   </Button>
                 </TooltipTrigger>
-                <TooltipContent>
-                  {lang === "zh"
-                    ? "查看并导出已收藏的插件与资源"
-                    : "View and export your bookmarked items"}
-                </TooltipContent>
+                <TooltipContent>{copy.savedTooltip}</TooltipContent>
               </Tooltip>
 
               {/* RSS Feed Link */}
@@ -708,11 +747,7 @@ function DirectoryPage() {
                     </a>
                   </Button>
                 </TooltipTrigger>
-                <TooltipContent>
-                  {lang === "zh"
-                    ? "RSS 订阅（最新收录资源）"
-                    : "RSS Feed — Subscribe to new additions"}
-                </TooltipContent>
+                <TooltipContent>{copy.rssTooltip}</TooltipContent>
               </Tooltip>
 
               {/* GitHub Repo Link */}
@@ -749,9 +784,7 @@ function DirectoryPage() {
                   </Button>
                 </TooltipTrigger>
                 <TooltipContent>
-                  {lang === "zh"
-                    ? `GitHub 仓库 (agmmnn/awesome-blender${REPO_STARS !== null ? ` · ★ ${REPO_STARS.toLocaleString()}` : ""})`
-                    : `GitHub Repository (agmmnn/awesome-blender${REPO_STARS !== null ? ` · ★ ${REPO_STARS.toLocaleString()}` : ""})`}
+                  {copy.githubTooltip(REPO_STARS)}
                 </TooltipContent>
               </Tooltip>
 
@@ -761,9 +794,8 @@ function DirectoryPage() {
           </div>
         </header>
 
-        {/* Main Directory Container (Centered with max-w-7xl and min-w-0) */}
+        {/* Main Directory Container */}
         <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6 lg:px-8 space-y-5 min-w-0">
-          {/* Semantic Directory Heading & Contextual Lead */}
           <div className="space-y-1">
             <h1 className="text-xl sm:text-2xl font-semibold tracking-tight text-foreground">
               {seo.heading}
@@ -787,11 +819,11 @@ function DirectoryPage() {
             >
               <TabsList className="w-full max-w-full overflow-x-auto no-scrollbar justify-start sm:justify-center">
                 <TabsTrigger value="all" className="shrink-0">
-                  {lang === "zh" ? "全部" : "All"}
+                  {copy.all}
                 </TabsTrigger>
                 {DIRECTORY_DATA.sections.map((sec) => (
                   <TabsTrigger key={sec.id} value={sec.id} className="shrink-0">
-                    {sec.title[lang] || sec.title.en}
+                    {getSectionTitle(sec, localeBundle)}
                   </TabsTrigger>
                 ))}
               </TabsList>
@@ -800,7 +832,6 @@ function DirectoryPage() {
 
           {/* Search & Faceted Filters Row */}
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between min-w-0">
-            {/* Search Input */}
             <div className="relative flex-1 max-w-xl min-w-0">
               <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
               <Input
@@ -817,11 +848,7 @@ function DirectoryPage() {
                     updateSearch({ q: val || undefined });
                   }, 200);
                 }}
-                placeholder={
-                  lang === "zh"
-                    ? "搜索插件、AI & MCP、3D 资产、独立工具或 GitHub 仓库..."
-                    : "Search add-ons, AI & MCP, 3D assets, standalone tools, or GitHub repos..."
-                }
+                placeholder={copy.searchPlaceholder}
                 className="pl-9 pr-14"
                 aria-label="Search directory"
               />
@@ -863,15 +890,9 @@ function DirectoryPage() {
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="all">
-                    {lang === "zh" ? "所有价格" : "All Pricing"}
-                  </SelectItem>
-                  <SelectItem value="free">
-                    {lang === "zh" ? "仅限免费" : "Free Only"}
-                  </SelectItem>
-                  <SelectItem value="paid">
-                    {lang === "zh" ? "付费商业" : "Paid"}
-                  </SelectItem>
+                  <SelectItem value="all">{copy.pricingAll}</SelectItem>
+                  <SelectItem value="free">{copy.pricingFree}</SelectItem>
+                  <SelectItem value="paid">{copy.pricingPaid}</SelectItem>
                 </SelectContent>
               </Select>
 
@@ -887,16 +908,13 @@ function DirectoryPage() {
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="all">
-                    {lang === "zh" ? "所有平台" : "All Sources"}
-                  </SelectItem>
+                  <SelectItem value="all">{copy.sourcesAll}</SelectItem>
                   <SelectItem value="extensions">
                     Blender Extensions ({DIRECTORY_DATA.extensionsCount})
                   </SelectItem>
                   <SelectItem value="github">GitHub</SelectItem>
                   <SelectItem value="open-source">
-                    {lang === "zh" ? "开源项目" : "Open Source"} (
-                    {DIRECTORY_DATA.openSourceCount})
+                    {copy.openSource} ({DIRECTORY_DATA.openSourceCount})
                   </SelectItem>
                   <SelectItem value="superhive">Superhive</SelectItem>
                   <SelectItem value="gumroad">Gumroad</SelectItem>
@@ -915,9 +933,7 @@ function DirectoryPage() {
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="all">
-                    {lang === "zh" ? "所有协议" : "All Licenses"}
-                  </SelectItem>
+                  <SelectItem value="all">{copy.licensesAll}</SelectItem>
                   <SelectItem value="gpl">GPL</SelectItem>
                   <SelectItem value="mit">MIT</SelectItem>
                   <SelectItem value="zero">CC0 (Public Domain)</SelectItem>
@@ -934,13 +950,13 @@ function DirectoryPage() {
                   className="text-foreground/80 hover:text-foreground h-9 px-2.5"
                 >
                   <RotateCcw className="size-3.5" />
-                  {lang === "zh" ? "重置" : "Reset"}
+                  {copy.reset}
                 </Button>
               )}
             </div>
           </div>
 
-          {/* Scrollable Category Pills Bar (with hidden scrollbar, fade edges, and arrow buttons) */}
+          {/* Scrollable Category Pills Bar */}
           <div className="space-y-2 min-w-0 w-full">
             <ScrollablePillBar ariaLabel="Categories">
               <Button
@@ -952,7 +968,7 @@ function DirectoryPage() {
                 }
                 className="rounded-full shrink-0"
               >
-                {lang === "zh" ? "全部类别" : "All Categories"}
+                {copy.allCategories}
               </Button>
 
               {visibleCategories.map((cat) => {
@@ -973,7 +989,7 @@ function DirectoryPage() {
                   >
                     <span>
                       {cat.emoji ? `${cat.emoji} ` : ""}
-                      {cat.title[lang] || cat.title.en}
+                      {getCategoryTitle(cat, localeBundle)}
                     </span>
                     <span
                       className={`text-[11px] font-semibold ${
@@ -989,7 +1005,6 @@ function DirectoryPage() {
               })}
             </ScrollablePillBar>
 
-            {/* Subgroup Pills Bar (shown when a category with subgroups is active) */}
             {selectedCategoryObj && selectedCategoryObj.subgroups.length > 0 && (
               <ScrollablePillBar ariaLabel="Subcategories" className="pt-0.5">
                 <span className="inline-flex items-center gap-1 text-xs font-medium text-foreground/80 pr-1 shrink-0">
@@ -997,9 +1012,7 @@ function DirectoryPage() {
                   {selectedCategoryObj.emoji
                     ? `${selectedCategoryObj.emoji} `
                     : ""}
-                  {selectedCategoryObj.title[lang] ||
-                    selectedCategoryObj.title.en}
-                  :
+                  {getCategoryTitle(selectedCategoryObj, localeBundle)}:
                 </span>
 
                 <Button
@@ -1009,7 +1022,7 @@ function DirectoryPage() {
                   onClick={() => updateSearch({ subgroup: undefined })}
                   className="h-6 px-2.5 text-xs rounded-md shrink-0"
                 >
-                  {lang === "zh" ? "全部" : "All"}
+                  {copy.all}
                 </Button>
 
                 {selectedCategoryObj.subgroups.map((sg) => {
@@ -1027,7 +1040,11 @@ function DirectoryPage() {
                       }
                       className="h-6 px-2.5 text-xs rounded-md shrink-0"
                     >
-                      {sg.title[lang] || sg.title.en}
+                      {getSubgroupTitle(
+                        selectedCategoryObj.id,
+                        sg,
+                        localeBundle
+                      )}
                     </Button>
                   );
                 })}
@@ -1035,30 +1052,17 @@ function DirectoryPage() {
             )}
           </div>
 
-          {/* High-Contrast Status Line with Removable Active Filter Chips & Sort Control */}
+          {/* Status Line with Removable Active Filter Chips & Sort Control */}
           <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-foreground/80">
             <div className="flex flex-wrap items-center gap-1.5 min-w-0">
               <span>
-                {lang === "zh" ? (
-                  <>
-                    显示{" "}
-                    <strong className="font-semibold text-foreground">
-                      {filteredItems.length}
-                    </strong>{" "}
-                    个项目
-                  </>
-                ) : (
-                  <>
-                    Showing{" "}
-                    <strong className="font-semibold text-foreground">
-                      {filteredItems.length}
-                    </strong>{" "}
-                    {filteredItems.length === 1 ? "item" : "items"}
-                  </>
-                )}
+                {countLabel.prefix}
+                <strong className="font-semibold text-foreground">
+                  {filteredItems.length}
+                </strong>
+                {countLabel.suffix}
               </span>
 
-              {/* Active Filter Removable Chips */}
               {selectedCategoryObj && (
                 <Badge
                   asChild
@@ -1078,8 +1082,7 @@ function DirectoryPage() {
                       {selectedCategoryObj.emoji
                         ? `${selectedCategoryObj.emoji} `
                         : ""}
-                      {selectedCategoryObj.title[lang] ||
-                        selectedCategoryObj.title.en}
+                      {getCategoryTitle(selectedCategoryObj, localeBundle)}
                     </span>
                     <X className="size-3" />
                   </button>
@@ -1103,7 +1106,13 @@ function DirectoryPage() {
                         type="button"
                         onClick={() => updateSearch({ subgroup: undefined })}
                       >
-                        <span>{sg.title[lang] || sg.title.en}</span>
+                        <span>
+                          {getSubgroupTitle(
+                            selectedCategoryObj.id,
+                            sg,
+                            localeBundle
+                          )}
+                        </span>
                         <X className="size-3" />
                       </button>
                     </Badge>
@@ -1121,13 +1130,7 @@ function DirectoryPage() {
                     onClick={() => updateSearch({ price: undefined })}
                   >
                     <span>
-                      {activePrice === "free"
-                        ? lang === "zh"
-                          ? "免费"
-                          : "Free Only"
-                        : lang === "zh"
-                          ? "付费"
-                          : "Paid"}
+                      {activePrice === "free" ? copy.chipFree : copy.chipPaid}
                     </span>
                     <X className="size-3" />
                   </button>
@@ -1160,7 +1163,7 @@ function DirectoryPage() {
                     type="button"
                     onClick={() => updateSearch({ recent: undefined })}
                   >
-                    <span>✨ {lang === "zh" ? "最近新增" : "New"}</span>
+                    <span>{copy.chipNew}</span>
                     <X className="size-3" />
                   </button>
                 </Badge>
@@ -1220,41 +1223,21 @@ function DirectoryPage() {
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent align="end">
-                  <SelectItem value="added">
-                    {lang === "zh"
-                      ? "最近新增优先"
-                      : "Sort: Recently Added"}
-                  </SelectItem>
-                  <SelectItem value="curated">
-                    {lang === "zh" ? "精选推荐排序" : "Sort: Curated"}
-                  </SelectItem>
-                  <SelectItem value="stars">
-                    {lang === "zh"
-                      ? "GitHub 星标最多"
-                      : "Sort: Most Stars"}
-                  </SelectItem>
-                  <SelectItem value="updated">
-                    {lang === "zh" ? "最近更新优先" : "Sort: Recently Updated"}
-                  </SelectItem>
+                  <SelectItem value="added">{copy.sortAdded}</SelectItem>
+                  <SelectItem value="curated">{copy.sortCurated}</SelectItem>
+                  <SelectItem value="stars">{copy.sortStars}</SelectItem>
+                  <SelectItem value="updated">{copy.sortUpdated}</SelectItem>
                   <SelectItem value="extensions">
-                    {lang === "zh"
-                      ? "官方扩展优先"
-                      : "Sort: Extensions First"}
+                    {copy.sortExtensions}
                   </SelectItem>
-                  <SelectItem value="free">
-                    {lang === "zh"
-                      ? "开源 / 免费优先"
-                      : "Sort: Open Source & Free"}
-                  </SelectItem>
-                  <SelectItem value="name">
-                    {lang === "zh" ? "名称 (A–Z)" : "Sort: Name (A–Z)"}
-                  </SelectItem>
+                  <SelectItem value="free">{copy.sortFree}</SelectItem>
+                  <SelectItem value="name">{copy.sortName}</SelectItem>
                 </SelectContent>
               </Select>
             </div>
           </div>
 
-          {/* Uniform Responsive 3-Column Card Grid (Progressive Render) */}
+          {/* 3-Column Card Grid */}
           {filteredItems.length > 0 ? (
             <>
               <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -1263,6 +1246,7 @@ function DirectoryPage() {
                     key={item.id}
                     item={item}
                     lang={lang}
+                    localeBundle={localeBundle}
                     isStarred={starredSet.has(item.id)}
                     activeCategory={activeCategory}
                     onToggleStar={toggleStar}
@@ -1287,9 +1271,7 @@ function DirectoryPage() {
                       )
                     }
                   >
-                    {lang === "zh"
-                      ? `加载更多 (${filteredItems.length - visibleItems.length} 项剩余)`
-                      : `Show more (${filteredItems.length - visibleItems.length} remaining)`}
+                    {copy.showMore(filteredItems.length - visibleItems.length)}
                   </Button>
                 </div>
               )}
@@ -1297,14 +1279,10 @@ function DirectoryPage() {
           ) : (
             <div className="flex flex-col items-center justify-center rounded-xl border border-dashed border-border py-20 text-center">
               <p className="text-sm font-medium text-foreground">
-                {lang === "zh"
-                  ? "未找到匹配的插件或资源"
-                  : "No matching items found"}
+                {copy.emptyTitle}
               </p>
               <p className="mt-1 text-xs text-muted-foreground max-w-sm">
-                {lang === "zh"
-                  ? "尝试清除筛选条件或使用其他关键词搜索。"
-                  : "Try adjusting your filters or searching with a broader keyword."}
+                {copy.emptySubtitle}
               </p>
               <Button
                 type="button"
@@ -1314,21 +1292,16 @@ function DirectoryPage() {
                 className="mt-4"
               >
                 <RotateCcw className="size-3.5" />
-                {lang === "zh" ? "重置所有筛选" : "Reset filters"}
+                {copy.resetAll}
               </Button>
             </div>
           )}
         </main>
 
-        {/* Minimal Footer (Centered) */}
+        {/* Minimal Footer */}
         <footer className="w-full border-t border-border py-6 text-xs text-foreground/75">
           <div className="mx-auto flex w-full max-w-7xl flex-col items-center justify-between gap-2 px-4 sm:flex-row sm:px-6 lg:px-8">
-            <p>
-              Awesome Blender Directory —{" "}
-              {lang === "zh"
-                ? "仅收录可下载、可直接使用的插件、资产与独立工具"
-                : "Curated downloadable add-ons, 3D assets, and standalone tools."}
-            </p>
+            <p>Awesome Blender Directory — {copy.footerTagline}</p>
             <div className="flex items-center gap-4">
               <a
                 href="https://github.com/agmmnn/awesome-blender"
@@ -1347,12 +1320,12 @@ function DirectoryPage() {
                 Blender Extensions
               </a>
               <a
-                href="https://github.com/agmmnn/awesome-blender/blob/master/RECENT.md"
+                href="https://github.com/agmmnn/awesome-blender/blob/master/docs/RECENT.md"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-foreground underline-offset-4 hover:underline"
               >
-                {lang === "zh" ? "最近新增" : "Recent"}
+                {copy.footerRecent}
               </a>
               <a
                 href="/feed.xml"
@@ -1381,6 +1354,7 @@ function DirectoryPage() {
               dialogRef={stackDialogRef}
               items={starredItems}
               lang={lang}
+              localeBundle={localeBundle}
               onRemoveItem={toggleStar}
               onClearAll={clearStars}
             />
@@ -1394,6 +1368,7 @@ function DirectoryPage() {
               dialogRef={detailDialogRef}
               item={detailItem}
               lang={lang}
+              localeBundle={localeBundle}
               isStarred={starredSet.has(detailItem.id)}
               currentIndex={detailIndex >= 0 ? detailIndex : undefined}
               totalCount={detailIndex >= 0 ? filteredItems.length : undefined}

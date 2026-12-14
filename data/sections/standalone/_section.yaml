@@ -1,0 +1,13 @@
+id: standalone
+emoji: 🖥️
+title: Standalone
+before: |-
+  <!-- Contributing Guidelines for Standalone:
+  -->
+categories:
+- 3d-tools
+- various-tools
+- photogrammetry
+- texture-material
+- terrain-gis-lidar
+- painting-audio-post-production

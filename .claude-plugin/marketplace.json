@@ -1,0 +1,14 @@
+{
+    "name": "awesome-blender",
+    "description": "Curated Blender add-ons, AI/MCP tools, assets and tutorials for AI agents: a remote MCP server and a pipeline-planning skill.",
+    "owner": {
+        "name": "agmmnn"
+    },
+    "plugins": [
+        {
+            "name": "awesome-blender",
+            "source": "./plugin",
+            "description": "Blender tool recommendations and pipeline planning from the curated Awesome Blender catalog (skill + remote MCP server)."
+        }
+    ]
+}

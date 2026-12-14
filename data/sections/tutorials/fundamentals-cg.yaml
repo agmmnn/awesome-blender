@@ -1,0 +1,52 @@
+id: fundamentals-cg
+emoji: 🧠
+title: Fundamentals & CG
+entries:
+- id: pixar-in-a-box
+  media: course
+  title: Pixar in a Box
+  url: https://www.khanacademy.org/humanities/hass-storytelling/storytelling-pixar-in-a-box
+  description: Pixar and Khan Academy have collaborated to create a series of learning tutorials demonstrating how math, science, and the arts power Pixar's filmmaking process.
+  tags:
+  - animation
+  - rendering
+  added: '2020-01-20'
+  fmt:
+    no_period: true
+- id: skilly-blender-fundamentals-curriculum
+  media: doc
+  title: Skilly Blender Fundamentals Curriculum
+  url: https://github.com/tryskilly/skilly/tree/main/skills/blender-fundamentals
+  description: Open-source markdown curriculum sourced from the official Blender Manual covering Object vs Edit mode, viewport navigation, Properties Editor, core modifiers, materials, lighting, and rendering.
+  tags:
+  - modeling
+  - rendering
+  - workflow
+  added: '2026-10-31'
+  fmt:
+    no_period: true
+- id: computer-graphics-from-scratch
+  media: doc
+  title: Computer Graphics from scratch
+  url: https://gabrielgambetta.com/computer-graphics-from-scratch/00-introduction.html
+  description: Teaches how raytracing and rasterization work from first principles without relying on OpenGL or DirectX.
+  repo: https://github.com/ggambetta/computer-graphics-from-scratch
+  tags:
+  - rendering
+  added: '2020-01-20'
+  fmt:
+    no_period: true
+- id: tinyraytracer
+  title: tinyraytracer
+  url: https://github.com/ssloy/tinyraytracer/wiki
+  description: Understandable raytracing implementation in 256 lines of bare C++.
+  tags:
+  - rendering
+  added: '2020-01-20'
+- id: tinyrenderer
+  title: tinyrenderer
+  url: https://github.com/ssloy/tinyrenderer/wiki
+  description: How OpenGL works under the hood via software rendering in 500 lines of C++.
+  tags:
+  - rendering
+  added: '2020-01-20'

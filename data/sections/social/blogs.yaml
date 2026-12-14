@@ -1,0 +1,55 @@
+id: blogs
+emoji: 💻
+title: Blogs
+entries:
+- id: blender-developers-blog
+  title: Blender Developers Blog
+  url: https://code.blender.org/
+  description: Official engineering blog covering core Blender architecture, release roadmaps, Geometry Nodes, EEVEE, and Cycles development.
+  tags:
+  - workflow
+  added: '2020-01-20'
+- id: blender-studio-blog
+  title: Blender Studio Blog
+  url: https://studio.blender.org/blog/
+  description: Production logs, open-movie behind-the-scenes breakdowns, and pipeline notes from the Blender Studio team.
+  tags:
+  - workflow
+  added: '2026-11-18'
+- id: 80-level-blender
+  title: 80 Level — Blender
+  url: https://80.lv/articles/blender
+  description: Industry interviews and step-by-step environment, shader, and Geometry Nodes breakdowns by 3D artists using Blender.
+  tags:
+  - modeling
+  - procedural
+  added: '2026-11-18'
+- id: creative-shrimp
+  title: Creative Shrimp
+  url: https://www.creativeshrimp.com/
+  description: High-quality CG articles, digital art breakdowns, and lighting tutorials by Gleb Alexandrov and Aidy Burrows.
+  tags:
+  - lighting
+  - rendering
+  added: '2020-01-20'
+- id: interplanety
+  title: Interplanety
+  url: https://b3d.interplanety.org/en/
+  description: Frequently updated technical articles, `bpy` Python scripting notes, and node workflow guides.
+  tags:
+  - scripting
+  added: '2020-03-27'
+- id: blender-3d-architect
+  title: Blender 3D Architect
+  url: https://www.blender3darchitect.com/
+  description: News, tutorials, and training focused on architectural visualization and open-source AEC tools in Blender.
+  tags:
+  - architecture
+  added: '2020-01-20'
+- id: blenderaddonsorg
+  title: BlenderAddons.org
+  url: https://blender-addons.org/
+  description: Curated blog and directory of free and paid Blender add-ons organized by category and tag.
+  tags:
+  - workflow
+  added: '2020-01-20'

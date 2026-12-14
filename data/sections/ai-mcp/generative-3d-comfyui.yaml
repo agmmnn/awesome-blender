@@ -1,0 +1,260 @@
+id: generative-3d-comfyui
+emoji: 🎨
+title: Generative 3D & ComfyUI
+entries:
+- id: comfyui-blenderai-node
+  title: ComfyUI-BlenderAI-node
+  url: https://github.com/AIGODLIKE/ComfyUI-BlenderAI-node
+  description: Popular node-based ComfyUI integration inside Blender for AI model generation, texture enhancement, and AI-assisted rendering.
+  license: gpl
+  install: github-release
+  blender:
+    min: '3.0'
+  tags:
+  - texturing
+  - rendering
+  - live-link
+  - ai-generation
+  added: '2026-11-18'
+- id: blenderaistudio
+  title: BlenderAIStudio
+  url: https://github.com/AIGODLIKE/BlenderAIStudio
+  description: Next-generation AI workflow studio add-on for Blender built on the Addon UI-Forge framework by AIGODLIKE.
+  license: gpl
+  install: github-release
+  blender:
+    min: '4.0'
+  tags:
+  - texturing
+  - workflow
+  - ai-generation
+  added: '2026-11-18'
+- id: comfyui-blender
+  title: ComfyUI-Blender
+  url: https://github.com/alexisrolland/ComfyUI-Blender
+  description: Blender add-on to run ComfyUI workflows directly inside Blender for AI texture, image, and 3D asset generation.
+  license: gpl
+  install: github-release
+  blender:
+    min: '5.0'
+  tags:
+  - texturing
+  - live-link
+  - ai-generation
+  - image-to-3d
+  added: '2026-11-01'
+- id: scenario-for-blender
+  title: Scenario for Blender
+  url: https://github.com/scenario-labs/blender-plugin
+  description: AI image, video, 3D, and PBR material generation in the viewport, plus a local MCP server for agents.
+  license: gpl
+  install: extensions
+  blender:
+    min: '5.0'
+  tags:
+  - materials
+  - ai-generation
+  - image-to-3d
+  - mcp-server
+  agent:
+    mcp: true
+  added: '2026-11-01'
+- id: falai-for-blender
+  title: fal.ai for Blender
+  url: https://github.com/fal-ai/fal-blender-extension
+  description: Official Blender 4.2+ extension from fal.ai integrating Text/Image-to-3D (Meshy, Hunyuan3D, Tripo, Rodin), PBR material synthesis, AI rendering, video, and audio workflows into the 3D Viewport and VSE (requires fal.ai API key).
+  license: gpl
+  install: github-release
+  blender:
+    min: '4.2'
+  tags:
+  - materials
+  - ai-generation
+  - text-to-3d
+  - image-to-3d
+  added: '2026-11-18'
+- id: unirig
+  title: UniRig
+  url: https://github.com/VAST-AI-Research/UniRig
+  description: Universal AI automatic skeletal rigging and skinning framework (SIGGRAPH 2025) by Tsinghua & VAST with Blender workflow and VRM add-on integration.
+  license: mit
+  install: other
+  tags:
+  - character-creation
+  - rigging
+  - ai-generation
+  agent:
+    cli: true
+  added: '2026-11-18'
+- id: tripo-3d-for-blender
+  title: Tripo 3D for Blender
+  url: https://github.com/Tripo-Developer/tripo-3d-for-blender
+  description: Official open-source Blender extension for Tripo AI enabling Text/Image-to-3D generation and textured, rig-ready asset imports inside the viewport sidebar.
+  license: mit
+  install: github-release
+  blender:
+    min: '3.0'
+  tags:
+  - ai-generation
+  - text-to-3d
+  - image-to-3d
+  added: '2026-11-18'
+- id: meshy-for-blender
+  title: Meshy for Blender
+  url: https://docs.meshy.ai/en/webapp/plugins/blender/introduction
+  paid: true
+  description: Official local bridge plugin from Meshy AI for sending static or rigged/animated 3D assets directly into Blender alongside mesh cleanup and 3D-print tools.
+  install: zip
+  blender:
+    min: '4.2'
+  tags:
+  - import-export
+  - live-link
+  - 3d-printing
+  - ai-generation
+  added: '2026-11-18'
+- id: trellisblender
+  title: trellis_blender
+  url: https://github.com/FishWoWater/trellis_blender
+  description: Blender sidebar integration for Microsoft's [TRELLIS](https://github.com/microsoft/TRELLIS) and [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) models supporting local Text-to-3D and Image-to-3D generation.
+  install: zip
+  blender:
+    min: '3.6'
+  tags:
+  - ai-generation
+  - text-to-3d
+  - image-to-3d
+  - mcp-server
+  agent:
+    mcp: true
+  added: '2026-11-18'
+- id: hunyuan3d-2
+  title: Hunyuan3D-2
+  url: https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+  description: High-resolution open-source 3D asset creation system (Text/Image-to-3D geometry and PBR textures) with an official Blender add-on.
+  install: other
+  blender:
+    min: '3.0'
+  tags:
+  - texturing
+  - ai-generation
+  - text-to-3d
+  - image-to-3d
+  added: '2026-11-01'
+- id: comfyui-hunyuan3d-2-1
+  title: ComfyUI-Hunyuan3d-2-1
+  url: https://github.com/visualbruno/ComfyUI-Hunyuan3d-2-1
+  description: ComfyUI wrapper for [Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) bringing fully open-source PBR texture synthesis workflows to Blender + ComfyUI pipelines.
+  install: other
+  tags:
+  - texturing
+  - ai-generation
+  - image-to-3d
+  added: '2026-11-18'
+- id: comfyui-lato2
+  title: ComfyUI-LATO2
+  url: https://github.com/sakalond/ComfyUI-LATO2
+  description: ComfyUI low-poly remeshing node designed to convert dense AI-generated meshes (`TRELLIS.2`, `Hunyuan3D`, 3D scans) into clean quad/low-poly topology.
+  license: gpl
+  install: other
+  tags:
+  - retopology
+  - optimization
+  - ai-generation
+  added: '2026-11-18'
+- id: assetfurnace
+  title: AssetFurnace
+  url: https://github.com/Bingeljell/image-to-3dlab
+  description: Complete open-source image-to-3D pipeline generating textured, rigged, and animated game characters locally via TRELLIS.2 and Hunyuan3D.
+  install: standalone
+  tags:
+  - rigging
+  - game-assets
+  - ai-generation
+  - image-to-3d
+  - mcp-server
+  agent:
+    mcp: true
+    cli: true
+  added: '2026-11-01'
+- id: anymove
+  title: anymove
+  url: https://github.com/patch-gg/anymove
+  description: AI motion capture pipeline for any rigged creature (wings, tails, multi-leg rigs) using dual-view AI video, DINOv2 joint tracking, and Blender 5.x to fit the rig frame-by-frame and export GLB.
+  install: other
+  blender:
+    min: '5.0'
+  tags:
+  - rigging
+  - animation
+  - motion-capture
+  - ai-generation
+  agent:
+    cli: true
+    headless: true
+  added: '2026-11-19'
+- id: trompe
+  title: trompe
+  url: https://github.com/patch-gg/trompe
+  description: Textures entire UV-mapped `.glb` game levels from a gray blockout by planning walkable cameras, painting views with image models, projecting back onto geometry, and baking albedo maps.
+  install: other
+  tags:
+  - level-design
+  - texturing
+  - game-assets
+  - ai-generation
+  added: '2026-11-19'
+- id: potemkin-3d
+  title: Potemkin 3D
+  url: https://github.com/wrong-nebula/potemkin3D
+  description: Extends [trompe](https://github.com/patch-gg/trompe) with automatic `xatlas` UV unwrapping, SAM/MoGe seam and geometry checks, surface relief, KTX2 GLB export, an MCP server, and Blender `dcc-sync`.
+  install: other
+  tags:
+  - uv-unwrapping
+  - texturing
+  - live-link
+  - ai-generation
+  - mcp-server
+  agent:
+    mcp: true
+    cli: true
+    headless: true
+  added: '2026-11-19'
+- id: dream-textures
+  title: Dream Textures
+  url: https://github.com/carson-katri/dream-textures
+  description: Stable Diffusion built-in to the Blender shader editor, image editor, and compositor.
+  license: gpl
+  install: github-release
+  blender:
+    min: '3.1'
+  tags:
+  - texturing
+  - materials
+  - compositing
+  - ai-generation
+  added: '2022-09-26'
+- id: ai-render
+  title: AI Render
+  url: https://github.com/benrugg/AI-Render
+  description: Stable Diffusion in Blender. This add-on renders an AI generated image based on a text prompt and your scene.
+  license: mit
+  install: github-release
+  blender:
+    min: '3.0'
+  tags:
+  - rendering
+  - ai-generation
+  added: '2022-10-30'
+- id: pallaidium
+  title: Pallaidium
+  url: https://github.com/tin2tin/Pallaidium
+  description: Generative AI movie studio integrated into the Blender Video Sequence Editor (VSE) for text, image, audio, and video generation.
+  license: gpl
+  install: zip
+  blender:
+    min: '3.4'
+  tags:
+  - video-editing
+  - ai-generation
+  added: '2026-11-01'

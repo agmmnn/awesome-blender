@@ -1,0 +1,102 @@
+id: blender-scenes-files
+emoji: 🌲
+title: Blender Scenes/Files
+entries:
+- id: official-scenes-production-benchmarks
+  group: Official Scenes & Production Benchmarks
+  entries:
+  - id: blender-demo-files
+    title: Blender Demo Files
+    url: https://www.blender.org/download/demo-files/
+    description: Official benchmark, splash screen, Cycles, EEVEE, and simulation `.blend` demo scenes.
+    tags:
+    - physics
+    - rendering
+    added: '2020-01-20'
+  - id: blender-studio-open-movies
+    title: Blender Studio Open Movies
+    url: https://studio.blender.org/films/
+    description: Official production `.blend` files, rigs, and open-movie breakdown scenes from Blender Studio.
+    tags:
+    - rigging
+    - animation
+    added: '2026-11-18'
+  - id: blender-open-data
+    title: Blender Open Data
+    url: https://opendata.blender.org/
+    description: Official Cycles and hardware performance benchmark `.blend` scenes and open test database.
+    tags:
+    - rendering
+    added: '2026-11-18'
+  - id: nvidia-orca
+    title: NVIDIA ORCA
+    url: https://developer.nvidia.com/orca
+    description: Open Research Content Archive hosting large-scale PBR and ray-tracing benchmark scenes such as Amazon Lumberyard Bistro.
+    tags:
+    - lighting
+    - rendering
+    added: '2026-11-18'
+  - id: disney-moana-island-scene
+    title: Disney Moana Island Scene
+    url: https://www.disneyanimation.com/resources/moana-island-scene/
+    description: Production OpenUSD Motunui Island dataset released by Walt Disney Animation Studios for large-scale instancing and lighting tests.
+    tags:
+    - lighting
+    - rendering
+    - import-export
+    added: '2026-11-18'
+- id: community-blend-libraries
+  group: Community `.blend` Libraries
+  entries:
+  - id: blendernation-free-models
+    title: BlenderNation Free Models
+    url: https://www.blendernation.com/category/art/free-blender-models/
+    description: Curated highlights of free `.blend` models and scenes from the community.
+    tags:
+    - modeling
+    added: '2020-01-20'
+  - id: mantissa-resources
+    title: Mantissa Resources
+    url: https://mantissa.xyz/free.html
+    description: Free procedural `.blend` scenes and environment resources.
+    tags:
+    - modeling
+    - procedural
+    added: '2020-01-20'
+  - id: creator-gumroad-libraries
+    kind: collection
+    label: Creator Gumroad Libraries
+    links:
+    - title: Blue Fox Creation
+      url: https://gumroad.com/bluefoxcreation
+    - title: Curtis Holt
+      url: https://gumroad.com/curtisjamesholt
+- id: free-character-rigs
+  group: Free Character Rigs
+  entries:
+  - id: blender-studio-official-rigs
+    title: Blender Studio Official Rigs
+    url: https://studio.blender.org/characters/
+    description: '[Rain v2](https://studio.blender.org/characters/rain/v2/), [Snow v2](https://studio.blender.org/characters/snow/v2/).'
+    tags:
+    - character-creation
+    - rigging
+    - animation
+    added: '2026-11-01'
+  - id: agora-community-assets
+    title: Agora Community Assets
+    url: https://agora.community/assets
+    description: Free studio-grade character rigs for Blender animation study (free account required).
+    tags:
+    - character-creation
+    - rigging
+    - animation
+    added: '2026-11-18'
+  - id: p2design-academy
+    title: P2Design Academy
+    url: https://www.p2design-academy.com/
+    description: Free Blender character and body-mechanics practice rigs created by Pierrick Picaut (free account required).
+    tags:
+    - rigging
+    - animation
+    added: '2026-11-18'

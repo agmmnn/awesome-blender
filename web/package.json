@@ -7,8 +7,8 @@
     "build": "vite build",
     "preview": "vite preview --port 3000",
     "typecheck": "tsc --noEmit",
-    "sync": "python3 scripts/build_catalog.py",
-    "sync:check": "python3 scripts/build_catalog.py --check"
+    "sync": "python3 ../scripts/build.py",
+    "sync:check": "python3 ../scripts/build.py --check"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",

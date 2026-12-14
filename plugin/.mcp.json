@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "awesome-blender": {
+            "type": "http",
+            "url": "https://awesome-blender.vercel.app/api/mcp"
+        }
+    }
+}

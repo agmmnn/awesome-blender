@@ -1,0 +1,173 @@
+id: texture-uv
+emoji: 🗺️
+title: Texture/UV
+entries:
+- id: uv-unwrapping-packing-texel-density
+  group: UV Unwrapping, Packing & Texel Density
+  entries:
+  - id: textools
+    title: TexTools
+    url: https://blenderartists.org/t/textools-for-blender/700811
+    description: TexTools is a Free addon for Blender 3D with a set of professional UV and Texturing tools.
+    repo: https://github.com/franMarz/TexTools-Blender
+    license: gpl
+    install: zip
+    blender:
+      min: '2.80'
+    tags:
+    - uv-unwrapping
+    - texturing
+    - texture-baking
+    added: '2020-01-20'
+  - id: magic-uv
+    title: Magic UV
+    url: https://extensions.blender.org/add-ons/magic-uv/
+    description: This is a blender add-on Magic UV consisted of many UV manipulation features which Blender lack of. [[docs]](https://nutti.github.io/Magic-UV/)
+    repo: https://github.com/nutti/Magic-UV
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - uv-unwrapping
+    - texturing
+    added: '2020-01-20'
+  - id: dreamuv
+    title: DreamUV
+    url: https://github.com/leukbaars/DreamUV
+    description: Collection of tools that allow you to manipulate UVs in the 3D viewport.
+    install: zip
+    blender:
+      min: '2.90'
+    tags:
+    - uv-unwrapping
+    - texturing
+    - game-assets
+    added: '2020-08-30'
+  - id: uv-packer
+    title: UV-Packer
+    url: https://www.uv-packer.com/blender/
+    description: Automatic and free UV-Packer Add-on for Blender.
+    install: zip
+    tags:
+    - uv-unwrapping
+    - texturing
+    - optimization
+    added: '2021-04-26'
+  - id: uvgami
+    title: UVgami
+    url: https://extensions.blender.org/add-ons/uvgami/
+    description: Automatic UV unwrapping add-on for Blender with minimal distortion.
+    repo: https://github.com/danielboxer/UVgami
+    license: gpl
+    install: extensions
+    blender:
+      min: '5.1'
+    tags:
+    - uv-unwrapping
+    - texturing
+    added: '2026-11-01'
+  - id: texel-density-checker
+    title: Texel Density Checker
+    url: https://extensions.blender.org/add-ons/texel-density-checker/
+    description: Tools for calculate, set and copy texel density.
+    repo: https://github.com/mrven/Blender-Texel-Density-Checker
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - uv-unwrapping
+    - texturing
+    - optimization
+    added: '2020-01-20'
+- id: texture-baking
+  group: Texture Baking
+  entries:
+  - id: bake-wrangler
+    title: Bake Wrangler
+    url: https://blenderartists.org/t/bake-wrangler-node-based-baking-tool-set/1187732
+    description: Nodes based extension and replacement for the inbuilt baking system.
+    install: marketplace
+    tags:
+    - texture-baking
+    - batch-processing
+    - workflow
+    added: '2020-03-25'
+  - id: bystedts-blender-baker
+    title: Bystedts Blender Baker
+    url: https://3dbystedt.gumroad.com/l/JAqLT
+    description: Streamlines high-to-low-poly texture baking setup, cage creation, and batch map exports in Blender.
+    install: zip
+    tags:
+    - uv-unwrapping
+    - texture-baking
+    - batch-processing
+    added: '2021-09-04'
+- id: material-libraries-layer-painting-bridges
+  group: Material Libraries, Layer Painting & Bridges
+  entries:
+  - id: ucupaint
+    title: UcuPaint
+    url: https://extensions.blender.org/add-ons/ucupaint/
+    description: Layer-based texture painting and procedural channel manager for EEVEE and Cycles.
+    repo: https://github.com/ucupumar/ucupaint
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - texturing
+    - materials
+    - texture-baking
+    added: '2023-11-02'
+  - id: grungit
+    title: Grungit
+    url: https://abdoubouam.gumroad.com/l/grungit
+    description: Adds controllable procedural edge wear, dirt, and surface damage to models with one click.
+    license: gpl
+    install: zip
+    tags:
+    - procedural
+    - texturing
+    - materials
+    - texture-baking
+    added: '2023-07-07'
+  - id: sanctus-library
+    title: Sanctus Library
+    url: https://superhivemarket.com/products/sanctus-library-addon---procedural-shaders-collection-for-blender/
+    paid: true
+    description: Ever-growing procedural material library for Blender.
+    install: marketplace
+    tags:
+    - procedural
+    - materials
+    - texture-baking
+    - asset-management
+    added: '2022-11-11'
+  - id: poliigon-blender-addon
+    title: Poliigon Blender Addon
+    url: https://help.poliigon.com/en/articles/6342599-poliigon-blender-addon
+    description: Browse, download, and import Poliigon textures, models, and HDRIs inside Blender with Asset Browser support.
+    install: zip
+    blender:
+      min: '2.83'
+    tags:
+    - texturing
+    - materials
+    - asset-management
+    added: '2023-11-02'
+  - id: lily-surface-scraper
+    title: Lily Surface Scraper
+    url: https://github.com/eliemichel/LilySurfaceScraper
+    description: Imports PBR shaders and textures directly into Blender from a single website URL.
+    license: gpl
+    install: github-release
+    blender:
+      min: '4.1'
+    tags:
+    - texturing
+    - materials
+    - import-export
+    - asset-management
+    added: '2026-11-13'

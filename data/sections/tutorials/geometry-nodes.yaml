@@ -1,0 +1,99 @@
+id: geometry-nodes
+emoji: 🌌
+title: Geometry Nodes
+entries:
+- id: geometry-nodes-manual
+  media: doc
+  title: Geometry Nodes Manual
+  url: https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/index.html
+  tags:
+  - procedural
+  - geometry-nodes
+  added: '2022-02-13'
+- id: simulation-nodes-manual
+  media: doc
+  title: Simulation Nodes Manual
+  url: https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/simulation/index.html
+  also:
+  - title: Hair Nodes Manual
+    url: https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/hair/index.html
+  after: .
+  tags:
+  - geometry-nodes
+  - physics
+  added: '2026-11-13'
+  fmt:
+    no_period: true
+- id: geometry-nodes-simulation-playlists-by-erindale
+  media: playlist
+  title: Geometry Nodes & Simulation Playlists by Erindale
+  url: https://www.youtube.com/@Erindale/playlists
+  tags:
+  - procedural
+  - geometry-nodes
+  - physics
+  added: '2026-11-13'
+- id: geometry-nodes-for-beginners-complete-course-by-
+  media: video
+  title: Geometry Nodes for Beginners (Complete Course) by Ryan King Art
+  url: https://www.youtube.com/watch?v=188IeRY-ch0
+  tags:
+  - procedural
+  - geometry-nodes
+  added: '2026-11-18'
+- id: the-only-geometry-nodes-tutorial-youll-ever-need
+  media: video
+  title: The ONLY Geometry Nodes Tutorial You'll Ever Need! by SharpWind
+  url: https://www.youtube.com/watch?v=aTeLyeVO0Dc
+  tags:
+  - procedural
+  - geometry-nodes
+  added: '2026-11-18'
+- id: poppin-heads-with-geometry-nodes-blender-52-by-j
+  media: video
+  title: Poppin' Heads with Geometry Nodes (Blender 5.2) by Joey Carlino
+  url: https://www.youtube.com/watch?v=ARKadD7yZWA
+  tags:
+  - procedural
+  - geometry-nodes
+  added: '2026-11-18'
+- id: rigging-with-nodes-changes-everything-bcon-2025-
+  media: video
+  title: Rigging With Nodes Changes Everything! (BCon 2025) by Blender
+  url: https://www.youtube.com/watch?v=XS8gW_pBiBs
+  tags:
+  - geometry-nodes
+  - rigging
+  added: '2026-11-18'
+- id: geometry-nodes-technical-breakdowns-by-johnny-ma
+  media: channel
+  title: Geometry Nodes & Technical Breakdowns by Johnny Matthews
+  url: https://www.youtube.com/@JohnnyMatthews
+  tags:
+  - procedural
+  - geometry-nodes
+  added: '2026-11-13'
+- id: intro-to-simulation-nodes-by-erindale
+  media: video
+  title: Intro to Simulation Nodes by Erindale
+  url: https://www.youtube.com/watch?v=gMOgB7Ds3ZI
+  tags:
+  - geometry-nodes
+  - physics
+  added: '2026-11-13'
+- id: blender-simulation-nodes-beginner-tutorial-by-ba
+  media: video
+  title: Blender Simulation Nodes Beginner Tutorial by Bad Normals
+  url: https://www.youtube.com/watch?v=HMpKmzTGwiE
+  tags:
+  - geometry-nodes
+  - physics
+  added: '2026-11-13'
+- id: geometry-nodes-design-patterns-by-dev-null-produ
+  media: doc
+  title: Geometry Nodes Design Patterns by Dev Null Productions
+  url: https://docs.google.com/document/d/10c84Mg8OojWg2O7LiruQ_Cgb4kpMxSL4XRTPuQQPuDI
+  tags:
+  - procedural
+  - geometry-nodes
+  added: '2026-10-31'

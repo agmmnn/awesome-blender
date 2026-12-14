@@ -4,9 +4,10 @@ on:
     push:
         branches: [master, main]
         paths:
+            - "data/**"
+            - "scripts/**"
             - "README.md"
-            - "README_ZH.md"
-            - "web/scripts/build_catalog.py"
+            - "docs/**"
     schedule:
         - cron: "0 2 * * 0" # Refresh GitHub stars & dates every Sunday at 02:00 UTC
     workflow_dispatch:
@@ -32,30 +33,40 @@ jobs:
               with:
                   python-version: "3.12"
 
-            - name: Align README_ZH.md and sync catalog, RECENT.md, and RSS feed
+            - name: Install Python dependencies
+              run: pip install -r scripts/requirements.txt
+
+            - name: Refuse direct README edits
+              if: github.event_name == 'push' && github.event.before != '0000000000000000000000000000000000000000'
+              env:
+                  BEFORE: ${{ github.event.before }}
               run: |
-                  python3 web/scripts/build_catalog.py --align-zh
-                  python3 web/scripts/build_catalog.py --align-zh
-                  python3 web/scripts/build_catalog.py --check
+                  changed=$(git diff --name-only "$BEFORE" HEAD)
+                  if echo "$changed" | grep -qxE 'README\.md|docs/README\..*\.md' && ! echo "$changed" | grep -q '^data/'; then
+                      if ! python3 scripts/build.py --check; then
+                          echo "::error::README.md or docs/ were edited directly. They are generated from data/**/*.yaml; move the change into data/ (see .github/CONTRIBUTING.md) so it is not overwritten."
+                          exit 1
+                      fi
+                  fi
+
+            - name: Build READMEs, catalog, RECENT.md, RSS feed and llms.txt from data/
+              run: python3 scripts/build.py
 
             - name: Refresh GitHub stars and last-updated metadata
               env:
                   GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
               run: python3 web/scripts/fetch_github_meta.py
 
-            - name: Format generated Markdown files with Prettier
-              run: npx --yes prettier@3 --write README.md README_ZH.md RECENT.md
-
-            - name: Verify catalog sync and formatting
+            - name: Verify generated files and formatting
               run: |
-                  python3 web/scripts/build_catalog.py --check
+                  python3 scripts/build.py --check
                   npx --yes prettier@3 . --check
 
             - name: Commit and push updated catalog files
               run: |
                   git config user.name "github-actions[bot]"
                   git config user.email "41898982+github-actions[bot]@users.noreply.github.com"
-                  git add README.md README_ZH.md RECENT.md web/src/data/ web/public/
+                  git add data/ README.md docs/ web/src/data/ web/public/
                   if git diff --cached --quiet; then
                       echo "No catalog changes to commit."
                       exit 0

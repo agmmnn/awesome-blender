@@ -1,0 +1,61 @@
+id: related-awesome-lists
+emoji: 🔗
+title: Related Awesome Lists
+entries:
+- id: 3d-resources
+  title: 3D Resources
+  url: https://github.com/devanshutak25/3d-resources
+  description: Curated CC0 reference hub for 3D, VFX, and game development covering 3,400+ tools, assets, and tutorials.
+  tags:
+  - vfx
+  - game-assets
+  added: '2026-11-01'
+- id: awesome-3d-printing
+  title: awesome-3d-printing
+  url: https://github.com/ad-si/awesome-3d-printing
+  description: Curated list of 3D printing tools, slicers, hardware, and resources.
+  tags:
+  - 3d-printing
+  added: '2020-01-20'
+- id: 3d-machine-learning
+  title: 3D-Machine-Learning
+  url: https://github.com/timzhang642/3D-Machine-Learning
+  description: Resource repository for 3D machine learning and neural 3D reconstruction.
+  tags:
+  - photogrammetry
+  - ai-generation
+  added: '2020-01-20'
+- id: photogrammetry-guide
+  title: Photogrammetry Guide
+  url: https://github.com/mikeroyal/Photogrammetry-Guide
+  description: Guide covering photogrammetry applications, libraries, and 3D capture workflows.
+  tags:
+  - photogrammetry
+  - 3d-scanning
+  added: '2022-09-26'
+- id: awesome-gamedev
+  title: Awesome Gamedev
+  url: https://github.com/Calinou/awesome-gamedev
+  description: Curated list of game development tools, engines, and resources.
+  tags:
+  - game-assets
+  - game-engine
+  added: '2020-01-20'
+- id: gamedev-resources
+  title: GameDev Resources
+  url: https://github.com/Kavex/GameDev-Resources
+  description: Curated collection of game development assets, engines, and learning links.
+  tags:
+  - game-assets
+  - game-engine
+  added: '2020-02-22'
+- id: awesome-stock-resources
+  title: Awesome Stock Resources
+  url: https://github.com/neutraltone/awesome-stock-resources
+  description: Collection of free stock photography, video, audio, and illustration sites.
+  added: '2020-01-23'
+- id: usage-in-science-academia-and-industry
+  title: Usage in Science, Academia, and Industry
+  url: https://github.com/ichlubna/blenderSurvey
+  description: Curated survey of Blender usage in science, academia, and industry.
+  added: '2026-01-22'

@@ -1,0 +1,157 @@
+id: gamedev
+emoji: 🎮
+title: GameDev
+entries:
+- id: meshsync
+  title: MeshSync
+  url: https://github.com/unity3d-jp/MeshSync
+  description: Live-link synchronization plugin bridging Blender meshes, cameras, and animations into Unity.
+  install: other
+  blender:
+    min: '2.90'
+  tags:
+  - import-export
+  - live-link
+  - game-assets
+  engines:
+  - unity
+  added: '2020-01-20'
+- id: mr-mannequins-tools
+  title: Mr Mannequins Tools
+  url: https://github.com/Jim-Kroovy/mr_mannequins_tools
+  description: Exports animations and weighted character meshes directly compatible with Unreal Engine's default mannequin without retargeting.
+  license: gpl
+  install: github-release
+  blender:
+    min: '5.0'
+  tags:
+  - rigging
+  - animation
+  - retargeting
+  - import-export
+  - game-assets
+  engines:
+  - unreal
+  added: '2020-01-20'
+- id: blender-for-unreal-engine
+  title: Blender For Unreal Engine
+  url: https://github.com/xavier150/Blender-For-UnrealEngine-Addons
+  description: Automates exporting meshes, rigs, animations, collisions, and LODs from Blender to Unreal Engine.
+  license: gpl
+  install: github-release
+  blender:
+    min: '2.80'
+  tags:
+  - import-export
+  - batch-processing
+  - collision
+  - game-assets
+  engines:
+  - unreal
+  agent:
+    python_api: true
+  added: '2020-04-13'
+- id: v-hacd
+  title: V-HACD
+  url: https://blenderartists.org/t/v-hacd-tool-for-creating-accurate-convex-collision-meshes-for-real-time-physics-in-games-etc/1156822
+  description: Decomposes complex 3D meshes into near-convex collision hulls for real-time game physics.
+  repo: https://github.com/andyp123/blender_vhacd
+  license: gpl
+  install: github-release
+  blender:
+    min: '2.80'
+  tags:
+  - physics
+  - collision
+  - game-assets
+  added: '2020-01-20'
+- id: blenvy
+  title: Blenvy
+  url: https://github.com/kaosat-dev/Blenvy
+  description: Blender-centric workflow and component editor for the Rust-based Bevy game engine.
+  license: mit
+  install: github-release
+  blender:
+    min: '4.2'
+  tags:
+  - level-design
+  - import-export
+  - game-assets
+  - game-engine
+  engines:
+  - bevy
+  added: '2026-11-01'
+- id: asset-creation-toolset
+  title: Asset Creation Toolset
+  url: https://extensions.blender.org/add-ons/act-game-asset-creation-toolset/
+  description: Game asset preparation utilities for origin placement, batch export, UV renaming, and texture tools.
+  repo: https://github.com/mrven/Blender-Asset-Creation-Toolset
+  license: gpl
+  install: extensions
+  blender:
+    min: '4.2'
+  tags:
+  - uv-unwrapping
+  - import-export
+  - batch-processing
+  - game-assets
+  engines:
+  - unity
+  - unreal
+  added: '2020-11-13'
+- id: sourceio
+  title: SourceIO
+  url: https://github.com/REDxEYE/SourceIO
+  description: Imports Valve Source and Source 2 engine textures, models, and maps directly into Blender.
+  license: mit
+  install: github-release
+  blender:
+    min: '4.5'
+  tags:
+  - materials
+  - import-export
+  - game-assets
+  engines:
+  - source
+  added: '2026-11-01'
+- id: cc-iclone-blender-tools
+  title: CC/iClone Blender Tools
+  url: https://github.com/soupday/cc_blender_tools
+  description: Imports and auto-configures Reallusion Character Creator and iClone characters with materials and rigs in Blender.
+  license: gpl
+  install: github-release
+  blender:
+    min: '4.5'
+  tags:
+  - character-creation
+  - materials
+  - rigging
+  - import-export
+  - live-link
+  added: '2026-11-01'
+- id: anvil-level-design
+  title: Anvil Level Design
+  url: https://github.com/alexjhetherington/anvil-level-design
+  description: TrenchBroom-inspired level design toolset for Blender with automated material assignment and UV management.
+  license: gpl
+  install: zip
+  blender:
+    min: '5.1'
+  tags:
+  - modeling
+  - level-design
+  - uv-unwrapping
+  - texturing
+  added: '2026-11-01'
+- id: armory3d
+  title: Armory3D
+  url: https://armory3d.com/blend
+  description: Open-source 3D game engine with full Blender viewport and logic-node integration.
+  repo: https://github.com/armory3d/armorblend
+  install: zip
+  blender:
+    min: '5.3'
+  tags:
+  - game-engine
+  - web-3d
+  added: '2020-01-20'

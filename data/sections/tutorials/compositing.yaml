@@ -1,0 +1,39 @@
+id: compositing
+emoji: 📐
+title: Compositing
+entries:
+- id: compositing-nodes-list
+  media: doc
+  title: Compositing Nodes List
+  url: https://docs.blender.org/manual/en/latest/compositing/index.html#node-types
+  tags:
+  - compositing
+  added: '2020-01-20'
+- id: blender-compositing-tutorials-by-ryan-king-art
+  media: playlist
+  title: Blender Compositing Tutorials by Ryan King Art
+  url: https://www.youtube.com/playlist?list=PLQOoUHvRRAN8
+  tags:
+  - compositing
+  added: '2026-11-18'
+- id: new-compositor-and-effects-tab-in-blender-53-by-
+  media: video
+  title: New Compositor and Effects Tab in Blender 5.3! by Ryan King Art
+  url: https://www.youtube.com/watch?v=wprKPpSoz8s
+  tags:
+  - compositing
+  added: '2026-11-18'
+- id: start-compositing-in-blender-50-in-16-minutes-by
+  media: video
+  title: Start COMPOSITING in Blender 5.0 in 16 Minutes by Pau the Hueman
+  url: https://www.youtube.com/watch?v=kAWfjBKcgFc
+  tags:
+  - compositing
+  added: '2026-11-18'
+- id: compositing-for-complete-beginners-in-blender-by
+  media: video
+  title: Compositing for Complete Beginners in Blender by Kaizen
+  url: https://www.youtube.com/watch?v=PYTXvo29AsY
+  tags:
+  - compositing
+  added: '2026-11-18'

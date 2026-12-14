@@ -1,0 +1,241 @@
+id: textures
+emoji: 🌑
+title: Textures
+entries:
+- id: cc0-open-pbr-texture-libraries
+  group: CC0 & Open PBR Texture Libraries
+  entries:
+  - id: poly-haven-textures
+    title: Poly Haven/Textures
+    url: https://polyhaven.com/textures
+    description: Poly Haven/Textures is a website where you can find high quality scanned textures for free.
+    license: zero
+    license_url: https://polyhaven.com/license
+    tags:
+    - texturing
+    - materials
+    - photogrammetry
+    added: '2021-09-04'
+  - id: ambientcg
+    title: ambientCG
+    url: https://ambientcg.com/
+    description: Get hundreds of PBR materials and textures for free under the Public Domain license.
+    license: zero
+    license_url: https://docs.ambientcg.com/license/
+    tags:
+    - texturing
+    - materials
+    added: '2021-10-01'
+  - id: cgbookcase
+    title: cgbookcase
+    url: https://www.cgbookcase.com/textures
+    description: Discover a library of high-quality PBR textures. Free for every purpose, forever. Some Blender tutorials here and there.
+    license: zero
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    tags:
+    - texturing
+    - materials
+    added: '2020-01-20'
+  - id: 3dassetsone
+    title: 3DAssets.one
+    url: https://3dassets.one/
+    description: Search-engine allowing you to explore the largest free CC0 PBR texture, model, and HDRI sites all at once.
+    tags:
+    - texturing
+    - materials
+    - lighting
+    added: '2021-10-01'
+  - id: 3dtexturesme
+    title: 3DTextures.me
+    url: https://3dtextures.me/
+    description: Free seamless PBR textures.
+    license: zero
+    license_url: https://3dtextures.me/about/
+    tags:
+    - texturing
+    - materials
+    added: '2020-01-20'
+  - id: cc0-materials
+    title: CC0 Materials
+    url: https://cc0materials.com/
+    description: Free PBR materials up to 4K with OpenGL and DirectX normal maps and a 3D preview.
+    license: zero
+    license_url: https://cc0materials.com/license
+    tags:
+    - texturing
+    - materials
+    added: '2026-11-17'
+  - id: freepbrcom
+    title: FreePBR.com
+    url: https://freepbr.com/
+    description: Free PBR materials and texture files.
+    tags:
+    - texturing
+    - materials
+    added: '2020-01-20'
+  - id: twirl
+    title: twirl
+    url: https://twirl.tools/dashboard
+    description: Free library of high quality PBR materials. Unlimited downloads with no signup.
+    tags:
+    - texturing
+    - materials
+    added: '2026-10-31'
+  - id: sharetextures
+    title: ShareTextures
+    url: https://www.sharetextures.com/
+    description: Free High Quality Material Archive for everybody.
+    license: zero
+    license_url: https://www.sharetextures.com/p/license
+    tags:
+    - texturing
+    - materials
+    added: '2020-01-20'
+  - id: texturecan
+    title: TextureCan
+    url: https://www.texturecan.com/
+    description: Free CC0 PBR textures and material maps for 3D rendering and game development.
+    license: zero
+    tags:
+    - texturing
+    - materials
+    - game-assets
+    added: '2021-10-01'
+  - id: textureninja
+    title: Texture.Ninja
+    url: https://texture.ninja/
+    description: Public domain photographic textures, reference images, cutouts.
+    license: zero
+    tags:
+    - texturing
+    added: '2020-01-20'
+  - id: 3dtexel
+    title: 3DTexel
+    url: https://3dtexel.com/pbr-material/
+    description: 1,000+ handmade seamless PBR materials in 4K (some up to 8K), including stylized/hand-painted ones. Free account required.
+    license: zero
+    license_url: https://3dtexel.com/asset-license/
+    tags:
+    - texturing
+    - materials
+    - npr
+    added: '2026-10-31'
+  - id: texture-box
+    title: Texture Box
+    url: https://texturebox.com/
+    description: We are making free textures for 3D Artists from all over the world. Also, we offer custome texture services.
+    tags:
+    - texturing
+    - materials
+    added: '2020-02-11'
+  - id: matcaps
+    title: MatCaps
+    url: https://github.com/nidorx/matcaps
+    description: Huge library of matcap PNG textures organized by color.
+    tags:
+    - texturing
+    - materials
+    added: '2020-05-02'
+- id: freemium-commercial-specialized-libraries
+  group: Freemium, Commercial & Specialized Libraries
+  entries:
+  - id: texturescom
+    title: Textures.com
+    url: https://www.textures.com/
+    paid: true
+    description: Website that offers digital pictures of all sorts of materials. Sign up for free and download 15 free images every day!
+    tags:
+    - texturing
+    - materials
+    added: '2020-01-20'
+  - id: lotpixel
+    title: LotPixel
+    url: https://www.lotpixel.com/texture-library?credit=free
+    description: Free scan-based textures of interior and exterior materials at up to 8K resolution. For commercial use.
+    tags:
+    - architecture
+    - texturing
+    - materials
+    - 3d-scanning
+    added: '2022-09-27'
+  - id: ies-library
+    title: IES Library
+    url: https://ieslibrary.com/browse
+    description: Download free IES lighting files. IES files describe how light from a lamp is distributed in a room.
+    tags:
+    - lighting
+    added: '2020-08-12'
+  - id: adobe-substance-3d-assets
+    title: Adobe Substance 3D Assets
+    url: https://substance3d.adobe.com/assets/
+    paid: true
+    description: Official PBR material library from Adobe Substance 3D, alongside free [Community Assets](https://substance3d.adobe.com/community-assets/).
+    tags:
+    - texturing
+    - materials
+    added: '2026-11-13'
+  - id: scanslibrary
+    title: ScansLibrary
+    url: https://www.scanslibrary.com/library?credit=0
+    paid: true
+    description: Digital marketplace with thousands of Real-World scans.
+    tags:
+    - texturing
+    - materials
+    - 3d-scanning
+    added: '2020-03-27'
+  - id: poliigon-freebies
+    title: Poliigon/freebies
+    url: https://www.poliigon.com/search?credit=0
+    paid: true
+    description: A library of materials, and HDR's for artists including free textures that want photorealism.
+    tags:
+    - texturing
+    - materials
+    - lighting
+    added: '2020-01-20'
+  - id: texturingxyz
+    title: Texturing.xyz
+    url: https://texturing.xyz/
+    paid: true
+    description: Our textures are used in the biggest and industry-leading VFX companies, and help them achieving their goals faster.
+    tags:
+    - texturing
+    - materials
+    - vfx
+    added: '2020-01-20'
+  - id: solar-textures
+    title: Solar Textures
+    url: https://www.solarsystemscope.com/textures/
+    description: Real planetary maps in equirectangular projection based on NASA elevation and imagery data.
+    license: by
+    tags:
+    - texturing
+    - gis
+    added: '2020-01-20'
+  - id: planetary-space-maps
+    kind: collection
+    label: Planetary & Space Maps
+    links:
+    - title: CGI Moon Kit
+      url: https://svs.gsfc.nasa.gov/4720/
+    - title: Moon 64k
+      url: https://gumroad.com/l/MOON_46K
+    - title: Earth 42k
+      url: https://gumroad.com/l/uHyhPT
+    - title: Planets Pack
+      url: https://gumroad.com/l/qMZOE
+- id: other-collections
+  group: Other Collections
+  entries:
+  - id: other-collections
+    kind: collection
+    links:
+    - title: gumroad/juliosillet
+      url: https://gumroad.com/juliosillet
+    - title: Pixar/CommunityResources
+      url: https://renderman.pixar.com/community_resources
+    - title: Sketchup Texture Club
+      url: https://www.sketchuptextureclub.com/textures
+    - title: treesDesigner PBR Leaf Textures
+      url: https://www.treesdesigner.com/materials-library/

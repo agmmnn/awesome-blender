@@ -1,0 +1,109 @@
+id: modeling
+emoji: 🗿
+title: Modeling
+entries:
+- id: modeling-manual
+  media: doc
+  title: Modeling Manual
+  url: https://docs.blender.org/manual/en/latest/modeling/index.html
+  tags:
+  - modeling
+  added: '2020-01-20'
+- id: blender-mesh-modeling-fundamentals-by-cg-cookie
+  media: playlist
+  title: Blender Mesh Modeling Fundamentals by CG Cookie
+  url: https://www.youtube.com/playlist?list=PL3GeP3YLZn5hcjK8AtK-oyqd0nYYb5ZDX
+  tags:
+  - modeling
+  added: '2026-11-18'
+- id: get-good-blender-modeling-exercises-by-grant-abb
+  media: playlist
+  title: Get Good @ Blender - Modeling Exercises by Grant Abbitt
+  url: https://www.youtube.com/playlist?list=PLn3ukorJv4vvv3ZpWJYvV5Tmvo7ISO-NN
+  tags:
+  - modeling
+  added: '2020-01-20'
+- id: all-50-modifiers-in-blender-explained-in-30-minu
+  media: video
+  title: All 50+ Modifiers in Blender Explained in 30 Minutes by Daniel Krafft
+  url: https://www.youtube.com/watch?v=8BQYAwDW6IE
+  tags:
+  - modeling
+  - procedural
+  added: '2020-04-26'
+- id: sculpting
+  group: Sculpting
+  entries:
+  - id: yansculpts-channel
+    media: channel
+    title: YanSculpts' Channel
+    url: https://www.youtube.com/channel/UCfjswDVU0XHyBN7UFG0Mi5Q/videos
+    tags:
+    - sculpting
+    - character-creation
+    added: '2020-01-20'
+    fmt:
+      no_period: true
+  - id: julien-kaspars-channel
+    media: channel
+    title: Julien Kaspar's Channel
+    url: https://www.youtube.com/@JulienKaspart/videos
+    tags:
+    - modeling
+    - sculpting
+    - animation
+    added: '2020-01-20'
+    fmt:
+      no_period: true
+  - id: introduction-to-sculpting-in-blender-sculpting-e
+    media: video
+    title: Introduction to Sculpting in Blender - Sculpting Essentials by FlippedNormals
+    url: https://www.youtube.com/watch?v=A-Wq8K8icpQ
+    tags:
+    - sculpting
+    added: '2020-01-20'
+  - id: the-speed-sculpting-guide-learn-from-limitation-
+    media: video
+    title: The Speed Sculpting Guide - Learn from Limitation by Blender
+    url: https://www.youtube.com/watch?v=qnYA9kbPeLs
+    tags:
+    - sculpting
+    added: '2020-01-20'
+  - id: sculpting-in-blender-beginners-detailed-guide-ev
+    media: video
+    title: Sculpting in Blender - Beginners Detailed Guide - Every Brush by Grant Abbitt
+    url: https://www.youtube.com/watch?v=L3XtAFUWNuk
+    tags:
+    - sculpting
+    added: '2020-01-20'
+- id: character-modeling
+  group: Character Modeling
+  entries:
+  - id: stylized-character-workflow-with-blender
+    media: video
+    title: Stylized Character Workflow with Blender
+    url: https://www.youtube.com/watch?v=f-mx-Jfx9lA
+    tags:
+    - modeling
+    - sculpting
+    - character-creation
+    added: '2020-01-20'
+  - id: modeling-a-character-basemesh-in-blender
+    media: video
+    title: Modeling a Character BaseMesh in Blender
+    url: https://www.youtube.com/watch?v=WlaMfIgS2ns
+    tags:
+    - modeling
+    - character-creation
+    added: '2020-01-20'
+- id: hard-surface
+  group: Hard Surface
+  entries:
+  - id: hard-surface-modeling-in-blender-by-gleb-alexand
+    media: playlist
+    title: Hard-surface Modeling in Blender by Gleb Alexandrov
+    url: https://www.youtube.com/playlist?list=PL2aDImegRwZHQsA5_N4DpaOQmUXaIsBdN
+    tags:
+    - modeling
+    - hard-surface
+    added: '2020-01-20'

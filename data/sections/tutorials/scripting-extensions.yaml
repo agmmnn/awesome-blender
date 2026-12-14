@@ -1,0 +1,96 @@
+id: scripting-extensions
+emoji: 💻
+title: Scripting & Extensions
+entries:
+- id: documentation
+  group: Documentation
+  entries:
+  - id: blender-python-api-documentation
+    media: doc
+    title: Blender Python API Documentation
+    url: https://docs.blender.org/api/current/
+    description: Official Blender Python (`bpy`) API Reference ([Quickstart](https://docs.blender.org/api/current/info_quickstart.html)).
+    tags:
+    - scripting
+    added: '2020-01-20'
+    fmt:
+      no_period: true
+  - id: creating-extensions-blender-42
+    media: doc
+    title: Creating Extensions (Blender 4.2+)
+    url: https://docs.blender.org/manual/en/latest/advanced/extensions/getting_started.html
+    description: Official manual on packaging add-ons and themes using `blender_manifest.toml` for the Blender Extensions Platform ([CLI Arguments](https://docs.blender.org/manual/en/latest/advanced/command_line/extension_arguments.html)).
+    tags:
+    - scripting
+    added: '2026-11-01'
+    fmt:
+      no_period: true
+- id: ai-assisted-extension-tutorials
+  group: AI-Assisted & Extension Tutorials
+  entries:
+  - id: blender-42-extensions-vs-add-ons-explained-by-cg
+    media: video
+    title: Blender 4.2 Extensions vs Add-ons Explained by CG Python
+    url: https://www.youtube.com/watch?v=QrDt1_Bn670
+    tags:
+    - scripting
+    added: '2026-11-18'
+  - id: i-built-a-blender-add-on-using-a-100-free-ai-age
+    media: video
+    title: I Built a Blender Add-on Using a 100% FREE AI Agent by CG Python
+    url: https://www.youtube.com/watch?v=NHv33D2g-yI
+    tags:
+    - scripting
+    - llm-agent
+    added: '2026-11-18'
+  - id: ai-driven-blender-scripting-by-cg-python
+    media: video
+    title: AI-Driven Blender Scripting by CG Python
+    url: https://www.youtube.com/watch?v=OZY5Ck0IfQw
+    tags:
+    - scripting
+    - llm-agent
+    added: '2026-11-18'
+  - id: how-to-setup-blender-mcp-with-claude-codex-gemin
+    media: video
+    title: How to Setup Blender MCP with Claude, Codex & Gemini CLI by Building Aeon
+    url: https://www.youtube.com/watch?v=YQBO5de575Y
+    tags:
+    - mcp-server
+    - llm-agent
+    added: '2026-11-18'
+  - id: item
+    note: See also the [AI & MCP section](#-ai--mcp) for MCP servers, coding agent skills (`DESIGN:OS`, `Blender Agent Skills`), and headless bridges.
+- id: core-developer-verification-tools
+  group: Core Developer & Verification Tools
+  entries:
+  - id: fake-bpy-module
+    title: fake-bpy-module
+    url: https://github.com/nutti/fake-bpy-module
+    description: Type-checked Blender Python API (`bpy`) stub modules for autocompletion, static analysis, and AI coding agents in VS Code, PyCharm, and Cursor.
+    tags:
+    - scripting
+    added: '2020-01-20'
+  - id: bpy-on-pypi
+    title: '`bpy` on PyPI'
+    url: https://pypi.org/project/bpy/
+    description: Official Blender-as-a-Python-module package for headless pipelines and automated scripts inside Python environments.
+    tags:
+    - batch-processing
+    - scripting
+    added: '2026-11-13'
+  - id: blender-development-in-vs-code
+    title: Blender Development in VS Code
+    url: https://marketplace.visualstudio.com/items?itemName=JacquesLucke.blender-development
+    description: VS Code extension for building, running, and hot-reloading Blender add-ons and extensions.
+    repo: https://github.com/JacquesLucke/blender_vscode
+    tags:
+    - scripting
+    added: '2020-09-21'
+  - id: blender-addon-tester
+    title: blender-addon-tester
+    url: https://github.com/nangtani/blender-addon-tester
+    description: Pytest harness for running automated add-on and extension tests in CI against defined Blender versions.
+    tags:
+    - scripting
+    added: '2020-04-26'

@@ -1,0 +1,70 @@
+id: challenges-events
+emoji: 🏆
+title: Challenges & Events
+entries:
+- id: blender-conference
+  title: Blender Conference
+  url: https://conference.blender.org/
+  description: Annual Blender Conference in Amsterdam featuring talks, workshops, and community meetups ([Bcon26](https://www.youtube.com/playlist?list=PLa1F2ddGya_-I9y1nXALrBqrZNdlUE012), [Bcon25](https://www.youtube.com/playlist?list=PLa1F2ddGya_8u-HEvmfCVuS_OImW8HaLd), [Bcon24](https://www.youtube.com/playlist?list=PLa1F2ddGya_-Ymw4YlOjqrdQxiRMJql5x), [All Playlists](https://www.youtube.com/@blenderofficial/playlists)).
+  tags:
+  - workflow
+  added: '2020-01-20'
+- id: blender-artists-contests
+  title: Blender Artists Contests
+  url: https://blenderartists.org/c/contests/7
+  description: Ongoing community-run Weekend Challenges and themed Blender competitions on Blender Artists.
+  tags:
+  - rendering
+  added: '2026-11-13'
+- id: cg-boost-challenges
+  title: CG Boost Challenges
+  url: https://community.cgboost.com/c/challenge/
+  description: Regular themed 3D art challenges and prizes hosted by CG Boost for Blender artists.
+  tags:
+  - rendering
+  added: '2026-11-13'
+- id: pwnisher
+  title: pwnisher
+  url: https://www.youtube.com/@pwnisher/videos
+  description: Clinton Jones' YouTube channel hosting large-scale community 3D render challenges.
+  tags:
+  - rendering
+  added: '2022-04-29'
+- id: render-challenge
+  title: Render Challenge
+  url: https://renderchallenge.com/
+  description: Weekly curated aggregator of active 3D art competitions and render challenges.
+  tags:
+  - rendering
+  added: '2022-02-13'
+- id: the-rookies-contests
+  title: The Rookies Contests
+  url: https://www.therookies.co/contests
+  description: Global 3D, VFX, and game art contests for emerging and student artists.
+  tags:
+  - game-assets
+  added: '2026-11-18'
+- id: artstation-challenges
+  title: ArtStation Challenges
+  url: https://www.artstation.com/challenges
+  description: Large-scale themed production challenges for environment, character, and prop artists.
+  tags:
+  - modeling
+  - character-creation
+  added: '2026-11-18'
+- id: nodevember
+  title: Nodevember
+  url: https://x.com/hashtag/nodevember
+  description: Annual month-long November challenge dedicated to creating and sharing procedural 3D art and node setups.
+  tags:
+  - procedural
+  - geometry-nodes
+  added: '2020-01-20'
+- id: sculptjanuary
+  title: SculptJanuary
+  url: https://www.artstation.com/search?sort_by=relevance&query=sculptjanuary
+  description: Annual 31-day January sculpting challenge with daily prompts to build speed and anatomy skills.
+  tags:
+  - sculpting
+  - character-creation
+  added: '2020-01-20'

@@ -1,0 +1,331 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://awesome-blender.vercel.app/schema.json",
+    "title": "Awesome Blender data files",
+    "description": "Schema for data/sections/<section>/_section.yaml, data/sections/<section>/<category>.yaml, and data/i18n/<lang>.yaml. READMEs and web catalogs are generated from these files.",
+    "oneOf": [
+        { "$ref": "#/$defs/sectionFile" },
+        { "$ref": "#/$defs/categoryFile" },
+        { "$ref": "#/$defs/i18nFile" }
+    ],
+    "$defs": {
+        "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "text": {
+            "type": "string"
+        },
+        "perLang": {
+            "type": "object",
+            "patternProperties": {
+                "^[a-z]{2}(-[A-Z]{2})?$": { "type": "string" }
+            },
+            "minProperties": 1,
+            "additionalProperties": false
+        },
+        "url": {
+            "type": "string",
+            "pattern": "^(https?://|#)\\S+$"
+        },
+        "date": {
+            "type": "string",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "fmt": {
+            "description": "Rare punctuation overrides for README rendering. `no_period: true` keeps a tutorial title (e.g. a channel name) without the trailing period; the other keys override the per-language separators.",
+            "type": "object",
+            "properties": {
+                "sep": { "$ref": "#/$defs/perLang" },
+                "gap": { "$ref": "#/$defs/perLang" },
+                "also": { "$ref": "#/$defs/perLang" },
+                "end": { "$ref": "#/$defs/perLang" },
+                "list_sep": { "$ref": "#/$defs/perLang" },
+                "group_sep": { "$ref": "#/$defs/perLang" },
+                "toc_anchor": { "$ref": "#/$defs/perLang" },
+                "no_period": { "type": "boolean" }
+            },
+            "additionalProperties": false
+        },
+        "link": {
+            "type": "object",
+            "properties": {
+                "title": { "type": "string", "minLength": 1 },
+                "url": { "$ref": "#/$defs/url" }
+            },
+            "required": ["title", "url"],
+            "additionalProperties": false
+        },
+        "entry": {
+            "type": "object",
+            "properties": {
+                "id": { "$ref": "#/$defs/id" },
+                "kind": { "enum": ["item", "collection"] },
+                "media": {
+                    "enum": ["video", "playlist", "channel", "doc", "course"]
+                },
+                "title": {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Link text (Markdown inline) in README.md."
+                },
+                "url": { "$ref": "#/$defs/url" },
+                "also": {
+                    "description": "Companion links rendered after the title, e.g. `[A](…) & [B](…)`.",
+                    "type": "array",
+                    "items": { "$ref": "#/$defs/link" },
+                    "minItems": 1
+                },
+                "after": { "$ref": "#/$defs/text" },
+                "paid": { "const": true },
+                "label": { "$ref": "#/$defs/text" },
+                "links": {
+                    "type": "array",
+                    "items": { "$ref": "#/$defs/link" },
+                    "minItems": 1
+                },
+                "description": { "$ref": "#/$defs/text" },
+                "note": { "$ref": "#/$defs/text" },
+                "repo": { "$ref": "#/$defs/url" },
+                "market": { "$ref": "#/$defs/url" },
+                "license": { "enum": ["gpl", "mit", "zero", "cc", "by", "nc"] },
+                "license_url": { "$ref": "#/$defs/url" },
+                "install": {
+                    "description": "How a user gets it into Blender (or onto their machine).",
+                    "enum": [
+                        "builtin",
+                        "extensions",
+                        "github-release",
+                        "zip",
+                        "pip",
+                        "marketplace",
+                        "standalone",
+                        "web",
+                        "other"
+                    ]
+                },
+                "blender": {
+                    "type": "object",
+                    "properties": {
+                        "min": { "type": "string", "pattern": "^\\d+\\.\\d+$" },
+                        "max": { "type": "string", "pattern": "^\\d+\\.\\d+$" }
+                    },
+                    "minProperties": 1,
+                    "additionalProperties": false
+                },
+                "tags": {
+                    "type": "array",
+                    "items": {
+                        "type": "string",
+                        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "uniqueItems": true
+                },
+                "engines": {
+                    "type": "array",
+                    "items": {
+                        "enum": [
+                            "godot",
+                            "unity",
+                            "unreal",
+                            "three-js",
+                            "babylon-js",
+                            "roblox",
+                            "cocos",
+                            "defold",
+                            "bevy",
+                            "o3de",
+                            "source",
+                            "other"
+                        ]
+                    },
+                    "uniqueItems": true
+                },
+                "agent": {
+                    "description": "What an AI agent can drive directly.",
+                    "type": "object",
+                    "properties": {
+                        "mcp": { "type": "boolean" },
+                        "cli": { "type": "boolean" },
+                        "python_api": { "type": "boolean" },
+                        "headless": { "type": "boolean" }
+                    },
+                    "additionalProperties": false
+                },
+                "added": { "$ref": "#/$defs/date" },
+                "fmt": { "$ref": "#/$defs/fmt" }
+            },
+            "required": ["id"],
+            "additionalProperties": false,
+            "allOf": [
+                {
+                    "if": { "required": ["note"] },
+                    "then": {
+                        "not": {
+                            "anyOf": [
+                                { "required": ["title"] },
+                                { "required": ["url"] },
+                                { "required": ["links"] }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "if": {
+                        "properties": { "kind": { "const": "collection" } },
+                        "required": ["kind"]
+                    },
+                    "then": {
+                        "required": ["links"],
+                        "not": {
+                            "anyOf": [
+                                { "required": ["title"] },
+                                { "required": ["url"] }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "if": {
+                        "not": {
+                            "anyOf": [
+                                { "required": ["note"] },
+                                { "required": ["kind"] }
+                            ]
+                        }
+                    },
+                    "then": { "required": ["title", "url", "added"] }
+                },
+                {
+                    "if": { "required": ["license_url"] },
+                    "then": { "required": ["license"] }
+                }
+            ]
+        },
+        "group": {
+            "type": "object",
+            "properties": {
+                "id": { "$ref": "#/$defs/id" },
+                "group": { "$ref": "#/$defs/text" },
+                "fmt": { "$ref": "#/$defs/fmt" },
+                "entries": {
+                    "type": "array",
+                    "items": { "$ref": "#/$defs/entry" },
+                    "minItems": 1
+                }
+            },
+            "required": ["id", "group", "entries"],
+            "additionalProperties": false
+        },
+        "account": {
+            "type": "object",
+            "properties": {
+                "id": { "$ref": "#/$defs/id" },
+                "title": { "type": "string", "minLength": 1 },
+                "url": { "$ref": "#/$defs/url" }
+            },
+            "required": ["id", "title", "url"],
+            "additionalProperties": false
+        },
+        "sectionFile": {
+            "type": "object",
+            "properties": {
+                "id": { "$ref": "#/$defs/id" },
+                "emoji": { "$ref": "#/$defs/text" },
+                "title": { "$ref": "#/$defs/text" },
+                "before": { "$ref": "#/$defs/text" },
+                "intro": { "$ref": "#/$defs/text" },
+                "categories": {
+                    "type": "array",
+                    "items": { "$ref": "#/$defs/id" },
+                    "minItems": 1
+                }
+            },
+            "required": ["id", "title", "categories"],
+            "additionalProperties": false
+        },
+        "categoryFile": {
+            "type": "object",
+            "properties": {
+                "id": { "$ref": "#/$defs/id" },
+                "emoji": { "$ref": "#/$defs/text" },
+                "title": { "$ref": "#/$defs/text" },
+                "intro": { "$ref": "#/$defs/text" },
+                "fmt": { "$ref": "#/$defs/fmt" },
+                "accounts": {
+                    "type": "array",
+                    "items": { "$ref": "#/$defs/account" },
+                    "minItems": 1
+                },
+                "entries": {
+                    "type": "array",
+                    "items": {
+                        "if": { "required": ["group"] },
+                        "then": { "$ref": "#/$defs/group" },
+                        "else": { "$ref": "#/$defs/entry" }
+                    }
+                }
+            },
+            "required": ["id", "title"],
+            "additionalProperties": false
+        },
+        "i18nFile": {
+            "description": "Translation overlay file in data/i18n/<lang>.yaml. Missing keys fall back to English.",
+            "type": "object",
+            "properties": {
+                "sections": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "object",
+                        "properties": {
+                            "emoji": { "type": "string" },
+                            "title": { "type": "string" },
+                            "before": { "type": "string" },
+                            "intro": { "type": "string" }
+                        },
+                        "additionalProperties": false
+                    }
+                },
+                "categories": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "object",
+                        "properties": {
+                            "emoji": { "type": "string" },
+                            "title": { "type": "string" },
+                            "intro": { "type": "string" }
+                        },
+                        "additionalProperties": false
+                    }
+                },
+                "groups": {
+                    "type": "object",
+                    "additionalProperties": { "type": "string" }
+                },
+                "entries": {
+                    "type": "object",
+                    "additionalProperties": {
+                        "type": "object",
+                        "properties": {
+                            "title": { "type": "string" },
+                            "also": {
+                                "type": "array",
+                                "items": { "type": "string" }
+                            },
+                            "links": {
+                                "type": "array",
+                                "items": { "type": "string" }
+                            },
+                            "after": { "type": "string" },
+                            "label": { "type": "string" },
+                            "description": { "type": "string" },
+                            "note": { "type": "string" }
+                        },
+                        "additionalProperties": false
+                    }
+                }
+            },
+            "additionalProperties": false
+        }
+    }
+}

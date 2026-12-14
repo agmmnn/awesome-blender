@@ -1,0 +1,1274 @@
+sections:
+  add-ons:
+    title: Eklentiler
+  resources:
+    title: Kaynaklar
+  standalone:
+    title: Bağımsız Araçlar
+  tutorials:
+    title: Eğitimler
+    intro: '> _`▷` video, `☰` oynatma listesi, `☷` kanal, `🧾` doküman._'
+  social:
+    title: Sosyal
+categories:
+  add-ons/modeling:
+    title: Modelleme
+  add-ons/generator-builder:
+    title: Oluşturucu/Üretici
+  add-ons/texture-uv:
+    title: Doku/UV
+  add-ons/lighting-camera-video:
+    title: Aydınlatma, Kamera ve Video
+  add-ons/render-engine:
+    title: Render Motoru
+  add-ons/animation:
+    title: Animasyon
+  add-ons/simulation-physics:
+    title: Simülasyon/Fizik
+  add-ons/gamedev:
+    title: Oyun Geliştirme
+  add-ons/pipeline-i-o-3d-scanning:
+    title: Pipeline, I/O ve 3D Tarama
+  add-ons/workflow-ui-utilities:
+    title: İş Akışı, Arayüz ve Yardımcı Araçlar
+  ai-mcp/mcp-agents-skills:
+    title: MCP, Ajanlar ve Beceriler
+  ai-mcp/generative-3d-comfyui:
+    title: Üretken 3D ve ComfyUI
+  ai-mcp/synthetic-data-benchmarks:
+    title: Sentetik Veri ve Benchmarklar
+  resources/3d-models:
+    title: 3D Modeller
+  resources/mocap-animation:
+    title: Mocap/Animasyon
+  resources/textures:
+    title: Dokular
+  resources/blender-scenes-files:
+    title: Blender Sahneleri/Dosyaları
+  resources/hdris:
+    title: HDRI'lar
+  resources/art-reference:
+    title: Sanat/Referans
+  resources/sound-music:
+    title: Ses/Müzik
+  resources/related-awesome-lists:
+    title: İlgili Awesome Listeleri
+  standalone/3d-tools:
+    title: 3D Araçlar
+  standalone/various-tools:
+    title: Çeşitli Araçlar
+  standalone/photogrammetry:
+    title: Fotogrametri
+  standalone/texture-material:
+    title: Doku/Materyal
+  standalone/terrain-gis-lidar:
+    title: Arazi, GIS ve LiDAR
+  standalone/painting-audio-post-production:
+    title: Boyama, Ses ve Post-Prodüksiyon
+  tutorials/beginning:
+    title: Başlangıç
+  tutorials/modeling:
+    title: Modelleme
+  tutorials/animation:
+    title: Animasyon
+  tutorials/uv-mapping:
+    title: UV Açılımı
+  tutorials/texture-painting:
+    title: Doku Boyama
+  tutorials/motion-tracking-capture:
+    title: Hareket Takibi/Yakalama
+  tutorials/fundamentals-cg:
+    title: Temel Kavramlar ve CG
+  tutorials/scripting-extensions:
+    title: Betik Yazımı ve Eklentiler
+  social/explore-artworks:
+    title: Eserleri Keşfet
+  social/communities:
+    title: Topluluklar
+  social/accounts:
+    title: Hesaplar
+    intro: _Blender ile ilgili farklı türlerde içerikler bulabileceğiniz bazı hesaplar._
+  social/youtube-channels:
+    title: YouTube Kanalları
+  social/blogs:
+    title: Bloglar
+  social/challenges-events:
+    title: Yarışmalar ve Etkinlikler
+groups:
+  add-ons/modeling/all-in-one-toolkits-interactive-creation: Hepsi Bir Arada Araç Setleri ve Etkileşimli Üretim
+  add-ons/modeling/edit-mode-curves-modifiers: Düzenleme Modu, Eğriler ve Değiştiriciler
+  add-ons/modeling/3d-printing-manufacturing-cam: 3D Baskı ve Üretim/CAM
+  add-ons/modeling/retopology-sculpt: Retopoloji ve Sculpt
+  add-ons/generator-builder/characters-faces: Karakterler ve Yüzler
+  add-ons/generator-builder/environment-terrain-vegetation: Çevre, Arazi ve Bitki Örtüsü
+  add-ons/generator-builder/architecture-props-data: Mimari, Objeler ve Veri
+  add-ons/generator-builder/scatter: Dağıtım (Scatter)
+  add-ons/generator-builder/geometry-nodes-packs-presets: Geometry Nodes Paketleri ve Hazır Ayarlar
+  add-ons/texture-uv/uv-unwrapping-packing-texel-density: UV Açılımı, Paketleme ve Texel Yoğunluğu
+  add-ons/texture-uv/texture-baking: Doku Baking
+  add-ons/texture-uv/material-libraries-layer-painting-bridges: Materyal Kütüphaneleri, Katmanlı Boyama ve Köprüler
+  add-ons/lighting-camera-video/lighting-environment: Aydınlatma ve Çevre
+  add-ons/lighting-camera-video/camera-batch-rendering: Kamera ve Toplu Render
+  add-ons/lighting-camera-video/video-sequence-editor-vse-audio: Video Sequence Editor (VSE) ve Ses
+  add-ons/animation/animation-motion: Animasyon ve Hareket
+  add-ons/pipeline-i-o-3d-scanning/import-software-bridges: İçe Aktarma ve Yazılım Köprüleri
+  add-ons/pipeline-i-o-3d-scanning/export-format-converters: Dışa Aktarma ve Format Dönüştürücüler
+  add-ons/pipeline-i-o-3d-scanning/photogrammetry-gaussian-splatting: Fotogrametri ve Gaussian Splatting
+  add-ons/pipeline-i-o-3d-scanning/geographic-maps: Coğrafya ve Haritalar
+  add-ons/pipeline-i-o-3d-scanning/web-xr-collaboration: Web, XR ve İş Birliği
+  add-ons/workflow-ui-utilities/asset-scene-management: Varlık ve Sahne Yönetimi
+  add-ons/workflow-ui-utilities/viewport-nodes-ui: Viewport, Düğümler ve Arayüz
+  ai-mcp/synthetic-data-benchmarks/synthetic-data-vision-ai: Sentetik Veri ve Görü Yapay Zekası
+  ai-mcp/synthetic-data-benchmarks/benchmarks-prompts: Benchmarklar ve Promptlar
+  resources/3d-models/free-cc0-3d-asset-libraries: Ücretsiz ve CC0 3D Varlık Kütüphaneleri
+  resources/3d-models/marketplaces-mixed-license-hubs: Pazar Yerleri ve Karma Lisanslı Merkezler
+  resources/3d-models/scanned-models: Taranmış Modeller
+  resources/3d-models/various-models-test-meshes: Çeşitli Modeller ve Test Mesh'leri
+  resources/3d-models/other-sites: Diğer Siteler
+  resources/3d-models/cad-models: CAD Modelleri
+  resources/3d-models/kitbash-models: Kitbash Modelleri
+  resources/3d-models/vdb-models: VDB Modelleri
+  resources/mocap-animation/free-mocap-animation-libraries: Ücretsiz Mocap ve Animasyon Kütüphaneleri
+  resources/mocap-animation/ai-video-to-mocap-markerless-capture: Yapay Zeka Videodan Mocap ve İşaretçisiz Yakalama
+  resources/textures/cc0-open-pbr-texture-libraries: CC0 ve Açık PBR Doku Kütüphaneleri
+  resources/textures/freemium-commercial-specialized-libraries: Freemium, Ticari ve Özel Kütüphaneler
+  resources/textures/other-collections: Diğer Koleksiyonlar
+  resources/blender-scenes-files/official-scenes-production-benchmarks: Resmi Sahneler ve Üretim Kıyaslamaları
+  resources/blender-scenes-files/community-blend-libraries: Topluluk `.blend` Kütüphaneleri
+  resources/blender-scenes-files/free-character-rigs: Ücretsiz Karakter Rigleri
+  resources/hdris/cc0-production-hdri-libraries: CC0 ve Üretim HDRI Kütüphaneleri
+  resources/art-reference/open-access-museums-art-archives: Açık Erişimli Müzeler ve Sanat Arşivleri
+  resources/art-reference/anatomy-nature-historical-concept-references: Anatomi, Doğa, Tarih ve Konsept Referansları
+  resources/sound-music/sound-effects-sfx: Ses Efektleri (SFX)
+  resources/sound-music/royalty-free-creative-commons-music: Telifsiz ve Creative Commons Müzikler
+  resources/sound-music/ai-foley-video-to-audio-synth-generators: Yapay Zeka Foley, Videodan Sese ve Synth Üreticileri
+  standalone/3d-tools/cad-modeling-blockout: CAD, Modelleme ve Blockout
+  standalone/3d-tools/mesh-processing-retopology-voxels: Mesh İşleme, Retopoloji ve Voxel'ler
+  standalone/3d-tools/characters-sculpting-rigging-animation: Karakterler, Sculpting, Rigging ve Animasyon
+  standalone/3d-tools/simulation-camera-lighting-web-3d: Simülasyon, Kamera, Aydınlatma ve Web 3D
+  standalone/various-tools/reference-boards-media-review: Referans Panoları ve Medya İnceleme
+  standalone/various-tools/shaders-particles-3d-viewers: Shader'lar, Parçacıklar ve 3D Görüntüleyiciler
+  standalone/various-tools/blender-tools-custom-builds: Blender Araçları ve Özel Derlemeler
+  standalone/terrain-gis-lidar/terrain-generators: Arazi Üreticileri
+  standalone/terrain-gis-lidar/real-world-dem-lidar-data: Gerçek Dünya DEM ve LiDAR Verileri
+  tutorials/modeling/character-modeling: Karakter Modelleme
+  tutorials/scripting-extensions/documentation: Dokümantasyon
+  tutorials/scripting-extensions/ai-assisted-extension-tutorials: Yapay Zeka Destekli ve Eklenti Eğitimleri
+  tutorials/scripting-extensions/core-developer-verification-tools: Çekirdek Geliştirici ve Doğrulama Araçları
+  social/youtube-channels/general-official-beginners: Genel, Resmi ve Başlangıç
+  social/youtube-channels/modeling-hard-surface-sculpting-3d-printing: Modelleme, Hard-Surface, Sculpting ve 3D Baskı
+  social/youtube-channels/geometry-nodes-shading-technical-art: Geometry Nodes, Shading ve Teknik Sanat
+  social/youtube-channels/animation-rigging-vfx-stylized: Animasyon, Rigging, VFX ve Stilize
+entries:
+  format-importers:
+    label: Format İçe Aktarıcılar
+  format-exporters:
+    label: Format Dışa Aktarıcılar
+  featured-free-scan-collections:
+    label: Öne Çıkan Ücretsiz Tarama Koleksiyonları
+  community-vdb-clouds:
+    label: Topluluk VDB Bulutları
+  planetary-space-maps:
+    label: Gezegen ve Uzay Haritaları
+  creator-gumroad-libraries:
+    label: Üretici Gumroad Kütüphaneleri
+  other-free-hdri-libraries:
+    label: Diğer Ücretsiz HDRI Kütüphaneleri
+  nasa-space-imagery:
+    label: NASA Uzay Görüntüleri
+  item:
+    note: MCP sunucuları, kodlama ajanı becerileri (`DESIGN:OS`, `Blender Agent Skills`) ve headless köprüler için [AI & MCP bölümüne](#-ai--mcp) de göz atın.
+  blender-developers:
+    label: Blender Geliştiricileri
+  blender-user-manual:
+    title: Blender Kullanım Kılavuzu
+  blender-donut-tutorial-2025-by-blender-guru:
+    title: Blender Donut Eğitimi (2025) - Blender Guru
+  learn-blender-5-by-grant-abbitt:
+    title: Blender 5 Öğrenin - Grant Abbitt
+  blender-concepts-explained-core-52-lts-by-cg-coo:
+    title: Blender Kavramları Anlatımı (CORE 5.2 LTS) - CG Cookie
+  the-right-way-to-learn-blender-in-2026-by-grant-:
+    title: 2026'da Blender Öğrenmenin Doğru Yolu - Grant Abbitt
+  5-blender-mistakes-id-never-make-if-i-started-in:
+    title: 2026'da Başlasam Asla Yapmayacağım 5 Blender Hatası - BlenderVitals
+  blender-fundamentals-by-dev-null-productions:
+    title: Blender Temelleri - Dev Null Productions
+  modeling-manual:
+    title: Modelleme Kılavuzu
+  blender-mesh-modeling-fundamentals-by-cg-cookie:
+    title: Blender Mesh Modelleme Temelleri - CG Cookie
+  get-good-blender-modeling-exercises-by-grant-abb:
+    title: Blender'da Ustalaşın - Modelleme Egzersizleri - Grant Abbitt
+  all-50-modifiers-in-blender-explained-in-30-minu:
+    title: Blender'daki 50+ Modifier'ın Tamamı 30 Dakikada Anlatılıyor - Daniel Krafft
+  yansculpts-channel:
+    title: YanSculpts Kanalı
+  julien-kaspars-channel:
+    title: Julien Kaspar Kanalı
+  introduction-to-sculpting-in-blender-sculpting-e:
+    title: Blender'da Sculpting'e Giriş - Temel Sculpting Teknikleri - FlippedNormals
+  the-speed-sculpting-guide-learn-from-limitation-:
+    title: Hızlı Sculpting Rehberi - Kısıtlamalardan Öğrenin - Blender
+  sculpting-in-blender-beginners-detailed-guide-ev:
+    title: Blender'da Sculpting - Yeni Başlayanlar İçin Detaylı Rehber - Tüm Fırçalar - Grant Abbitt
+  stylized-character-workflow-with-blender:
+    title: Blender ile Stilize Karakter İş Akışı
+  modeling-a-character-basemesh-in-blender:
+    title: Blender'da Karakter BaseMesh Modelleme
+  hard-surface-modeling-in-blender-by-gleb-alexand:
+    title: Blender'da Hard-Surface Modelleme - Gleb Alexandrov
+  geometry-nodes-manual:
+    title: Geometry Nodes Kılavuzu
+  simulation-nodes-manual:
+    title: Simulation Nodes Kılavuzu
+  geometry-nodes-simulation-playlists-by-erindale:
+    title: Geometry Nodes ve Simülasyon Oynatma Listeleri - Erindale
+  geometry-nodes-for-beginners-complete-course-by-:
+    title: Yeni Başlayanlar İçin Geometry Nodes (Tam Kurs) - Ryan King Art
+  the-only-geometry-nodes-tutorial-youll-ever-need:
+    title: İhtiyacınız Olan TEK Geometry Nodes Eğitimi! - SharpWind
+  poppin-heads-with-geometry-nodes-blender-52-by-j:
+    title: Geometry Nodes ile Patlayan Kafalar (Blender 5.2) - Joey Carlino
+  rigging-with-nodes-changes-everything-bcon-2025-:
+    title: Node'larla Rigging Her Şeyi Değiştiriyor! (BCon 2025) - Blender
+  geometry-nodes-technical-breakdowns-by-johnny-ma:
+    title: Geometry Nodes ve Teknik İncelemeler - Johnny Matthews
+  intro-to-simulation-nodes-by-erindale:
+    title: Simulation Nodes'a Giriş - Erindale
+  blender-simulation-nodes-beginner-tutorial-by-ba:
+    title: Yeni Başlayanlar İçin Blender Simulation Nodes Eğitimi - Bad Normals
+  geometry-nodes-design-patterns-by-dev-null-produ:
+    title: Geometry Nodes Tasarım Kalıpları - Dev Null Productions
+  shader-nodes-list:
+    title: Shader Node Listesi
+  blender-material-shader-design-patterns-by-dev-n:
+    title: Blender Materyal/Shader Tasarım Kalıpları - Dev Null Productions
+  every-shader-node-you-need-to-know-in-blender-by:
+    title: Blender'da Bilmeniz GEREKEN Tüm Shader Node'ları - SouthernShotty
+  how-to-create-pro-materials-in-blender-by-kaizen:
+    title: Blender'da PRO Materyaller Nasıl Oluşturulur - Kaizen
+  real-time-motion-graphics-eevee-shading-by-midge:
+    title: Gerçek Zamanlı Hareketli Grafikler (EEVEE ve Shading) - Midge Sinnaeve
+  blender-procedural-nodes-playlist-by-default-cub:
+    title: Blender Prosedürel Node'lar Oynatma Listesi - Default Cube
+  node-school-playlist-by-grant-abbitt:
+    title: Node Okulu Oynatma Listesi - Grant Abbitt
+  all-80-blender-material-nodes-explained-in-under:
+    title: Blender'daki 80+ Materyal Node'unun Tamamı 30 Dakikanın Altında Anlatılıyor - Daniel Krafft
+  animation-rigging-manual:
+    title: Animasyon ve Rigging Kılavuzu
+  grease-pencil-manual:
+    title: Grease Pencil Kılavuzu
+  rigging-isnt-scary-complete-series-by-cgdive:
+    title: Rigging Korkutucu Değildir (Tam Seri) - CGDive
+  blender-50-new-rigging-and-animation-features-by:
+    title: 'Blender 5.0: YENİ Rigging ve Animasyon Özellikleri - CGDive'
+  blender-52-new-rigging-and-animation-features-by:
+    title: 'Blender 5.2: YENİ Rigging ve Animasyon Özellikleri - CGDive'
+  grease-pencil-beginners-guide-blender-44-by-gran:
+    title: Yeni Başlayanlar İçin Grease Pencil Rehberi (Blender 4.4+) - Grant Abbitt
+  2d-blender-grease-pencil-basics-start-animating-:
+    title: '2D Blender Grease Pencil Temelleri: 10 Dakikada Animasyona Başlayın - Micah Buzan'
+  blender-character-animation-shape-keys-by-southe:
+    title: 'Blender Karakter Animasyonu: Shape Keys - SouthernShotty'
+  quick-smooth-camera-movements-by-polyfjord:
+    title: Hızlı ve Akıcı Kamera Hareketleri - Polyfjord
+  uv-editor-manual:
+    title: UV Editör Kılavuzu
+  blender-5-uv-unwrapping-just-got-way-easier-by-g:
+    title: Blender 5 - UV Açılımı Artık ÇOK Daha Kolay - Grant Abbitt
+  how-to-uv-unwrap-anything-in-blender-by-ice-guy:
+    title: Blender'da Her Şeyin UV Açılımı Nasıl Yapılır - Ice Guy
+  uv-unwrap-and-add-product-labelling-in-blender-b:
+    title: Blender'da UV Açılımı ve Ürün Etiketleme - Blender Express
+  texture-paint-manual:
+    title: Texture Paint Kılavuzu
+  texture-painting-quick-start-guide-for-beginners:
+    title: Yeni Başlayanlar İçin Texture Painting Hızlı Başlangıç Rehberi - Ryan King Art
+  how-to-texture-anything-in-5-minutes-by-on-mars-:
+    title: 5 Dakikada Her Şeye Nasıl Doku Kaplanır? - On Mars 3D
+  compositing-nodes-list:
+    title: Compositing Düğümleri Listesi
+  blender-compositing-tutorials-by-ryan-king-art:
+    title: Blender Compositing Eğitimleri - Ryan King Art
+  new-compositor-and-effects-tab-in-blender-53-by-:
+    title: Blender 5.3'te Yeni Compositor ve Efekt Sekmesi! - Ryan King Art
+  start-compositing-in-blender-50-in-16-minutes-by:
+    title: Blender 5.0'da 16 Dakikada COMPOSITING'e Başlayın - Pau the Hueman
+  compositing-for-complete-beginners-in-blender-by:
+    title: Sıfırdan Başlayanlar İçin Blender'da Compositing - Kaizen
+  motion-tracking-manual:
+    title: Motion Tracking Kılavuzu
+  3d-tracking-with-colmap-blender-by-polyfjord:
+    title: COLMAP ve Blender ile 3D Tracking - Polyfjord
+  how-to-animate-in-blender-with-free-ai-mocap-too:
+    title: Ücretsiz Yapay Zeka Mocap Araçlarıyla Blender'da Animasyon Yapımı - ProductionCrate
+  blender-motion-tracking-series-by-cgmatter:
+    title: Blender Motion Tracking Serisi - CGMatter
+  add-vfx-to-cinematic-raw-and-log-footage-by-inli:
+    title: Sinematik RAW ve LOG Görüntülere VFX Ekleme - InLightVFX
+  blender-42-extensions-vs-add-ons-explained-by-cg:
+    title: Blender 4.2 Uzantılar (Extensions) vs Eklentiler (Add-ons) - CG Python
+  i-built-a-blender-add-on-using-a-100-free-ai-age:
+    title: '%100 ÜCRETSİZ AI Agent ile Blender Eklentisi Yaptım - CG Python'
+  ai-driven-blender-scripting-by-cg-python:
+    title: Yapay Zeka Destekli Blender Scripting - CG Python
+  how-to-setup-blender-mcp-with-claude-codex-gemin:
+    title: Claude, Codex ve Gemini CLI ile Blender MCP Kurulumu - Building Aeon
+  machin3tools:
+    description: Özelleştirilebilir tek bir pakette sürekli gelişen Blender araçları ve pie menü koleksiyonu.
+  kekit:
+    description: Blender'a CAD benzeri snapping, seçim, modelleme ve pie menü araçları ekleyen kapsamlı prodüksiyon araç seti.
+  maxivzs-interactive-tools:
+    description: Akıllı seçim, dönüştürme ve Drop It yüzey hizalaması içeren bağlama duyarlı modelleme araç seti.
+  polyquilt:
+    description: Menü veya kısayol kullanmadan sol fare hareketleriyle yüzey oluşturma, knife kesimi, edge loop ve fan işlemleri sunan hızlı Edit Mode modelleme ve retopoloji aracı. [[daha fazla bilgi]](https://www.youtube.com/watch?v=VKLPHh3CYCU)
+  fspy-blender:
+    description: Referans görsellerden modelleme yapmak için fSpy kamera eşleştirme projelerini Blender'a aktaran resmi içe aktarıcı.
+  looptools:
+    description: Bridge, loft, circle, flatten, relax ve space araçlarını içeren temel Edit Mode mesh yardımcı araçları.
+  f2:
+    description: Daha hızlı quad retopoloji ve modelleme için Edit Mode'da tek vertex ve edge üzerinden yüzey oluşturmayı genişletir.
+  tinycad-mesh-tools:
+    description: Edit Mode için CAD tarzı edge kesişimi, açıortay, XALL ve noktalardan çember oluşturma araçları.
+  auto-mirror:
+    description: Mesh ikiye bölme ve clipping açık Mirror modifier kurulumunu otomatikleştirir. [[konu]](https://blenderartists.org/t/auto-mirror-ex/1151539)
+  mesh-align-plus:
+    description: 3D sahnelerdeki nesneleri ve mesh parçalarını hassas biçimde hizalayın, taşıyın, ölçün ve eşleştirin.
+  bezierutility:
+    description: Blender'da Bezier eğrilerini düzenleme, bölme, ofsetleme ve ölçme için hassas araç seti.
+  tissue:
+    description: Prosedürel mesh desenleri üretmek için hesaplamalı tasarım ve mozaikleme (tessellation) araç seti.
+  by-gen:
+    description: Blender'da modifier'lar ile tahribatsız (non-destructive), prosedürel ve üretken modelleme stilleri oluşturmayı kolaylaştırır.
+  modeling-cloth:
+    description: Doğrudan Blender içinde gerçek zamanlı kumaş benzeri mesh deformasyonu.
+  jewelcraft:
+    description: Değerli taş yerleştirme, ağırlık hesaplama ve ölçüm araçları sunan mücevher tasarım araç seti.
+  bonsai-formerly-blenderbim:
+    description: Blender'da mimari ve yapısal veriler oluşturmak için yerel OpenBIM yazarlık ve IFC yönetim paketi. [[web sitesi]](https://bonsaibim.org)
+  archipack:
+    description: Duvarlar, çatılar, merdivenler ve pencereler için parametrik ArchViz temel nesneleri ve gerçek zamanlı ekran üstü düzenleme araçları.
+  building-tools:
+    description: Blender için prosedürel bina ve cephe oluşturma eklentisi.
+  sverchok:
+    description: Hesaplamalı mimari ve geometri için node tabanlı parametrik görsel programlama sistemi.
+  cad-sketcher:
+    description: Blender içinde kısıt (constraint) tabanlı 2D CAD çizim ve hassas modelleme araç seti. [[web sitesi]](https://www.cadsketcher.com)
+  cad-transform:
+    description: Object ve Edit modlarında kısıtlamalarla hassas CAD tarzı taşıma, döndürme ve ölçekleme snapping aracı.
+  measureit-arch:
+    description: MeasureIt üzerine kurulu mimari teknik çizim, ölçülendirme ve vektör CAD çizim eklentisi.
+  3d-print-toolbox:
+    description: Blender'da 3D baskı için manifold modelleri kontrol etme, temizleme ve dışa aktarma araçları.
+  snapsplit:
+    description: Büyük boyutlu 3D baskıları yapıştırıcısız, hassas geçmeli (snap-fit) bağlantılarla otomatik olarak böler.
+  click-joints:
+    description: Milimetrik boşluk payı ve çarpışma açısı önizlemeleriyle yazdırılabilir bilyalı (ball-and-socket) veya pimli eklemler keser.
+  blendercam:
+    description: Blender içinde açık kaynaklı CNC ve CAM takım yolu (toolpath) oluşturma aracı.
+  retopoflow:
+    description: Blender için contour, stroke ve poly-strip çizim araçlarına sahip etkileşimli viewport retopoloji paketi.
+  qremeshify:
+    description: Temiz quad topoloji üreten, kullanımı kolay otomatik remesh aracı.
+  gob:
+    description: ZBrush ve Blender arasında kesintisiz sculpting veri alışverişi sağlayan GoZ uyumlu köprü.
+  bool-tool:
+    description: Viewport kısayollarıyla tahribatsız ve tahribatlı Boolean iş akışlarını hızlandırır.
+  kit-ops:
+    description: Endüstriyel ve hard-surface sahneler için hızlı kitbashing ve Boolean parça yerleştirme sistemi.
+  nd:
+    description: Akıllı modifier'lar ve Boolean araçları içeren ücretsiz, tahribatsız ve etkileşimli hard-surface araç seti.
+  hardops-boxcutter:
+    description: Endüstri standardı hard-surface modelleme asistanı (`HardOps`) ve etkileşimli Boolean kesme paketi (`Boxcutter`).
+  edgeflow:
+    description: Çevredeki mesh topolojisiyle temiz biçimde hizalanması için edge loop eğriliğini ve aralığını ayarlar.
+  charmorph:
+    description: MB-Lab'ın modern bir yeniden yazımı olarak geliştirilen, Blender için açık kaynaklı karakter oluşturma aracı.
+  mpfb:
+    description: Blender için açık kaynaklı insan modeli oluşturucu ve MakeHuman'ın yerel eklenti olarak sıfırdan yeniden yazımı. [[belgeler]](https://static.makehumancommunity.org/mpfb.html)
+  facebuilder:
+    description: Birkaç referans fotoğraftan fotogerçekçi 3D insan yüzü ve kafa modelleri oluşturur. [[medium]](https://medium.com/keentools/facebuilder-for-blender-guide-cbb10c717f7c)
+  infinigen:
+    description: Bilgisayarlı görü ve 3D eğitim verileri için optimize edilmiş, gerçek geometri kullanarak fotogerçekçi 3D dünyalar, doğa ve iç mekan sahneleri üreten prosedürel oluşturucu.
+  the-grove-3d:
+    description: Görselleştirme ve film projeleri için doğal ağaç büyümesini, dallanmayı, budanmayı ve mevsimsel değişimleri simüle eder.
+  modular-tree:
+    description: Blender için node tabanlı prosedürel ağaç ve bitki örtüsü oluşturucu.
+  sapling-tree-gen:
+    description: Yapraklar, budama, armature rig'leri ve rüzgar animasyonu içeren parametrik Weber-Penn ağaçları oluşturur.
+  ivygen:
+    description: Blender'da mesh yüzeyleri boyunca gerçekçi sarmaşık ve tırmanıcı bitkileri prosedürel olarak büyütür.
+  archimesh:
+    description: Odalar, kapılar, pencereler, merdivenler ve çatılar dahil parametrik mimari öğeler oluşturur.
+  buildify:
+    description: Modüler prosedürel bina oluşturma için Geometry Nodes kütüphanesi.
+  scenecity:
+    description: Büyük ölçekli yol ağları oluşturur ve on binlerce prosedürel ve özel bina yerleştirir.
+  bookgen:
+    description: Blender'da raflar ve iç mekan sahneleri için ücretsiz kitap oluşturma eklentisi.
+  bricker:
+    description: 3D mesh'leri ve simülasyonları fotogerçekçi Lego ve Minecraft tuğla modellerine dönüştürür.
+  sprytile:
+    description: Boyama ve harita düzenleyici araçlarıyla Blender'da karo (tile) tabanlı low-poly sahneler oluşturur. [[daha fazla bilgi]](https://jeiel.itch.io/sprytile)
+  mesh-maze:
+    description: Herhangi bir mesh yüzeyi üzerinde prosedürel labirent desenleri oluşturur.
+  blender-data-visualisation:
+    description: Blender'a veri yükler ve 3D grafikler ile görselleştirmeler oluşturur.
+  geo-scatter:
+    description: Blender için profesyonel biyom ve instancing dağıtım sistemi.
+  bagapie-modifier:
+    description: Boolean, dağıtım, dizi (array) ve mimari araçları içeren değiştirici ve Geometry Nodes ön ayar araç seti.
+  higgsas-geometry-nodes:
+    description: Geometry Nodes için kapsamlı yardımcı ve deformasyon düğüm grupları koleksiyonu ile [Mesh Tension Map](https://higgsas.gumroad.com/l/tnqal).
+  b3dsdf:
+    description: Blender'daki Shader Editor ve Geometry Nodes için 170'ten fazla işaretli uzaklık fonksiyonu (SDF), vektör işlemi ve prosedürel yardımcı düğüm grubu.
+  textools:
+    description: TexTools, profesyonel UV ve doku araçları seti sunan ücretsiz bir Blender 3D eklentisidir.
+  magic-uv:
+    description: Magic UV, Blender'da bulunmayan birçok UV düzenleme özelliğini sunan bir Blender eklentisidir. [[belgeler]](https://nutti.github.io/Magic-UV/)
+  dreamuv:
+    description: 3D görünüm penceresinde doğrudan UV düzenlemenizi sağlayan araç koleksiyonu.
+  uv-packer:
+    description: Blender için otomatik ve ücretsiz UV-Packer eklentisi.
+  uvgami:
+    description: Minimum bozulma ile otomatik UV açılımı yapan Blender eklentisi.
+  texel-density-checker:
+    description: Texel yoğunluğunu hesaplama, ayarlama ve kopyalama araçları.
+  bake-wrangler:
+    description: Yerleşik baking sisteminin yerini alan düğüm (node) tabanlı baking eklentisi.
+  bystedts-blender-baker:
+    description: Blender'da high-poly'den low-poly'ye doku baking kurulumunu, kafes (cage) oluşturmayı ve toplu harita dışa aktarımını kolaylaştırır.
+  ucupaint:
+    description: EEVEE ve Cycles için katman tabanlı doku boyama ve prosedürel kanal yöneticisi.
+  grungit:
+    description: Modellere tek tıkla kontrol edilebilir prosedürel kenar aşınması, kir ve yüzey hasarı ekler.
+  sanctus-library:
+    description: Blender için sürekli büyüyen prosedürel materyal kütüphanesi.
+  poliigon-blender-addon:
+    description: Asset Browser desteğiyle Poliigon dokularını, modellerini ve HDRI'larını Blender içinden tarayın, indirin ve içe aktarın.
+  lily-surface-scraper:
+    description: Tek bir web sitesi URL'sinden PBR shader'ları ve dokuları doğrudan Blender'a aktarır.
+  gaffer:
+    description: Hızlı denemeler için tüm sahne aydınlatma ve HDRI ayarlarını sade panellerde sunan ışık yöneticisi.
+  extra-lights:
+    description: Add menüsüne fiziksel tabanlı, fotometrik aydınlatma ön ayarları ekler.
+  hdri-sun-aligner:
+    description: Güneş ışığını veya nesneyi bir HDRI ortam dokusundaki en parlak noktayla eşleşecek şekilde otomatik olarak döndürür.
+  leomoon-lightstudio:
+    description: Blender için etkileşimli stüdyo aydınlatma sistemi.
+  physical-starlight-and-atmosphere:
+    description: Sahneler arasında görsel tutarlılık sağlayan tam prosedürel gökyüzü, güneş ışığı ve atmosfer simülatörü.
+  sun-position:
+    description: Güneş ışığını ve Sky dokusunu coğrafi koordinatlara, tarihe ve saate göre doğru şekilde konumlandırır.
+  projectors:
+    description: Cycles ve EEVEE'de gobo dokularıyla fiziksel olarak tutarlı optik projektörler oluşturur.
+  photographer-2:
+    description: Fiziksel kamera pozlama, beyaz dengesi ve otomatik odaklama kontrolleri (v2 ücretsizdir).
+  camera-shakify:
+    description: Blender kameralarına hareket yakalama tabanlı gerçekçi kamera sarsıntısı ekler.
+  loom:
+    description: Belirli kare aralıklarını render almayı, toplu render işlemlerini ve arka planda video kodlamayı kolaylaştırır.
+  power-sequencer:
+    description: Blender'ın Video Sequence Editor'ünde daha hızlı kurgu için ücretsiz ve açık kaynaklı verimlilik araçları.
+  vseqf:
+    description: Blender VSE için gerçek zamanlı geri bildirim ve fare/klavye kurgusuna odaklanan kapsamlı Quick Functions eklentisi.
+  push-to-talk:
+    description: Doğrudan VSE zaman çizelgesine taslak diyalog kaydedin.
+  lut-exporter:
+    description: VSE ayar katmanlarından `.cube` LUT dosyaları dışa aktarır.
+  pixars-renderman:
+    description: Pixar'ın açık kaynaklı Blender köprüsüne sahip fiziksel tabanlı prodüksiyon render motoru (ticari olmayan ücretsiz sürüm mevcuttur; özel render motoru lisansı geçerlidir). [[belgeler]](https://rmanwiki-27.pixar.com/display/RFB27)
+  octanerender-prime-for-blender:
+    description: Tam entegre Octane Render, ücretsiz sürüm. [(Blender eklenti kılavuzu)](https://docs.otoy.com/BlenderH/BlenderPluginManual.htm)
+  redshift-blender-integration:
+    description: Maxon Redshift, çağdaş üst düzey prodüksiyon render gereksinimlerini karşılamak için geliştirilmiş GPU hızlandırmalı bir render motorudur.
+  luxcore:
+    description: LuxCoreRender, fiziksel tabanlı ve tarafsız (unbiased) bir render motorudur. Dolaylı ışığın hızlandırılmış render'ı ve verimli kostik (caustics) hesaplaması gibi gelişmiş özellikler sunar. [(Blender eklentisi)](https://github.com/LuxCoreRender/BlendLuxCore)
+  malt:
+    description: Malt, fotogerçekçi olmayan (NPR) bir render çerçevesidir. Animasyon ve illüstrasyon için tamamen özelleştirilebilir gerçek zamanlı bir render altyapısı sunar.
+  mitsuba-renderer:
+    description: Mitsuba 3, ileri ve ters ışık taşınımı simülasyonu için araştırma odaklı, yeniden hedeflenebilir bir render sistemidir. [(Blender eklentisi)](https://github.com/mitsuba-renderer/mitsuba-blender)
+  k-cycles:
+    description: Daha hızlı GPU render, işlem sonrası (post-processing) efektler ve performans ön ayarları sunan optimize edilmiş özel Cycles derlemesi.
+  pseudorenderingfarm:
+    description: Tek bir bilgisayarda birden fazla render örneğini paralel çalıştırarak GPU kullanımını artıran ve EEVEE animasyonlarını 1,3–2,4× daha hızlı render alan Blender eklentisi. Vulkan üzerinden çoklu GPU desteği sunar.
+  commotion:
+    description: Blender'da kaydırmalı (offset) animasyonlar ve çoklu nesne zamanlaması için motion-graphics araç seti.
+  animax:
+    description: Büyük nesne dizilerini ve efektleri canlandırmak için prosedürel animasyon sistemi.
+  coa-tools:
+    description: Blender içinde Spine/Spriter tarzı rig'li sprite iş akışı sunan 2D cutout animasyon paketi.
+  stop-mo:
+    description: Adımlı zamanlama kontrolleriyle animasyonları el yapımı stop-motion görünümüne dönüştürür.
+  blender-nla-midi-copier:
+    description: Doğrudan Blender'ın Nonlinear Animation (NLA) düzenleyicisi içinde MIDI tabanlı animasyonlar oluşturur.
+  cloudrig:
+    description: Blender Studio'nun sinema filmi kalitesindeki resmi Rigify özellik seti ve rig oluşturucusu.
+  blenrig:
+    description: Gelişmiş yüz sistemi de dahil olmak üzere sinema filmi kalitesinde karakter rig'leri sunan otomatik rigging ve skinning sistemi.
+  rig-on-the-fly:
+    description: Rig on the Fly, animasyon iş akışını basitleştirmek ve hızlandırmak için kullanılan dinamik bir Blender rigging aracıdır.
+  auto-rig-pro:
+    description: Auto-Rig Pro; karakter rigging, animasyon yeniden hedefleme (retargeting) ve Unity ile Unreal Engine ön ayarlarıyla FBX dışa aktarım sağlayan bir Blender eklentisidir.
+  rigacar:
+    description: Standart araba modelleri için mümkün olan en hızlı şekilde eksiksiz bir rig oluşturun.
+  wiggle-bones:
+    description: Gerçekçi ikincil fizik özelliklerine sahip Blender için sallantı kemiği (jiggle bone) eklentisi.
+  spring-bones:
+    description: Kemiklere yaylı/esnek dinamik efekt ekleyen Blender eklentisi.
+  bone-widget:
+    description: Özel kemik şekilleri oluşturmaya yardımcı olan Blender eklentisi.
+  flip-fluids:
+    description: Ücretsiz ve açık kaynaklı 3D üretim paketi Blender içinde yüksek kaliteli sıvı efektleri oluşturmanızı sağlayan güçlü sıvı simülasyonu eklentisi.
+  molecularnodes:
+    description: Geometry Nodes kullanarak moleküler biyoloji ve yapısal verileri Blender'a aktarın, canlandırın ve simüle edin.
+  molecular:
+    description: Blender 4.x'te parçacık çarpışmaları, bağlama ve fizik simülasyonları için [Molecular Script](https://github.com/scorpion81/Blender-Molecular-Script) eklentisinin modernize edilmiş devamı.
+  cell-fracture:
+    description: Blender'da yıkım simülasyonları için mesh'leri Voronoi tabanlı rijit cisim parçalarına ayırır.
+  phobos:
+    description: Blender'da URDF, SDF ve SMURF robot tanımları oluşturmak için robotik modelleme eklentisi.
+  blender-optics-simulator:
+    description: Blender'ı canlı ışın izleme, polarizasyon, Gauss ışını yayılımı, optomekanik montajlar ve başsız (headless) Python API ile fizik doğrulamalı bir optik tezgâha dönüştürür.
+  stop-motion-obj:
+    description: '`.obj`, `.ply` veya `.stl` mesh dosyası dizilerini (ör. harici sıvı veya parçacık simülasyonlarını) Blender''a animasyonlu mesh dizisi olarak aktarır.'
+  meshsync:
+    description: Blender mesh'lerini, kameralarını ve animasyonlarını Unity'ye bağlayan canlı bağlantı (live-link) senkronizasyon eklentisi.
+  mr-mannequins-tools:
+    description: Animasyonları ve ağırlıklandırılmış (weighted) karakter mesh'lerini yeniden hedefleme (retargeting) olmadan Unreal Engine'in varsayılan mankeniyle doğrudan uyumlu biçimde dışa aktarır.
+  blender-for-unreal-engine:
+    description: Blender'dan Unreal Engine'e mesh, rig, animasyon, çarpışma (collision) ve LOD dışa aktarımını otomatikleştirir.
+  v-hacd:
+    description: Gerçek zamanlı oyun fiziği için karmaşık 3D mesh'leri yaklaşık dışbükey çarpışma kabuklarına (collision hull) ayrıştırır.
+  blenvy:
+    description: Rust tabanlı Bevy oyun motoru için Blender merkezli iş akışı ve bileşen düzenleyicisi.
+  asset-creation-toolset:
+    description: Orijin yerleştirme, toplu dışa aktarım, UV yeniden adlandırma ve doku işlemleri için oyun varlığı hazırlama araçları.
+  sourceio:
+    description: Valve Source ve Source 2 motorunun dokularını, modellerini ve haritalarını doğrudan Blender'a aktarır.
+  cc-iclone-blender-tools:
+    description: Reallusion Character Creator ve iClone karakterlerini materyalleri ve rig'leriyle birlikte Blender'a aktarır ve otomatik olarak yapılandırır.
+  anvil-level-design:
+    description: Otomatik materyal atama ve UV yönetimi sunan, TrenchBroom esinli Blender seviye tasarım araç seti.
+  armory3d:
+    description: Tam Blender viewport ve mantık düğümü (logic node) entegrasyonuna sahip açık kaynaklı 3D oyun motoru.
+  vrm-add-on-for-blender:
+    description: Blender'a VRM insansı avatar içe/dışa aktarma, shader ve rigging özellikleri ekler.
+  sketchfab-blender-addon:
+    description: Sketchfab ile Blender arasında doğrudan 3D modellere göz atın, içe aktarın ve yükleyin.
+  substance-3d-add-on-for-blender-by-adobe:
+    description: Parametrik Substance `.sbsar` materyallerini doğrudan Blender içinde yükleyin ve düzenleyin.
+  daz-to-blender-bridge:
+    description: Daz Studio'daki Genesis karakterlerini ve rig'lerini doğrudan Blender'a aktarır.
+  libsm64-blender:
+    description: '`libsm64` fiziğini ve Mario 64 karakter iş akışlarını Blender''a entegre eder.'
+  openskp-import-export:
+    description: SketchUp veya Trimble SDK olmadan SketchUp `.skp` dosyalarını içe ve dışa aktarır; yinelenen bileşenleri koleksiyon örneği (collection instance) olarak yerleştirir.
+  export-paper-model-from-blender:
+    description: 3D mesh'leri yazdırılabilir SVG/PDF kâğıt maket (papercraft) şablonlarına açar. [[belgeler]](https://addam.github.io/Export-Paper-Model-from-Blender/)
+  batex:
+    description: Seçili nesneleri Unity'nin koordinat ve ölçek sistemine uyumlu FBX olarak toplu dışa aktarır.
+  export-object-dimensions:
+    description: Seçili nesnelerin genişlik, yükseklik, derinlik ve hacim değerlerini birim dönüşümüyle TXT, CSV veya JSON formatında dışa aktarır.
+  3dgs-render-by-kiri-engine:
+    description: 3D Gaussian Splatting (`.ply`) sahnelerini doğrudan Blender içinde içe aktarma, düzenleme, deforme etme ve render alma için açık kaynaklı eklenti.
+  gauss-cannon:
+    description: Doğrudan Blender sahnelerinden 3D Gaussian Splat üretme ve yönetme araçları.
+  gaussian-splat-to-nodes:
+    description: 3D Gaussian Splat'leri Blender'da düzenlenebilir Geometry Nodes mesh'lerine ve shader kurulumlarına yeniden yapılandırmak için araç seti.
+  photogrammetry-importer:
+    description: COLMAP, Meshroom, OpenMVG ve VisualSFM yeniden yapılandırma çıktılarını Blender'a aktarır.
+  blenderkitti:
+    description: Büyük LiDAR nokta bulutlarını ve voksel ızgaralarını Blender'da render eder.
+  blendergis:
+    description: Blender'ı coğrafi verilerle (shapefile, DEM yükseklik verisi, uydu görüntüleri ve OpenStreetMap) entegre eder.
+  maps-models-importer:
+    description: Google Maps'teki 3D şehir taramalarını Blender'a aktarır. [[daha fazla bilgi]](https://blog.exppad.com/article/importing-actual-3d-models-from-google-maps)
+  blender-osm:
+    description: Blender için OpenStreetMap binalarını ve arazilerini tek tıkla indirip içe aktarma aracı.
+  ogc-3d-tiles-streaming:
+    description: 'OGC 3D Tiles verilerini detay seviyesiyle (LOD) Blender viewport ve render için akışla yükler: Google Photorealistic 3D Tiles, Cesium ion, fotogrametri mesh''leri, nokta bulutları ve Gaussian splat''ler.'
+  needle-engine:
+    description: Doğrudan Blender içinde etkileşimli, hafif Three.js / WebXR web uygulamaları oluşturur.
+  verge3d:
+    description: Blender sahnelerinden etkileşimli 3D web deneyimleri ve ürün yapılandırıcıları oluşturmak için araç seti.
+  multi-user:
+    description: Blender içinde gerçek zamanlı çok kullanıcılı ortak sahne düzenlemeyi sağlar. [[konu]](https://blenderartists.org/t/multi-user/1187118)
+  blenderkit:
+    description: 3D modelleri, PBR materyalleri, HDRI'ları ve fırçaları doğrudan Blender'a indirin.
+  fontselector:
+    description: Blender içinde görsel yazı tipi tarama ve yönetimi.
+  simple-renaming-panel:
+    description: Nesneleri, kemikleri, materyalleri ve veri bloklarını ön ek/son ek ve regex kurallarıyla toplu yeniden adlandırın.
+  lodify:
+    description: Blender için Detay Seviyesi (LOD) ve proxy mesh yönetim sistemi.
+  powersave:
+    description: Blender sanatçıları için kolaylaştırılmış artımlı kaydetme ve otomatik kaydetme yönetimi.
+  modifier-list:
+    description: Modifier yığınlarını yönetmek için geliştirilmiş kompakt arayüz düzeni, kenar çubuğu sekmesi ve açılır menü. [[konu]](https://blenderartists.org/t/modifier-list-for-blender-4-2-addon-fork/1512291)
+  copy-attributes-menu:
+    description: Nesneler arasında dönüşümleri (transform), modifier'ları, constraint'leri ve özellikleri kopyalamak için `Ctrl+C` açılır menüsü ekler.
+  amaranth:
+    description: Blender Studio tarafından sürdürülen stüdyo verimlilik iyileştirmeleri, render yardımcıları ve arayüz kısayolları.
+  screencast-keys:
+    description: Eğitimler ve demolar için klavye ve fare girişlerini ekranda gösterir.
+  node-pie:
+    description: Shader ve Geometry Node düzenleyicilerinde yeni node'lar aramak ve eklemek için hızlı pasta menü (pie menu).
+  nodetopython:
+    description: Geometry, Shader ve Compositing düğüm ağaçlarını temiz, yeniden kullanılabilir Python betiklerine ve eklentilere dönüştürür.
+  blendermcp:
+    description: İstem destekli 3D modelleme, sahne oluşturma ve düzenleme için Blender'ı Model Context Protocol aracılığıyla Claude AI ve diğer MCP istemcilerine bağlar.
+  fastmcp-for-blender:
+    description: Mesh, VSE, Grease Pencil ve VRM iş akışlarını kapsayan 41 araca sahip FastMCP tabanlı başsız (headless) Blender otomasyon sunucusu.
+  blender-kiln:
+    description: Bir metin özetinden veya fotoğraftan oyuna hazır 3D varlıklar oluşturmak, dokulandırmak, optimize etmek ve dışa aktarmak için Blender'ı bir MCP sunucusu üzerinden yöneten Claude Code eklentisi.
+  blender-agent-skills:
+    description: Claude Code, Cursor, Copilot ve Gemini CLI için Agent Skills olarak paketlenmiş profesyonel Blender iş akışları.
+  designos-3d-blender:
+    description: Yapay zekâ kodlama ajanlarının `bpy` bilgi tabanı, yürütme sözleşmesi ve 3D baskı üretim kapısıyla Blender'da model oluşturmasını sağlayan ajan araç seti.
+  anyscene:
+    description: Bir metin isteminden nesne üretimi, oda yerleşimi, atmosfer ve sinematik render işlemlerini yöneterek eksiksiz, fotogerçekçi 3D Blender sahneleri oluşturan çoklu ajan hattı. [[video demo]](https://x.com/apekshik/status/2116638903923073290)
+  anymachine:
+    description: Referanslardan 0–1 normalize kontroller ve GLB dışa aktarımıyla eklemli, çalışan mekanik rigler (menteşeler, hidrolikler, ayaklar ve çok parçalı hard-surface montajlar) oluşturan ajan güdümlü Blender hattı.
+  ai-art-engine:
+    description: 3D mesh modelleme, armatür rigging, PBR baking ve Unity, Godot ile Cocos'a glTF/FBX dışa aktarma için yerleşik Blender TCP köprüsü ve 24 özel MCP aracına sahip düğüm tabanlı oyun varlığı stüdyosu.
+  construct-for-blender:
+    description: Yapay zekâ ajanları tarafından yazılan yapıları (sahne JSON'ı, dünyalar veya glTF) adlandırılmış parçaları, eklemleri ve montajıyla birlikte içe aktarır; inşa, açma, hologramdan katıya geçiş, bitirme ve keyframe'li görünürlük animasyonları için kenar çubuğu kontrolleri sunar.
+  mixar:
+    description: Entegre sohbet ajanı (Mixie), katman tabanlı doku boyama ve üretken 3D araçlar içeren, Blender'ın özel bir çatalı olarak geliştirilmiş yapay zekâ destekli 3D paketi.
+  blender-agent-studio:
+    description: Claude Code ve Codex için yerel olarak düzenlenebilir `.blend` sahneleri, Python betikleri ve görsel olarak incelenmiş render'lar üreten açık kaynaklı Blender yapay zekâ eklentisi ve yetenek paketi.
+  blender-mcp-bridge:
+    description: Blender modelleme, sculpting, mimari/MEP, materyaller ve 3D baskı hazırlığı için 93 araç ile görsel kayıt/yeniden oynatma oturum düzenleyicisi sunan MCP köprüsü.
+  bpy-dev-blender-mcp:
+    description: Bağımsız `bpy` yürütme, çalışma zamanı API dokümantasyon araması ve kıyaslama araçları sunan geliştirilmiş Blender MCP dağıtımı.
+  blender-assembly-skill:
+    description: Yaygın yapay zekâ modelleme hatalarını önlemek için bağlantıları, ilkel ölçeklendirmeyi, döndürmeleri ve nesne çakışmalarını doğrulayan Blender MCP iş akışları için geometri planlama ajan yeteneği.
+  dcc-mcp-blender:
+    description: Yapay zekâ ajanlarının modelleme, UV düzenleme, rigging, materyal oluşturma ve sahne render'ı almasını sağlayan çoklu DCC `dcc-mcp` ekosistemindeki tipli Blender MCP eklentisi.
+  sculta:
+    description: Başsız Blender'a bağımsız bir alternatif veya yardımcı olarak geliştirilen, yapay zekâ ajanları için hafif, saf Rust tabanlı başsız B-rep 3D modelleme motoru, CLI ve MCP sunucusu.
+  wrongsystems:
+    description: Altı hafif Rust/WASM motorunu (CAD, mesh onarımı/UV'ler, rigging, path tracing, arazi, 2D vektör) yönetmek için birleşik bir MCP sunucusu ve `llms.txt` içeren ajana hazır açık kaynaklı 3D yığını.
+  comfyui-blenderai-node:
+    description: Yapay zekâ model üretimi, doku iyileştirme ve yapay zekâ destekli render için Blender içinde popüler düğüm tabanlı ComfyUI entegrasyonu.
+  blenderaistudio:
+    description: AIGODLIKE tarafından Addon UI-Forge çerçevesi üzerine geliştirilmiş, Blender için yeni nesil yapay zekâ iş akışı stüdyosu eklentisi.
+  comfyui-blender:
+    description: Yapay zekâ doku, görsel ve 3D varlık üretimi için ComfyUI iş akışlarını doğrudan Blender içinde çalıştırmaya yarayan Blender eklentisi.
+  scenario-for-blender:
+    description: Viewport içinde yapay zekâ görsel, video, 3D ve PBR materyal üretimi ile ajanlar için yerel bir MCP sunucusu.
+  falai-for-blender:
+    description: Metin/Görselden-3D'ye (Meshy, Hunyuan3D, Tripo, Rodin), PBR materyal sentezini, yapay zekâ render'ı, video ve ses iş akışlarını 3D Viewport ve VSE'ye entegre eden fal.ai resmi Blender 4.2+ uzantısı (fal.ai API anahtarı gerektirir).
+  unirig:
+    description: Tsinghua ve VAST tarafından geliştirilen, Blender iş akışı ve VRM eklenti entegrasyonuna sahip evrensel yapay zekâ otomatik iskelet rigging ve skinning çerçevesi (SIGGRAPH 2025).
+  tripo-3d-for-blender:
+    description: Viewport kenar çubuğunda Metin/Görselden-3D üretimini ve dokulu, rig'e hazır varlık içe aktarımını sağlayan Tripo AI resmi açık kaynaklı Blender uzantısı.
+  meshy-for-blender:
+    description: Statik veya riglenmiş/animasyonlu 3D varlıkları mesh temizleme ve 3D baskı araçlarıyla birlikte doğrudan Blender'a göndermek için Meshy AI resmi yerel köprü eklentisi.
+  trellisblender:
+    description: Microsoft'un yerel Metinden-3D'ye ve Görselden-3D'ye üretimini destekleyen [TRELLIS](https://github.com/microsoft/TRELLIS) ve [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) modelleri için Blender kenar çubuğu entegrasyonu.
+  hunyuan3d-2:
+    description: Resmi Blender eklentisine sahip yüksek çözünürlüklü açık kaynaklı 3D varlık oluşturma sistemi (Metin/Görselden-3D geometri ve PBR dokular).
+  comfyui-hunyuan3d-2-1:
+    description: Blender + ComfyUI hatlarına tamamen açık kaynaklı PBR doku sentezi iş akışları getiren [Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) için ComfyUI sarmalayıcısı.
+  comfyui-lato2:
+    description: Yoğun yapay zekâ üretimi mesh'leri (`TRELLIS.2`, `Hunyuan3D`, 3D taramalar) temiz quad/low-poly topolojiye dönüştürmek için tasarlanmış ComfyUI low-poly remeshing düğümü.
+  assetfurnace:
+    description: TRELLIS.2 ve Hunyuan3D ile yerel olarak dokulu, riglenmiş ve animasyonlu oyun karakterleri üreten eksiksiz açık kaynaklı görselden-3D'ye üretim hattı.
+  anymove:
+    description: Çift açılı yapay zekâ videosu, DINOv2 eklem takibi ve Blender 5.x kullanarak rig'i kare kare oturtup GLB dışa aktaran, her türlü riglenmiş yaratık (kanatlar, kuyruklar, çok bacaklı rigler) için yapay zekâ hareket yakalama hattı.
+  trompe:
+    description: Yürünebilir kameralar planlayıp görüntü modelleriyle açıları boyayarak, geometriye geri yansıtarak ve albedo haritalarını bake ederek gri bir blockout'tan UV açılımı yapılmış tüm `.glb` oyun seviyelerini dokulandırır.
+  potemkin-3d:
+    description: '[trompe](https://github.com/patch-gg/trompe) aracını otomatik `xatlas` UV açılımı, SAM/MoGe dikiş ve geometri kontrolleri, yüzey kabartması, KTX2 GLB dışa aktarımı, MCP sunucusu ve Blender `dcc-sync` ile genişletir.'
+  dream-textures:
+    description: Blender shader düzenleyicisi, görsel düzenleyicisi ve compositor içine yerleşik Stable Diffusion.
+  ai-render:
+    description: Blender'da Stable Diffusion. Bu eklenti, bir metin istemine ve sahnenize dayalı olarak yapay zekâ ile üretilmiş bir görsel render'lar.
+  pallaidium:
+    description: Metin, görsel, ses ve video üretimi için Blender Video Sequence Editor (VSE) içine entegre edilmiş üretken yapay zekâ film stüdyosu.
+  blenderproc:
+    description: Fotogerçekçi eğitim görselleri üretmek için prosedürel bir Blender hattı.
+  blendersynth:
+    description: Büyük ölçekte sentetik veri setleri üretmek için Blender betikleme aracı.
+  kubric:
+    description: Google Research tarafından Blender ve PyBullet kullanılarak zengin gerçek-zemin (ground-truth) açıklamalarıyla yarı gerçekçi sentetik çok nesneli videolar oluşturmak için geliştirilen veri üretim hattı.
+  sceneweaver:
+    description: Infinigen ve Blender üzerine inşa edilmiş, hepsi bir arada 3D sahne sentezi için genişletilebilir, öz-yansıtmalı NeurIPS 2025 ajan çerçevesi.
+  blenderworld:
+    description: QwenLM tarafından geliştirilen, gerçek dünya referanslarından düzenlenebilir 3D Blender sahnesi oluşturmayı değerlendiren 223 görev ve 2.651 ölçüt içeren görsel ajan kıyaslaması.
+  blendergym:
+    description: 245 sahnede (prosedürel geometri, aydınlatma, materyaller, blend shape'ler ve yerleşim) Blender'da kod tabanlı 3D grafik düzenlemeyi değerlendiren CVPR VLM kıyaslaması.
+  blenderalchemy:
+    description: VLM güdümlü 3D Blender sahne düzenlemelerini yinelemeli görsel programlar olarak ele alan ECCV 2024 Stanford araştırma çerçevesi.
+  blender-ai-arena:
+    description: Blender'daki 3D üretken yapay zekâ modellerini ve ajanlarını karşılaştıran topluluk odaklı kıyaslama, istem setleri ve kör Elo/Glicko-2 liderlik tablosu.
+  awesome-astra-prompts:
+    description: Üretken yapay zekâ modelleri, oyunlar ve Blender sahneleri için derlenmiş 3D istem koleksiyonu ve örnekleri.
+  awesome-3d-prompts:
+    description: Blender sahne ve animasyon istemlerini render önizlemeleri ve orijinal oluşturucuların bağlantılarıyla eşleştirir.
+  poly-haven-models:
+    description: Herkes için ücretsiz yüksek kaliteli 3D varlık kaynağı. Buradaki tüm modeller CC0 lisanslıdır.
+  thebasemeshcom:
+    description: 600'den fazla temel mesh (base mesh) içeren halka açık bir kütüphane. Tüm varlıklar gerçek dünya ölçeğindedir ve UV açılımı yapılmış olarak gelir.
+  kenney-3d-assets:
+    description: Blender ve oyun motorları için hazır yüzlerce temiz, CC0 lisanslı low-poly ve oyuna hazır 3D model.
+  blender-boom:
+    description: 3D model deposu. Kullanıma hazır ücretsiz modeller.
+  chocofur-free:
+    description: Üstün kaliteli 3D modeller ve sahneler.
+  greeble-town:
+    description: Ücretsiz, yüksek kaliteli bilim kurgu greeble'ları ve hard-surface kitbash 3D varlıkları.
+  poly-pizza:
+    description: Blender, oyunlar ve hızlı prototipleme için hazır, ücretsiz CC0 ve Creative Commons low-poly 3D modeller.
+  rigmodels:
+    description: Ücretsiz rig'li, animasyonlu ve low-poly modeller
+  nasa-3d-resources:
+    description: NASA'dan sürekli büyüyen ücretsiz 3D model, uzay aracı, arazi taraması ve doku koleksiyonu.
+  patch-toolbox:
+    description: Web, CLI ve MCP üzerinden erişilebilen, aranabilir 50.000'den fazla ücretsiz ve açık kaynaklı oyun uyumlu 3D model, doku ve rig'li karakter kütüphanesi.
+  polyfork:
+    description: Tarayıcı içinde yeniden renklendirme/şekillendirme, GLB/FBX/USDZ dışa aktarma ve MCP sunucusu sunan, 3.600'den fazla ücretsiz parametrik low-poly 3D model ve temalı kit kütüphanesi (ticari kullanım, atıf gerektirmez).
+  grab3d:
+    description: Tek bir stil ve ölçeği paylaşan temalı kitler ile 90 rig'li karakteri de içeren; .blend, GLB, FBX, OBJ ve USDZ indirme seçenekli 3.000'den fazla CC0 3D model. Bazı yüksek detaylı modeller bir 3D yapay zeka modeliyle üretilip Blender'da temizlenmiştir.
+  mint-free-3d-models:
+    description: 38 kategoride, tarayıcı önizlemeleri, üçgen (triangle) sayıları, hesap gerektirmeden doğrudan indirme ve herkese açık GitHub kataloğu ile GLB formatında 8.500'den fazla ücretsiz CC0 3D model kütüphanesi.
+  fab-quixel-megascans:
+    description: Epic Games'in Blender ve diğer DCC araçları için ücretsiz ve ticari varlıkların yanı sıra kalıcı olarak ücretsiz olan tüm Quixel Megascans kütüphanesini de barındıran birleşik 3D pazaryeri.
+  sofa3d-furniture-models:
+    description: Gerçek dünya ölçülerine sahip mobilya ve dekorasyon modellerini GLB veya OBJ formatında indirin. Model sayfalarında CC0 veya CC BY 4.0 koşulları ve atıf bilgileri belirtilir.
+  sketchfab:
+    description: Sketchfab'den ücretsiz indirilebilir modeller.
+  cgtrader:
+    description: CGTrader'dan ücretsiz 3D modeller.
+  turbosquid-free:
+    description: Turbosquid'den ücretsiz modeller.
+  free3d:
+    description: '`.blend`, `.obj` ve `.fbx` formatlarında ücretsiz 3D varlıklara göz atıp indirebileceğiniz topluluk platformu.'
+  jaderealms:
+    description: Tarayıcı önizlemeli ücretsiz GLB modeller ve sağlandığı durumlarda Blender kaynak dosyaları. Yapay zeka destekli JadeRealms varlıkları özel ticari kullanım koşullarına tabidir; diğer koleksiyonlar CC0 veya CC BY lisanslarını korur. [Lisanslar](https://3dmodelhub.io/license/)
+  3d-warehouse:
+    description: SketchUp modellerini indirin.
+  renderhub-free:
+    description: Daz içerikleri, 3D modeller, dokular ve materyaller.
+  flyingarchitecture:
+    description: Hem bir mimari görselleştirme stüdyosu hem de 3D modeller, sahneler, materyaller ve eğitimlere adanmış bir çevrimiçi mağaza.
+  kitbash3d:
+    description: 'VFX, konsept sanat ve tasarım için üst düzey 3D varlıklar üretir. 3D model kitleri sektörün önde gelen sanatçıları ve stüdyoları tarafından hızla benimsenmiştir. _[Mini Kit: Neo City](https://kitbash3d.com/collections/kits/products/mini-kit-neo-city)_ kitini ücretsiz edinin.'
+  3d-digitization-smithsonian:
+    description: Smithsonian'dan CC0 fotogrametri tarama kütüphanesi. [(Koleksiyonlar)](https://3d.si.edu/collections)
+  three-d-scans:
+    description: Telif hakkı kısıtlaması olmadan .stl formatında ücretsiz 3D taramalar.
+  scan-the-world:
+    description: Misyonu demokratikleştirilmiş 3D tarama teknolojileriyle 3D yazdırılabilir heykelleri ve kültürel eserleri paylaşmak olan, ücretsiz indirilebilen kapsamlı bir dijital kültürel miras ekosistemi oluşturan iddialı topluluk girişimi. [[karma lisans]](https://www.myminifactory.com/scantheworld/faq/#licensing)
+  artec-3d:
+    description: Yüksek çözünürlüklü 3D taramaları ücretsiz indirin.
+  common-3d-test-models:
+    description: Ünlü kıyaslama (benchmark) ve araştırma 3D mesh'leri.
+  free-vdb-simulations-by-jangafx:
+    description: Blender'a içe aktarılmaya hazır ücretsiz EmberGen VDB ateş, duman ve patlama sekansları.
+  openvdb-sample-models:
+    description: Resmi OpenVDB referans hacimsel mesh'leri ve simülasyon veri setleri.
+  disney-animation-clouds:
+    description: Walt Disney Animation Studios tarafından yayınlanan prodüksiyon kalitesinde hacimsel bulut VDB veri setleri.
+  mixamo:
+    description: Oyunlar, filmler ve Blender iş akışları için ücretsiz otomatik rigging ve indirilebilir binlerce karakter animasyonu.
+  quaternius-universal-animation-library:
+    description: Temiz `FBX` ve `GLB` formatlarında sunulan, oyun uyumlu ücretsiz insansı (humanoid) animasyon paketi.
+  cmu-motion-capture-database:
+    description: Carnegie Mellon Üniversitesi'nden `.bvh` formatında 2.500'den fazla ücretsiz insan hareket yakalama (mocap) animasyonu.
+  accad-open-motion-project:
+    description: Ohio State Üniversitesi'nden yürüme/koşma, dövüş sanatları ve günlük hareketleri kapsayan açık hareket yakalama arşivi (`.bvh` / `.c3d`).
+  bandai-namco-research-motiondataset:
+    description: Bandai Namco Research tarafından kişisel ve akademik kullanım için yayınlanan büyük stilize insan hareket yakalama veri seti.
+  amass:
+    description: CMU dahil 15'ten fazla optik hareket yakalama veri setini standart bir SMPL insan iskeleti yapısında birleştiren büyük ölçekli arşiv.
+  rokoko-studio:
+    description: Rokoko Motion Library'de 150'den fazla ücretsiz animasyon ve Blender retargeting iş akışları sunar.
+  actorcore:
+    description: Reallusion'dan ücretsiz başlangıç paketleri ve ticari varlıklar içeren hareket yakalama animasyon kütüphanesi.
+  freemocap:
+    description: Standart kameraları/web kameralarını kullanan, yerleşik Blender sahne ve rig dışa aktarma özellikli ücretsiz, açık kaynaklı işaretsiz 3D hareket yakalama stüdyosu.
+  gvhmr:
+    description: Animasyon ve SMPL/Blender iş akışları için tek kameralı monoküler videodan yerçekimi duyarlı yapay zeka destekli 3D insan hareketi çıkarımı.
+  deepmotion:
+    description: Blender için `FBX`, `BVH` ve `GLB` dışa aktarma desteğiyle tüm vücut, el ve yüz hareketlerini yakalayan bulut tabanlı yapay zeka video-to-mocap aracı.
+  moveai:
+    description: Prodüksiyon kalitesinde `FBX` dışa aktarma sunan işaretsiz tek ve çok kameralı yapay zeka hareket yakalama.
+  plask:
+    description: '`FBX` ve `BVH` animasyonları dışa aktaran tarayıcı tabanlı yapay zeka video-to-mocap ve keyframe temizleme platformu.'
+  poly-haven-textures:
+    description: Poly Haven/Textures, yüksek kaliteli taranmış dokuları ücretsiz olarak bulabileceğiniz bir web sitesidir.
+  ambientcg:
+    description: Public Domain lisansıyla yüzlerce PBR materyal ve dokuyu ücretsiz edinin.
+  cgbookcase:
+    description: Yüksek kaliteli PBR dokulardan oluşan kütüphaneyi keşfedin. Her amaç için sonsuza kadar ücretsiz. Arada birkaç Blender eğitimi de bulunur.
+  3dassetsone:
+    description: En büyük ücretsiz CC0 PBR doku, model ve HDRI sitelerini tek seferde keşfetmenizi sağlayan arama motoru.
+  3dtexturesme:
+    description: Ücretsiz dikişsiz (seamless) PBR dokular.
+  cc0-materials:
+    description: OpenGL ve DirectX normal map'ler ile 3D önizleme sunan, 4K'ya kadar ücretsiz PBR materyaller.
+  freepbrcom:
+    description: Ücretsiz PBR materyaller ve doku dosyaları.
+  twirl:
+    description: Yüksek kaliteli ücretsiz PBR materyal kütüphanesi. Üyelik gerektirmeden sınırsız indirme.
+  sharetextures:
+    description: Herkes için ücretsiz yüksek kaliteli materyal arşivi.
+  texturecan:
+    description: 3D render ve oyun geliştirme için ücretsiz CC0 PBR dokular ve materyal haritaları.
+  textureninja:
+    description: Kamu malı fotoğraf dokuları, referans görseller ve dekupe öğeler.
+  3dtexel:
+    description: Stilize ve el boyaması seçenekler dahil 4K (bazıları 8K'ya kadar) 1.000'den fazla el yapımı dikişsiz PBR materyal. Ücretsiz hesap gerektirir.
+  texture-box:
+    description: Dünyanın dört bir yanındaki 3D sanatçıları için ücretsiz dokular üretir ve özel doku hizmetleri sunar.
+  matcaps:
+    description: Renge göre düzenlenmiş geniş matcap PNG doku kütüphanesi.
+  texturescom:
+    description: Her türden materyalin dijital görsellerini sunan web sitesi. Ücretsiz kayıt olup her gün 15 görsel indirebilirsiniz.
+  lotpixel:
+    description: Ticari kullanıma uygun, 8K çözünürlüğe kadar ücretsiz tarama tabanlı iç ve dış mekân materyal dokuları.
+  ies-library:
+    description: Ücretsiz IES aydınlatma dosyalarını indirin. IES dosyaları, bir lambadan çıkan ışığın odadaki dağılımını tanımlar.
+  adobe-substance-3d-assets:
+    description: Adobe Substance 3D'nin resmi PBR materyal kütüphanesi ve ücretsiz [Community Assets](https://substance3d.adobe.com/community-assets/) arşivi.
+  scanslibrary:
+    description: Binlerce gerçek dünya taraması sunan dijital pazar yeri.
+  poliigon-freebies:
+    description: Fotorealizm hedefleyen sanatçılar için ücretsiz dokular da içeren materyal ve HDR kütüphanesi.
+  texturingxyz:
+    description: Sektör lideri büyük VFX şirketleri tarafından kullanılan ve hedeflerine daha hızlı ulaşmalarını sağlayan dokular.
+  solar-textures:
+    description: NASA yükseklik ve uydu görüntü verilerine dayanan, equirectangular projeksiyonlu gerçek gezegen haritaları.
+  blender-demo-files:
+    description: Resmi benchmark, açılış ekranı, Cycles, EEVEE ve simülasyon `.blend` demo sahneleri.
+  blender-studio-open-movies:
+    description: Blender Studio'nun resmi prodüksiyon `.blend` dosyaları, rigleri ve açık film çözümleme sahneleri.
+  blender-open-data:
+    description: Resmi Cycles ve donanım performansı benchmark `.blend` sahneleri ile açık test veritabanı.
+  nvidia-orca:
+    description: Amazon Lumberyard Bistro gibi büyük ölçekli PBR ve ray-tracing benchmark sahnelerini barındıran Open Research Content Archive arşivi.
+  disney-moana-island-scene:
+    description: Walt Disney Animation Studios tarafından büyük ölçekli instancing ve aydınlatma testleri için yayımlanan prodüksiyon düzeyinde OpenUSD Motunui Adası veri seti.
+  blendernation-free-models:
+    description: Topluluktan seçilmiş öne çıkan ücretsiz `.blend` modelleri ve sahneleri.
+  mantissa-resources:
+    description: Ücretsiz prosedürel `.blend` sahneleri ve ortam kaynakları.
+  agora-community-assets:
+    description: Blender animasyon çalışmaları için ücretsiz stüdyo kalitesinde karakter rigleri (ücretsiz hesap gerektirir).
+  p2design-academy:
+    description: Pierrick Picaut tarafından oluşturulan ücretsiz Blender karakter ve vücut mekaniği pratik rigleri (ücretsiz hesap gerektirir).
+  poly-haven-hdris:
+    description: 16K+ çözünürlüğe kadar yüzlerce ücretsiz CC0 yüksek çözünürlüklü HDRI gökyüzü, iç mekân stüdyosu ve çevre haritası.
+  openhdri:
+    description: 29K çözünürlüğe kadar ultra yüksek çözünürlüklü, reklamsız ve hesap gerektirmeyen CC0 HDRI çevre haritası kütüphanesi.
+  ambientcg-hdris:
+    description: 16K+ çözünürlüğe kadar farklı seçeneklerde sunulan ücretsiz CC0 kamu malı HDRI çevre haritaları.
+  pixar-hdri:
+    description: Pixar RenderMan kaynaklarından prodüksiyona hazır ücretsiz HDRI çevre haritaları.
+  hdrmaps-freebies:
+    description: Ücretsiz yüksek dinamik aralıklı (HDR) panoramalar ve fotogrametri arka planları.
+  dezoomify:
+    description: '[Google Arts & Culture](https://artsandculture.google.com/), [The National Gallery](https://www.nationalgallery.org.uk/), [Gallica](https://gallica.bnf.fr/), [Van Gogh Museum](https://www.vangoghmuseum.nl/en/collection) ve [daha fazlasından](https://github.com/lovasoa/dezoomify#supported-zoomable-image-formats) yakınlaştırılabilir görselleri indirin.'
+  the-metropolitan-museum-of-art:
+    description: The Met koleksiyonundaki kısıtlama olmaksızın indirilebilen, paylaşılabilen ve yeniden düzenlenebilen 406.000'den fazla kamu malı eserin yüksek çözünürlüklü görseline göz atın.
+  smithsonian-open-access:
+    description: Smithsonian'ın milyonlarca görselini izin almadan hemen indirin, paylaşın ve yeniden kullanın.
+  rijksmuseum:
+    description: Yüz binlerce eserin çevrimiçi olarak ücretsiz görüntülenebildiği veya indirilebildiği, Avrupa'nın sanat ve tarihe adanmış en büyük müzelerinden biri.
+  wikimedia-commons-art:
+    description: Herkesin katkıda bulunabileceği, özgürce kullanılabilen medya dosyaları koleksiyonu.
+  anatomy-360-free-reference:
+    description: 3D taranmış insan referans görselleri.
+  wildlife-reference-photos:
+    description: Sanatçılar için vahşi yaşam referans fotoğrafları.
+  biodiversity-heritage-library:
+    description: Ücretsiz indirilebilen 300.000'den fazla botanik ve hayvan illüstrasyonu.
+  natural-history-museum-data-portal:
+    description: 'Müzenin araştırma ve koleksiyon verilerini keşfedip indirin: koleksiyon bilgileri, görseller, sesler, videolar, araştırma sonuçları ve 3D taramalar.'
+  mindat-mineral-database:
+    description: Mineraller, kayaçlar, göktaşları ve bulundukları bölgelere dair dünyanın en büyük açık veritabanı.
+  the-empire-university-weapons-library:
+    description: Pek çok silah türü için ücretsiz referans kaynağı.
+  old-maps-online:
+    description: Geçmişin kartografyasını keşfedin. Dünya genelindeki kütüphanelerde yer alan tarihi haritalara kolay erişim sağlayan Old Maps Online platformu.
+  flickr-creative-commons:
+    description: Birçok Flickr kullanıcısı çalışmalarını Creative Commons lisansı altında sunmaktadır.
+  freesoundorg:
+    description: Müzisyenler ve ses meraklıları için Creative Commons lisanslı ortaklaşa ses veritabanı.
+  gameaudiogdc:
+    description: Her yıl Game Developers Conference kapsamında ücretsiz sunulan binlerce dolar değerindeki ses efektlerinin telifsiz ve ticari kullanıma açık arşivi.
+  kenney-audio:
+    description: Oyunlar ve animasyonlar için hazır, temiz CC0 oyun, UI ve arayüz ses efekti paketleri.
+  pixabay-sound-effects:
+    description: Atıf gerektirmeden ticari projelerde kullanıma hazır telifsiz ses efektleri ve ortam sesleri.
+  sfxmint:
+    description: Oyunlar ve videolar için AI ile üretilmiş veya sentezlenmiş 10.300'den fazla CC0 ses efekti kütüphanesi.
+  99soundsorg:
+    description: Kullanıcıları tarafından üretilen telifsiz içeriklerin ücretsiz indirilebildiği web sitesi.
+  opengameartorg-sound:
+    description: OpenGameArt'tan ses efektleri.
+  bbc-sound-effects:
+    description: 33.000'den fazla gerçek dünya ses efekti arşivi (RemArc lisansı altında kişisel, eğitim ve araştırma amaçlı kullanım için ücretsizdir).
+  free-music-archive:
+    description: Video projeleri için telifsiz, podcast uyumlu ve ücretsiz müziklerin ikonik kaynağı.
+  incompetech:
+    description: Kısa filmlerde, animasyonlarda ve YouTube videolarında yaygın kullanılan, Kevin MacLeod'un klasik telifsiz müzik kütüphanesi.
+  pixabay-music:
+    description: Pixabay'den telifsiz müzikler.
+  mixkit:
+    description: Atıf gerektirmeden ücretsiz stok müzik, ses efektleri ve video görüntüleri indirin.
+  musopenorg:
+    description: Telifsiz, kamu malı klasik müziklerden oluşan çevrimiçi müzik kütüphanesi.
+  ccmixterorg:
+    description: Creative Commons tarafından kurulan, ArtisTech Media yönetimindeki topluluk remiks sitesi.
+  mmaudio:
+    description: Sessiz 3D render ve videolardan kareyle senkronize foley ve ortam sesi üreten açık kaynaklı CVPR 2025 çok modlu Video-to-Audio sentez modeli.
+  hunyuanvideo-foley:
+    description: Video hareketiyle senkronize, 48kHz yüksek kaliteli sinematik foley üreten açık kaynaklı Text-and-Video-to-Audio çerçevesi.
+  audiocraft:
+    description: Meta tarafından geliştirilen, metinden müzik ve metinden SFX üretimi için MusicGen ve AudioGen içeren açık kaynaklı derin öğrenme ses paketi.
+  jsfxr:
+    description: Retro, UI ve oyun SFX'leri için ideal, açık kaynaklı tarayıcı tabanlı prosedürel ses efekti sentezleyicisi.
+  elevenlabs-sound-effects:
+    description: Özel foley, ortam sesleri ve darbe efektleri için yapay zeka tabanlı metinden ses efekti üreticisi (ücretsiz başlangıç katmanı).
+  3d-resources:
+    description: 3.400'den fazla araç, varlık ve eğitim içeren 3D, VFX ve oyun geliştirme için derlenmiş CC0 referans merkezi.
+  awesome-3d-printing:
+    description: 3D baskı araçları, dilimleyiciler (slicers), donanımlar ve kaynaklardan oluşan derlenmiş liste.
+  3d-machine-learning:
+    description: 3D makine öğrenimi ve nöral 3D rekonstrüksiyon için kaynak deposu.
+  photogrammetry-guide:
+    description: Fotogrametri uygulamalarını, kütüphanelerini ve 3D tarama iş akışlarını kapsayan rehber.
+  awesome-gamedev:
+    description: Oyun geliştirme araçları, motorları ve kaynaklarından oluşan derlenmiş liste.
+  gamedev-resources:
+    description: Oyun geliştirme varlıkları, motorları ve eğitim bağlantılarından oluşan derlenmiş koleksiyon.
+  awesome-stock-resources:
+    description: Ücretsiz stok fotoğraf, video, ses ve illüstrasyon siteleri koleksiyonu.
+  usage-in-science-academia-and-industry:
+    description: Blender'ın bilim, akademi ve endüstrideki kullanımına dair derlenmiş inceleme.
+  plasticity:
+    description: Konsept sanatçıları ve Blender ile birlikte hard-surface iş akışları için geliştirilmiş NURBS modelleme CAD aracı.
+  freecad:
+    description: Hassas mekanik parçalar ve Blender'a aktarılan 3D baskılar için uygun, açık kaynaklı parametrik 3D CAD modelleyici.
+  blockbench:
+    description: Blender ve oyun motorları için yerel glTF/OBJ iş akışlarına sahip açık kaynaklı low-poly ve piksel dokulu 3D model editörü.
+  trenchbroom:
+    description: Hızlı mimari bloklamalar ve Blender'a aktarılan bağımsız oyun ortamları için yaygın kullanılan, açık kaynaklı brush tabanlı 3D bölüm editörü.
+  sweet-home-3d:
+    description: Kat planları çizmek, mobilya yerleştirmek ve 3D oda yerleşimlerini dışa aktarmak için ücretsiz iç mekan tasarım uygulaması.
+  meshlab:
+    description: 3D üçgen mesh'leri işlemek, temizlemek ve dönüştürmek için açık kaynaklı sistem.
+  cloudcompare:
+    description: Tarama hizalama, inceleme ve poligon azaltma (decimation) için açık kaynaklı 3D nokta bulutu ve üçgen mesh işleme paketi.
+  instant-meshes:
+    description: Etkileşimli alan hizalı quad/üçgen remeshing aracı.
+  magicavoxel:
+    description: Ücretsiz, hafif 8-bit voxel sanat editörü ve GPU tabanlı etkileşimli path-tracing renderer.
+  goxel:
+    description: '`.obj`, `.ply`, `.gltf` ve MagicaVoxel dışa aktarma destekli açık kaynaklı 3D voxel editörü.'
+  nomad-sculpt:
+    description: Blender'a temiz dışa aktarım sunan, iPad, Android ve masaüstü için popüler taşınabilir heykeltraşlık (sculpting) ve vertex boyama uygulaması.
+  cascadeur:
+    description: İnsansı ve yaratık karakterler için fizik destekli bağımsız 3D keyframe animasyon yazılımı (ücretsiz ticari olmayan sürüm ve ücretli Pro planlar).
+  vroid-studio:
+    description: Doğrudan Blender'a `.vrm` dışa aktarımı sunan, anime tarzı avatarlara odaklanan ücretsiz 3D karakter oluşturucu.
+  accurig:
+    description: FBX/Blender dışa aktarım ön ayarlarına sahip, insansı karakterler için ücretsiz bağımsız auto-rigging uygulaması.
+  embergen:
+    description: 'Blender için `.vdb` hacimleri ve flipbook''lar dışa aktaran gerçek zamanlı hacimsel ateş, duman ve patlama simülatörü (eşlik eden gerçek zamanlı sıvı simülatörü: [LiquiGen](https://jangafx.com/software/liquigen)).'
+  fspy:
+    description: Blender'a aktarmadan önce perspektif ve odak uzaklığını kalibre etmek için açık kaynaklı, bağımsız durağan görüntü kamera eşleştirme uygulaması.
+  hdr-light-studio:
+    description: Blender için canlı bağlantı (live connection) desteğine sahip etkileşimli HDRI ve alan ışığı tasarım yazılımı.
+  spline:
+    description: Tarayıcı tabanlı 3D tasarım ve etkileşimli web deneyimi aracı.
+  pureref:
+    description: Referans görsellerinizi görüntülemenin ve düzenlemenin basit yolu.
+  allusion:
+    description: Tüm referans, ilham ve diğer görsel koleksiyonlarınız için düzenleyici.
+  connecter:
+    description: 3D modeller, materyaller ve AEC kütüphaneleri için görsel dijital varlık yönetimi (DAM) masaüstü uygulaması.
+  djv:
+    description: VFX, animasyon ve film prodüksiyonu için profesyonel görüntü sekansı ve medya inceleme yazılımı.
+  exr-io:
+    description: Çok katmanlı EXR görselleriyle çalışmak için güçlü ve hassas çözüm. Cryptomatte destekler.
+  gametextureviewer:
+    description: Sanatçıların dokuları ve sprite sheet animasyonlarını anında önizlemesi için hızlı, güvenilir ve basit araç.
+  shadered:
+    description: HLSL ve GLSL shader'ları oluşturmak ve test etmek için hafif araç.
+  cineshader:
+    description: CineShader gerçek zamanlı bir 3D shader görselleştiricisidir. Binlerce mevcut shader çalışmasını sinematik bir 3D ortama taşımak için _Shadertoy_ API'sinden yararlanır.
+  glsl-studies:
+    description: Kumaş, kürk, arazi, hacimler, optik ve yüzey aşınmasını kapsayan, shader kaynak kodları ve render önizlemeleriyle birlikte GLSL ES 3.00 / WebGL2 dilinde 454 prosedürel grafik çalışması koleksiyonu.
+  light-tracer-render:
+    description: Hem masaüstü web tarayıcılarında hem de Windows uygulamasında etkileşimli olarak fotogerçekçi render'lar oluşturmak için ihtiyacınız olan her şeyi sunar.
+  effekseer:
+    description: Açık kaynaklı parçacık efekti oluşturma aracı.
+  particle-illusion:
+    description: Ücretsiz GPU hızlandırmalı 2D parçacık üreticisi.
+  f3d:
+    description: Hızlı ve minimalist açık kaynaklı çapraz platform 3D görüntüleyici. Birçok dosya formatını ve render stilini destekler.
+  processing:
+    description: Görsel sanatlar bağlamında kodlamayı öğrenmek için esnek bir yazılım eskiz defteri ve programlama dili.
+  goo-engine:
+    description: DillonGoo Studios tarafından 3D anime ve Fotogerçekçi Olmayan Render (NPR) için özelleştirilmiş açık kaynaklı Blender derlemesi.
+  upbge:
+    description: Blender'dan çatallanan ve özel bir Blender derlemesi olarak dağıtılan açık kaynaklı bağımsız 3D oyun motoru.
+  bforartists:
+    description: Akıcı arayüz ergonomisi, menüler ve kolay keşfedilebilir iş akışlarına odaklanan açık kaynaklı Blender çatalı.
+  blenderupdater:
+    description: Gecelik derlemeleri tek tıkla indirin ve kurun.
+  blenderupdatercli:
+    description: BlenderUpdater'ın komut satırı sürümü.
+  blender-launcher-v2:
+    description: Resmi Blender derlemelerini yönetmek için bağımsız istemci.
+  blender-manager:
+    description: Otomatik Güncelleme, Proje Yönetimi ve Zaman Takibi, Eklenti Kontrolü, Sürüm Yönetimi, Render Yönetimi ve daha fazlası.
+  sheep-it-render-farm:
+    description: Blender için ücretsiz dağıtık render çiftliği.
+  meshroom:
+    description: Ücretsiz, açık kaynaklı 3D Fotogrametri Yazılımı.
+  colmap:
+    description: Sıralı veya sırasız görüntü koleksiyonlarından otomatik olarak 3D modeller yeniden oluşturun.
+  3df-zephyr-free:
+    description: 3DF Zephyr fotogrametri yazılımının kişisel kullanım için ücretsiz sürümüdür. Bazı sınırlamalarla gelir.
+  micmac:
+    description: Çeşitli 3D yeniden yapılandırma senaryolarında kullanılabilen ücretsiz, açık kaynaklı fotogrametri paketi.
+  realityscan:
+    description: Epic Games tarafından sunulan birleşik masaüstü ve mobil fotogrametri paketi (eski adıyla RealityCapture); bağımsız/düşük gelir eşiğinin altında ücretsizdir.
+  agisoft-metashape:
+    description: Dijital görüntülerin fotogrametrik işlemesini gerçekleştiren ve 3D uzamsal veri üreten bağımsız yazılım.
+  postshot:
+    description: Blender için hazır 3D Gaussian Splatting (`.ply`) ve radiance field sahnelerini eğitmek ve düzenlemek için bağımsız masaüstü uygulaması.
+  nerfstudio:
+    description: NeRF ve 3D Gaussian Splatting sahnelerini eğitmek, düzenlemek ve dışa aktarmak için açık kaynaklı stüdyo.
+  supersplat:
+    description: Splat sahnelerini incelemek, kırpmak, temizlemek ve dışa aktarmak için ücretsiz tarayıcı tabanlı 3D Gaussian Splat düzenleyici.
+  brush:
+    description: Gerçek zamanlı render destekleyen platformlar arası 3D yeniden yapılandırma ve Gaussian Splatting eğitim motoru.
+  gsplat:
+    description: 3D Gaussian Splat'leri eğitmek ve renderlamak için açık kaynaklı, CUDA hızlandırmalı rasterizasyon kütüphanesi.
+  material-maker:
+    description: Godot ile geliştirilmiş, açık kaynaklı düğüm tabanlı prosedürel PBR materyal oluşturma ve 3D model doku boyama uygulaması.
+  armorpaint:
+    description: Düğüm tabanlı fırçalar ve GPU harita baking özellikli açık kaynaklı 3D PBR doku boyama uygulaması.
+  instamat:
+    description: Düğüm tabanlı materyal oluşturma, katmanlı 3D dokulandırma ve GPU mesh baking paketi (100 bin $ altı gelire sahip bireyler/bağımsızlar için ücretsiz Pioneer lisansı).
+  materialize:
+    description: Tek bir görüntüden döşenebilir diffuse, height, normal, AO ve metallic PBR doku haritaları oluşturan açık kaynaklı araç.
+  normal-map-bench:
+    description: Canlı güç, yumuşatma, kenar ve aydınlatma kontrolleriyle görüntülerden normal harita üreten ücretsiz tarayıcı tabanlı araç; OpenGL/DirectX dışa aktarımı destekler.
+  agisoft-de-lighter:
+    description: Fotogrametri dokularından bake edilmiş gölgeleri ve ortam ışığını temizlemek için ücretsiz bağımsız yardımcı program. [[indir]](https://www.agisoft.com/downloads/installer/)
+  architextures:
+    description: Kesintisiz mimari dokular, bump haritaları ve CAD tarama desenleri için tarayıcı tabanlı oluşturucu.
+  nvidia-texture-tools-exporter:
+    description: '`.dds` ve `.ktx2` dokularını dışa aktaran, CUDA hızlandırmalı bağımsız sıkıştırıcı ve mipmap oluşturucu.'
+  agama-materials:
+    description: Prosedürel PBR materyaller oluşturmak ve doğrudan 3D modeller üzerine boyama yapmak için ücretsiz masaüstü aracı.
+  terresculptor:
+    description: Ücretsiz arazi oluşturma, heightmap düzenleme ve erozyon işleme yazılımı.
+  world-machine:
+    description: Oyunlar ve 3D sahneler için prosedürel arazi, erozyon, heightmap ve mesh oluşturucu (ücretsiz Basic sürümü mevcuttur).
+  terragen:
+    description: Ray-tracing tabanlı arazi ve atmosfer oluşturucu (ücretsiz ticari olmayan sürümü mevcuttur).
+  world-creator:
+    description: Gerçek zamanlı GPU hızlandırmalı arazi ve peyzaj oluşturucu.
+  gaea:
+    description: VFX ve oyunlar için düğüm tabanlı arazi ve çevre tasarım paketi (ücretsiz Community sürümü mevcuttur).
+  instant-terra:
+    description: Büyük dünyalar, oyunlar ve simülasyonlar için gerçek zamanlı düğüm tabanlı arazi oluşturma aracı.
+  tangram-heightmapper:
+    description: Yükseklik haritalarını 3D uygulamalara aktarmak için etkileşimli küresel gri tonlamalı heightmap tarayıcısı.
+  opentopography:
+    description: Yüksek çözünürlüklü LiDAR nokta bulutları ve DEM topografya veri setleri sunan iş birlikçi yer bilimleri portalı.
+  copernicus-dem-esa:
+    description: Avrupa Uzay Ajansı'ndan (ESA) arazi, binalar ve bitki örtüsünü kapsayan küresel Sayısal Yüzey Modeli (DSM).
+  noaa-data-access-viewer:
+    description: Kıyı LiDAR, hava görüntüleri ve arazi örtüsü veri setlerini arayın ve indirin.
+  usgs-national-map-lidar:
+    description: ABD Jeoloji Araştırmaları Kurumu (USGS) yükseklik ve LiDAR indiricisi; [Earth Explorer](https://earthexplorer.usgs.gov/) ve tarayıcı tabanlı [USGS Entwine Point Cloud Viewer](https://usgs.entwine.io/) ile birlikte.
+  artcraft:
+    description: Adobe Creative Cloud ve Substance'a ücretsiz alternatif sunan, Rust ile geliştirilmiş 17 yerel yaratıcı uygulamadan oluşan açık kaynaklı paket (`PhotoCraft`, `VectorCraft`, `FilmCraft`, `EffectCraft`, `TextureCraft`, `MaterialCraft`, `SoundCraft`, `CADCraft`).
+  davinci-resolve:
+    description: Blender EXR sekansları için endüstri standardı NLE, renk düzenleme (ACES/AgX) ve Fusion düğüm tabanlı kompozitleme aracı (ücretsiz ve Studio sürümleri).
+  natron:
+    description: VFX ve hareketli grafik çoklu geçiş (multi-pass) render iş akışları için açık kaynaklı düğüm tabanlı kompozitleme yazılımı.
+  krita:
+    description: Profesyonel, ücretsiz ve açık kaynaklı dijital boyama ve doku düzenleme uygulaması.
+  inkscape:
+    description: Blender için `.svg` profilleri, eğriler, çıkartmalar (decal) ve trim sheet'ler hazırlamak için ideal açık kaynaklı vektör grafik düzenleyici.
+  audacity:
+    description: Ücretsiz, açık kaynaklı, platformlar arası çok kanallı ses düzenleyici ve kaydedici.
+  pixar-in-a-box:
+    description: Pixar ve Khan Academy iş birliğiyle matematik, bilim ve sanatın Pixar'ın film yapım sürecine nasıl güç verdiğini gösteren eğitim dersleri serisi.
+  skilly-blender-fundamentals-curriculum:
+    description: Resmi Blender El Kitabı'ndan alınan; Object ve Edit modu, viewport gezinmesi, Properties Editor, temel modifier'lar, materyaller, aydınlatma ve render konularını kapsayan açık kaynaklı markdown müfredatı.
+  computer-graphics-from-scratch:
+    description: OpenGL veya DirectX'e bağlı kalmadan raytracing ve rasterizasyonun temel ilkelerden itibaren nasıl çalıştığını öğretir.
+  tinyraytracer:
+    description: Yalın 256 satır C++ ile anlaşılır raytracing uygulaması.
+  tinyrenderer:
+    description: 500 satırlık C++ yazılım render'ı üzerinden OpenGL'in arka planda nasıl çalıştığı.
+  blender-python-api-documentation:
+    description: Resmi Blender Python (`bpy`) API Referansı ([Hızlı Başlangıç](https://docs.blender.org/api/current/info_quickstart.html)).
+  creating-extensions-blender-42:
+    description: Blender Extensions Platform için `blender_manifest.toml` kullanarak eklenti ve temaları paketlemeye dair resmi kılavuz ([CLI Argümanları](https://docs.blender.org/manual/en/latest/advanced/command_line/extension_arguments.html)).
+  fake-bpy-module:
+    description: VS Code, PyCharm ve Cursor'da otomatik tamamlama, statik analiz ve yapay zeka kodlama ajanları için tip denetimli Blender Python API (`bpy`) taslak modülleri.
+  bpy-on-pypi:
+    description: Python ortamlarında arayüzsüz (headless) iş akışları ve otomatik betikler için resmi Python modülü olarak Blender paketi.
+  blender-development-in-vs-code:
+    description: Blender eklentilerini ve uzantılarını derlemek, çalıştırmak ve anında yeniden yüklemek (hot-reload) için VS Code eklentisi.
+  blender-addon-tester:
+    description: Belirli Blender sürümlerine karşı CI ortamında otomatik eklenti ve uzantı testleri çalıştırmak için Pytest test düzeneği.
+  blender-artists:
+    description: Çalışmalar, WIP paylaşımları, eklentiler ve teknik destek için Blender topluluğunun resmi merkezi.
+  blendernation:
+    description: Günlük Blender haberleri, çalışma vitrinleri, eklenti tanıtımları ve eğitimler.
+  blender-chat:
+    description: Blender sanatçıları ve geliştiricileri için resmi gerçek zamanlı sohbet sunucusu.
+  blender-discord:
+    description: Yardım, geri bildirim ve çalışma paylaşımları için topluluk tarafından yönetilen Discord sunucusu.
+  blender-stack-exchange:
+    description: Blender modelleme, shading, rigging ve Python betikleme için soru-cevap forumu.
+  blender-facebook-group:
+    description: Blender render'larını ve sorularını paylaşmak için topluluk Facebook grubu.
+  blender:
+    description: Sürüm özetleri, Blender Today canlı yayınları ve konferans konuşmalarını içeren resmi Blender kanalı.
+  blender-guru:
+    description: Başlangıç seviyesi meşhur Donut serisi, fotogerçekçi aydınlatma ve çevre tasarımı eğitimleri.
+  cg-cookie:
+    description: '[CG Cookie](https://cgcookie.com/) tarafından sunulan yapılandırılmış temel bilgiler, mesh modelleme, sculpting ve rigging kursları.'
+  cg-boost:
+    description: Başlangıç rehberleri, 3D ipuçları, çevre tasarımı iş akışları ve sculpting dersleri.
+  grant-abbitt:
+    description: Yeni başlayanlara uygun Blender 5 kursları, Grease Pencil, sculpting ve low-poly oyun varlıkları.
+  ryan-king-art:
+    description: Günlük başlangıç eğitimleri, prosedürel materyaller, compositing ve Geometry Nodes rehberleri.
+  blendervitals:
+    description: Blender'da özlü iş akışı ipuçları, modelleme tüyoları ve başlangıç seviyesi sorun çözümü.
+  cg-geek:
+    description: Büyük ölçekli VFX sahneleri, doğa ortamları, fizik simülasyonları ve Blender özellik özetleri.
+  kaizen:
+    description: Modelleme, shading, compositing, sanatçı röportajları ve iş akışı çözümlemeleri.
+  crossmind-studio:
+    description: Kapsamlı Blender temelleri, prosedürel üretim, aydınlatma ve animasyon.
+  3dgreenhorn:
+    description: Başlangıç seviyesi izometrik odalar, stilize sahneler ve adım adım Blender 4/5 eğitimleri.
+  cg-fast-track:
+    description: Yapılandırılmış başlangıç seviyesi kılıç/çevre serisi ve temel Blender eğitimi.
+  steven-scott:
+    description: Eklenti tanıtımları, Blender için OctaneRender rehberleri ve topluluk kaynak incelemeleri.
+  josh-blender-bros:
+    description: Hard-surface modelleme, tahribatsız (non-destructive) Boolean iş akışları, render ve temiz topoloji teknikleri.
+  polygon-runway:
+    description: Stilize low-poly modelleme, izometrik illüstrasyonlar ve sahne kursları.
+  gleb-alexandrov:
+    description: Sinematik aydınlatma, çevre sanatı, hard-surface modelleme ve Creative Shrimp çözümlemeleri.
+  flippednormals:
+    description: Karakter sculpting, retopoloji, anatomi ve 3D sektörü üzerine değerlendirmeler.
+  noggi:
+    description: Stilize kafa/karakter sculpting, NPR shader'lar ve hızlandırılmış (timelapse) çizim videoları.
+  flycat:
+    description: Anime ve stilize 3D karakter sculpting, saç modelleme ve 3D baskıya hazırlık.
+  danny-mac-3d:
+    description: Stilize karakter sculpting, saç eğrileri (hair curves), retopoloji ve rigging ipuçları.
+  jayanam:
+    description: Hard-surface modelleme iş akışları, eklenti geliştirme ve oyun varlığı üretimi.
+  cdric-lepiller:
+    description: Hard-surface sculpting, çıkartma (decal) iş akışları ve eklenti geliştirme.
+  cg-masters:
+    description: Otomotiv modelleme, hassas hard-surface topolojisi ve doku boyama (texturing) kursları.
+  derekelliott:
+    description: Ürün görselleştirme, endüstriyel tasarım modelleme ve stüdyo aydınlatma kurulumları.
+  imphenzia:
+    description: Hızlı low-poly modelleme, rigging ve bağımsız (indie) oyun varlığı iş akışları.
+  kevandram:
+    description: Blender'dan stilize 3D nesneler (props), minyatürler ve çok renkli 3D baskı iş akışları.
+  erindale:
+    description: İleri seviye Geometry Nodes, Simulation Nodes, prosedürel shading ve Nodevember çözümlemeleri.
+  cartesian-caramel:
+    description: Karmaşık Geometry Nodes sistemleri, prosedürel fizik ve teknik sanat deneyleri.
+  joey-carlino:
+    description: Stilize karakter rig'leri, Geometry Nodes kurulumları ve pratik modelleme eğitimleri.
+  default-cube:
+    description: Derinlemesine prosedürel shading, Geometry Nodes araçları ve özel düğüm (node) iş akışları.
+  ducky-3d:
+    description: Gerçek zamanlı hareketli grafikler, soyut döngüler (loops), Geometry Nodes ve EEVEE shading.
+  bad-normals:
+    description: Prosedürel sistemler, Geometry Nodes deneyleri, kumaş simülasyonu ve stilize render tüyoları.
+  sharpwind:
+    description: Geometry Nodes temelleri, prosedürel materyaller, doku baking ve eklenti incelemeleri.
+  curtis-holt:
+    description: Prosedürel parçacık sistemleri, Blender eklenti mimarisi ve yaratıcı kodlama.
+  chris-p:
+    description: Geometry Nodes, Simulation Nodes ve prosedürel animasyon sistemleri.
+  cg-python:
+    description: Blender Python (`bpy`) betikleme, Uzantı (Extension) paketleme ve yapay zeka ajanı eklenti iş akışları.
+  brady-johnston:
+    description: MolecularNodes, bilimsel görselleştirme ve Geometry Nodes veri ayrıştırıcıları.
+  midge-sinnaeve:
+    description: Gerçek zamanlı EEVEE hareketli grafikler (`RTMG`), modifier'lar ve deneysel 3D sanat yayınları.
+  cgdive:
+    description: Rigging, Rigify modüler iş akışları, constraint'ler ve Blender 5.x animasyon güncellemeleri.
+  the-blenderender:
+    description: Mekanik rigging, hard-surface constraint'ler ve Pixar tarzı animasyon çözümlemeleri.
+  polyfjord:
+    description: Mekanik ve karakter rigging, döngüsel animasyonlar ve COLMAP 3D kamera takibi.
+  dillongoo:
+    description: 3D anime prodüksiyonu, özel NPR render ve Goo Engine geliştirme süreçleri.
+  southernshotty:
+    description: Stilize karakter sanatı, Blender özellik haberleri (DLSS, Gaussian Splats) ve hareketli grafikler.
+  cgmatter:
+    description: Kamera takibi, VFX araç setleri, Geometry Nodes ipuçları ve hızlı sahne çözümlemeleri.
+  ianhubert:
+    description: Cyberpunk dünya inşası, foto-taramalı hızlı eğitimler, VFX kompozitleme ve _Dynamo Dream_.
+  max-hay:
+    description: Fotorealistik karanlık fantezi 3D çevre tasarımları, aydınlatma ve sahne çözümlemeleri.
+  martin-klekner:
+    description: Tarihsel CGI çevre tasarımları, karakter/zırh iş akışları ve VFX kısa filmleri.
+  peter-france:
+    description: Fotorealistik VFX kısa filmleri, karakter animasyonu ve kamera arkası çözümlemeleri.
+  cbaileyfilm:
+    description: Animasyon temelleri, bilim kurgu VFX projeleri ve başlangıç seviyesi adım adım modelleme serileri.
+  royal-skies-llc:
+    description: Klasik hızlı Blender eğitimlerinin yanı sıra yerel ComfyUI ve yapay zekâ video iş akışları.
+  blender-developers-blog:
+    description: Çekirdek Blender mimarisini, sürüm yol haritalarını, Geometry Nodes, EEVEE ve Cycles geliştirmelerini ele alan resmi mühendislik blogu.
+  blender-studio-blog:
+    description: Blender Studio ekibinden prodüksiyon günlükleri, açık kaynak film kamera arkası çözümlemeleri ve pipeline notları.
+  80-level-blender:
+    description: Blender kullanan 3D sanatçılarla sektör röportajları ve adım adım çevre, shader ve Geometry Nodes çözümlemeleri.
+  creative-shrimp:
+    description: Gleb Alexandrov ve Aidy Burrows'tan yüksek kaliteli CG makaleleri, dijital sanat çözümlemeleri ve aydınlatma eğitimleri.
+  interplanety:
+    description: Sık güncellenen teknik makaleler, `bpy` Python betik notları ve node iş akışı rehberleri.
+  blender-3d-architect:
+    description: Blender'da mimari görselleştirme ve açık kaynaklı AEC araçlarına odaklanan haberler, eğitimler ve kurslar.
+  blenderaddonsorg:
+    description: Ücretsiz ve ücretli Blender eklentilerinin kategori ve etiketlere göre düzenlendiği seçkin blog ve rehber.
+  blender-conference:
+    description: Amsterdam'da her yıl düzenlenen, konuşmalar, atölyeler ve topluluk buluşmalarının yer aldığı Blender Konferansı ([Bcon26](https://www.youtube.com/playlist?list=PLa1F2ddGya_-I9y1nXALrBqrZNdlUE012), [Bcon25](https://www.youtube.com/playlist?list=PLa1F2ddGya_8u-HEvmfCVuS_OImW8HaLd), [Bcon24](https://www.youtube.com/playlist?list=PLa1F2ddGya_-Ymw4YlOjqrdQxiRMJql5x), [Tüm Oynatma Listeleri](https://www.youtube.com/@blenderofficial/playlists)).
+  blender-artists-contests:
+    description: Blender Artists üzerinde topluluk tarafından yürütülen düzenli Weekend Challenges ve temalı Blender yarışmaları.
+  cg-boost-challenges:
+    description: CG Boost tarafından Blender sanatçıları için düzenlenen düzenli, temalı ve ödüllü 3D sanat yarışmaları.
+  pwnisher:
+    description: Clinton Jones'un geniş katılımlı topluluk 3D render yarışmalarına ev sahipliği yapan YouTube kanalı.
+  render-challenge:
+    description: Aktif 3D sanat yarışmalarını ve render etkinliklerini haftalık olarak derleyen platform.
+  the-rookies-contests:
+    description: Yeni yetişen sanatçılar ve öğrenciler için küresel 3D, VFX ve oyun sanatı yarışmaları.
+  artstation-challenges:
+    description: Çevre, karakter ve prop sanatçıları için büyük ölçekli temalı prodüksiyon yarışmaları.
+  nodevember:
+    description: Prosedürel 3D sanat eserleri ve node kurulumları üretip paylaşmaya adanmış, her yıl Kasım ayında bir ay süren etkinlik.
+  sculptjanuary:
+    description: Hız ve anatomi becerilerini geliştirmek için günlük temalar sunan, her yıl Ocak ayında 31 gün süren heykel (sculpting) etkinliği.

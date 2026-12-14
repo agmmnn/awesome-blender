@@ -1,0 +1,91 @@
+id: texture-material
+emoji: 🧱
+title: Texture/Material
+entries:
+- id: material-maker
+  title: Material Maker
+  url: https://www.materialmaker.org/
+  description: Open-source node-based procedural PBR material authoring and 3D model texture painting application built with Godot.
+  repo: https://github.com/RodZill4/material-maker
+  license: mit
+  install: standalone
+  tags:
+  - procedural
+  - texturing
+  - materials
+  added: '2020-01-20'
+- id: armorpaint
+  title: ArmorPaint
+  url: https://armorpaint.org/
+  description: Open-source 3D PBR texture painting application with node-based brushes and GPU map baking.
+  repo: https://github.com/armory3d/armorpaint
+  install: standalone
+  tags:
+  - texturing
+  - materials
+  - texture-baking
+  added: '2020-01-20'
+- id: instamat
+  title: InstaMAT
+  url: https://www.instamaterial.com/
+  description: Node-based material authoring, layered 3D texturing, and GPU mesh baking suite (free Pioneer license for individuals/indies under $100k revenue).
+  tags:
+  - procedural
+  - texturing
+  - materials
+  - texture-baking
+  added: '2026-11-18'
+- id: materialize
+  title: Materialize
+  url: https://boundingboxsoftware.com/materialize/
+  description: Open-source tool for generating tileable diffuse, height, normal, AO, and metallic PBR texture maps from a single image.
+  repo: https://github.com/BoundingBoxSoftware/Materialize
+  license: gpl
+  install: standalone
+  tags:
+  - texturing
+  - materials
+  added: '2020-01-20'
+- id: normal-map-bench
+  title: Normal Map Bench
+  url: https://normalmapbench.com/
+  description: Free browser-based normal map generator from images with live strength, smoothing, edge and lighting controls; OpenGL/DirectX export.
+  tags:
+  - texturing
+  - materials
+  added: '2026-10-31'
+- id: agisoft-de-lighter
+  title: Agisoft De-Lighter
+  url: https://agisoft.freshdesk.com/support/solutions/articles/31000158376-agisoft-texture-de-lighter-general-workflow
+  description: Free standalone utility for removing baked shadows and ambient lighting from photogrammetry textures. [[download]](https://www.agisoft.com/downloads/installer/)
+  tags:
+  - texturing
+  - photogrammetry
+  added: '2020-01-20'
+- id: architextures
+  title: Architextures
+  url: https://architextures.org/create
+  description: Browser-based generator for seamless architectural textures, bump maps, and CAD hatch patterns.
+  tags:
+  - architecture
+  - texturing
+  - materials
+  added: '2022-09-26'
+- id: nvidia-texture-tools-exporter
+  title: NVIDIA Texture Tools Exporter
+  url: https://developer.nvidia.com/texture-tools-exporter
+  description: CUDA-accelerated standalone compressor and mipmap generator exporting `.dds` and `.ktx2` textures.
+  tags:
+  - texturing
+  - optimization
+  - game-assets
+  added: '2020-03-25'
+- id: agama-materials
+  title: Agama Materials
+  url: https://agama.itch.io/agama-materials
+  description: Freeware desktop tool for creating procedural PBR materials and painting directly on 3D models.
+  tags:
+  - procedural
+  - texturing
+  - materials
+  added: '2021-09-04'

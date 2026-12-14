@@ -4,6 +4,11 @@
     <loc>https://awesome-blender.vercel.app/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/" />
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -12,6 +17,11 @@
     <loc>https://awesome-blender.vercel.app/?section=add-ons</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=add-ons" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=add-ons&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=add-ons&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=add-ons&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=add-ons&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=add-ons" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -20,6 +30,11 @@
     <loc>https://awesome-blender.vercel.app/?section=add-ons&amp;category=modeling</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=modeling" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=modeling&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=modeling&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=modeling&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=modeling&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=modeling&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=modeling&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=modeling" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -28,6 +43,11 @@
     <loc>https://awesome-blender.vercel.app/?section=add-ons&amp;category=generator-builder</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=generator-builder" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=generator-builder&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=generator-builder&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=generator-builder&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=generator-builder&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=generator-builder&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=generator-builder&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=generator-builder" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -36,6 +56,11 @@
     <loc>https://awesome-blender.vercel.app/?section=add-ons&amp;category=texture-uv</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=texture-uv" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=texture-uv&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=texture-uv&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=texture-uv&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=texture-uv&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=texture-uv&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=texture-uv&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=texture-uv" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -44,6 +69,11 @@
     <loc>https://awesome-blender.vercel.app/?section=add-ons&amp;category=lighting-camera-video</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=lighting-camera-video" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=lighting-camera-video&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=lighting-camera-video&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=lighting-camera-video&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=lighting-camera-video&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=lighting-camera-video&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=lighting-camera-video&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=lighting-camera-video" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -52,6 +82,11 @@
     <loc>https://awesome-blender.vercel.app/?section=add-ons&amp;category=render-engine</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=render-engine" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=render-engine&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=render-engine&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=render-engine&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=render-engine&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=render-engine&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=render-engine&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=render-engine" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -60,6 +95,11 @@
     <loc>https://awesome-blender.vercel.app/?section=add-ons&amp;category=animation</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=animation" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=animation&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=animation&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=animation&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=animation&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=animation&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=animation&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=animation" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -68,6 +108,11 @@
     <loc>https://awesome-blender.vercel.app/?section=add-ons&amp;category=simulation-physics</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=simulation-physics" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=simulation-physics&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=simulation-physics&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=simulation-physics&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=simulation-physics&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=simulation-physics&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=simulation-physics&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=simulation-physics" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -76,6 +121,11 @@
     <loc>https://awesome-blender.vercel.app/?section=add-ons&amp;category=gamedev</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=gamedev" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=gamedev&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=gamedev&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=gamedev&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=gamedev&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=gamedev&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=gamedev&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=gamedev" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -84,6 +134,11 @@
     <loc>https://awesome-blender.vercel.app/?section=add-ons&amp;category=pipeline-i-o-3d-scanning</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=pipeline-i-o-3d-scanning" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=pipeline-i-o-3d-scanning&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=pipeline-i-o-3d-scanning&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=pipeline-i-o-3d-scanning&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=pipeline-i-o-3d-scanning&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=pipeline-i-o-3d-scanning&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=pipeline-i-o-3d-scanning&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=pipeline-i-o-3d-scanning" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -92,6 +147,11 @@
     <loc>https://awesome-blender.vercel.app/?section=add-ons&amp;category=workflow-ui-utilities</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=workflow-ui-utilities" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=workflow-ui-utilities&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=workflow-ui-utilities&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=workflow-ui-utilities&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=workflow-ui-utilities&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=workflow-ui-utilities&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=workflow-ui-utilities&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=add-ons&amp;category=workflow-ui-utilities" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -100,6 +160,11 @@
     <loc>https://awesome-blender.vercel.app/?section=ai-mcp</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=ai-mcp" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=ai-mcp" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -108,6 +173,11 @@
     <loc>https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=mcp-agents-skills</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=mcp-agents-skills" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=mcp-agents-skills&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=mcp-agents-skills&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=mcp-agents-skills&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=mcp-agents-skills&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=mcp-agents-skills&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=mcp-agents-skills&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=mcp-agents-skills" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -116,6 +186,11 @@
     <loc>https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=generative-3d-comfyui</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=generative-3d-comfyui" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=generative-3d-comfyui&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=generative-3d-comfyui&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=generative-3d-comfyui&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=generative-3d-comfyui&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=generative-3d-comfyui&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=generative-3d-comfyui&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=generative-3d-comfyui" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -124,6 +199,11 @@
     <loc>https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=synthetic-data-benchmarks</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=synthetic-data-benchmarks" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=synthetic-data-benchmarks&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=synthetic-data-benchmarks&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=synthetic-data-benchmarks&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=synthetic-data-benchmarks&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=synthetic-data-benchmarks&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=synthetic-data-benchmarks&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=ai-mcp&amp;category=synthetic-data-benchmarks" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -132,6 +212,11 @@
     <loc>https://awesome-blender.vercel.app/?section=resources</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=resources" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=resources&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=resources&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=resources&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=resources&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=resources&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=resources&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=resources" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -140,6 +225,11 @@
     <loc>https://awesome-blender.vercel.app/?section=resources&amp;category=3d-models</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=resources&amp;category=3d-models" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=resources&amp;category=3d-models&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=resources&amp;category=3d-models&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=resources&amp;category=3d-models&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=resources&amp;category=3d-models&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=resources&amp;category=3d-models&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=resources&amp;category=3d-models&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=resources&amp;category=3d-models" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -148,6 +238,11 @@
     <loc>https://awesome-blender.vercel.app/?section=resources&amp;category=mocap-animation</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=resources&amp;category=mocap-animation" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=resources&amp;category=mocap-animation&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=resources&amp;category=mocap-animation&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=resources&amp;category=mocap-animation&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=resources&amp;category=mocap-animation&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=resources&amp;category=mocap-animation&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=resources&amp;category=mocap-animation&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=resources&amp;category=mocap-animation" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -156,6 +251,11 @@
     <loc>https://awesome-blender.vercel.app/?section=resources&amp;category=textures</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=resources&amp;category=textures" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=resources&amp;category=textures&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=resources&amp;category=textures&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=resources&amp;category=textures&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=resources&amp;category=textures&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=resources&amp;category=textures&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=resources&amp;category=textures&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=resources&amp;category=textures" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -164,6 +264,11 @@
     <loc>https://awesome-blender.vercel.app/?section=resources&amp;category=blender-scenes-files</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=resources&amp;category=blender-scenes-files" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=resources&amp;category=blender-scenes-files&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=resources&amp;category=blender-scenes-files&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=resources&amp;category=blender-scenes-files&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=resources&amp;category=blender-scenes-files&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=resources&amp;category=blender-scenes-files&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=resources&amp;category=blender-scenes-files&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=resources&amp;category=blender-scenes-files" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -172,6 +277,11 @@
     <loc>https://awesome-blender.vercel.app/?section=resources&amp;category=hdris</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=resources&amp;category=hdris" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=resources&amp;category=hdris&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=resources&amp;category=hdris&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=resources&amp;category=hdris&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=resources&amp;category=hdris&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=resources&amp;category=hdris&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=resources&amp;category=hdris&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=resources&amp;category=hdris" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -180,6 +290,11 @@
     <loc>https://awesome-blender.vercel.app/?section=resources&amp;category=sound-music</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=resources&amp;category=sound-music" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=resources&amp;category=sound-music&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=resources&amp;category=sound-music&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=resources&amp;category=sound-music&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=resources&amp;category=sound-music&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=resources&amp;category=sound-music&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=resources&amp;category=sound-music&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=resources&amp;category=sound-music" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -188,6 +303,11 @@
     <loc>https://awesome-blender.vercel.app/?section=standalone</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=standalone" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=standalone&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=standalone&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=standalone&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=standalone&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=standalone&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=standalone&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=standalone" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -196,6 +316,11 @@
     <loc>https://awesome-blender.vercel.app/?section=standalone&amp;category=3d-tools</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=3d-tools" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=3d-tools&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=3d-tools&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=3d-tools&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=3d-tools&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=3d-tools&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=3d-tools&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=3d-tools" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -204,6 +329,11 @@
     <loc>https://awesome-blender.vercel.app/?section=standalone&amp;category=various-tools</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=various-tools" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=various-tools&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=various-tools&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=various-tools&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=various-tools&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=various-tools&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=various-tools&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=various-tools" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -212,6 +342,11 @@
     <loc>https://awesome-blender.vercel.app/?section=standalone&amp;category=photogrammetry</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=photogrammetry" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=photogrammetry&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=photogrammetry&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=photogrammetry&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=photogrammetry&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=photogrammetry&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=photogrammetry&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=photogrammetry" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -220,6 +355,11 @@
     <loc>https://awesome-blender.vercel.app/?section=standalone&amp;category=texture-material</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=texture-material" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=texture-material&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=texture-material&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=texture-material&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=texture-material&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=texture-material&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=texture-material&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=texture-material" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -228,6 +368,11 @@
     <loc>https://awesome-blender.vercel.app/?section=standalone&amp;category=terrain-gis-lidar</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=terrain-gis-lidar" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=terrain-gis-lidar&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=terrain-gis-lidar&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=terrain-gis-lidar&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=terrain-gis-lidar&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=terrain-gis-lidar&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=terrain-gis-lidar&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=terrain-gis-lidar" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -236,6 +381,11 @@
     <loc>https://awesome-blender.vercel.app/?section=standalone&amp;category=painting-audio-post-production</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=painting-audio-post-production" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=painting-audio-post-production&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=painting-audio-post-production&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=painting-audio-post-production&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=painting-audio-post-production&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=painting-audio-post-production&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=painting-audio-post-production&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=standalone&amp;category=painting-audio-post-production" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -244,6 +394,11 @@
     <loc>https://awesome-blender.vercel.app/?section=tutorials</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=tutorials" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=tutorials&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=tutorials&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=tutorials&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=tutorials&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=tutorials" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -252,6 +407,11 @@
     <loc>https://awesome-blender.vercel.app/?section=tutorials&amp;category=beginning</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=beginning" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=beginning&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=beginning&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=beginning&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=beginning&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=beginning&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=beginning&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=beginning" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -260,6 +420,11 @@
     <loc>https://awesome-blender.vercel.app/?section=tutorials&amp;category=modeling</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=modeling" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=modeling&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=modeling&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=modeling&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=modeling&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=modeling&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=modeling&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=modeling" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -268,6 +433,11 @@
     <loc>https://awesome-blender.vercel.app/?section=tutorials&amp;category=geometry-nodes</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=geometry-nodes" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=geometry-nodes&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=geometry-nodes&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=geometry-nodes&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=geometry-nodes&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=geometry-nodes&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=geometry-nodes&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=geometry-nodes" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -276,6 +446,11 @@
     <loc>https://awesome-blender.vercel.app/?section=tutorials&amp;category=shader-nodes</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=shader-nodes" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=shader-nodes&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=shader-nodes&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=shader-nodes&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=shader-nodes&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=shader-nodes&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=shader-nodes&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=shader-nodes" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -284,6 +459,11 @@
     <loc>https://awesome-blender.vercel.app/?section=tutorials&amp;category=animation</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=animation" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=animation&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=animation&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=animation&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=animation&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=animation&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=animation&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=animation" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -292,6 +472,11 @@
     <loc>https://awesome-blender.vercel.app/?section=tutorials&amp;category=uv-mapping</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=uv-mapping" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=uv-mapping&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=uv-mapping&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=uv-mapping&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=uv-mapping&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=uv-mapping&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=uv-mapping&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=uv-mapping" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -300,6 +485,11 @@
     <loc>https://awesome-blender.vercel.app/?section=tutorials&amp;category=texture-painting</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=texture-painting" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=texture-painting&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=texture-painting&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=texture-painting&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=texture-painting&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=texture-painting&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=texture-painting&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=texture-painting" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -308,6 +498,11 @@
     <loc>https://awesome-blender.vercel.app/?section=tutorials&amp;category=compositing</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=compositing" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=compositing&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=compositing&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=compositing&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=compositing&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=compositing&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=compositing&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=compositing" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -316,6 +511,11 @@
     <loc>https://awesome-blender.vercel.app/?section=tutorials&amp;category=motion-tracking-capture</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=motion-tracking-capture" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=motion-tracking-capture&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=motion-tracking-capture&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=motion-tracking-capture&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=motion-tracking-capture&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=motion-tracking-capture&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=motion-tracking-capture&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=motion-tracking-capture" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -324,6 +524,11 @@
     <loc>https://awesome-blender.vercel.app/?section=tutorials&amp;category=fundamentals-cg</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=fundamentals-cg" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=fundamentals-cg&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=fundamentals-cg&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=fundamentals-cg&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=fundamentals-cg&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=fundamentals-cg&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=fundamentals-cg&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=fundamentals-cg" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -332,6 +537,11 @@
     <loc>https://awesome-blender.vercel.app/?section=tutorials&amp;category=scripting-extensions</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=scripting-extensions" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=scripting-extensions&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=scripting-extensions&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=scripting-extensions&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=scripting-extensions&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=scripting-extensions&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=scripting-extensions&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=tutorials&amp;category=scripting-extensions" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -340,6 +550,11 @@
     <loc>https://awesome-blender.vercel.app/?section=social</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=social" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=social&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=social&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=social&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=social&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=social&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=social&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=social" />
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -348,6 +563,11 @@
     <loc>https://awesome-blender.vercel.app/?section=social&amp;category=communities</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=social&amp;category=communities" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=social&amp;category=communities&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=social&amp;category=communities&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=social&amp;category=communities&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=social&amp;category=communities&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=social&amp;category=communities&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=social&amp;category=communities&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=social&amp;category=communities" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -356,6 +576,11 @@
     <loc>https://awesome-blender.vercel.app/?section=social&amp;category=youtube-channels</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=social&amp;category=youtube-channels" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=social&amp;category=youtube-channels&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=social&amp;category=youtube-channels&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=social&amp;category=youtube-channels&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=social&amp;category=youtube-channels&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=social&amp;category=youtube-channels&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=social&amp;category=youtube-channels&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=social&amp;category=youtube-channels" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -364,6 +589,11 @@
     <loc>https://awesome-blender.vercel.app/?section=social&amp;category=blogs</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=social&amp;category=blogs" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=social&amp;category=blogs&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=social&amp;category=blogs&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=social&amp;category=blogs&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=social&amp;category=blogs&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=social&amp;category=blogs&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=social&amp;category=blogs&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=social&amp;category=blogs" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -372,6 +602,11 @@
     <loc>https://awesome-blender.vercel.app/?section=social&amp;category=challenges-events</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://awesome-blender.vercel.app/?section=social&amp;category=challenges-events" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://awesome-blender.vercel.app/?section=social&amp;category=challenges-events&amp;lang=zh" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://awesome-blender.vercel.app/?section=social&amp;category=challenges-events&amp;lang=ru" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://awesome-blender.vercel.app/?section=social&amp;category=challenges-events&amp;lang=ja" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://awesome-blender.vercel.app/?section=social&amp;category=challenges-events&amp;lang=es" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://awesome-blender.vercel.app/?section=social&amp;category=challenges-events&amp;lang=fr" />
+    <xhtml:link rel="alternate" hreflang="tr" href="https://awesome-blender.vercel.app/?section=social&amp;category=challenges-events&amp;lang=tr" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://awesome-blender.vercel.app/?section=social&amp;category=challenges-events" />
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

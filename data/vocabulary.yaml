@@ -1,0 +1,213 @@
+# Controlled vocabulary for entry `tags`.
+#
+# Tags describe what a resource helps with, so an agent (or a person) can find it from a
+# task: "retopologize a scan for a game" -> retopology, photogrammetry, game-assets.
+# Only tags listed here are accepted by `python3 scripts/build.py`.
+#
+# Each tag has a one-line meaning and optional aliases: other words people use for the same
+# thing. Aliases feed search; they are never written into entries.
+#
+# Adding a tag: put it under the right facet, keep it kebab-case, and make sure it would apply
+# to more than one entry. Prefer an alias on an existing tag over a near-duplicate tag.
+
+facets:
+    modeling:
+        modeling:
+            meaning: Building or editing mesh geometry
+            aliases: [mesh-editing, polygon-modeling]
+        hard-surface:
+            meaning: Mechanical, product and other hard-edged modeling
+            aliases: [mechanical, boolean-modeling]
+        sculpting:
+            meaning: Digital sculpting of organic forms
+            aliases: [sculpt]
+        retopology:
+            meaning: Rebuilding clean topology over dense or scanned meshes
+            aliases: [retopo, quad-remesh, remeshing]
+        procedural:
+            meaning: Rule- or node-driven generation of geometry, materials or scenes
+            aliases: [procedural-generation, generative]
+        geometry-nodes:
+            meaning: Built on or extending Blender Geometry Nodes
+            aliases: [geonodes, gn]
+        architecture:
+            meaning: Buildings, interiors and architectural visualization
+            aliases: [archviz, interior]
+        cad:
+            meaning: Precision or parametric CAD-style modeling and CAD formats
+            aliases: [parametric, step, nurbs]
+        terrain:
+            meaning: Landscapes, heightmaps and terrain
+            aliases: [landscape, heightmap]
+        scattering:
+            meaning: Distributing many instances such as vegetation or debris
+            aliases: [scatter, instancing, vegetation]
+        character-creation:
+            meaning: Making human or creature characters
+            aliases: [humans, avatars, character-generator]
+        level-design:
+            meaning: Blocking out and building game levels
+            aliases: [blockout, greyboxing, level-editor]
+    surfacing:
+        uv-unwrapping:
+            meaning: Creating and packing UV maps
+            aliases: [uv, uvs, uv-packing, unwrap]
+        texturing:
+            meaning: Painting or assigning textures
+            aliases: [texture-painting]
+        materials:
+            meaning: Shader and material creation or libraries
+            aliases: [shaders, shading, pbr]
+        texture-baking:
+            meaning: Baking maps such as normal, AO or lighting into textures
+            aliases: [baking, bake, normal-map]
+    animation:
+        rigging:
+            meaning: Armatures, controls and skinning
+            aliases: [rig, armature, skinning, weight-painting]
+        animation:
+            meaning: Keyframe animation tools and workflows
+            aliases: [animating, keyframes]
+        motion-capture:
+            meaning: Recording, importing or cleaning motion-capture data
+            aliases: [mocap]
+        retargeting:
+            meaning: Transferring animation between different rigs
+            aliases: [animation-retargeting]
+        facial-animation:
+            meaning: Face rigs, shape keys and lip sync
+            aliases: [lip-sync, shape-keys, blendshapes]
+        2d-animation:
+            meaning: Grease Pencil and other 2D or hand-drawn animation
+            aliases: [grease-pencil]
+    simulation:
+        physics:
+            meaning: Rigid bodies, destruction and general physics
+            aliases: [rigid-body, destruction]
+        cloth:
+            meaning: Cloth and soft-body simulation
+            aliases: [soft-body, garments]
+        fluids:
+            meaning: Liquid, smoke and fire simulation
+            aliases: [smoke, fire, liquid]
+        particles:
+            meaning: Particle systems and effects
+            aliases: [particle-system]
+        hair:
+            meaning: Hair, fur and grooming
+            aliases: [fur, grooming]
+    rendering:
+        lighting:
+            meaning: Lights, HDRIs and light setups
+            aliases: [hdri, light-setup]
+        rendering:
+            meaning: Render engines and render workflows
+            aliases: [render, path-tracing]
+        npr:
+            meaning: Non-photorealistic, toon or stylized rendering
+            aliases: [toon, cel-shading, stylized]
+        camera:
+            meaning: Camera rigs, lenses and shots
+            aliases: [cinematography]
+        compositing:
+            meaning: Compositing and post-processing of renders
+            aliases: [post-processing, comp]
+        vfx:
+            meaning: Visual effects work such as tracking and integration
+            aliases: [visual-effects]
+        motion-tracking:
+            meaning: Camera or object tracking from footage
+            aliases: [camera-tracking, matchmove]
+        video-editing:
+            meaning: Editing video in the sequencer or similar
+            aliases: [vse, sequencer]
+    capture:
+        photogrammetry:
+            meaning: Building 3D models from photos
+            aliases: [scan-from-photos, reality-capture]
+        3d-scanning:
+            meaning: Lidar, depth or other 3D scanning
+            aliases: [lidar, scanning, point-cloud]
+        gaussian-splatting:
+            meaning: Gaussian splats and radiance fields
+            aliases: [3dgs, splats, nerf]
+        gis:
+            meaning: Geographic data, maps and real-world locations
+            aliases: [geospatial, osm, maps]
+    pipeline:
+        import-export:
+            meaning: Moving data between Blender and other formats or apps
+            aliases: [exporter, importer, file-formats, fbx, gltf, usd]
+        live-link:
+            meaning: Real-time sync between Blender and another application
+            aliases: [bridge, sync]
+        asset-management:
+            meaning: Organizing, browsing and reusing assets
+            aliases: [asset-library, asset-browser]
+        batch-processing:
+            meaning: Applying operations to many files or objects at once
+            aliases: [batch, bulk]
+        optimization:
+            meaning: Reducing polygon count, draw calls or file size
+            aliases: [decimation, lod, polycount]
+        collision:
+            meaning: Generating collision meshes for physics or games
+            aliases: [collider, convex-hull]
+        scripting:
+            meaning: Python scripting, automation and add-on development
+            aliases: [python, bpy, automation, addon-development]
+        workflow:
+            meaning: General UI, productivity and viewport workflow helpers
+            aliases: [productivity, ui, hotkeys, pie-menus]
+        3d-printing:
+            meaning: Preparing models for 3D printing
+            aliases: [print, stl]
+    gamedev:
+        game-assets:
+            meaning: Preparing assets for real-time and game use
+            aliases: [game-ready, real-time-assets]
+        game-engine:
+            meaning: A game engine, or tooling built around one
+            aliases: [engine]
+        web-3d:
+            meaning: 3D on the web, such as three.js or glTF viewers
+            aliases: [webgl, webgpu, browser-3d]
+        xr:
+            meaning: Virtual, augmented or mixed reality
+            aliases: [vr, ar, mixed-reality]
+    ai:
+        ai-generation:
+            meaning: Generating 3D, textures or images with AI models
+            aliases: [generative-ai, gen-ai]
+        text-to-3d:
+            meaning: Creating 3D models from a text prompt
+            aliases: [prompt-to-3d]
+        image-to-3d:
+            meaning: Creating 3D models from one or more images
+            aliases: [photo-to-3d, single-image-3d]
+        mcp-server:
+            meaning: Exposes Blender or 3D tools to AI agents over the Model Context Protocol
+            aliases: [mcp, model-context-protocol]
+        llm-agent:
+            meaning: An AI agent or assistant that drives Blender or 3D work
+            aliases: [ai-agent, copilot, assistant, llm]
+        agent-skill:
+            meaning: Instructions or skills packaged for coding agents
+            aliases: [skills, claude-skill, agents-md]
+        synthetic-data:
+            meaning: Rendering labeled data to train or test models
+            aliases: [dataset-generation, procedural-dataset]
+        benchmark:
+            meaning: Evaluating AI models or agents on 3D tasks
+            aliases: [evaluation, eval]
+
+    resources:
+        audio:
+            meaning: Sound effects, music and audio tools for 3D, animation and games
+            aliases: [sound, sfx, music, foley]
+        reference:
+            meaning: Image and photo collections used as artistic reference
+            aliases: [references, art-reference, reference-images]
+        community:
+            meaning: Forums, chats and news sites where Blender users meet
+            aliases: [forum, discord, news]

@@ -1,0 +1,20 @@
+id: add-ons
+emoji: 🧩
+title: Add-ons
+intro: |-
+  <p>
+      <a href="https://extensions.blender.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Blender-Extensions.svg?logo=blender&amp;variant=secondary&amp;size=xs&amp;mode=dark"><img alt="Blender Extensions Platform" src="https://www.shieldcn.dev/badge/Blender-Extensions.svg?logo=blender&amp;variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
+      <a href="https://docs.blender.org/manual/en/latest/addons/index.html"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Built--in-Add--ons%20Docs.svg?logo=blender&amp;variant=secondary&amp;size=xs&amp;mode=dark"><img alt="Built-in Add-ons Docs" src="https://www.shieldcn.dev/badge/Built--in-Add--ons%20Docs.svg?logo=blender&amp;variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
+      <a href="https://github.com/topics/blender-addon"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/GitHub-%23blender--addon.svg?logo=github&amp;variant=secondary&amp;size=xs&amp;mode=dark"><img alt="GitHub #blender-addon" src="https://www.shieldcn.dev/badge/GitHub-%23blender--addon.svg?logo=github&amp;variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
+  </p>
+categories:
+- modeling
+- generator-builder
+- texture-uv
+- lighting-camera-video
+- render-engine
+- animation
+- simulation-physics
+- gamedev
+- pipeline-i-o-3d-scanning
+- workflow-ui-utilities

@@ -1,0 +1,33 @@
+id: uv-mapping
+emoji: 🔲
+title: UV Mapping
+entries:
+- id: uv-editor-manual
+  media: doc
+  title: UV Editor Manual
+  url: https://docs.blender.org/manual/en/latest/editors/uv/index.html
+  tags:
+  - uv-unwrapping
+  added: '2020-01-20'
+- id: blender-5-uv-unwrapping-just-got-way-easier-by-g
+  media: video
+  title: Blender 5 - UV Unwrapping Just Got WAY Easier by Grant Abbitt
+  url: https://www.youtube.com/watch?v=DmuZTw3UZ-c
+  tags:
+  - uv-unwrapping
+  added: '2026-11-18'
+- id: how-to-uv-unwrap-anything-in-blender-by-ice-guy
+  media: video
+  title: How to UV Unwrap Anything in Blender by Ice Guy
+  url: https://www.youtube.com/watch?v=wo-Ov--FtGk
+  tags:
+  - uv-unwrapping
+  added: '2026-11-18'
+- id: uv-unwrap-and-add-product-labelling-in-blender-b
+  media: video
+  title: UV Unwrap and Add Product Labelling in Blender by Blender Express
+  url: https://www.youtube.com/watch?v=yHOu6M-lCcQ
+  tags:
+  - uv-unwrapping
+  - texturing
+  added: '2026-11-18'

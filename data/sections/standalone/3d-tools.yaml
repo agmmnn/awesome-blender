@@ -1,0 +1,216 @@
+id: 3d-tools
+emoji: 🔧
+title: 3D Tools
+entries:
+- id: cad-modeling-blockout
+  group: CAD, Modeling & Blockout
+  entries:
+  - id: plasticity
+    title: Plasticity
+    url: https://www.plasticity.xyz/
+    paid: true
+    description: NURBS modeling CAD tool built for concept artists and hard-surface workflows alongside Blender.
+    repo: https://github.com/nkallen/plasticity
+    install: standalone
+    tags:
+    - modeling
+    - hard-surface
+    - cad
+    added: '2026-11-18'
+  - id: freecad
+    title: FreeCAD
+    url: https://www.freecad.org/
+    description: Open-source parametric 3D CAD modeler suitable for precision mechanical parts and 3D printing exported to Blender.
+    repo: https://github.com/FreeCAD/FreeCAD
+    license: gpl
+    install: standalone
+    tags:
+    - modeling
+    - cad
+    - 3d-printing
+    agent:
+      python_api: true
+    added: '2026-11-18'
+  - id: blockbench
+    title: Blockbench
+    url: https://blockbench.net/
+    description: Open-source low-poly and pixel-textured 3D model editor with native glTF/OBJ workflows for Blender and game engines.
+    repo: https://github.com/JannisX11/blockbench
+    license: gpl
+    install: standalone
+    tags:
+    - modeling
+    - texturing
+    - game-assets
+    added: '2026-11-18'
+  - id: trenchbroom
+    title: TrenchBroom
+    url: https://trenchbroom.github.io/
+    description: Open-source brush-based 3D level editor widely used for fast architectural blockouts and indie game environments exported to Blender.
+    repo: https://github.com/TrenchBroom/TrenchBroom
+    license: gpl
+    install: standalone
+    tags:
+    - modeling
+    - level-design
+    - game-assets
+    added: '2026-11-18'
+  - id: sweet-home-3d
+    title: Sweet Home 3D
+    url: https://www.sweethome3d.com/
+    description: Free interior design application for drawing floor plans, arranging furniture, and exporting 3D room layouts.
+    repo: https://sourceforge.net/projects/sweethome3d/files/
+    install: standalone
+    tags:
+    - modeling
+    - architecture
+    added: '2020-04-03'
+- id: mesh-processing-retopology-voxels
+  group: Mesh Processing, Retopology & Voxels
+  entries:
+  - id: meshlab
+    title: MeshLab
+    url: https://www.meshlab.net/
+    description: Open-source system for processing, cleaning, and converting 3D triangular meshes.
+    repo: https://github.com/cnr-isti-vclab/meshlab
+    license: gpl
+    install: standalone
+    tags:
+    - retopology
+    - 3d-scanning
+    - import-export
+    - optimization
+    added: '2020-01-20'
+  - id: cloudcompare
+    title: CloudCompare
+    url: https://www.cloudcompare.org/
+    description: Open-source 3D point-cloud and triangular mesh processing suite for scan alignment, inspection, and decimation.
+    repo: https://github.com/CloudCompare/CloudCompare
+    license: gpl
+    install: standalone
+    tags:
+    - photogrammetry
+    - 3d-scanning
+    - optimization
+    added: '2026-11-18'
+  - id: instant-meshes
+    title: Instant Meshes
+    url: https://github.com/wjakob/instant-meshes
+    description: Interactive field-aligned quad/triangle remeshing tool.
+    install: standalone
+    tags:
+    - modeling
+    - retopology
+    added: '2020-01-20'
+  - id: magicavoxel
+    title: MagicaVoxel
+    url: https://ephtracy.github.io/index.html?page=mv_main
+    description: Free lightweight 8-bit voxel art editor and GPU-based interactive path-tracing renderer.
+    tags:
+    - modeling
+    - rendering
+    added: '2020-01-20'
+  - id: goxel
+    title: Goxel
+    url: https://github.com/guillaumechereau/goxel
+    description: Open-source 3D voxel editor with `.obj`, `.ply`, `.gltf`, and MagicaVoxel export support.
+    license: gpl
+    install: standalone
+    tags:
+    - modeling
+    - import-export
+    - game-assets
+    added: '2020-04-13'
+- id: characters-sculpting-rigging-animation
+  group: Characters, Sculpting, Rigging & Animation
+  entries:
+  - id: nomad-sculpt
+    title: Nomad Sculpt
+    url: https://nomadsculpt.com/
+    paid: true
+    description: Popular portable sculpting and vertex-painting application for iPad, Android, and desktop with clean exports to Blender.
+    tags:
+    - sculpting
+    - texturing
+    - import-export
+    added: '2026-11-18'
+  - id: cascadeur
+    title: Cascadeur
+    url: https://cascadeur.com/
+    description: Physics-assisted standalone 3D keyframe animation software for humanoid and creature characters (free non-commercial tier and paid Pro plans).
+    install: standalone
+    tags:
+    - rigging
+    - animation
+    - physics
+    added: '2020-08-12'
+  - id: clayvoyant
+    title: Clayvoyant
+    url: https://xibbax.github.io/clayvoyant/
+    description: Open-source Python and Blender 4.2+ CLI that sculpts signed-distance clay characters and films voiced stop-motion from YAML scripts.
+    repo: https://github.com/xIBBAx/clayvoyant
+    license: mit
+  - id: vroid-studio
+    title: VRoid Studio
+    url: https://vroid.com/en/studio
+    description: Free 3D character creator specializing in anime-style avatars with direct `.vrm` export to Blender.
+    tags:
+    - modeling
+    - character-creation
+    - import-export
+    added: '2022-02-13'
+  - id: accurig
+    title: AccuRIG
+    url: https://actorcore.reallusion.com/auto-rig
+    description: Free standalone auto-rigging application for humanoid characters with FBX/Blender export presets.
+    tags:
+    - character-creation
+    - rigging
+    - import-export
+    added: '2022-09-27'
+- id: simulation-camera-lighting-web-3d
+  group: Simulation, Camera, Lighting & Web 3D
+  entries:
+  - id: embergen
+    title: EmberGen
+    url: https://jangafx.com/software/embergen
+    paid: true
+    description: 'Real-time volumetric fire, smoke, and explosion simulator exporting `.vdb` volumes and flipbooks for Blender (companion real-time liquid simulator: [LiquiGen](https://jangafx.com/software/liquigen)).'
+    tags:
+    - fluids
+    - vfx
+    - import-export
+    added: '2020-03-21'
+  - id: fspy
+    title: fSpy
+    url: https://fspy.io/
+    description: Open-source standalone still-image camera matching app for calibrating perspective and focal length before importing into Blender.
+    repo: https://github.com/stuffmatic/fSpy
+    license: gpl
+    install: github-release
+    tags:
+    - camera
+    - vfx
+    - import-export
+    added: '2020-01-20'
+  - id: hdr-light-studio
+    title: HDR Light Studio
+    url: https://www.lightmap.co.uk/
+    paid: true
+    description: Interactive HDRI and area-light design software with live connection support for Blender.
+    install: standalone
+    tags:
+    - lighting
+    - rendering
+    - live-link
+    added: '2020-04-03'
+  - id: spline
+    title: Spline
+    url: https://spline.design/
+    description: Browser-based 3D design and interactive web experience tool.
+    install: web
+    tags:
+    - modeling
+    - animation
+    - web-3d
+    added: '2021-09-04'

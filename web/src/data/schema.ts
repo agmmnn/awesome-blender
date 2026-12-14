@@ -3,12 +3,10 @@
  * Single source of truth for the Awesome Blender web application.
  */
 
-export type Locale = "en" | "zh";
+import type { Locale } from "@/lib/i18n";
+export type { Locale };
 
-export interface LocalizedText {
-    en: string;
-    zh: string;
-}
+export type LocalizedText = { en: string } & Partial<Record<Locale, string>>;
 
 export type EntryKind = "item" | "collection" | "social-handle" | "quick-link";
 

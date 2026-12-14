@@ -1,0 +1,26 @@
+id: texture-painting
+emoji: 🔳
+title: Texture Painting
+entries:
+- id: texture-paint-manual
+  media: doc
+  title: Texture Paint Manual
+  url: https://docs.blender.org/manual/en/latest/sculpt_paint/texture_paint/index.html
+  tags:
+  - texturing
+  added: '2020-01-20'
+- id: texture-painting-quick-start-guide-for-beginners
+  media: video
+  title: Texture Painting Quick Start Guide for Beginners by Ryan King Art
+  url: https://www.youtube.com/watch?v=NIdfIIjNP5o
+  tags:
+  - texturing
+  added: '2026-11-18'
+- id: how-to-texture-anything-in-5-minutes-by-on-mars-
+  media: video
+  title: How to Texture Anything in 5 Minutes by On Mars 3D
+  url: https://www.youtube.com/watch?v=2QKFp-4TICY
+  tags:
+  - texturing
+  - materials
+  added: '2026-11-18'

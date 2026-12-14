@@ -1,0 +1,467 @@
+id: modeling
+emoji: 🧊
+title: Modeling
+entries:
+- id: all-in-one-toolkits-interactive-creation
+  group: All-in-One Toolkits & Interactive Creation
+  entries:
+  - id: machin3tools
+    title: MACHIN3tools
+    url: https://gumroad.com/l/MACHIN3tools
+    paid: true
+    description: Continuously evolving collection of Blender tools and pie menus in a single customizable package.
+    market: https://superhivemarket.com/products/MACHIN3tools
+    install: marketplace
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - hard-surface
+    - workflow
+    added: '2020-01-20'
+  - id: kekit
+    title: KeKit
+    url: https://ke-code.xyz/scripts/kekit
+    description: Extensive production toolkit adding CAD-like snapping, selection, modeling, and pie menu utilities to Blender.
+    license: gpl
+    install: marketplace
+    blender:
+      min: '5.0'
+    tags:
+    - modeling
+    - hard-surface
+    - cad
+    - workflow
+    added: '2020-02-13'
+  - id: maxivzs-interactive-tools
+    title: Maxivz’s Interactive Tools
+    url: https://gumroad.com/l/ynJmIV
+    description: Context-sensitive modeling toolkit including smart selection, transformation, and Drop It surface alignment.
+    repo: https://github.com/maxivz/interactivetoolsblender
+    license: gpl
+    install: github-release
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - hard-surface
+    - workflow
+    added: '2020-08-30'
+  - id: polyquilt
+    title: PolyQuilt
+    url: https://extensions.blender.org/add-ons/polyquilt-fork/
+    description: Fast Edit Mode modeling and retopology tool using left-mouse gestures for creating faces, knife cuts, edge loops, and fans without menus or shortcuts. [[more info]](https://www.youtube.com/watch?v=VKLPHh3CYCU)
+    repo: https://github.com/Dangry98/PolyQuilt-for-Blender-4.0
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.5'
+    tags:
+    - modeling
+    - retopology
+    - workflow
+    added: '2020-01-20'
+  - id: fspy-blender
+    title: fSpy-Blender
+    url: https://github.com/perarnia/fSpy-Blender
+    description: Official importer bringing fSpy camera-matching projects into Blender for modeling from reference images.
+    license: gpl
+    install: github-release
+    blender:
+      min: '2.80'
+    tags:
+    - modeling
+    - camera
+    - photogrammetry
+    - import-export
+    added: '2026-11-13'
+- id: edit-mode-curves-modifiers
+  group: Edit Mode, Curves & Modifiers
+  entries:
+  - id: looptools
+    title: LoopTools
+    url: https://extensions.blender.org/add-ons/looptools/
+    description: Essential Edit Mode mesh utilities including bridge, loft, circle, flatten, relax, and space tools.
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - retopology
+    - workflow
+    added: '2026-11-18'
+  - id: f2
+    title: F2
+    url: https://extensions.blender.org/add-ons/f2/
+    description: Extends single-vertex and edge face creation in Edit Mode for faster quad retopology and modeling.
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - retopology
+    added: '2026-11-18'
+  - id: tinycad-mesh-tools
+    title: tinyCAD Mesh tools
+    url: https://extensions.blender.org/add-ons/tinycad-mesh-tools/
+    description: CAD-style edge intersection, bisector, XALL, and circle-from-points utilities for Edit Mode.
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - hard-surface
+    - cad
+    added: '2026-11-18'
+  - id: auto-mirror
+    title: Auto Mirror
+    url: https://extensions.blender.org/add-ons/auto-mirror/
+    description: Automates mesh bisection and Mirror modifier setup with clipping enabled. [[thread]](https://blenderartists.org/t/auto-mirror-ex/1151539)
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - workflow
+    added: '2020-03-28'
+  - id: mesh-align-plus
+    title: Mesh Align Plus
+    url: https://extensions.blender.org/add-ons/mesh-mesh-align-plus/
+    description: Precisely align, move, and measure+match objects and mesh parts in 3D scenes.
+    repo: https://github.com/egtwobits/mesh_mesh_align_plus
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - hard-surface
+    - cad
+    - workflow
+    added: '2020-01-20'
+  - id: bezierutility
+    title: BezierUtility
+    url: https://github.com/Shriinivas/blenderbezierutils
+    description: Precision toolkit for editing, splitting, offsetting, and measuring Bezier curves in Blender.
+    license: gpl
+    install: github-release
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - workflow
+    added: '2020-01-20'
+  - id: tissue
+    title: Tissue
+    url: https://extensions.blender.org/add-ons/tissue/
+    description: Computational design and tessellation toolkit for generating procedural mesh patterns.
+    repo: https://github.com/alessandro-zomparelli/tissue
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.5'
+    tags:
+    - modeling
+    - procedural
+    - geometry-nodes
+    added: '2020-01-20'
+  - id: by-gen
+    title: BY-GEN
+    url: https://gumroad.com/l/BY-GEN
+    description: Simplifies creating non-destructive, procedural, and generative modeling styles with modifiers in Blender.
+    repo: https://github.com/curtisjamesholt/BY-GEN-public
+    blender:
+      min: '5.0'
+    tags:
+    - modeling
+    - procedural
+    - geometry-nodes
+    added: '2020-01-20'
+  - id: modeling-cloth
+    title: Modeling Cloth
+    url: https://github.com/the3dadvantage/Modeling-Cloth
+    description: Real-time cloth-like mesh deformation directly inside Blender.
+    license: mit
+    blender:
+      min: '2.78'
+    tags:
+    - modeling
+    - physics
+    - cloth
+    added: '2020-02-13'
+  - id: jewelcraft
+    title: JewelCraft
+    url: https://github.com/mrachinskiy/jewelcraft
+    description: Jewelry design toolkit with gem placement, weights, and measurement tools.
+    license: gpl
+    install: github-release
+    blender:
+      min: '4.5'
+    tags:
+    - modeling
+    - cad
+    - 3d-printing
+    added: '2020-02-22'
+- id: cad
+  group: CAD
+  entries:
+  - id: bonsai-formerly-blenderbim
+    title: Bonsai (formerly BlenderBIM)
+    url: https://extensions.blender.org/add-ons/bonsai/
+    description: Native OpenBIM authoring and IFC management suite for creating architectural and structural data in Blender. [[website]](https://bonsaibim.org)
+    repo: https://github.com/IfcOpenShell/IfcOpenShell
+    license: gpl
+    install: extensions
+    tags:
+    - architecture
+    - cad
+    - import-export
+    agent:
+      python_api: true
+    added: '2026-10-31'
+  - id: archipack
+    title: Archipack
+    url: https://gumroad.com/l/ZRMyP
+    paid: true
+    description: Parametric ArchViz primitives and real-time on-screen editing tools for walls, roofs, stairs, and windows.
+    install: marketplace
+    blender:
+      min: '3.0'
+    tags:
+    - modeling
+    - procedural
+    - architecture
+    added: '2020-03-25'
+  - id: building-tools
+    title: Building Tools
+    url: https://github.com/ranjian0/building_tools
+    description: Procedural building and facade generation add-on for Blender.
+    license: mit
+    blender:
+      min: '3.3'
+    tags:
+    - modeling
+    - procedural
+    - architecture
+    added: '2020-08-30'
+  - id: sverchok
+    title: Sverchok
+    url: https://nortikin.github.io/sverchok/
+    description: Node-based parametric visual programming system for computational architecture and geometry.
+    repo: https://github.com/nortikin/sverchok
+    license: gpl
+    install: zip
+    blender:
+      min: '3.5'
+    tags:
+    - modeling
+    - procedural
+    - architecture
+    added: '2020-01-20'
+  - id: cad-sketcher
+    title: CAD Sketcher
+    url: https://extensions.blender.org/add-ons/cad-sketcher/
+    description: Constraint-based 2D CAD sketching and precision modeling toolkit inside Blender. [[website]](https://www.cadsketcher.com)
+    repo: https://github.com/hlorus/CAD_Sketcher
+    license: gpl
+    install: extensions
+    blender:
+      min: '5.0'
+    tags:
+    - modeling
+    - hard-surface
+    - cad
+    added: '2023-03-16'
+  - id: cad-transform
+    title: CAD Transform
+    url: https://blenderartists.org/t/cad-like-transform/1226197
+    description: Precise CAD-style move, rotate, and scale snapping with constraints in Object and Edit modes.
+    repo: https://github.com/s-leger/blender_cad_transforms
+    license: gpl
+    install: marketplace
+    blender:
+      min: '3.6'
+    tags:
+    - modeling
+    - cad
+    - workflow
+    added: '2020-06-03'
+  - id: measureit-arch
+    title: MeasureIt-ARCH
+    url: https://github.com/kevancress/MeasureIt_ARCH
+    description: Architectural drafting, dimensioning, and vector CAD drawing extension built on MeasureIt.
+    license: gpl
+    install: github-release
+    blender:
+      min: '2.83'
+    tags:
+    - modeling
+    - architecture
+    - cad
+    added: '2022-04-29'
+- id: 3d-printing-manufacturing-cam
+  group: 3D Printing & Manufacturing/CAM
+  entries:
+  - id: 3d-print-toolbox
+    title: 3D Print Toolbox
+    url: https://extensions.blender.org/add-ons/print3d-toolbox/
+    description: Utilities to check, clean, and export manifold models for 3D printing in Blender.
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - optimization
+    - 3d-printing
+    added: '2026-10-31'
+  - id: snapsplit
+    title: Snapsplit
+    url: https://extensions.blender.org/add-ons/snapsplit/
+    description: Automates splitting oversized 3D prints with glue-free precision snap-fit connectors.
+    repo: https://github.com/Betakontext/snapsplit
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - 3d-printing
+    added: '2026-10-31'
+  - id: click-joints
+    title: Click Joints
+    url: https://extensions.blender.org/add-ons/click-joints/
+    description: Cuts printable ball-and-socket or pin joints with millimeter clearance and collision-angle previews.
+    repo: https://github.com/thijsduinhouwer2002-coder/click-joints
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - character-creation
+    - 3d-printing
+    added: '2026-11-17'
+  - id: blendercam
+    title: BlenderCAM
+    url: https://blendercam.com
+    description: Open-source CNC and CAM toolpath generation inside Blender.
+    repo: https://github.com/vilemduha/blendercam
+    license: gpl
+    install: github-release
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - cad
+    added: '2026-01-22'
+- id: retopology-sculpt
+  group: Retopology & Sculpt
+  entries:
+  - id: retopoflow
+    title: RetopoFlow
+    url: https://github.com/CGCookie/retopoflow
+    description: Interactive viewport retopology suite with contour, stroke, and poly-strip drawing tools for Blender.
+    market: https://superhivemarket.com/products/retopoflow
+    license: gpl
+    install: github-release
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - sculpting
+    - retopology
+    added: '2020-01-20'
+  - id: qremeshify
+    title: QRemeshify
+    url: https://github.com/ksami/QRemeshify
+    description: Easy-to-use auto-remesher outputting clean quad topology.
+    license: gpl
+    install: github-release
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - retopology
+    added: '2026-11-01'
+  - id: gob
+    title: GoB
+    url: https://github.com/JoseConseco/GoB
+    description: GoZ-compatible bridge for seamless ZBrush and Blender sculpting interchange.
+    license: gpl
+    install: github-release
+    blender:
+      min: '4.2'
+    tags:
+    - sculpting
+    - import-export
+    - live-link
+    added: '2020-03-29'
+- id: hard-surface
+  group: Hard Surface
+  entries:
+  - id: bool-tool
+    title: Bool Tool
+    url: https://extensions.blender.org/add-ons/bool-tool/
+    description: Streamlines non-destructive and destructive Boolean workflows with viewport shortcuts.
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.5'
+    tags:
+    - modeling
+    - hard-surface
+    - workflow
+    added: '2026-11-18'
+  - id: kit-ops
+    title: KIT OPS
+    url: https://gumroad.com/l/kitops
+    description: Fast kitbashing and Boolean insert system for industrial and hard-surface scenes.
+    install: zip
+    tags:
+    - modeling
+    - hard-surface
+    - asset-management
+    added: '2020-01-20'
+  - id: nd
+    title: ND
+    url: https://extensions.blender.org/add-ons/nd/
+    description: Free non-destructive and interactive hard-surface toolkit with smart modifiers and Booleans.
+    repo: https://github.com/hugemenace/nd
+    market: https://superhivemarket.com/products/nd-addon
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - hard-surface
+    - workflow
+    added: '2026-11-13'
+  - id: hardops-boxcutter
+    title: HardOps/Boxcutter
+    url: https://superhivemarket.com/products/hard-ops--boxcutter-ultimate-bundle
+    paid: true
+    description: Industry-standard hard-surface modeling assistant (`HardOps`) and interactive Boolean cutting suite (`Boxcutter`).
+    install: marketplace
+    tags:
+    - modeling
+    - hard-surface
+    added: '2020-01-20'
+  - id: edgeflow
+    title: EdgeFlow
+    url: https://extensions.blender.org/add-ons/edgeflow/
+    description: Adjusts edge loop curvature and spacing to align cleanly with surrounding mesh topology.
+    repo: https://github.com/BenjaminSauder/EdgeFlow
+    license: gpl
+    install: extensions
+    blender:
+      min: '4.2'
+    tags:
+    - modeling
+    - retopology
+    added: '2020-01-20'

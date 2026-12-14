@@ -40,7 +40,7 @@
 - [Three D Scans](https://threedscans.com/): Free 3D scans in .stl without copyright restrictions. `[CC]`
 - [Scan the World](https://www.myminifactory.com/scantheworld/full-collection/): Ambitious community-built initiative whose mission is to share 3D printable sculpture and cultural artefacts using democratised 3D scanning technologies, producing an extensive ecosystem of free to download digital cultural heritage. [[mixed license]](https://www.myminifactory.com/scantheworld/faq/#licensing)
 - [Artec 3D](https://www.artec3d.com/3d-models): Download high resolution 3D scans for free. `[BY]`
-- **Featured Free Scan Collections**: [Renderpeople Free 3D People](https://renderpeople.com/free-3d-people/), [3D Scan Store Free Head](https://www.3dscanstore.com/blog/Free-3D-Head-Model), [Public Domain 3D Cultural Heritage](https://sketchfab.com/nebulousflynn/collections/cc0-9e9b8c5442ab4b59ba16b6fa5e43b8da), [Phenome10K/Scans](https://phenome10k.org/scans/)
+- **Featured Free Scan Collections**: [Renderpeople Free 3D People](https://renderpeople.com/free-3d-people/), [3D Scan Store Free Head](https://www.3dscanstore.com/blog/Free-3D-Head-Model), [Human Scan Repository Free Scans](https://humanscanrepository.com/free-3d-human-models/), [Public Domain 3D Cultural Heritage](https://sketchfab.com/nebulousflynn/collections/cc0-9e9b8c5442ab4b59ba16b6fa5e43b8da), [Phenome10K/Scans](https://phenome10k.org/scans/)
 
 ### Various Models & Test Meshes
 

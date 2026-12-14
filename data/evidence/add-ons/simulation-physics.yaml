@@ -1,0 +1,97 @@
+blender-optics-simulator:
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/emircbngl/blender-optics-simulator/blob/HEAD/optical_alignment_sim/blender_manifest.toml
+    quote: blender_version_min = "4.2.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/emircbngl/blender-optics-simulator/blob/HEAD/README.md
+    quote: use *Edit ▸ Preferences ▸ Add-ons ▸ Install from Disk…*
+    checked: '2026-12-13'
+    confidence: medium
+cell-fracture:
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/cell-fracture/"'
+    checked: '2026-12-13'
+    confidence: high
+flip-fluids:
+  blender:
+    value:
+      min: '4.5'
+    source: https://github.com/rlguy/Blender-FLIP-Fluids/blob/HEAD/src/addon/blender_manifest.toml.in
+    quote: blender_version_min = "4.5.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: marketplace
+    source: https://github.com/rlguy/Blender-FLIP-Fluids/blob/HEAD/README.md
+    quote: You may purchase the **FLIP Fluids** addon on official marketplaces
+    checked: '2026-12-13'
+    confidence: high
+  license:
+    value: gpl
+    source: https://github.com/rlguy/Blender-FLIP-Fluids/blob/HEAD/README.md
+    quote: The Blender addon code is licensed under the GPL.
+    checked: '2026-12-13'
+    confidence: high
+molecular:
+  blender:
+    value:
+      min: '5.1'
+    source: https://github.com/u3dreal/molecular-plus/blob/HEAD/blender_manifest.toml
+    quote: blender_version_min = "5.1.0"
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/u3dreal/molecular-plus/releases
+    quote: molecular-plus_1.21.9_313_win.zip
+    checked: '2026-12-13'
+    confidence: medium
+molecularnodes:
+  blender:
+    value:
+      min: '5.2'
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"blender_version_min":"5.2.0","website":"https://extensions.blender.org/add-ons/molecularnodes/"'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: extensions
+    source: https://extensions.blender.org/api/v1/extensions/
+    quote: '"website":"https://extensions.blender.org/add-ons/molecularnodes/"'
+    checked: '2026-12-13'
+    confidence: high
+phobos:
+  blender:
+    value:
+      min: '3.3'
+    source: https://github.com/dfki-ric/phobos/blob/HEAD/README.md
+    quote: add-on for the open-source 3D modeling software Blender v3.3LTS
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: github-release
+    source: https://github.com/dfki-ric/phobos/blob/HEAD/README.md
+    quote: download the phobos.zip of the release
+    checked: '2026-12-13'
+    confidence: high
+stop-motion-obj:
+  blender:
+    value:
+      min: '4.0'
+    source: https://github.com/neverhood311/Stop-motion-OBJ/blob/HEAD/src/__init__.py
+    quote: '"blender": (4, 0, 0)'
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/neverhood311/Stop-motion-OBJ/blob/HEAD/README.md
+    quote: For Blender 4.0+, download r2.3.0
+    checked: '2026-12-13'
+    confidence: high

@@ -2,12 +2,21 @@ import * as React from "react";
 import { Check, Copy, Trash2, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import type { DirectoryItem, Locale } from "@/lib/catalog";
+import {
+  getItemCategoryTitle,
+  getItemDescription,
+  getItemTitle,
+  type DirectoryItem,
+  type Locale,
+  type LocaleBundle,
+} from "@/lib/catalog";
+import { getCopy } from "@/lib/i18n";
 
 interface StackDialogProps {
   dialogRef: React.RefObject<HTMLDialogElement | null>;
   items: DirectoryItem[];
   lang: Locale;
+  localeBundle: LocaleBundle | null;
   onRemoveItem: (id: string) => void;
   onClearAll: () => void;
 }
@@ -16,12 +25,13 @@ export function StackDialog({
   dialogRef,
   items,
   lang,
+  localeBundle,
   onRemoveItem,
   onClearAll,
 }: StackDialogProps) {
   const [copied, setCopied] = React.useState(false);
+  const copy = getCopy(lang);
 
-  // Auto-open modal upon initial lazy mount
   React.useEffect(() => {
     const dialog = dialogRef.current;
     if (dialog && !dialog.open) {
@@ -29,7 +39,6 @@ export function StackDialog({
     }
   }, [dialogRef]);
 
-  // Fallback for browsers without native <dialog closedby="any"> support
   React.useEffect(() => {
     const dialog = dialogRef.current;
     if (!dialog) return;
@@ -67,12 +76,12 @@ export function StackDialog({
     if (items.length === 0) return "";
     const lines = ["# My Blender Stack", ""];
     for (const item of items) {
-      const title = item.title[lang] || item.title.en;
-      const desc = item.description[lang] || item.description.en;
+      const title = getItemTitle(item, localeBundle);
+      const desc = getItemDescription(item, localeBundle);
       lines.push(`- [${title}](${item.url}) - ${desc}`);
     }
     return lines.join("\n");
-  }, [items, lang]);
+  }, [items, localeBundle]);
 
   const handleCopyMarkdown = async () => {
     if (!markdownExport) return;
@@ -91,7 +100,7 @@ export function StackDialog({
       <div className="flex items-center justify-between border-b border-border px-5 py-4">
         <div className="flex items-center gap-2">
           <h2 id="saved-stack-title" className="text-base font-semibold">
-            {lang === "zh" ? "已保存的工具包" : "Saved Blender Stack"}
+            {copy.stackTitle}
           </h2>
           <Badge variant="secondary">{items.length}</Badge>
         </div>
@@ -112,15 +121,13 @@ export function StackDialog({
       <div className="flex-1 overflow-y-auto p-5 space-y-3">
         {items.length === 0 ? (
           <div className="rounded-lg border border-dashed border-border py-12 text-center text-sm text-muted-foreground">
-            {lang === "zh"
-              ? "尚未收藏任何插件或资源。点击卡片右上角的书签图标即可添加。"
-              : "No items saved yet. Click the bookmark icon on any card to build your personal Blender stack."}
+            {copy.stackEmpty}
           </div>
         ) : (
           <div className="divide-y divide-border rounded-lg border border-border bg-background">
             {items.map((item) => {
-              const title = item.title[lang] || item.title.en;
-              const cat = item.categoryTitle[lang] || item.categoryTitle.en;
+              const title = getItemTitle(item, localeBundle);
+              const cat = getItemCategoryTitle(item, localeBundle);
               return (
                 <div
                   key={item.id}
@@ -144,7 +151,7 @@ export function StackDialog({
                       </Badge>
                     </div>
                     <p className="text-xs text-muted-foreground truncate mt-0.5">
-                      {item.description[lang] || item.description.en}
+                      {getItemDescription(item, localeBundle)}
                     </p>
                   </div>
                   <Button
@@ -174,7 +181,7 @@ export function StackDialog({
           className="text-muted-foreground hover:text-destructive"
         >
           <Trash2 className="size-3.5" />
-          {lang === "zh" ? "清空" : "Clear all"}
+          {copy.clearAll}
         </Button>
 
         <Button
@@ -192,12 +199,12 @@ export function StackDialog({
             {copied ? (
               <>
                 <Check className="size-3.5" />
-                {lang === "zh" ? "已复制 Markdown" : "Copied Markdown"}
+                {copy.copiedMarkdown}
               </>
             ) : (
               <>
                 <Copy className="size-3.5" />
-                {lang === "zh" ? "复制为 Markdown" : "Copy as Markdown"}
+                {copy.copyMarkdown}
               </>
             )}
           </span>

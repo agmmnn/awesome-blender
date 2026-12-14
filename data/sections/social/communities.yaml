@@ -1,0 +1,58 @@
+id: communities
+emoji: 🌐
+title: Communities
+entries:
+- id: blender-artists
+  title: Blender Artists
+  url: https://blenderartists.org/
+  description: Official home of the Blender community for artwork, WIPs, add-ons, and technical support.
+  tags:
+  - community
+  added: '2020-01-20'
+- id: blendernation
+  title: BlenderNation
+  url: https://www.blendernation.com/
+  description: Daily Blender news, artwork showcases, add-on spotlights, and tutorials.
+  tags:
+  - community
+  added: '2020-01-20'
+- id: blender-chat
+  title: Blender Chat
+  url: https://blender.chat/
+  description: Official real-time chat server for Blender artists and developers.
+  tags:
+  - community
+  added: '2020-01-20'
+- id: blender-discord
+  title: Blender Discord
+  url: https://discord.gg/blender
+  description: Community-managed Discord server for help, feedback, and showcases.
+  tags:
+  - community
+  added: '2020-01-20'
+- id: blender-stack-exchange
+  title: Blender Stack Exchange
+  url: https://blender.stackexchange.com/
+  description: Q&A forum for Blender modeling, shading, rigging, and Python scripting.
+  tags:
+  - materials
+  - rigging
+  - scripting
+  added: '2020-01-20'
+- id: blender-facebook-group
+  title: Blender Facebook Group
+  url: https://fb.com/groups/2207257375/
+  description: Community Facebook group for sharing Blender renders and questions.
+  tags:
+  - community
+  added: '2020-04-26'
+- id: blender-developers
+  kind: collection
+  label: Blender Developers
+  links:
+  - title: Developer Portal
+    url: https://developer.blender.org/
+  - title: Developer Docs
+    url: https://developer.blender.org/docs/
+  - title: Developer Forum
+    url: https://forum.blender.org/

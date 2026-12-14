@@ -1,0 +1,120 @@
+3df-zephyr-free:
+  install:
+    value: standalone
+    source: https://www.3dflow.net/3df-zephyr-free/
+    quote: Zephyr Free is the free photogrammetry software from 3Dflow. Download it
+    checked: '2026-12-13'
+    confidence: medium
+agisoft-metashape:
+  agent:
+    value:
+      python_api: true
+    source: https://www.agisoft.com/features/professional-edition/
+    quote: Python scripting and Java bindings suggests for sophisticated automation
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: standalone
+    source: https://www.agisoft.com/features/professional-edition/
+    quote: Python scripting and Java bindings suggests for sophisticated automation
+    checked: '2026-12-13'
+    confidence: medium
+brush:
+  agent:
+    value:
+      cli: true
+    source: https://github.com/ArthurBrussee/brush/blob/HEAD/README.md
+    quote: Brush can be used as a CLI.
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: standalone
+    source: https://github.com/ArthurBrussee/brush/releases
+    quote: brush-app-x86_64-pc-windows-msvc.zip
+    checked: '2026-12-13'
+    confidence: medium
+colmap:
+  agent:
+    value:
+      cli: true
+      python_api: true
+    source: https://github.com/colmap/colmap/blob/HEAD/README.md
+    quote: pipeline with a graphical and command-line interface
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: standalone
+    source: https://github.com/colmap/colmap/blob/HEAD/README.md
+    quote: Binaries for **Windows** and other resources can be downloaded
+    checked: '2026-12-13'
+    confidence: high
+gsplat:
+  agent:
+    value:
+      python_api: true
+    source: https://github.com/nerfstudio-project/gsplat/blob/HEAD/README.md
+    quote: open-source library for CUDA accelerated rasterization of gaussians with python bindings
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: pip
+    source: https://github.com/nerfstudio-project/gsplat/blob/HEAD/README.md
+    quote: pip install gsplat
+    checked: '2026-12-13'
+    confidence: high
+meshroom:
+  install:
+    value: standalone
+    source: https://github.com/alicevision/Meshroom/blob/HEAD/README.md
+    quote: download pre-compiled binaries for the latest release
+    checked: '2026-12-13'
+    confidence: high
+micmac:
+  install:
+    value: standalone
+    source: https://github.com/micmacIGN/micmac/blob/HEAD/README.md
+    quote: '# Installation'
+    checked: '2026-12-13'
+    confidence: medium
+nerfstudio:
+  agent:
+    value:
+      cli: true
+    source: https://github.com/nerfstudio-project/nerfstudio/blob/HEAD/README.md
+    quote: ns-train nerfacto --data data/nerfstudio/poster
+    checked: '2026-12-13'
+    confidence: high
+  install:
+    value: pip
+    source: https://github.com/nerfstudio-project/nerfstudio/blob/HEAD/README.md
+    quote: pip install nerfstudio
+    checked: '2026-12-13'
+    confidence: high
+postshot:
+  install:
+    value: standalone
+    source: https://www.jawset.com/
+    quote: OVERVIEW USER GUIDE PRICING DOWNLOAD SIGN IN
+    checked: '2026-12-13'
+    confidence: medium
+realityscan:
+  agent:
+    value:
+      cli: true
+    source: https://www.realityscan.com/en-US
+    quote: Command Line Interface operations
+    checked: '2026-12-13'
+    confidence: medium
+  install:
+    value: standalone
+    source: https://www.realityscan.com/en-US
+    quote: RealityScan is a free-to-download mobile app
+    checked: '2026-12-13'
+    confidence: medium
+supersplat:
+  install:
+    value: web
+    source: https://github.com/playcanvas/supersplat/blob/HEAD/README.md
+    quote: runs in the browser, so there's nothing to download or install
+    checked: '2026-12-13'
+    confidence: high

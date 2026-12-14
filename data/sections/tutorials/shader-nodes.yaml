@@ -1,0 +1,65 @@
+id: shader-nodes
+emoji: 🔘
+title: Shader Nodes
+entries:
+- id: shader-nodes-list
+  media: doc
+  title: Shader Nodes List
+  url: https://docs.blender.org/manual/en/latest/render/shader_nodes/index.html
+  tags:
+  - materials
+  added: '2020-01-20'
+- id: blender-material-shader-design-patterns-by-dev-n
+  media: doc
+  title: Blender Material/Shader Design Patterns by Dev Null Productions
+  url: https://docs.google.com/document/d/1hSVjUuQOEvJCHDx8JDGbgf_4Buv7kzVuT6wKdEY7U_g
+  tags:
+  - procedural
+  - materials
+  added: '2026-10-31'
+- id: every-shader-node-you-need-to-know-in-blender-by
+  media: video
+  title: Every Shader Node You NEED to Know in Blender by SouthernShotty
+  url: https://www.youtube.com/watch?v=3-_zyiBk0JI
+  tags:
+  - materials
+  added: '2026-11-18'
+- id: how-to-create-pro-materials-in-blender-by-kaizen
+  media: video
+  title: How to Create PRO Materials in Blender by Kaizen
+  url: https://www.youtube.com/watch?v=RfPro3hlOMg
+  tags:
+  - texturing
+  - materials
+  added: '2026-11-18'
+- id: real-time-motion-graphics-eevee-shading-by-midge
+  media: playlist
+  title: Real Time Motion Graphics (EEVEE & Shading) by Midge Sinnaeve
+  url: https://www.youtube.com/playlist?list=PLw1DJ9P2rih_F1L6auhDbSkrBqHk1rn8V
+  tags:
+  - materials
+  - rendering
+  added: '2026-11-18'
+- id: blender-procedural-nodes-playlist-by-default-cub
+  media: playlist
+  title: Blender Procedural Nodes Playlist by Default Cube
+  url: https://www.youtube.com/playlist?list=PLFaEpHfMsQ2uvtFjBDGwFlTm_QrnOzslc
+  tags:
+  - procedural
+  - materials
+  added: '2020-01-20'
+- id: node-school-playlist-by-grant-abbitt
+  media: playlist
+  title: Node School Playlist by Grant Abbitt
+  url: https://www.youtube.com/playlist?list=PLn3ukorJv4vsmEcCMDX-dpBceuv_GJFcB
+  tags:
+  - procedural
+  - materials
+  added: '2020-01-20'
+- id: all-80-blender-material-nodes-explained-in-under
+  media: video
+  title: All 80+ Blender Material Nodes Explained in Under 30 Minutes by Daniel Krafft
+  url: https://www.youtube.com/watch?v=cQ0qtcSymDI
+  tags:
+  - materials
+  added: '2020-04-13'

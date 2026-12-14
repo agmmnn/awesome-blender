@@ -1,0 +1,286 @@
+id: mcp-agents-skills
+emoji: 🔌
+title: MCP, Agents & Skills
+entries:
+- id: blendermcp
+  title: BlenderMCP
+  url: https://github.com/ahujasid/mcp-for-blender
+  description: Connects Blender to Claude AI and other MCP clients through the Model Context Protocol for prompt-assisted 3D modeling, scene creation, and manipulation.
+  license: gpl
+  install: pip
+  blender:
+    min: '3.0'
+  tags:
+  - ai-generation
+  - text-to-3d
+  - mcp-server
+  - llm-agent
+  agent:
+    mcp: true
+  added: '2026-10-31'
+- id: fastmcp-for-blender
+  title: FastMCP for Blender
+  url: https://github.com/sandraschi/blender-mcp
+  description: Headless Blender automation server via FastMCP with 41 tools covering mesh, VSE, Grease Pencil, and VRM workflows.
+  license: mit
+  install: github-release
+  blender:
+    min: '3.0'
+  tags:
+  - import-export
+  - batch-processing
+  - mcp-server
+  - llm-agent
+  agent:
+    mcp: true
+    headless: true
+  added: '2026-11-01'
+- id: blender-kiln
+  title: blender-kiln
+  url: https://github.com/elithril/blender-kiln
+  description: A Claude Code plugin that drives Blender through an MCP server to build, texture, optimize, and export game-ready assets from a text brief or a photo.
+  license: mit
+  install: other
+  blender:
+    min: '4.4'
+  tags:
+  - optimization
+  - 3d-printing
+  - game-assets
+  - image-to-3d
+  - agent-skill
+  agent:
+    mcp: true
+    headless: true
+  added: '2026-10-31'
+- id: blender-agent-skills
+  title: Blender Agent Skills
+  url: https://github.com/EL4CTEO/blender-skills
+  description: Professional Blender workflows packaged as Agent Skills for Claude Code, Cursor, Copilot, and Gemini CLI.
+  license: mit
+  install: other
+  blender:
+    min: '5.2'
+  tags:
+  - scripting
+  - workflow
+  - game-assets
+  - agent-skill
+  agent:
+    cli: true
+    headless: true
+  added: '2026-11-01'
+- id: designos-3d-blender
+  title: DESIGN:OS 3D Blender
+  url: https://github.com/jangtrinh/design-os-3d-blender
+  description: Agent toolkit that lets AI coding agents build models in Blender with a `bpy` knowledge base, an execution contract, and a 3D-print production gate.
+  install: other
+  blender:
+    min: '5.2'
+  tags:
+  - hard-surface
+  - cad
+  - 3d-printing
+  - mcp-server
+  - agent-skill
+  agent:
+    mcp: true
+    headless: true
+  added: '2026-10-31'
+- id: anyscene
+  title: AnyScene
+  url: https://github.com/apekshik/anyscene
+  description: Multi-agent pipeline that generates complete, photorealistic 3D Blender scenes from a text prompt, handling prop generation, room layout, atmosphere, and cinematic rendering. [[video demo]](https://x.com/apekshik/status/2116638903923073290)
+  license: mit
+  install: other
+  blender:
+    min: '5.0'
+  tags:
+  - rendering
+  - ai-generation
+  - image-to-3d
+  - llm-agent
+  - agent-skill
+  agent:
+    headless: true
+  added: '2026-11-01'
+- id: anymachine
+  title: AnyMachine
+  url: https://github.com/apekshik/anymachine
+  description: Agent-driven Blender pipeline that builds articulated, working mechanical rigs (hinges, hydraulics, legs, and multi-part hard-surface assemblies) from references with normalized 0–1 controls and GLB export.
+  license: mit
+  install: other
+  blender:
+    min: '5.2'
+  tags:
+  - hard-surface
+  - rigging
+  - animation
+  - game-assets
+  - llm-agent
+  agent:
+    headless: true
+    python_api: true
+  added: '2026-11-22'
+- id: ai-art-engine
+  title: AI Art Engine
+  url: https://github.com/Justin-sky/ai-art-engine
+  description: Node-based game asset studio with a built-in Blender TCP bridge and 24 dedicated MCP tools for 3D mesh modeling, armature rigging, PBR baking, and glTF/FBX export to Unity, Godot, and Cocos.
+  license: gpl
+  install: standalone
+  tags:
+  - game-assets
+  - ai-generation
+  - mcp-server
+  - llm-agent
+  engines:
+  - unity
+  - godot
+  agent:
+    mcp: true
+  added: '2026-11-13'
+- id: construct-for-blender
+  title: Construct for Blender
+  url: https://github.com/rtmandreyev/construct/tree/main/hosts/blender
+  description: Imports constructs written by AI agents (scene JSON, worlds or glTF) with their named parts, joints and assembly, with sidebar controls for build, opening, hologram to solid and finish, and keyframed reveals.
+  repo: https://github.com/rtmandreyev/construct
+  license: gpl
+  install: github-release
+  blender:
+    min: '4.2'
+  tags:
+  - materials
+  - animation
+  - import-export
+  - llm-agent
+  agent:
+    mcp: true
+    cli: true
+    headless: true
+  added: '2026-11-16'
+- id: mixar
+  title: Mixar
+  url: https://www.mixar.app/
+  description: AI-powered 3D suite built as a custom fork of Blender with an integrated chat agent (Mixie), layer-based texture painting, and generative 3D tools.
+  repo: https://github.com/Mixar-AI/mixar-app
+  license: gpl
+  install: standalone
+  tags:
+  - texturing
+  - text-to-3d
+  - image-to-3d
+  - mcp-server
+  - llm-agent
+  agent:
+    mcp: true
+    headless: true
+  added: '2026-11-01'
+- id: blender-agent-studio
+  title: Blender Agent Studio
+  url: https://github.com/ifBars/blender-agent-studio
+  description: Open-source Blender AI plugin and skill suite for Claude Code and Codex that produces editable `.blend` scenes, Python scripts, and visually reviewed renders locally.
+  license: mit
+  install: other
+  tags:
+  - modeling
+  - rendering
+  - mcp-server
+  - llm-agent
+  - agent-skill
+  agent:
+    mcp: true
+    headless: true
+  added: '2026-11-18'
+- id: blender-mcp-bridge
+  title: blender-mcp-bridge
+  url: https://github.com/seehiong/blender-mcp-bridge
+  description: MCP bridge with 93 tools for Blender modeling, sculpting, architecture/MEP, materials, and 3D-print prep, plus a visual record/replay session editor.
+  license: mit
+  install: pip
+  blender:
+    min: '4.0'
+  tags:
+  - modeling
+  - sculpting
+  - architecture
+  - 3d-printing
+  - mcp-server
+  agent:
+    mcp: true
+  added: '2026-11-18'
+- id: bpy-dev-blender-mcp
+  title: bpy-dev/blender-mcp
+  url: https://github.com/bpy-dev/blender-mcp
+  description: Enhanced Blender MCP distribution offering standalone `bpy` execution, runtime API documentation lookup, and benchmark tooling.
+  license: gpl
+  install: other
+  blender:
+    min: '5.1'
+  tags:
+  - scripting
+  - mcp-server
+  - benchmark
+  agent:
+    mcp: true
+    headless: true
+  added: '2026-11-18'
+- id: blender-assembly-skill
+  title: Blender Assembly Skill
+  url: https://github.com/ProfRino/Blender-MCP-Assembly-Skill
+  description: Geometry-planning agent skill for Blender MCP workflows that verifies connections, primitive scaling, rotations, and object overlaps to prevent common AI modeling errors.
+  install: other
+  tags:
+  - modeling
+  - agent-skill
+  added: '2026-11-18'
+- id: dcc-mcp-blender
+  title: dcc-mcp-blender
+  url: https://github.com/dcc-mcp/dcc-mcp-blender
+  description: Typed Blender MCP add-on in the multi-DCC `dcc-mcp` ecosystem enabling AI agents to model, edit UVs, rig, build materials, and render scenes.
+  license: mit
+  install: github-release
+  blender:
+    min: '4.5'
+  tags:
+  - modeling
+  - uv-unwrapping
+  - materials
+  - rigging
+  - mcp-server
+  agent:
+    mcp: true
+    cli: true
+    python_api: true
+    headless: true
+  added: '2026-11-18'
+- id: sculta
+  title: Sculta
+  url: https://github.com/wrong-nebula/sculta
+  description: Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender.
+  license: gpl
+  install: standalone
+  tags:
+  - modeling
+  - cad
+  - mcp-server
+  agent:
+    mcp: true
+    cli: true
+    headless: true
+  added: '2026-12-09'
+- id: wrongsystems
+  title: wrong.systems
+  url: https://wrong.systems/
+  description: Agent-ready open-source 3D stack with a unified MCP server and `llms.txt` to drive six lightweight Rust/WASM engines (CAD, mesh repair/UVs, rigging, path tracing, terrain, 2D vector).
+  install: standalone
+  tags:
+  - cad
+  - terrain
+  - rigging
+  - rendering
+  - mcp-server
+  agent:
+    mcp: true
+    cli: true
+    headless: true
+  added: '2026-12-09'

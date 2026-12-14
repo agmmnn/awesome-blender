@@ -1,0 +1,123 @@
+id: terrain-gis-lidar
+emoji: 🗻
+title: Terrain, GIS & LiDAR
+entries:
+- id: terrain-generators
+  group: Terrain Generators
+  entries:
+  - id: terresculptor
+    title: TerreSculptor
+    url: https://www.demenzunmedia.com/home/terresculptor/
+    description: Freeware terrain creation, heightmap editing, and erosion processing software.
+    tags:
+    - procedural
+    - terrain
+    added: '2020-01-20'
+  - id: world-machine
+    title: World Machine
+    url: https://www.world-machine.com/
+    description: Procedural terrain, erosion, heightmap, and mesh generator for games and 3D scenes (free Basic Edition available).
+    install: standalone
+    tags:
+    - procedural
+    - terrain
+    - import-export
+    - game-assets
+    added: '2020-01-20'
+  - id: terragen
+    title: Terragen
+    url: https://planetside.co.uk/free-downloads/
+    description: Ray-tracing terrain and atmosphere generator (free non-commercial edition available).
+    install: standalone
+    tags:
+    - procedural
+    - terrain
+    - rendering
+    added: '2020-01-20'
+  - id: world-creator
+    title: World Creator
+    url: https://www.bitethebytes.com/products/world-creator
+    paid: true
+    description: Real-time GPU-accelerated terrain and landscape generator.
+    install: standalone
+    tags:
+    - procedural
+    - terrain
+    - game-assets
+    added: '2020-01-20'
+  - id: gaea
+    title: Gaea
+    url: https://quadspinner.com/
+    description: Node-based terrain and environment design suite for VFX and games (free Community Edition available).
+    install: standalone
+    tags:
+    - procedural
+    - terrain
+    - vfx
+    - game-assets
+    added: '2020-01-20'
+  - id: instant-terra
+    title: Instant Terra
+    url: https://www.wysilab.com/
+    description: Real-time node-based terrain generation tool for large worlds, games, and simulations.
+    install: standalone
+    tags:
+    - procedural
+    - terrain
+    - game-assets
+    agent:
+      python_api: true
+    added: '2020-11-13'
+- id: real-world-dem-lidar-data
+  group: Real-World DEM & LiDAR Data
+  entries:
+  - id: tangram-heightmapper
+    title: Tangram Heightmapper
+    url: https://tangrams.github.io/heightmapper/
+    description: Interactive global grayscale heightmap browser for exporting elevation maps into 3D applications.
+    install: web
+    tags:
+    - terrain
+    - gis
+    - import-export
+    added: '2020-03-25'
+  - id: opentopography
+    title: OpenTopography
+    url: https://portal.opentopography.org/datasets
+    description: Collaborative Earth-science portal providing high-resolution LiDAR point clouds and DEM topography datasets.
+    install: web
+    tags:
+    - terrain
+    - 3d-scanning
+    - gis
+    added: '2020-03-25'
+  - id: copernicus-dem-esa
+    title: Copernicus DEM - ESA
+    url: https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM
+    description: Global Digital Surface Model (DSM) from the European Space Agency covering terrain, buildings, and vegetation.
+    install: web
+    tags:
+    - terrain
+    - gis
+    added: '2023-01-30'
+  - id: noaa-data-access-viewer
+    title: NOAA Data Access Viewer
+    url: https://coast.noaa.gov/dataviewer/#/lidar/search/
+    description: Search and download coastal LiDAR, aerial imagery, and land-cover datasets.
+    install: web
+    tags:
+    - terrain
+    - 3d-scanning
+    - gis
+    added: '2020-11-13'
+  - id: usgs-national-map-lidar
+    title: USGS National Map & LiDAR
+    url: https://apps.nationalmap.gov/downloader/
+    description: U.S. Geological Survey elevation and LiDAR downloader, alongside [Earth Explorer](https://earthexplorer.usgs.gov/) and the browser-based [USGS Entwine Point Cloud Viewer](https://usgs.entwine.io/).
+    repo: https://github.com/hobuinc/usgs-lidar
+    install: web
+    tags:
+    - terrain
+    - 3d-scanning
+    - gis
+    added: '2026-10-31'
