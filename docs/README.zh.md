@@ -104,6 +104,8 @@
 - **[foil](https://github.com/codepawl/foil)** [`3D工具`](#-3d工具) — 基于 Rust 的自动 UV 展开与图集打包工具（支持 CLI、库与 WebAssembly）… _(12月14日)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`合成数据与评测基准`](#-合成数据与评测基准) — Pairs Blender scene and animation prompts… _(12月13日)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向 AI 智能体的轻量级纯 Rust 无头 B-rep 3D 建模引擎、CLI… _(12月9日)_
+- **[wrong.systems](https://wrong.systems/)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向 AI 智能体的开源 3D 技术栈，提供统一 MCP 服务器… _(12月9日)_
+- **[Grab3D](https://grab3d.com)** [`3D模型`](#-3d模型) — 3,000+ CC0 3D 模型，提供 .blend、GLB、FBX、OBJ 与 USDZ 下载，包含统一… _(12月8日)_
 
 <!-- RECENT:END -->
 

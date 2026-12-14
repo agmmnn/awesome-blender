@@ -104,6 +104,8 @@
 - **[foil](https://github.com/codepawl/foil)** [`Herramientas 3D`](#-herramientas-3d) — Desplegado UV automático y empaquetado de atlas en Rust (CLI… _(14 dic)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Datos sintéticos y benchmarks`](#-datos-sintéticos-y-benchmarks) — Combina prompts de escenas y… _(13 dic)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Motor ligero de modelado 3D B-rep headless escrito en… _(9 dic)_
+- **[wrong.systems](https://wrong.systems/)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Stack 3D de código abierto preparado para agentes… _(9 dic)_
+- **[Grab3D](https://grab3d.com)** [`Modelos 3D`](#-modelos-3d) — Más de 3000 modelos 3D CC0 con descargas en .blend, GLB, FBX, OBJ y… _(8 dic)_
 
 <!-- RECENT:END -->
 

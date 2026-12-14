@@ -104,6 +104,8 @@
 - **[foil](https://github.com/codepawl/foil)** [`3D-инструменты`](#-3d-инструменты) — Автоматическая UV-развёртка и упаковка атласов на Rust (CLI, биб… _(14 дек)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Синтетические данные и бенчмарки`](#-синтетические-данные-и-бенчмарки) — Промпты для сцен и анимаций… _(13 дек)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Лёгкий headless B-rep движок 3D-моделирования на чистом… _(9 дек)_
+- **[wrong.systems](https://wrong.systems/)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Open-source 3D-стек для агентов с единым MCP-серве… _(9 дек)_
+- **[Grab3D](https://grab3d.com)** [`3D-модели`](#-3d-модели) — 3 000+ 3D-моделей под лицензией CC0 в форматах .blend, GLB, FBX, OBJ… _(8 дек)_
 
 <!-- RECENT:END -->
 

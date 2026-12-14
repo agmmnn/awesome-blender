@@ -104,6 +104,8 @@
 - **[foil](https://github.com/codepawl/foil)** [`3D Araçlar`](#-3d-araçlar) — Kıvrımlara dikiş gizleyen, esnemeyi düşük tutan ve non-manifold… _(14 Ara)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Sentetik Veri ve Benchmarklar`](#-sentetik-veri-ve-benchmarklar) — Blender sahne ve animasyon… _(13 Ara)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Başsız Blender'a bağımsız bir alternatif veya… _(9 Ara)_
+- **[wrong.systems](https://wrong.systems/)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Altı hafif Rust/WASM motorunu (CAD, mesh onar… _(9 Ara)_
+- **[Grab3D](https://grab3d.com)** [`3D Modeller`](#-3d-modeller) — Tek bir stil ve ölçeği paylaşan temalı kitler ile 90 rig'li… _(8 Ara)_
 
 <!-- RECENT:END -->
 

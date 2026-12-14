@@ -104,6 +104,8 @@
 - **[foil](https://github.com/codepawl/foil)** [`3Dツール`](#-3dツール) — 折り目にシームを隠し、歪みを抑えながら高密度にアトラスをパックする… _(12月14日)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`合成データ・ベンチマーク`](#-合成データベンチマーク) — Blenderシーンやアニメーションのプロン… _(12月13日)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — ヘッドレスBlenderの独立した代替・補完ツールとして… _(12月9日)_
+- **[wrong.systems](https://wrong.systems/)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — 統合MCPサーバーと llms.txt を備え、6つの軽… _(12月9日)_
+- **[Grab3D](https://grab3d.com)** [`3Dモデル`](#-3dモデル) — .blend・GLB・FBX・OBJ・USDZ形式でダウンロードできるCC0の3Dモデル3,0… _(12月8日)_
 
 <!-- RECENT:END -->
 
