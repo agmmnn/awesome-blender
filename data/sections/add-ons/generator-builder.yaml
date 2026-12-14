@@ -101,6 +101,24 @@ entries:
     - procedural
     - animation
     added: '2026-10-31'
+  - id: treegen-studio
+    title: TreeGen Studio
+    url: https://samg-coder.github.io/ProcThreeTree/
+    description: Open-source WebGL2 and offline procedural tree, plant, and rock generator with 1,360+ presets, custom shader graphs, LODs, wind animation, and a Blender import add-on with live bridge.
+    repo: https://github.com/SamG-Coder/ProcThreeTree
+    license: mit
+    install: web
+    tags:
+    - modeling
+    - procedural
+    - scattering
+    - game-assets
+    engines:
+    - unity
+    - unreal
+    - godot
+    - three-js
+    added: '2026-12-14'
   - id: ivygen
     title: IvyGen
     url: https://extensions.blender.org/add-ons/ivygen/

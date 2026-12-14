@@ -99,11 +99,11 @@
 
 ### [✨ 最近新增](RECENT.md)
 
+- **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`生成器/构建器`](#-生成器构建器) — 开源的 WebGL2 / 离线程序化树木、植物与岩石生成器，内… _(12月14日)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向编程智能体的开源游戏引擎与图形工程指南目录，每… _(12月14日)_
 - **[foil](https://github.com/codepawl/foil)** [`3D工具`](#-3d工具) — 基于 Rust 的自动 UV 展开与图集打包工具（支持 CLI、库与 WebAssembly）… _(12月14日)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`合成数据与评测基准`](#-合成数据与评测基准) — Pairs Blender scene and animation prompts… _(12月13日)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向 AI 智能体的轻量级纯 Rust 无头 B-rep 3D 建模引擎、CLI… _(12月9日)_
-- **[wrong.systems](https://wrong.systems/)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向 AI 智能体的开源 3D 技术栈，提供统一 MCP 服务器… _(12月9日)_
 
 <!-- RECENT:END -->
 
@@ -173,6 +173,7 @@
     - [The Grove 3D](https://www.thegrove3d.com/) 💰：模拟自然树木生长、分枝、修剪和季节变化，适用于建筑可视化与影视制作。
     - [Modular Tree](https://extensions.blender.org/add-ons/modular-tree/)：基于节点的程序化树木与植被生成插件。[![][repo]](https://github.com/GoodPie/modular_tree) ![][gpl]
     - [Sapling Tree Gen](https://extensions.blender.org/add-ons/sapling-tree-gen/)：支持树叶、修剪、骨架绑定与风力动画的参数化 Weber-Penn 树木生成器。![][gpl]
+    - [TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)：开源的 WebGL2 / 离线程序化树木、植物与岩石生成器，内置 1,360+ 预设、自定义着色器节点图、LOD、风场动画，并附带支持实时桥接的 Blender 导入插件。[![][repo]](https://github.com/SamG-Coder/ProcThreeTree) ![][mit]
     - [IvyGen](https://extensions.blender.org/add-ons/ivygen/)：沿网格表面程序化生长逼真常春藤与攀援植被的工具。![][gpl]
 - 建筑、道具与数据可视化：
     - [Archimesh](https://extensions.blender.org/add-ons/archimesh/)：用于程序化生成房间、门窗、楼梯和屋顶等参数化建筑构件的插件。![][gpl]

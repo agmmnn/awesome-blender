@@ -1,6 +1,6 @@
 # Add-ons
 
-> 153 curated entries across 10 categories. Index: https://awesome-blender.vercel.app/llms.txt
+> 154 curated entries across 10 categories. Index: https://awesome-blender.vercel.app/llms.txt
 
 - [Blender Extensions Platform](https://extensions.blender.org/)
 - [Built-in Add-ons Docs](https://docs.blender.org/manual/en/latest/addons/index.html)
@@ -74,6 +74,7 @@
 - [The Grove 3D](https://www.thegrove3d.com/): Simulates natural tree growth, branching, pruning, and seasonal changes for visualization and film. `[paid]`
 - [Modular Tree](https://extensions.blender.org/add-ons/modular-tree/): Node-based procedural tree and vegetation generator for Blender. `[GPL · ext:modular-tree]` ([Repository](https://github.com/GoodPie/modular_tree))
 - [Sapling Tree Gen](https://extensions.blender.org/add-ons/sapling-tree-gen/): Parametric Weber-Penn trees with leaves, pruning, armature rigs, and wind animation. `[GPL · ext:sapling-tree-gen]`
+- [TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/): Open-source WebGL2 and offline procedural tree, plant, and rock generator with 1,360+ presets, custom shader graphs, LODs, wind animation, and a Blender import add-on with live bridge. `[MIT]` ([Repository](https://github.com/SamG-Coder/ProcThreeTree))
 - [IvyGen](https://extensions.blender.org/add-ons/ivygen/): Procedurally grows realistic ivy and climbing vegetation across mesh surfaces in Blender. `[GPL · ext:ivygen]`
 
 ### Architecture, Props & Data

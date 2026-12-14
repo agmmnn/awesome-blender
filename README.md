@@ -99,11 +99,11 @@
 
 ### [✨ Recently Added](docs/RECENT.md)
 
+- **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Generator/Builder`](#-generatorbuilder) — Open-source WebGL2 and offline procedural tree… _(Dec 14)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Open-source registry of game-engine and graphics… _(Dec 14)_
 - **[foil](https://github.com/codepawl/foil)** [`3D Tools`](#-3d-tools) — Automatic UV unwrapping and atlas packing in Rust (CLI, library, and… _(Dec 14)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Synthetic Data & Benchmarks`](#-synthetic-data--benchmarks) — Pairs Blender scene and animation… _(Dec 13)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Lightweight pure-Rust headless B-rep 3D modeling engine… _(Dec 9)_
-- **[wrong.systems](https://wrong.systems/)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Agent-ready open-source 3D stack with a unified… _(Dec 9)_
 
 <!-- RECENT:END -->
 
@@ -173,6 +173,7 @@
     - [The Grove 3D](https://www.thegrove3d.com/) 💰 : Simulates natural tree growth, branching, pruning, and seasonal changes for visualization and film.
     - [Modular Tree](https://extensions.blender.org/add-ons/modular-tree/) : Node-based procedural tree and vegetation generator for Blender. [![][repo]](https://github.com/GoodPie/modular_tree) ![][gpl]
     - [Sapling Tree Gen](https://extensions.blender.org/add-ons/sapling-tree-gen/) : Parametric Weber-Penn trees with leaves, pruning, armature rigs, and wind animation. ![][gpl]
+    - [TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/) : Open-source WebGL2 and offline procedural tree, plant, and rock generator with 1,360+ presets, custom shader graphs, LODs, wind animation, and a Blender import add-on with live bridge. [![][repo]](https://github.com/SamG-Coder/ProcThreeTree) ![][mit]
     - [IvyGen](https://extensions.blender.org/add-ons/ivygen/) : Procedurally grows realistic ivy and climbing vegetation across mesh surfaces in Blender. ![][gpl]
 - Architecture, Props & Data:
     - [Archimesh](https://extensions.blender.org/add-ons/archimesh/) : Generates parametric architectural elements including rooms, doors, windows, stairs, and roofs. ![][gpl]

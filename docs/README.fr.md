@@ -99,11 +99,11 @@
 
 ### [✨ Récemment ajoutés](RECENT.md)
 
+- **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Générateurs et constructeurs`](#-générateurs-et-constructeurs) — Générateur procédural open-source… _(14 déc)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, agents et skills`](#-mcp-agents-et-skills) — Répertoire open-source de guides d'ingénierie… _(14 déc)_
 - **[foil](https://github.com/codepawl/foil)** [`Outils 3D`](#-outils-3d) — Dépliage UV automatique et empaquetage d'atlas en Rust (CLI, biblioth… _(14 déc)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Données synthétiques et benchmarks`](#-données-synthétiques-et-benchmarks) — Associe des prompts de scènes… _(13 déc)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, agents et skills`](#-mcp-agents-et-skills) — Moteur de modélisation 3D B-rep headless léger en pur… _(9 déc)_
-- **[wrong.systems](https://wrong.systems/)** [`MCP, agents et skills`](#-mcp-agents-et-skills) — Pile 3D open-source prête pour les agents, avec… _(9 déc)_
 
 <!-- RECENT:END -->
 
@@ -173,6 +173,7 @@
     - [The Grove 3D](https://www.thegrove3d.com/) 💰 : Simule la croissance naturelle des arbres, la ramification, l'élagage et les variations saisonnières pour la visualisation et le cinéma.
     - [Modular Tree](https://extensions.blender.org/add-ons/modular-tree/) : Générateur nodal et procédural d'arbres et de végétation pour Blender. [![][repo]](https://github.com/GoodPie/modular_tree) ![][gpl]
     - [Sapling Tree Gen](https://extensions.blender.org/add-ons/sapling-tree-gen/) : Arbres paramétriques Weber-Penn avec feuillage, élagage, armatures de rig et animation au vent. ![][gpl]
+    - [TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/) : Générateur procédural open-source (WebGL2 et hors ligne) d'arbres, plantes et rochers avec 1 360+ presets, graphe de shaders, LODs, animation de vent et add-on d'importation Blender avec pont temps réel. [![][repo]](https://github.com/SamG-Coder/ProcThreeTree) ![][mit]
     - [IvyGen](https://extensions.blender.org/add-ons/ivygen/) : Fait pousser de manière procédurale du lierre réaliste et de la végétation grimpante sur les surfaces de maillages dans Blender. ![][gpl]
 - Architecture, props et données :
     - [Archimesh](https://extensions.blender.org/add-ons/archimesh/) : Génère des éléments architecturaux paramétriques incluant pièces, portes, fenêtres, escaliers et toitures. ![][gpl]

@@ -99,11 +99,11 @@
 
 ### [✨ Añadidos recientemente](RECENT.md)
 
+- **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Generadores y constructores`](#-generadores-y-constructores) — Generador procedural open-source (WebGL2… _(14 dic)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Registro open-source de guías de ingeniería de… _(14 dic)_
 - **[foil](https://github.com/codepawl/foil)** [`Herramientas 3D`](#-herramientas-3d) — Desplegado UV automático y empaquetado de atlas en Rust (CLI… _(14 dic)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Datos sintéticos y benchmarks`](#-datos-sintéticos-y-benchmarks) — Combina prompts de escenas y… _(13 dic)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Motor ligero de modelado 3D B-rep headless escrito en… _(9 dic)_
-- **[wrong.systems](https://wrong.systems/)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Stack 3D de código abierto preparado para agentes… _(9 dic)_
 
 <!-- RECENT:END -->
 
@@ -173,6 +173,7 @@
     - [The Grove 3D](https://www.thegrove3d.com/) 💰 : Simula el crecimiento natural de árboles, ramificación, poda y cambios estacionales para visualización y cine.
     - [Modular Tree](https://extensions.blender.org/add-ons/modular-tree/) : Generador procedural de árboles y vegetación basado en nodos para Blender. [![][repo]](https://github.com/GoodPie/modular_tree) ![][gpl]
     - [Sapling Tree Gen](https://extensions.blender.org/add-ons/sapling-tree-gen/) : Árboles paramétricos Weber-Penn con hojas, poda, rigs de armadura y animación por viento. ![][gpl]
+    - [TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/) : Generador procedural open-source (WebGL2 y offline) de árboles, plantas y rocas con más de 1.360 presets, grafos de shaders, LODs, animación de viento y add-on de importación con puente en vivo para Blender. [![][repo]](https://github.com/SamG-Coder/ProcThreeTree) ![][mit]
     - [IvyGen](https://extensions.blender.org/add-ons/ivygen/) : Hace crecer proceduralmente hiedra realista y vegetación trepadora sobre superficies de malla en Blender. ![][gpl]
 - Arquitectura, props y datos:
     - [Archimesh](https://extensions.blender.org/add-ons/archimesh/) : Genera elementos arquitectónicos paramétricos como habitaciones, puertas, ventanas, escaleras y techos. ![][gpl]

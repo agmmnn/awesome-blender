@@ -395,6 +395,8 @@ entries:
     description: Generador procedural de árboles y vegetación basado en nodos para Blender.
   sapling-tree-gen:
     description: Árboles paramétricos Weber-Penn con hojas, poda, rigs de armadura y animación por viento.
+  treegen-studio:
+    description: Generador procedural open-source (WebGL2 y offline) de árboles, plantas y rocas con más de 1.360 presets, grafos de shaders, LODs, animación de viento y add-on de importación con puente en vivo para Blender.
   ivygen:
     description: Hace crecer proceduralmente hiedra realista y vegetación trepadora sobre superficies de malla en Blender.
   archimesh:

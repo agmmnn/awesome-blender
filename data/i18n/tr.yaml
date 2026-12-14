@@ -398,6 +398,8 @@ entries:
     description: Blender için node tabanlı prosedürel ağaç ve bitki örtüsü oluşturucu.
   sapling-tree-gen:
     description: Yapraklar, budama, armature rig'leri ve rüzgar animasyonu içeren parametrik Weber-Penn ağaçları oluşturur.
+  treegen-studio:
+    description: 1.360+ hazır şablon, özel shader grafiği, LOD, rüzgâr animasyonu ve canlı köprülü Blender içe aktarma eklentisi sunan açık kaynaklı WebGL2 ve çevrimdışı prosedürel ağaç, bitki ve kaya üreticisi.
   ivygen:
     description: Blender'da mesh yüzeyleri boyunca gerçekçi sarmaşık ve tırmanıcı bitkileri prosedürel olarak büyütür.
   archimesh:

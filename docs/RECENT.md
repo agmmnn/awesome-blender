@@ -2,8 +2,9 @@
 
 > Latest 100 curated additions to [Awesome Blender](../README.md) (auto-generated, capped at 100 entries). Browse interactively at [Web Directory](https://awesome-blender.vercel.app/?sort=added) · [RSS Feed](https://awesome-blender.vercel.app/feed.xml)
 
-## 2026-12-14 · 2 new
+## 2026-12-14 · 3 new
 
+- **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** ([`🧩 Add-ons · Generator/Builder`](../README.md#-generatorbuilder)) — Open-source WebGL2 and offline procedural tree, plant, and rock generator with 1,360+ presets, custom shader graphs, LODs, wind animation, and a Blender import add-on with live bridge. · [Details](https://awesome-blender.vercel.app/#treegen-studio)
 - **[Blueprint Bin](https://blueprintbin.com/)** ([`🤖 AI & MCP · MCP, Agents & Skills`](../README.md#-mcp-agents--skills)) — Open-source registry of game-engine and graphics engineering guides tied to exact upstream code, served via remote MCP, CLI, and web for coding agents. · [Details](https://awesome-blender.vercel.app/#blueprint-bin)
 - **[foil](https://github.com/codepawl/foil)** ([`🖥️ Standalone · 3D Tools`](../README.md#-3d-tools)) — Automatic UV unwrapping and atlas packing in Rust (CLI, library, and WebAssembly) that hides seams in creases, keeps stretch low, and handles non-manifold meshes. · [Details](https://awesome-blender.vercel.app/#foil)
 
@@ -57,7 +58,7 @@
 - **[Potemkin 3D](https://github.com/wrong-nebula/potemkin3D)** ([`🤖 AI & MCP · Generative 3D & ComfyUI`](../README.md#-generative-3d--comfyui)) — Extends trompe with automatic xatlas UV unwrapping, SAM/MoGe seam and geometry checks, surface relief, KTX2 GLB export, an MCP server, and Blender dcc-sync. · [Details](https://awesome-blender.vercel.app/#potemkin-3d)
 - **[Patch Toolbox](https://patch.gg/create/toolbox/assets)** ([`📦 Resources · 3D Models`](../README.md#-3d-models)) — Searchable library of 50,000+ free, open-source game-ready 3D models, textures, and rigged characters accessible via web, CLI, and MCP. · [Details](https://awesome-blender.vercel.app/#patch-toolbox)
 
-## 2026-11-18 · 81 new
+## 2026-11-18 · 80 new
 
 - **[LoopTools](https://extensions.blender.org/add-ons/looptools/)** ([`🧩 Add-ons · Modeling`](../README.md#-modeling)) — Essential Edit Mode mesh utilities including bridge, loft, circle, flatten, relax, and space tools. · [Details](https://awesome-blender.vercel.app/#looptools)
 - **[F2](https://extensions.blender.org/add-ons/f2/)** ([`🧩 Add-ons · Modeling`](../README.md#-modeling)) — Extends single-vertex and edge face creation in Edit Mode for faster quad retopology and modeling. · [Details](https://awesome-blender.vercel.app/#f2)
@@ -139,4 +140,3 @@
 - **[How to Create PRO Materials in Blender by Kaizen](https://www.youtube.com/watch?v=RfPro3hlOMg)** ([`🎓 Tutorials · Shader Nodes`](../README.md#-shader-nodes)) · [Details](https://awesome-blender.vercel.app/#how-to-create-pro-materials-in-blender-by-kaizen)
 - **[Real Time Motion Graphics (EEVEE & Shading) by Midge Sinnaeve](https://www.youtube.com/playlist?list=PLw1DJ9P2rih_F1L6auhDbSkrBqHk1rn8V)** ([`🎓 Tutorials · Shader Nodes`](../README.md#-shader-nodes)) · [Details](https://awesome-blender.vercel.app/#real-time-motion-graphics-eevee-shading-by-midge)
 - **[Rigging isn't Scary (Complete Series) by CGDive](https://www.youtube.com/playlist?list=PLdcL5aF8ZcJtHIzFLsCwF8pGdUbVHBOHa)** ([`🎓 Tutorials · Animation`](../README.md#-animation-1)) · [Details](https://awesome-blender.vercel.app/#rigging-isnt-scary-complete-series-by-cgdive)
-- **[Blender 5.0: NEW Rigging and Animation Features by CGDive](https://www.youtube.com/watch?v=s3kcPME65ic)** ([`🎓 Tutorials · Animation`](../README.md#-animation-1)) · [Details](https://awesome-blender.vercel.app/#blender-50-new-rigging-and-animation-features-by)

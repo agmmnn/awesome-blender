@@ -387,6 +387,8 @@ entries:
     description: Générateur nodal et procédural d'arbres et de végétation pour Blender.
   sapling-tree-gen:
     description: Arbres paramétriques Weber-Penn avec feuillage, élagage, armatures de rig et animation au vent.
+  treegen-studio:
+    description: Générateur procédural open-source (WebGL2 et hors ligne) d'arbres, plantes et rochers avec 1 360+ presets, graphe de shaders, LODs, animation de vent et add-on d'importation Blender avec pont temps réel.
   ivygen:
     description: Fait pousser de manière procédurale du lierre réaliste et de la végétation grimpante sur les surfaces de maillages dans Blender.
   archimesh:

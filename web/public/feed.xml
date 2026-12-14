@@ -8,6 +8,14 @@
     <language>en</language>
     <lastBuildDate>Mon, 14 Dec 2026 12:00:00 GMT</lastBuildDate>
     <item>
+      <title>TreeGen Studio</title>
+      <link>https://samg-coder.github.io/ProcThreeTree/</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#treegen-studio</guid>
+      <category>Add-ons / Generator/Builder</category>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Open-source WebGL2 and offline procedural tree, plant, and rock generator with 1,360+ presets, custom shader graphs, LODs, wind animation, and a Blender import add-on with live bridge. — https://samg-coder.github.io/ProcThreeTree/</description>
+    </item>
+    <item>
       <title>Blueprint Bin</title>
       <link>https://blueprintbin.com/</link>
       <guid isPermaLink="true">https://awesome-blender.vercel.app/#blueprint-bin</guid>
@@ -398,14 +406,6 @@
       <category>Resources / 3D Models</category>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
       <description>Epic Games&#x27; unified 3D marketplace featuring the entire permanently free Quixel Megascans library alongside free and commercial assets for Blender and other DCC tools. — https://www.fab.com/</description>
-    </item>
-    <item>
-      <title>Quaternius Universal Animation Library</title>
-      <link>https://quaternius.com/packs/universalanimationlibrary.html</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#quaternius-universal-animation-library</guid>
-      <category>Resources / Mocap/Animation</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Free game-ready humanoid animation pack distributed in clean FBX and GLB formats. — https://quaternius.com/packs/universalanimationlibrary.html</description>
     </item>
   </channel>
 </rss>

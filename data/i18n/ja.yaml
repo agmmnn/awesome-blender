@@ -407,6 +407,8 @@ entries:
     description: Blender用のノードベース・プロシージャル樹木＆植生ジェネレーター。
   sapling-tree-gen:
     description: 葉・剪定・アーマチュアリグ・風アニメーションを備えたパラメトリックなWeber-Penn樹木ジェネレーター。
+  treegen-studio:
+    description: 1,360 種以上のプリセット、カスタムシェーダーグラフ、LOD、風アニメーション、ライブブリッジ付き Blender インポートアドオンを備えたオープンソースの WebGL2・オフライン対応プロシージャル樹木・植物・岩石ジェネレーター。
   ivygen:
     description: Blender内のメッシュ表面に沿ってリアルなツタや蔓性植物をプロシージャルに成長させるツール。
   archimesh:

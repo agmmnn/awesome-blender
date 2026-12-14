@@ -280,3 +280,20 @@ the-grove-3d:
     quote: Download updates to your purchases
     checked: '2026-12-13'
     confidence: medium
+treegen-studio:
+  engines:
+    value:
+    - unity
+    - unreal
+    - godot
+    - three-js
+    source: https://github.com/SamG-Coder/ProcThreeTree/blob/HEAD/README.md
+    quote: Generate tree meshes, LODs and wind data for Unity, Unreal Engine, Godot, Blender and Three.js.
+    checked: '2026-12-14'
+    confidence: high
+  install:
+    value: web
+    source: https://github.com/SamG-Coder/ProcThreeTree/blob/HEAD/README.md
+    quote: Studio generates the geometry and textures locally in a WebGL2 browser.
+    checked: '2026-12-14'
+    confidence: high

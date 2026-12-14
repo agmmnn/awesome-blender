@@ -99,11 +99,11 @@
 
 ### [✨ 新着](RECENT.md)
 
+- **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`ジェネレーター/ビルダー`](#-ジェネレータービルダー) — 1,360 種以上のプリセット、カスタムシェーダ… _(12月14日)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — ゲームエンジンやグラフィックス技術の実装ガ… _(12月14日)_
 - **[foil](https://github.com/codepawl/foil)** [`3Dツール`](#-3dツール) — 折り目にシームを隠し、歪みを抑えながら高密度にアトラスをパックする… _(12月14日)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`合成データ・ベンチマーク`](#-合成データベンチマーク) — Blenderシーンやアニメーションのプロン… _(12月13日)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — ヘッドレスBlenderの独立した代替・補完ツールとして… _(12月9日)_
-- **[wrong.systems](https://wrong.systems/)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — 統合MCPサーバーと llms.txt を備え、6つの軽… _(12月9日)_
 
 <!-- RECENT:END -->
 
@@ -173,6 +173,7 @@
     - [The Grove 3D](https://www.thegrove3d.com/) 💰：ビジュアライゼーションや映像制作向けに、樹木の自然な成長・枝分かれ・剪定・季節変化をシミュレートするツール。
     - [Modular Tree](https://extensions.blender.org/add-ons/modular-tree/)：Blender用のノードベース・プロシージャル樹木＆植生ジェネレーター。 [![][repo]](https://github.com/GoodPie/modular_tree) ![][gpl]
     - [Sapling Tree Gen](https://extensions.blender.org/add-ons/sapling-tree-gen/)：葉・剪定・アーマチュアリグ・風アニメーションを備えたパラメトリックなWeber-Penn樹木ジェネレーター。 ![][gpl]
+    - [TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)：1,360 種以上のプリセット、カスタムシェーダーグラフ、LOD、風アニメーション、ライブブリッジ付き Blender インポートアドオンを備えたオープンソースの WebGL2・オフライン対応プロシージャル樹木・植物・岩石ジェネレーター。 [![][repo]](https://github.com/SamG-Coder/ProcThreeTree) ![][mit]
     - [IvyGen](https://extensions.blender.org/add-ons/ivygen/)：Blender内のメッシュ表面に沿ってリアルなツタや蔓性植物をプロシージャルに成長させるツール。 ![][gpl]
 - 建築・プロップ・データ：
     - [Archimesh](https://extensions.blender.org/add-ons/archimesh/)：部屋、ドア、窓、階段、屋根などのパラメトリックな建築要素を生成するアドオン。 ![][gpl]

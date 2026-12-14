@@ -99,11 +99,11 @@
 
 ### [✨ Недавно добавлено](RECENT.md)
 
+- **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Генераторы/конструкторы`](#-генераторыконструкторы) — Открытый браузерный (WebGL2) и офлайн-генерат… _(14 дек)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Открытый реестр инженерных руководств по игровым… _(14 дек)_
 - **[foil](https://github.com/codepawl/foil)** [`3D-инструменты`](#-3d-инструменты) — Автоматическая UV-развёртка и упаковка атласов на Rust (CLI, биб… _(14 дек)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Синтетические данные и бенчмарки`](#-синтетические-данные-и-бенчмарки) — Промпты для сцен и анимаций… _(13 дек)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Лёгкий headless B-rep движок 3D-моделирования на чистом… _(9 дек)_
-- **[wrong.systems](https://wrong.systems/)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Open-source 3D-стек для агентов с единым MCP-серве… _(9 дек)_
 
 <!-- RECENT:END -->
 
@@ -173,6 +173,7 @@
     - [The Grove 3D](https://www.thegrove3d.com/) 💰 : Симулирует естественный рост деревьев, ветвление, обрезку и сезонные изменения для визуализации и кино.
     - [Modular Tree](https://extensions.blender.org/add-ons/modular-tree/) : Нодовый процедурный генератор деревьев и растительности для Blender. [![][repo]](https://github.com/GoodPie/modular_tree) ![][gpl]
     - [Sapling Tree Gen](https://extensions.blender.org/add-ons/sapling-tree-gen/) : Генератор параметрических деревьев по алгоритму Вебера–Пенна с листьями, обрезкой, ригом арматуры и анимацией ветра. ![][gpl]
+    - [TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/) : Открытый браузерный (WebGL2) и офлайн-генератор процедурных деревьев, растений и скал с 1 360+ пресетами, графом шейдеров, LOD, анимацией ветра и аддоном импорта для Blender с live-мостом. [![][repo]](https://github.com/SamG-Coder/ProcThreeTree) ![][mit]
     - [IvyGen](https://extensions.blender.org/add-ons/ivygen/) : Процедурно выращивает реалистичный плющ и вьющиеся растения по поверхностям мешей в Blender. ![][gpl]
 - Архитектура, пропсы и данные:
     - [Archimesh](https://extensions.blender.org/add-ons/archimesh/) : Генерирует параметрические архитектурные элементы: комнаты, двери, окна, лестницы и крыши. ![][gpl]

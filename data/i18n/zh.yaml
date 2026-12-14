@@ -252,6 +252,8 @@ entries:
     description: 基于节点的程序化树木与植被生成插件。
   sapling-tree-gen:
     description: 支持树叶、修剪、骨架绑定与风力动画的参数化 Weber-Penn 树木生成器。
+  treegen-studio:
+    description: 开源的 WebGL2 / 离线程序化树木、植物与岩石生成器，内置 1,360+ 预设、自定义着色器节点图、LOD、风场动画，并附带支持实时桥接的 Blender 导入插件。
   ivygen:
     description: 沿网格表面程序化生长逼真常春藤与攀援植被的工具。
   archimesh:

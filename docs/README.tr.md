@@ -99,11 +99,11 @@
 
 ### [✨ Son Eklenenler](RECENT.md)
 
+- **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Oluşturucu/Üretici`](#-oluşturucuüretici) — 1.360+ hazır şablon, özel shader grafiği, LOD… _(14 Ara)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Oyun motoru ve grafik mühendisliği… _(14 Ara)_
 - **[foil](https://github.com/codepawl/foil)** [`3D Araçlar`](#-3d-araçlar) — Kıvrımlara dikiş gizleyen, esnemeyi düşük tutan ve non-manifold… _(14 Ara)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Sentetik Veri ve Benchmarklar`](#-sentetik-veri-ve-benchmarklar) — Blender sahne ve animasyon… _(13 Ara)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Başsız Blender'a bağımsız bir alternatif veya… _(9 Ara)_
-- **[wrong.systems](https://wrong.systems/)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Altı hafif Rust/WASM motorunu (CAD, mesh onar… _(9 Ara)_
 
 <!-- RECENT:END -->
 
@@ -173,6 +173,7 @@
     - [The Grove 3D](https://www.thegrove3d.com/) 💰 : Görselleştirme ve film projeleri için doğal ağaç büyümesini, dallanmayı, budanmayı ve mevsimsel değişimleri simüle eder.
     - [Modular Tree](https://extensions.blender.org/add-ons/modular-tree/) : Blender için node tabanlı prosedürel ağaç ve bitki örtüsü oluşturucu. [![][repo]](https://github.com/GoodPie/modular_tree) ![][gpl]
     - [Sapling Tree Gen](https://extensions.blender.org/add-ons/sapling-tree-gen/) : Yapraklar, budama, armature rig'leri ve rüzgar animasyonu içeren parametrik Weber-Penn ağaçları oluşturur. ![][gpl]
+    - [TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/) : 1.360+ hazır şablon, özel shader grafiği, LOD, rüzgâr animasyonu ve canlı köprülü Blender içe aktarma eklentisi sunan açık kaynaklı WebGL2 ve çevrimdışı prosedürel ağaç, bitki ve kaya üreticisi. [![][repo]](https://github.com/SamG-Coder/ProcThreeTree) ![][mit]
     - [IvyGen](https://extensions.blender.org/add-ons/ivygen/) : Blender'da mesh yüzeyleri boyunca gerçekçi sarmaşık ve tırmanıcı bitkileri prosedürel olarak büyütür. ![][gpl]
 - Mimari, Objeler ve Veri:
     - [Archimesh](https://extensions.blender.org/add-ons/archimesh/) : Odalar, kapılar, pencereler, merdivenler ve çatılar dahil parametrik mimari öğeler oluşturur. ![][gpl]
