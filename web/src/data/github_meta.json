@@ -12,13 +12,13 @@
     "isArchived": false
   },
   "agmmnn/awesome-blender": {
-    "stars": 7984,
+    "stars": 7985,
     "pushedAt": "2026-12-14",
     "customOgImage": "https://repository-images.githubusercontent.com/234972124/23ae135d-fe2c-49a9-a363-7f8a7cfa2282",
     "isArchived": false
   },
   "ahujasid/mcp-for-blender": {
-    "stars": 38951,
+    "stars": 38952,
     "pushedAt": "2026-12-14",
     "customOgImage": null,
     "isArchived": false
@@ -432,7 +432,7 @@
     "isArchived": false
   },
   "gokayfem/glsl-studies": {
-    "stars": 1810,
+    "stars": 1811,
     "pushedAt": "2026-12-14",
     "customOgImage": null,
     "isArchived": false
@@ -887,6 +887,12 @@
     "customOgImage": "https://repository-images.githubusercontent.com/707265118/f42dba0a-ced5-43fb-8579-a8e8c6c39b19",
     "isArchived": false
   },
+  "portons/blueprintbin": {
+    "stars": 9,
+    "pushedAt": "2026-12-14",
+    "customOgImage": null,
+    "isArchived": false
+  },
   "princeton-vl/infinigen": {
     "stars": 7580,
     "pushedAt": "2026-12-09",
@@ -1242,7 +1248,7 @@
     "isArchived": false
   },
   "wrong-nebula/sculta": {
-    "stars": 25334,
+    "stars": 25353,
     "pushedAt": "2026-12-14",
     "customOgImage": null,
     "isArchived": false
