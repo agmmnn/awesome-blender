@@ -570,6 +570,7 @@
     - [Old Maps Online](https://www.oldmapsonline.org/) : Découvrez la cartographie du passé avec Old Maps Online, portail d'accès simple aux cartes historiques des bibliothèques du monde entier.
     - [Flickr, Creative Commons](https://www.flickr.com/creativecommons/) : De nombreux utilisateurs de Flickr proposent leurs œuvres sous licence Creative Commons.
     - Imagerie spatiale de la NASA : [James Webb Images](https://science.nasa.gov/mission/webb/multimedia/images/), [Hubble Image Gallery](https://science.nasa.gov/mission/hubble/multimedia/hubble-images/), [Astronomy Picture of the Day](https://science.nasa.gov/apod/archive/).
+    - [Play Size Comparison (Real-World Scale 247)](https://playsizecomparison.com/) : Interactive 1:1 orthographic 3D real-world scale reference comparing 269 metric-calibrated humans, animals, furniture, vehicles, and everyday props, backed by a CC0 open dataset. [![][repo]](https://github.com/soler-yang/real-world-scale-247)
 
 <p align="right"><sub><a href="#table">↑ Haut de page</a></sub></p>
 

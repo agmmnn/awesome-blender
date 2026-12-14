@@ -570,6 +570,7 @@
     - [Old Maps Online](https://www.oldmapsonline.org/)：探索过去的制图。欢迎来到Old Maps Online，这是一个易于使用的网关，提供世界各地图书馆的历史地图。
     - [Flickr, Creative Commons](https://www.flickr.com/creativecommons/)：许多Flickr用户选择在Creative Commons许可下提供他们的作品。
     - NASA 太空影像档案：[James Webb Images](https://science.nasa.gov/mission/webb/multimedia/images/), [Hubble Image Gallery](https://science.nasa.gov/mission/hubble/multimedia/hubble-images/), [Astronomy Picture of the Day](https://science.nasa.gov/apod/archive/)。
+    - [Play Size Comparison (Real-World Scale 247)](https://playsizecomparison.com/)：Interactive 1:1 orthographic 3D real-world scale reference comparing 269 metric-calibrated humans, animals, furniture, vehicles, and everyday props, backed by a CC0 open dataset.[![][repo]](https://github.com/soler-yang/real-world-scale-247)
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
 

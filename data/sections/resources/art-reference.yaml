@@ -120,3 +120,11 @@ entries:
       url: https://science.nasa.gov/mission/hubble/multimedia/hubble-images/
     - title: Astronomy Picture of the Day
       url: https://science.nasa.gov/apod/archive/
+  - id: play-size-comparison-real-world-scale
+    title: Play Size Comparison (Real-World Scale 247)
+    url: https://playsizecomparison.com/
+    description: Interactive 1:1 orthographic 3D real-world scale reference comparing 269 metric-calibrated humans, animals, furniture, vehicles, and everyday props, backed by a CC0 open dataset.
+    repo: https://github.com/soler-yang/real-world-scale-247
+    tags:
+    - reference
+    added: '2026-12-14'
