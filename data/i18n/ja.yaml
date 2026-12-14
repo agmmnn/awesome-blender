@@ -979,6 +979,8 @@ entries:
     description: スキャンデータの位置合わせ、検査、デシメーションに対応したオープンソースの3D点群・三角形メッシュ処理スイート。
   instant-meshes:
     description: インタラクティブなフィールド整列型の四角形/三角形リメッシュツール。
+  foil:
+    description: 折り目にシームを隠し、歪みを抑えながら高密度にアトラスをパックする Rust 製自動 UV 展開ツール（CLI・ライブラリ・WebAssembly 対応、非多様体メッシュ対応）。
   magicavoxel:
     description: 軽快に動作する無料の8ビット・ボクセルアートエディター兼GPUパストレーシングレンダラー。
   goxel:

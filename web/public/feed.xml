@@ -6,7 +6,15 @@
     <atom:link href="https://awesome-blender.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>Latest curated Blender add-ons, AI &amp; MCP tools, 3D assets, standalone software, tutorials, and community links.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>foil</title>
+      <link>https://github.com/codepawl/foil</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#foil</guid>
+      <category>Standalone / 3D Tools</category>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Automatic UV unwrapping and atlas packing in Rust (CLI, library, and WebAssembly) that hides seams in creases, keeps stretch low, and handles non-manifold meshes. — https://github.com/codepawl/foil</description>
+    </item>
     <item>
       <title>Awesome 3D Prompts</title>
       <link>https://github.com/BeatAPI/awesome-3d-prompts</link>
@@ -398,14 +406,6 @@
       <category>Resources / Mocap/Animation</category>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
       <description>Open motion capture archive (.bvh / .c3d) from Ohio State University covering locomotion, martial arts, and everyday motions. — https://accad.osu.edu/research/motion-lab/mocap-system-and-data</description>
-    </item>
-    <item>
-      <title>AMASS</title>
-      <link>https://amass.is.tue.mpg.de/</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#amass</guid>
-      <category>Resources / Mocap/Animation</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Large-scale archive unifying 15+ optical motion capture datasets (including CMU) into a standard SMPL human skeleton representation. — https://amass.is.tue.mpg.de/</description>
     </item>
   </channel>
 </rss>

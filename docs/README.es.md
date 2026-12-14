@@ -99,11 +99,11 @@
 
 ### [✨ Añadidos recientemente](RECENT.md)
 
+- **[foil](https://github.com/codepawl/foil)** [`Herramientas 3D`](#-herramientas-3d) — Desplegado UV automático y empaquetado de atlas en Rust (CLI… _(14 dic)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Datos sintéticos y benchmarks`](#-datos-sintéticos-y-benchmarks) — Combina prompts de escenas y… _(13 dic)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Motor ligero de modelado 3D B-rep headless escrito en… _(9 dic)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Stack 3D de código abierto preparado para agentes… _(9 dic)_
 - **[Grab3D](https://grab3d.com)** [`Modelos 3D`](#-modelos-3d) — Más de 3000 modelos 3D CC0 con descargas en .blend, GLB, FBX, OBJ y… _(8 dic)_
-- **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`Modelos 3D`](#-modelos-3d) — Biblioteca de más de 8500 modelos 3D CC0 gratuitos en… _(8 dic)_
 
 <!-- RECENT:END -->
 
@@ -632,6 +632,7 @@
     - [MeshLab](https://www.meshlab.net/) : Sistema de código abierto para procesar, limpiar y convertir mallas triangulares 3D. [![][repo]](https://github.com/cnr-isti-vclab/meshlab) ![][gpl]
     - [CloudCompare](https://www.cloudcompare.org/) : Suite de código abierto para el procesamiento de nubes de puntos 3D y mallas triangulares orientada a alineación de escaneos, inspección y decimación. [![][repo]](https://github.com/CloudCompare/CloudCompare) ![][gpl]
     - [Instant Meshes](https://github.com/wjakob/instant-meshes) : Herramienta interactiva de remallado en quads y triángulos alineados por campo.
+    - [foil](https://github.com/codepawl/foil) : Desplegado UV automático y empaquetado de atlas en Rust (CLI, biblioteca y WebAssembly) que oculta costuras en pliegues, reduce la distorsión y admite mallas no-manifold. ![][mit]
     - [MagicaVoxel](https://ephtracy.github.io/index.html?page=mv_main) : Editor gratuito y ligero de arte vóxel de 8 bits con renderizador interactivo de path-tracing basado en GPU.
     - [Goxel](https://github.com/guillaumechereau/goxel) : Editor de vóxeles 3D de código abierto compatible con exportación a `.obj`, `.ply`, `.gltf` y MagicaVoxel. ![][gpl]
 - Personajes, escultura, rigging y animación:

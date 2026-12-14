@@ -99,11 +99,11 @@
 
 ### [✨ Récemment ajoutés](RECENT.md)
 
+- **[foil](https://github.com/codepawl/foil)** [`Outils 3D`](#-outils-3d) — Dépliage UV automatique et empaquetage d'atlas en Rust (CLI, biblioth… _(14 déc)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Données synthétiques et benchmarks`](#-données-synthétiques-et-benchmarks) — Associe des prompts de scènes… _(13 déc)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, agents et skills`](#-mcp-agents-et-skills) — Moteur de modélisation 3D B-rep headless léger en pur… _(9 déc)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP, agents et skills`](#-mcp-agents-et-skills) — Pile 3D open-source prête pour les agents, avec… _(9 déc)_
 - **[Grab3D](https://grab3d.com)** [`Modèles 3D`](#-modèles-3d) — Plus de 3 000 modèles 3D CC0 téléchargeables aux formats .blend… _(8 déc)_
-- **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`Modèles 3D`](#-modèles-3d) — Bibliothèque de plus de 8 500 modèles 3D CC0 gratuits… _(8 déc)_
 
 <!-- RECENT:END -->
 
@@ -632,6 +632,7 @@
     - [MeshLab](https://www.meshlab.net/) : Système open source pour le traitement, le nettoyage et la conversion de maillages triangulaires 3D. [![][repo]](https://github.com/cnr-isti-vclab/meshlab) ![][gpl]
     - [CloudCompare](https://www.cloudcompare.org/) : Suite open source de traitement de nuages de points 3D et de maillages triangulaires pour l'alignement, l'inspection et la décimation de scans. [![][repo]](https://github.com/CloudCompare/CloudCompare) ![][gpl]
     - [Instant Meshes](https://github.com/wjakob/instant-meshes) : Outil interactif de retopologie automatique (remeshing) en quads ou triangles alignés sur le champ de courbure.
+    - [foil](https://github.com/codepawl/foil) : Dépliage UV automatique et empaquetage d'atlas en Rust (CLI, bibliothèque et WebAssembly) masquant les coutures dans les plis, limitant l'étirement et gérant les maillages non-manifold. ![][mit]
     - [MagicaVoxel](https://ephtracy.github.io/index.html?page=mv_main) : Éditeur gratuit et léger de voxel art 8 bits avec moteur de rendu interactif par path-tracing sur GPU.
     - [Goxel](https://github.com/guillaumechereau/goxel) : Éditeur de voxels 3D open source avec prise en charge de l'export `.obj`, `.ply`, `.gltf` et MagicaVoxel. ![][gpl]
 - Personnages, sculpture, rigging et animation :

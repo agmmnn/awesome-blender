@@ -102,6 +102,19 @@ entries:
     - modeling
     - retopology
     added: '2020-01-20'
+  - id: foil
+    title: foil
+    url: https://github.com/codepawl/foil
+    description: Automatic UV unwrapping and atlas packing in Rust (CLI, library, and WebAssembly) that hides seams in creases, keeps stretch low, and handles non-manifold meshes.
+    license: mit
+    install: standalone
+    tags:
+    - uv-unwrapping
+    - optimization
+    - game-assets
+    agent:
+      cli: true
+    added: '2026-12-14'
   - id: magicavoxel
     title: MagicaVoxel
     url: https://ephtracy.github.io/index.html?page=mv_main

@@ -1,6 +1,6 @@
 # Standalone
 
-> 77 curated entries across 6 categories. Index: https://awesome-blender.vercel.app/llms.txt
+> 78 curated entries across 6 categories. Index: https://awesome-blender.vercel.app/llms.txt
 
 ## 3D Tools
 
@@ -17,6 +17,7 @@
 - [MeshLab](https://www.meshlab.net/): Open-source system for processing, cleaning, and converting 3D triangular meshes. `[GPL]` ([Repository](https://github.com/cnr-isti-vclab/meshlab))
 - [CloudCompare](https://www.cloudcompare.org/): Open-source 3D point-cloud and triangular mesh processing suite for scan alignment, inspection, and decimation. `[GPL]` ([Repository](https://github.com/CloudCompare/CloudCompare))
 - [Instant Meshes](https://github.com/wjakob/instant-meshes): Interactive field-aligned quad/triangle remeshing tool. `[open-source]`
+- [foil](https://github.com/codepawl/foil): Automatic UV unwrapping and atlas packing in Rust (CLI, library, and WebAssembly) that hides seams in creases, keeps stretch low, and handles non-manifold meshes. `[MIT]`
 - [MagicaVoxel](https://ephtracy.github.io/index.html?page=mv_main): Free lightweight 8-bit voxel art editor and GPU-based interactive path-tracing renderer.
 - [Goxel](https://github.com/guillaumechereau/goxel): Open-source 3D voxel editor with `.obj`, `.ply`, `.gltf`, and MagicaVoxel export support. `[GPL]`
 

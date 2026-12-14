@@ -99,11 +99,11 @@
 
 ### [✨ Son Eklenenler](RECENT.md)
 
+- **[foil](https://github.com/codepawl/foil)** [`3D Araçlar`](#-3d-araçlar) — Kıvrımlara dikiş gizleyen, esnemeyi düşük tutan ve non-manifold… _(14 Ara)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Sentetik Veri ve Benchmarklar`](#-sentetik-veri-ve-benchmarklar) — Blender sahne ve animasyon… _(13 Ara)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Başsız Blender'a bağımsız bir alternatif veya… _(9 Ara)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Altı hafif Rust/WASM motorunu (CAD, mesh onar… _(9 Ara)_
 - **[Grab3D](https://grab3d.com)** [`3D Modeller`](#-3d-modeller) — Tek bir stil ve ölçeği paylaşan temalı kitler ile 90 rig'li… _(8 Ara)_
-- **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`3D Modeller`](#-3d-modeller) — 38 kategoride, tarayıcı önizlemeleri, üçgen… _(8 Ara)_
 
 <!-- RECENT:END -->
 
@@ -632,6 +632,7 @@
     - [MeshLab](https://www.meshlab.net/) : 3D üçgen mesh'leri işlemek, temizlemek ve dönüştürmek için açık kaynaklı sistem. [![][repo]](https://github.com/cnr-isti-vclab/meshlab) ![][gpl]
     - [CloudCompare](https://www.cloudcompare.org/) : Tarama hizalama, inceleme ve poligon azaltma (decimation) için açık kaynaklı 3D nokta bulutu ve üçgen mesh işleme paketi. [![][repo]](https://github.com/CloudCompare/CloudCompare) ![][gpl]
     - [Instant Meshes](https://github.com/wjakob/instant-meshes) : Etkileşimli alan hizalı quad/üçgen remeshing aracı.
+    - [foil](https://github.com/codepawl/foil) : Kıvrımlara dikiş gizleyen, esnemeyi düşük tutan ve non-manifold mesh'leri işleyebilen Rust tabanlı otomatik UV açılımı ve atlas paketleme aracı (CLI, kütüphane ve WebAssembly). ![][mit]
     - [MagicaVoxel](https://ephtracy.github.io/index.html?page=mv_main) : Ücretsiz, hafif 8-bit voxel sanat editörü ve GPU tabanlı etkileşimli path-tracing renderer.
     - [Goxel](https://github.com/guillaumechereau/goxel) : `.obj`, `.ply`, `.gltf` ve MagicaVoxel dışa aktarma destekli açık kaynaklı 3D voxel editörü. ![][gpl]
 - Karakterler, Sculpting, Rigging ve Animasyon:

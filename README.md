@@ -99,11 +99,11 @@
 
 ### [✨ Recently Added](docs/RECENT.md)
 
+- **[foil](https://github.com/codepawl/foil)** [`3D Tools`](#-3d-tools) — Automatic UV unwrapping and atlas packing in Rust (CLI, library, and… _(Dec 14)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Synthetic Data & Benchmarks`](#-synthetic-data--benchmarks) — Pairs Blender scene and animation… _(Dec 13)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Lightweight pure-Rust headless B-rep 3D modeling engine… _(Dec 9)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Agent-ready open-source 3D stack with a unified… _(Dec 9)_
 - **[Grab3D](https://grab3d.com)** [`3D Models`](#-3d-models) — 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads… _(Dec 8)_
-- **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`3D Models`](#-3d-models) — Library of 8,500+ free CC0 3D models in GLB format… _(Dec 8)_
 
 <!-- RECENT:END -->
 
@@ -632,6 +632,7 @@
     - [MeshLab](https://www.meshlab.net/) : Open-source system for processing, cleaning, and converting 3D triangular meshes. [![][repo]](https://github.com/cnr-isti-vclab/meshlab) ![][gpl]
     - [CloudCompare](https://www.cloudcompare.org/) : Open-source 3D point-cloud and triangular mesh processing suite for scan alignment, inspection, and decimation. [![][repo]](https://github.com/CloudCompare/CloudCompare) ![][gpl]
     - [Instant Meshes](https://github.com/wjakob/instant-meshes) : Interactive field-aligned quad/triangle remeshing tool.
+    - [foil](https://github.com/codepawl/foil) : Automatic UV unwrapping and atlas packing in Rust (CLI, library, and WebAssembly) that hides seams in creases, keeps stretch low, and handles non-manifold meshes. ![][mit]
     - [MagicaVoxel](https://ephtracy.github.io/index.html?page=mv_main) : Free lightweight 8-bit voxel art editor and GPU-based interactive path-tracing renderer.
     - [Goxel](https://github.com/guillaumechereau/goxel) : Open-source 3D voxel editor with `.obj`, `.ply`, `.gltf`, and MagicaVoxel export support. ![][gpl]
 - Characters, Sculpting, Rigging & Animation:

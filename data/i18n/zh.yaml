@@ -841,6 +841,8 @@ entries:
     description: 开源 3D 点云与三角网格处理套件，广泛用于扫描对齐、比对检测与网格简化。
   instant-meshes:
     description: 交互式场对齐四边面/三角面重拓扑工具。
+  foil:
+    description: 基于 Rust 的自动 UV 展开与图集打包工具（支持 CLI、库与 WebAssembly），可在折痕处隐藏接缝、保持低拉伸，并兼容非流形网格。
   magicavoxel:
     description: 免费轻量级 8 位体素艺术编辑器与基于 GPU 的交互式路径追踪渲染器。
   goxel:

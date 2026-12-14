@@ -99,11 +99,11 @@
 
 ### [✨ 最近新增](RECENT.md)
 
+- **[foil](https://github.com/codepawl/foil)** [`3D工具`](#-3d工具) — 基于 Rust 的自动 UV 展开与图集打包工具（支持 CLI、库与 WebAssembly）… _(12月14日)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`合成数据与评测基准`](#-合成数据与评测基准) — Pairs Blender scene and animation prompts… _(12月13日)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向 AI 智能体的轻量级纯 Rust 无头 B-rep 3D 建模引擎、CLI… _(12月9日)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向 AI 智能体的开源 3D 技术栈，提供统一 MCP 服务器… _(12月9日)_
 - **[Grab3D](https://grab3d.com)** [`3D模型`](#-3d模型) — 3,000+ CC0 3D 模型，提供 .blend、GLB、FBX、OBJ 与 USDZ 下载，包含统一… _(12月8日)_
-- **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`3D模型`](#-3d模型) — 涵盖 38 个类别的 8,500+ 免费 CC0 GLB 3D 模型库，提供浏览… _(12月8日)_
 
 <!-- RECENT:END -->
 
@@ -632,6 +632,7 @@
     - [MeshLab](https://www.meshlab.net/)：用于处理、清理和转换 3D 三角网格的开源系统。[![][repo]](https://github.com/cnr-isti-vclab/meshlab) ![][gpl]
     - [CloudCompare](https://www.cloudcompare.org/)：开源 3D 点云与三角网格处理套件，广泛用于扫描对齐、比对检测与网格简化。[![][repo]](https://github.com/CloudCompare/CloudCompare) ![][gpl]
     - [Instant Meshes](https://github.com/wjakob/instant-meshes)：交互式场对齐四边面/三角面重拓扑工具。
+    - [foil](https://github.com/codepawl/foil)：基于 Rust 的自动 UV 展开与图集打包工具（支持 CLI、库与 WebAssembly），可在折痕处隐藏接缝、保持低拉伸，并兼容非流形网格。![][mit]
     - [MagicaVoxel](https://ephtracy.github.io/index.html?page=mv_main)：免费轻量级 8 位体素艺术编辑器与基于 GPU 的交互式路径追踪渲染器。
     - [Goxel](https://github.com/guillaumechereau/goxel)：开源 3D 体素编辑器，支持导出 `.obj`、`.ply`、`.gltf` 与 MagicaVoxel 格式。![][gpl]
 - 角色制作、雕刻、绑定与动画：

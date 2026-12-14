@@ -968,6 +968,8 @@ entries:
     description: Tarama hizalama, inceleme ve poligon azaltma (decimation) için açık kaynaklı 3D nokta bulutu ve üçgen mesh işleme paketi.
   instant-meshes:
     description: Etkileşimli alan hizalı quad/üçgen remeshing aracı.
+  foil:
+    description: Kıvrımlara dikiş gizleyen, esnemeyi düşük tutan ve non-manifold mesh'leri işleyebilen Rust tabanlı otomatik UV açılımı ve atlas paketleme aracı (CLI, kütüphane ve WebAssembly).
   magicavoxel:
     description: Ücretsiz, hafif 8-bit voxel sanat editörü ve GPU tabanlı etkileşimli path-tracing renderer.
   goxel:

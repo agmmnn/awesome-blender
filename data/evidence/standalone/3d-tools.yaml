@@ -19,6 +19,20 @@ cloudcompare:
     quote: CloudCompare is a 3D point cloud (and triangular mesh) processing software.
     checked: '2026-12-13'
     confidence: medium
+foil:
+  agent:
+    value:
+      cli: true
+    source: https://github.com/codepawl/foil/blob/HEAD/README.md
+    quote: It runs as a library, a command line tool and a WebAssembly module with no JavaScript dependencies.
+    checked: '2026-12-14'
+    confidence: high
+  install:
+    value: standalone
+    source: https://github.com/codepawl/foil/blob/HEAD/README.md
+    quote: 'Unwrap a mesh: `./target/release/foil --input mesh.obj --output out.obj`.'
+    checked: '2026-12-14'
+    confidence: high
 freecad:
   agent:
     value:

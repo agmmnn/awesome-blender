@@ -99,11 +99,11 @@
 
 ### [✨ 新着](RECENT.md)
 
+- **[foil](https://github.com/codepawl/foil)** [`3Dツール`](#-3dツール) — 折り目にシームを隠し、歪みを抑えながら高密度にアトラスをパックする… _(12月14日)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`合成データ・ベンチマーク`](#-合成データベンチマーク) — Blenderシーンやアニメーションのプロン… _(12月13日)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — ヘッドレスBlenderの独立した代替・補完ツールとして… _(12月9日)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — 統合MCPサーバーと llms.txt を備え、6つの軽… _(12月9日)_
 - **[Grab3D](https://grab3d.com)** [`3Dモデル`](#-3dモデル) — .blend・GLB・FBX・OBJ・USDZ形式でダウンロードできるCC0の3Dモデル3,0… _(12月8日)_
-- **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`3Dモデル`](#-3dモデル) — 38カテゴリにわたる8,500点以上の無料CC0 GLB形式3Dモデル… _(12月8日)_
 
 <!-- RECENT:END -->
 
@@ -632,6 +632,7 @@
     - [MeshLab](https://www.meshlab.net/)：3D三角形メッシュの処理、クリーンアップ、変換を行うオープンソースシステム。 [![][repo]](https://github.com/cnr-isti-vclab/meshlab) ![][gpl]
     - [CloudCompare](https://www.cloudcompare.org/)：スキャンデータの位置合わせ、検査、デシメーションに対応したオープンソースの3D点群・三角形メッシュ処理スイート。 [![][repo]](https://github.com/CloudCompare/CloudCompare) ![][gpl]
     - [Instant Meshes](https://github.com/wjakob/instant-meshes)：インタラクティブなフィールド整列型の四角形/三角形リメッシュツール。
+    - [foil](https://github.com/codepawl/foil)：折り目にシームを隠し、歪みを抑えながら高密度にアトラスをパックする Rust 製自動 UV 展開ツール（CLI・ライブラリ・WebAssembly 対応、非多様体メッシュ対応）。 ![][mit]
     - [MagicaVoxel](https://ephtracy.github.io/index.html?page=mv_main)：軽快に動作する無料の8ビット・ボクセルアートエディター兼GPUパストレーシングレンダラー。
     - [Goxel](https://github.com/guillaumechereau/goxel)：`.obj`、`.ply`、`.gltf`、MagicaVoxel形式へのエクスポートに対応したオープンソースの3Dボクセルエディター。 ![][gpl]
 - キャラクター・スカルプト・リギング・アニメーション：

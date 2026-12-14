@@ -965,6 +965,8 @@ entries:
     description: Suite de código abierto para el procesamiento de nubes de puntos 3D y mallas triangulares orientada a alineación de escaneos, inspección y decimación.
   instant-meshes:
     description: Herramienta interactiva de remallado en quads y triángulos alineados por campo.
+  foil:
+    description: Desplegado UV automático y empaquetado de atlas en Rust (CLI, biblioteca y WebAssembly) que oculta costuras en pliegues, reduce la distorsión y admite mallas no-manifold.
   magicavoxel:
     description: Editor gratuito y ligero de arte vóxel de 8 bits con renderizador interactivo de path-tracing basado en GPU.
   goxel:

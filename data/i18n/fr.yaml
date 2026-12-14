@@ -957,6 +957,8 @@ entries:
     description: Suite open source de traitement de nuages de points 3D et de maillages triangulaires pour l'alignement, l'inspection et la décimation de scans.
   instant-meshes:
     description: Outil interactif de retopologie automatique (remeshing) en quads ou triangles alignés sur le champ de courbure.
+  foil:
+    description: Dépliage UV automatique et empaquetage d'atlas en Rust (CLI, bibliothèque et WebAssembly) masquant les coutures dans les plis, limitant l'étirement et gérant les maillages non-manifold.
   magicavoxel:
     description: Éditeur gratuit et léger de voxel art 8 bits avec moteur de rendu interactif par path-tracing sur GPU.
   goxel:

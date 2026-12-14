@@ -99,11 +99,11 @@
 
 ### [✨ Недавно добавлено](RECENT.md)
 
+- **[foil](https://github.com/codepawl/foil)** [`3D-инструменты`](#-3d-инструменты) — Автоматическая UV-развёртка и упаковка атласов на Rust (CLI, биб… _(14 дек)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Синтетические данные и бенчмарки`](#-синтетические-данные-и-бенчмарки) — Промпты для сцен и анимаций… _(13 дек)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Лёгкий headless B-rep движок 3D-моделирования на чистом… _(9 дек)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Open-source 3D-стек для агентов с единым MCP-серве… _(9 дек)_
 - **[Grab3D](https://grab3d.com)** [`3D-модели`](#-3d-модели) — 3 000+ 3D-моделей под лицензией CC0 в форматах .blend, GLB, FBX, OBJ… _(8 дек)_
-- **[Mint Free 3D Models](https://mint.gg/free-3d-models)** [`3D-модели`](#-3d-модели) — Библиотека из 8 500+ бесплатных CC0 3D-моделей в формат… _(8 дек)_
 
 <!-- RECENT:END -->
 
@@ -632,6 +632,7 @@
     - [MeshLab](https://www.meshlab.net/) : Open-source система для обработки, очистки и конвертации треугольных 3D-сеток. [![][repo]](https://github.com/cnr-isti-vclab/meshlab) ![][gpl]
     - [CloudCompare](https://www.cloudcompare.org/) : Пакет с открытым исходным кодом для обработки 3D-облаков точек и треугольных сеток: выравнивание сканов, инспекция и децимация. [![][repo]](https://github.com/CloudCompare/CloudCompare) ![][gpl]
     - [Instant Meshes](https://github.com/wjakob/instant-meshes) : Интерактивный инструмент ремешинга с выравниванием квадов и треугольников по векторным полям.
+    - [foil](https://github.com/codepawl/foil) : Автоматическая UV-развёртка и упаковка атласов на Rust (CLI, библиотека и WebAssembly): скрывает швы на сгибах, минимизирует растяжение и работает с некорректными (non-manifold) мешами. ![][mit]
     - [MagicaVoxel](https://ephtracy.github.io/index.html?page=mv_main) : Бесплатный лёгкий 8-битный воксельный редактор и интерактивный GPU path-tracing рендерер.
     - [Goxel](https://github.com/guillaumechereau/goxel) : 3D воксельный редактор с открытым исходным кодом и поддержкой экспорта в `.obj`, `.ply`, `.gltf` и формат MagicaVoxel. ![][gpl]
 - Персонажи, скульптинг, риггинг и анимация:
