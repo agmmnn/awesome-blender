@@ -99,11 +99,11 @@
 
 ### [✨ Недавно добавлено](RECENT.md)
 
+- **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Открытый реестр инженерных руководств по игровым… _(14 дек)_
 - **[foil](https://github.com/codepawl/foil)** [`3D-инструменты`](#-3d-инструменты) — Автоматическая UV-развёртка и упаковка атласов на Rust (CLI, биб… _(14 дек)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Синтетические данные и бенчмарки`](#-синтетические-данные-и-бенчмарки) — Промпты для сцен и анимаций… _(13 дек)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Лёгкий headless B-rep движок 3D-моделирования на чистом… _(9 дек)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Open-source 3D-стек для агентов с единым MCP-серве… _(9 дек)_
-- **[Grab3D](https://grab3d.com)** [`3D-модели`](#-3d-модели) — 3 000+ 3D-моделей под лицензией CC0 в форматах .blend, GLB, FBX, OBJ… _(8 дек)_
 
 <!-- RECENT:END -->
 
@@ -369,6 +369,7 @@
 - [dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender) : Типизированный MCP-аддон для Blender в мульти-DCC экосистеме `dcc-mcp`, позволяющий ИИ-агентам моделировать, редактировать UV-развёртку, делать риггинг, настраивать материалы и рендерить сцены. ![][mit]
 - [Sculta](https://github.com/wrong-nebula/sculta) : Лёгкий headless B-rep движок 3D-моделирования на чистом Rust, CLI и MCP-сервер для ИИ-агентов, созданный как независимая альтернатива или дополнение к headless Blender. ![][gpl]
 - [wrong.systems](https://wrong.systems/) : Open-source 3D-стек для агентов с единым MCP-сервером и `llms.txt` для управления шестью лёгкими движками на Rust/WASM (CAD, лечение мешей/UV, риггинг, трассировка путей, ландшафты, 2D-вектор).
+- [Blueprint Bin](https://blueprintbin.com/) : Открытый реестр инженерных руководств по игровым движкам и компьютерной графике с привязкой к точному исходному коду — доступен через удалённый MCP, CLI и веб для ИИ-агентов. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Наверх</a></sub></p>
 

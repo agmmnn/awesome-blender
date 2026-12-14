@@ -284,3 +284,19 @@ entries:
     cli: true
     headless: true
   added: '2026-12-09'
+- id: blueprint-bin
+  title: Blueprint Bin
+  url: https://blueprintbin.com/
+  description: Open-source registry of game-engine and graphics engineering guides tied to exact upstream code, served via remote MCP, CLI, and web for coding agents.
+  repo: https://github.com/portons/blueprintbin
+  license: mit
+  install: web
+  tags:
+  - game-engine
+  - rendering
+  - mcp-server
+  - llm-agent
+  agent:
+    mcp: true
+    cli: true
+  added: '2026-12-14'

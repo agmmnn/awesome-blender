@@ -649,6 +649,8 @@ entries:
     description: Motor ligero de modelado 3D B-rep headless escrito en Rust puro, CLI y servidor MCP para agentes de IA, concebido como alternativa o complemento independiente al Blender headless.
   wrongsystems:
     description: Stack 3D de código abierto preparado para agentes con un servidor MCP unificado y `llms.txt` para controlar seis motores ligeros en Rust/WASM (CAD, reparación de mallas/UVs, rigging, path tracing, terrenos y vectores 2D).
+  blueprint-bin:
+    description: Registro open-source de guías de ingeniería de motores gráficos y videojuegos vinculadas al código fuente exacto, disponible por MCP remoto, CLI y web para agentes de programación.
   comfyui-blenderai-node:
     description: Popular integración nodal de ComfyUI dentro de Blender para generación de modelos 3D con IA, mejora de texturas y renderizado asistido por IA.
   blenderaistudio:

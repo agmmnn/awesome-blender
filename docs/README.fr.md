@@ -99,11 +99,11 @@
 
 ### [✨ Récemment ajoutés](RECENT.md)
 
+- **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, agents et skills`](#-mcp-agents-et-skills) — Répertoire open-source de guides d'ingénierie… _(14 déc)_
 - **[foil](https://github.com/codepawl/foil)** [`Outils 3D`](#-outils-3d) — Dépliage UV automatique et empaquetage d'atlas en Rust (CLI, biblioth… _(14 déc)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Données synthétiques et benchmarks`](#-données-synthétiques-et-benchmarks) — Associe des prompts de scènes… _(13 déc)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, agents et skills`](#-mcp-agents-et-skills) — Moteur de modélisation 3D B-rep headless léger en pur… _(9 déc)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP, agents et skills`](#-mcp-agents-et-skills) — Pile 3D open-source prête pour les agents, avec… _(9 déc)_
-- **[Grab3D](https://grab3d.com)** [`Modèles 3D`](#-modèles-3d) — Plus de 3 000 modèles 3D CC0 téléchargeables aux formats .blend… _(8 déc)_
 
 <!-- RECENT:END -->
 
@@ -369,6 +369,7 @@
 - [dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender) : Add-on MCP Blender typé au sein de l'écosystème multi-DCC `dcc-mcp`, permettant aux agents IA de modéliser, éditer les UVs, rigger, créer des matériaux et effectuer des rendus. ![][mit]
 - [Sculta](https://github.com/wrong-nebula/sculta) : Moteur de modélisation 3D B-rep headless léger en pur Rust, avec CLI et serveur MCP pour agents IA, conçu comme alternative ou compagnon indépendant à Blender headless. ![][gpl]
 - [wrong.systems](https://wrong.systems/) : Pile 3D open-source prête pour les agents, avec un serveur MCP unifié et `llms.txt` pour piloter six moteurs légers en Rust/WASM (CAO, réparation de maillages/UVs, rigging, path tracing, terrain, vectoriel 2D).
+- [Blueprint Bin](https://blueprintbin.com/) : Répertoire open-source de guides d'ingénierie moteur de jeu et rendu graphique liés au code source exact, accessible via MCP distant, CLI et web pour agents de code. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Haut de page</a></sub></p>
 

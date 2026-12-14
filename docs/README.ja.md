@@ -99,11 +99,11 @@
 
 ### [✨ 新着](RECENT.md)
 
+- **[Blueprint Bin](https://blueprintbin.com/)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — ゲームエンジンやグラフィックス技術の実装ガ… _(12月14日)_
 - **[foil](https://github.com/codepawl/foil)** [`3Dツール`](#-3dツール) — 折り目にシームを隠し、歪みを抑えながら高密度にアトラスをパックする… _(12月14日)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`合成データ・ベンチマーク`](#-合成データベンチマーク) — Blenderシーンやアニメーションのプロン… _(12月13日)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — ヘッドレスBlenderの独立した代替・補完ツールとして… _(12月9日)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — 統合MCPサーバーと llms.txt を備え、6つの軽… _(12月9日)_
-- **[Grab3D](https://grab3d.com)** [`3Dモデル`](#-3dモデル) — .blend・GLB・FBX・OBJ・USDZ形式でダウンロードできるCC0の3Dモデル3,0… _(12月8日)_
 
 <!-- RECENT:END -->
 
@@ -369,6 +369,7 @@
 - [dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender)：AIエージェントによるモデリング・UV編集・リギング・マテリアル構築・シーンレンダリングを可能にする、マルチDCC `dcc-mcp` エコシステム向けの型付きBlender MCPアドオン。 ![][mit]
 - [Sculta](https://github.com/wrong-nebula/sculta)：ヘッドレスBlenderの独立した代替・補完ツールとして開発された、純Rust製の軽量ヘッドレスB-rep 3Dモデリングエンジン、CLI、およびAIエージェント向けMCPサーバー。 ![][gpl]
 - [wrong.systems](https://wrong.systems/)：統合MCPサーバーと `llms.txt` を備え、6つの軽量Rust/WASMエンジン（CAD、メッシュ修復/UV、リギング、パストレーシング、地形、2Dベクター）を駆動するエージェント対応オープンソース3Dスタック。
+- [Blueprint Bin](https://blueprintbin.com/)：ゲームエンジンやグラフィックス技術の実装ガイドを正確なソースコード行と紐づけたオープンソースレジストリ。コーディングエージェント向けにリモート MCP・CLI・Web で提供。 [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 
 <p align="right"><sub><a href="#table">↑ トップへ戻る</a></sub></p>
 

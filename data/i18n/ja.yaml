@@ -661,6 +661,8 @@ entries:
     description: ヘッドレスBlenderの独立した代替・補完ツールとして開発された、純Rust製の軽量ヘッドレスB-rep 3Dモデリングエンジン、CLI、およびAIエージェント向けMCPサーバー。
   wrongsystems:
     description: 統合MCPサーバーと `llms.txt` を備え、6つの軽量Rust/WASMエンジン（CAD、メッシュ修復/UV、リギング、パストレーシング、地形、2Dベクター）を駆動するエージェント対応オープンソース3Dスタック。
+  blueprint-bin:
+    description: ゲームエンジンやグラフィックス技術の実装ガイドを正確なソースコード行と紐づけたオープンソースレジストリ。コーディングエージェント向けにリモート MCP・CLI・Web で提供。
   comfyui-blenderai-node:
     description: AIモデル生成・テクスチャ強化・AI支援レンダリングをBlender内で実行できる人気のノードベースComfyUI統合アドオン。
   blenderaistudio:

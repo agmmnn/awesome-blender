@@ -177,6 +177,21 @@ blendermcp:
     quote: licensed under the GNU General Public License v3.0 or later
     checked: '2026-12-13'
     confidence: high
+blueprint-bin:
+  agent:
+    value:
+      mcp: true
+      cli: true
+    source: https://github.com/portons/blueprintbin/blob/HEAD/README.md
+    quote: The published site is an MCP server. One line connects an agent, with nothing to install and no account
+    checked: '2026-12-14'
+    confidence: high
+  install:
+    value: web
+    source: https://github.com/portons/blueprintbin/blob/HEAD/README.md
+    quote: The published site is an MCP server. One line connects an agent, with nothing to install and no account
+    checked: '2026-12-14'
+    confidence: high
 bpy-dev-blender-mcp:
   agent:
     value:

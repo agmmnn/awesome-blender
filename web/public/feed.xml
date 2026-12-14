@@ -8,6 +8,14 @@
     <language>en</language>
     <lastBuildDate>Mon, 14 Dec 2026 12:00:00 GMT</lastBuildDate>
     <item>
+      <title>Blueprint Bin</title>
+      <link>https://blueprintbin.com/</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#blueprint-bin</guid>
+      <category>AI &amp; MCP / MCP, Agents &amp; Skills</category>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Open-source registry of game-engine and graphics engineering guides tied to exact upstream code, served via remote MCP, CLI, and web for coding agents. — https://blueprintbin.com/</description>
+    </item>
+    <item>
       <title>foil</title>
       <link>https://github.com/codepawl/foil</link>
       <guid isPermaLink="true">https://awesome-blender.vercel.app/#foil</guid>
@@ -398,14 +406,6 @@
       <category>Resources / Mocap/Animation</category>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
       <description>Free game-ready humanoid animation pack distributed in clean FBX and GLB formats. — https://quaternius.com/packs/universalanimationlibrary.html</description>
-    </item>
-    <item>
-      <title>ACCAD Open Motion Project</title>
-      <link>https://accad.osu.edu/research/motion-lab/mocap-system-and-data</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#accad-open-motion-project</guid>
-      <category>Resources / Mocap/Animation</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Open motion capture archive (.bvh / .c3d) from Ohio State University covering locomotion, martial arts, and everyday motions. — https://accad.osu.edu/research/motion-lab/mocap-system-and-data</description>
     </item>
   </channel>
 </rss>

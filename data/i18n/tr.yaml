@@ -652,6 +652,8 @@ entries:
     description: Başsız Blender'a bağımsız bir alternatif veya yardımcı olarak geliştirilen, yapay zekâ ajanları için hafif, saf Rust tabanlı başsız B-rep 3D modelleme motoru, CLI ve MCP sunucusu.
   wrongsystems:
     description: Altı hafif Rust/WASM motorunu (CAD, mesh onarımı/UV'ler, rigging, path tracing, arazi, 2D vektör) yönetmek için birleşik bir MCP sunucusu ve `llms.txt` içeren ajana hazır açık kaynaklı 3D yığını.
+  blueprint-bin:
+    description: Oyun motoru ve grafik mühendisliği tekniklerini birebir kaynak koduna bağlı rehberlerle sunan, kodlama ajanları için uzak MCP, CLI ve web destekli açık kaynak katalog.
   comfyui-blenderai-node:
     description: Yapay zekâ model üretimi, doku iyileştirme ve yapay zekâ destekli render için Blender içinde popüler düğüm tabanlı ComfyUI entegrasyonu.
   blenderaistudio:

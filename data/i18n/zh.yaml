@@ -510,6 +510,8 @@ entries:
     description: 面向 AI 智能体的轻量级纯 Rust 无头 B-rep 3D 建模引擎、CLI 与 MCP 服务器，可作为无头 Blender 的独立替代或互补工具。
   wrongsystems:
     description: 面向 AI 智能体的开源 3D 技术栈，提供统一 MCP 服务器与 `llms.txt`，可驱动六个轻量级 Rust/WASM 引擎（CAD、网格修复/UV、绑定、路径追踪、地形、2D 矢量）。
+  blueprint-bin:
+    description: 面向编程智能体的开源游戏引擎与图形工程指南目录，每篇指南精确关联上游源码，并提供远程 MCP、CLI 与网页访问。
   comfyui-blenderai-node:
     description: Blender 中最受欢迎的节点式 ComfyUI 集成插件，用于 AI 3D 模型生成、纹理增强与 AI 渲染工作流。
   blenderaistudio:

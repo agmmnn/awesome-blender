@@ -1,6 +1,6 @@
 # AI & MCP
 
-> 46 curated entries across 3 categories. Index: https://awesome-blender.vercel.app/llms.txt
+> 47 curated entries across 3 categories. Index: https://awesome-blender.vercel.app/llms.txt
 
 ## MCP, Agents & Skills
 
@@ -21,6 +21,7 @@
 - [dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender): Typed Blender MCP add-on in the multi-DCC `dcc-mcp` ecosystem enabling AI agents to model, edit UVs, rig, build materials, and render scenes. `[MIT]`
 - [Sculta](https://github.com/wrong-nebula/sculta): Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender. `[GPL]`
 - [wrong.systems](https://wrong.systems/): Agent-ready open-source 3D stack with a unified MCP server and `llms.txt` to drive six lightweight Rust/WASM engines (CAD, mesh repair/UVs, rigging, path tracing, terrain, 2D vector).
+- [Blueprint Bin](https://blueprintbin.com/): Open-source registry of game-engine and graphics engineering guides tied to exact upstream code, served via remote MCP, CLI, and web for coding agents. `[MIT]` ([Repository](https://github.com/portons/blueprintbin))
 
 ## Generative 3D & ComfyUI
 

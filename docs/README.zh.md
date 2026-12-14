@@ -99,11 +99,11 @@
 
 ### [✨ 最近新增](RECENT.md)
 
+- **[Blueprint Bin](https://blueprintbin.com/)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向编程智能体的开源游戏引擎与图形工程指南目录，每… _(12月14日)_
 - **[foil](https://github.com/codepawl/foil)** [`3D工具`](#-3d工具) — 基于 Rust 的自动 UV 展开与图集打包工具（支持 CLI、库与 WebAssembly）… _(12月14日)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`合成数据与评测基准`](#-合成数据与评测基准) — Pairs Blender scene and animation prompts… _(12月13日)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向 AI 智能体的轻量级纯 Rust 无头 B-rep 3D 建模引擎、CLI… _(12月9日)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向 AI 智能体的开源 3D 技术栈，提供统一 MCP 服务器… _(12月9日)_
-- **[Grab3D](https://grab3d.com)** [`3D模型`](#-3d模型) — 3,000+ CC0 3D 模型，提供 .blend、GLB、FBX、OBJ 与 USDZ 下载，包含统一… _(12月8日)_
 
 <!-- RECENT:END -->
 
@@ -369,6 +369,7 @@
 - [dcc-mcp-blender](https://github.com/dcc-mcp/dcc-mcp-blender)：隶属多 DCC 生态 `dcc-mcp` 的强类型 Blender MCP 插件，支持 AI 智能体完成建模、UV 编辑、绑定、材质构建和渲染。![][mit]
 - [Sculta](https://github.com/wrong-nebula/sculta)：面向 AI 智能体的轻量级纯 Rust 无头 B-rep 3D 建模引擎、CLI 与 MCP 服务器，可作为无头 Blender 的独立替代或互补工具。![][gpl]
 - [wrong.systems](https://wrong.systems/)：面向 AI 智能体的开源 3D 技术栈，提供统一 MCP 服务器与 `llms.txt`，可驱动六个轻量级 Rust/WASM 引擎（CAD、网格修复/UV、绑定、路径追踪、地形、2D 矢量）。
+- [Blueprint Bin](https://blueprintbin.com/)：面向编程智能体的开源游戏引擎与图形工程指南目录，每篇指南精确关联上游源码，并提供远程 MCP、CLI 与网页访问。[![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
 
