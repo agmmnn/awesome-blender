@@ -376,6 +376,8 @@
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
+- [Render Box](https://github.com/enlightenanimation/render-box) - Apache-2.0 headless MCP & HTTP render server for AI agents with Blender 5.3, FFmpeg, versioned `.rwb` worlds, 3D clay previs, and SHA-256 verification.
+
 ### 🎨 Generative 3D & ComfyUI
 
 - [ComfyUI-BlenderAI-node](https://github.com/AIGODLIKE/ComfyUI-BlenderAI-node) : Popular node-based ComfyUI integration inside Blender for AI model generation, texture enhancement, and AI-assisted rendering. ![][gpl]
