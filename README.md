@@ -373,6 +373,7 @@
 - [Sculta](https://github.com/wrong-nebula/sculta) : Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender. ![][gpl]
 - [wrong.systems](https://wrong.systems/) : Agent-ready open-source 3D stack with a unified MCP server and `llms.txt` to drive six lightweight Rust/WASM engines (CAD, mesh repair/UVs, rigging, path tracing, terrain, 2D vector).
 - [Blueprint Bin](https://blueprintbin.com/) : Open-source registry of game-engine and graphics engineering guides tied to exact upstream code, served via remote MCP, CLI, and web for coding agents. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
+- [BlendProof](https://github.com/longint2/blendproof) : Local Blender CLI and Codex skill that runs scene scripts or opens existing `.blend` projects, measures camera framing, renders multi-angle proofs, and returns a JSON report alongside an offline review page. ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
