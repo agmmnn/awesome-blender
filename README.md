@@ -138,6 +138,7 @@
     - [BY-GEN](https://gumroad.com/l/BY-GEN) : Simplifies creating non-destructive, procedural, and generative modeling styles with modifiers in Blender. [![][repo]](https://github.com/curtisjamesholt/BY-GEN-public)
     - [Modeling Cloth](https://github.com/the3dadvantage/Modeling-Cloth) : Real-time cloth-like mesh deformation directly inside Blender. ![][mit]
     - [JewelCraft](https://github.com/mrachinskiy/jewelcraft) : Jewelry design toolkit with gem placement, weights, and measurement tools. ![][gpl]
+    - [Polyweft](https://github.com/nazeeh111/Polyweft) : Three-way mesh merge tool for prepared Blender edits that detects crossing face pairs introduced by combined geometry. ![][gpl]
 - CAD:
     - [Bonsai (formerly BlenderBIM)](https://extensions.blender.org/add-ons/bonsai/) : Native OpenBIM authoring and IFC management suite for creating architectural and structural data in Blender. [[website]](https://bonsaibim.org) [![][repo]](https://github.com/IfcOpenShell/IfcOpenShell) ![][gpl]
     - [Archipack](https://gumroad.com/l/ZRMyP) 💰 : Parametric ArchViz primitives and real-time on-screen editing tools for walls, roofs, stairs, and windows.
