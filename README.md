@@ -376,6 +376,7 @@
 - [Blueprint Bin](https://blueprintbin.com/) : Open-source registry of game-engine and graphics engineering guides tied to exact upstream code, served via remote MCP, CLI, and web for coding agents. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 - [MifBlender](https://github.com/mifsopo1/MifBlender) : Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back.
 - [Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp) : Local MCP server, CLI, and Python toolkit for inspecting, repairing, and verifying Blender, STL, OBJ, and CAD meshes on copies before export. ![][mit]
+- [BlendProof](https://github.com/longint2/blendproof) : Local Blender CLI and Codex skill that runs scene scripts or opens existing `.blend` projects, measures camera framing, renders multi-angle proofs, and returns a JSON report alongside an offline review page. ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
