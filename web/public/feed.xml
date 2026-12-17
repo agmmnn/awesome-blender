@@ -6,7 +6,15 @@
     <atom:link href="https://awesome-blender.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>Latest curated Blender add-ons, AI &amp; MCP tools, 3D assets, standalone software, tutorials, and community links.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Handcraft</title>
+      <link>https://kevintngo.github.io/handcraft/</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#handcraft</guid>
+      <category>Resources / Mocap/Animation</category>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Open-source library of 60 fps hand and grip animations for both hands with browser 3D preview, rig fitting, and native Blender, glTF, and Unreal Engine files. — https://kevintngo.github.io/handcraft/</description>
+    </item>
     <item>
       <title>TreeGen Studio</title>
       <link>https://samg-coder.github.io/ProcThreeTree/</link>
@@ -398,14 +406,6 @@
       <category>Resources / 3D Models</category>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
       <description>Hundreds of clean CC0 low-poly and game-ready 3D models ready for Blender and game engines. — https://kenney.nl/assets/category:3D</description>
-    </item>
-    <item>
-      <title>Fab (Quixel Megascans)</title>
-      <link>https://www.fab.com/</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#fab-quixel-megascans</guid>
-      <category>Resources / 3D Models</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Epic Games&#x27; unified 3D marketplace featuring the entire permanently free Quixel Megascans library alongside free and commercial assets for Blender and other DCC tools. — https://www.fab.com/</description>
     </item>
   </channel>
 </rss>

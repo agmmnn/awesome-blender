@@ -99,13 +99,13 @@
 
 ### [✨ Недавно добавлено](RECENT.md)
 
+- **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Анимация`](#%ef%b8%8f-mocapанимация) — Открытая библиотека анимаций кистей и хватов (60 fps) для о… _(17 дек)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Генераторы/конструкторы`](#-генераторыконструкторы) — Открытый браузерный (WebGL2) и офлайн-генерат… _(14 дек)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Открытый реестр инженерных руководств по игровым… _(14 дек)_
 - **[foil](https://github.com/codepawl/foil)** [`3D-инструменты`](#-3d-инструменты) — Автоматическая UV-развёртка и упаковка атласов на Rust (CLI, биб… _(14 дек)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Синтетические данные и бенчмарки`](#-синтетические-данные-и-бенчмарки) — Промпты для сцен и анимаций… _(13 дек)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Лёгкий headless B-rep движок 3D-моделирования на чистом… _(9 дек)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Open-source 3D-стек для агентов с единым MCP-серве… _(9 дек)_
-- **[Grab3D](https://grab3d.com)** [`3D-модели`](#-3d-модели) — 3 000+ 3D-моделей под лицензией CC0 в форматах .blend, GLB, FBX, OBJ… _(8 дек)_
 
 <!-- RECENT:END -->
 
@@ -477,6 +477,7 @@
 - Бесплатные библиотеки Mocap и анимаций:
     - [Mixamo](https://www.mixamo.com/) : Бесплатный авто-риггинг и тысячи анимаций персонажей для игр, кино и работы в Blender.
     - [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html) : Бесплатный game-ready набор анимаций гуманоидов в чистых форматах `FBX` и `GLB`. ![][zero]
+    - [Handcraft](https://kevintngo.github.io/handcraft/) : Открытая библиотека анимаций кистей и хватов (60 fps) для обеих рук с 3D-просмотром и подгонкой рига в браузере, а также нативными файлами для Blender, glTF и Unreal Engine. [![][repo]](https://github.com/kevintngo/handcraft) ![][mit]
     - [CMU Motion Capture Database](https://sites.google.com/a/cgspeed.com/cgspeed/motion-capture) : 2 500+ бесплатных мокап-анимаций человека в формате `.bvh` от Университета Карнеги — Меллона.
     - [ACCAD Open Motion Project](https://accad.osu.edu/research/motion-lab/mocap-system-and-data) : Открытый архив захвата движений (`.bvh` / `.c3d`) от Университета штата Огайо, включающий локомоцию, боевые искусства и повседневные движения.
     - [Bandai Namco Research Motiondataset](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset) : Крупный датасет стилизованного захвата движений человека от Bandai Namco Research для личного и академического использования.

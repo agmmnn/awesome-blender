@@ -99,13 +99,13 @@
 
 ### [✨ Son Eklenenler](RECENT.md)
 
+- **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Animasyon`](#%ef%b8%8f-mocapanimasyon) — Her iki el için 60 fps el ve kavrama animasyonları sunan a… _(17 Ara)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Oluşturucu/Üretici`](#-oluşturucuüretici) — 1.360+ hazır şablon, özel shader grafiği, LOD… _(14 Ara)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Oyun motoru ve grafik mühendisliği… _(14 Ara)_
 - **[foil](https://github.com/codepawl/foil)** [`3D Araçlar`](#-3d-araçlar) — Kıvrımlara dikiş gizleyen, esnemeyi düşük tutan ve non-manifold… _(14 Ara)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Sentetik Veri ve Benchmarklar`](#-sentetik-veri-ve-benchmarklar) — Blender sahne ve animasyon… _(13 Ara)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Başsız Blender'a bağımsız bir alternatif veya… _(9 Ara)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Altı hafif Rust/WASM motorunu (CAD, mesh onar… _(9 Ara)_
-- **[Grab3D](https://grab3d.com)** [`3D Modeller`](#-3d-modeller) — Tek bir stil ve ölçeği paylaşan temalı kitler ile 90 rig'li… _(8 Ara)_
 
 <!-- RECENT:END -->
 
@@ -477,6 +477,7 @@
 - Ücretsiz Mocap ve Animasyon Kütüphaneleri:
     - [Mixamo](https://www.mixamo.com/) : Oyunlar, filmler ve Blender iş akışları için ücretsiz otomatik rigging ve indirilebilir binlerce karakter animasyonu.
     - [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html) : Temiz `FBX` ve `GLB` formatlarında sunulan, oyun uyumlu ücretsiz insansı (humanoid) animasyon paketi. ![][zero]
+    - [Handcraft](https://kevintngo.github.io/handcraft/) : Her iki el için 60 fps el ve kavrama animasyonları sunan açık kaynaklı kütüphane; tarayıcıda 3D önizleme, rig uyarlaması ve doğal Blender, glTF ile Unreal Engine dosyaları içerir. [![][repo]](https://github.com/kevintngo/handcraft) ![][mit]
     - [CMU Motion Capture Database](https://sites.google.com/a/cgspeed.com/cgspeed/motion-capture) : Carnegie Mellon Üniversitesi'nden `.bvh` formatında 2.500'den fazla ücretsiz insan hareket yakalama (mocap) animasyonu.
     - [ACCAD Open Motion Project](https://accad.osu.edu/research/motion-lab/mocap-system-and-data) : Ohio State Üniversitesi'nden yürüme/koşma, dövüş sanatları ve günlük hareketleri kapsayan açık hareket yakalama arşivi (`.bvh` / `.c3d`).
     - [Bandai Namco Research Motiondataset](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset) : Bandai Namco Research tarafından kişisel ve akademik kullanım için yayınlanan büyük stilize insan hareket yakalama veri seti.

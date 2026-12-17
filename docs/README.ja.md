@@ -99,13 +99,13 @@
 
 ### [✨ 新着](RECENT.md)
 
+- **[Handcraft](https://kevintngo.github.io/handcraft/)** [`モーションキャプチャ/アニメーション`](#%ef%b8%8f-モーションキャプチャアニメーション) — 左右両手対応のオープンソース 60 fps… _(12月17日)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`ジェネレーター/ビルダー`](#-ジェネレータービルダー) — 1,360 種以上のプリセット、カスタムシェーダ… _(12月14日)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — ゲームエンジンやグラフィックス技術の実装ガ… _(12月14日)_
 - **[foil](https://github.com/codepawl/foil)** [`3Dツール`](#-3dツール) — 折り目にシームを隠し、歪みを抑えながら高密度にアトラスをパックする… _(12月14日)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`合成データ・ベンチマーク`](#-合成データベンチマーク) — Blenderシーンやアニメーションのプロン… _(12月13日)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — ヘッドレスBlenderの独立した代替・補完ツールとして… _(12月9日)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — 統合MCPサーバーと llms.txt を備え、6つの軽… _(12月9日)_
-- **[Grab3D](https://grab3d.com)** [`3Dモデル`](#-3dモデル) — .blend・GLB・FBX・OBJ・USDZ形式でダウンロードできるCC0の3Dモデル3,0… _(12月8日)_
 
 <!-- RECENT:END -->
 
@@ -477,6 +477,7 @@
 - 無料モーションキャプチャ・アニメーションライブラリ：
     - [Mixamo](https://www.mixamo.com/)：ゲーム、映像、Blenderワークフロー向けの無料自動リギングおよび数千点のダウンロード可能なキャラクターアニメーション。
     - [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html)：クリーンな`FBX`および`GLB`形式で配布されている、ゲーム向けの無料ヒューマノイドアニメーションパック。 ![][zero]
+    - [Handcraft](https://kevintngo.github.io/handcraft/)：左右両手対応のオープンソース 60 fps 手・グリップアニメーションライブラリ。ブラウザでの 3D プレビューやリグ調整に加え、ネイティブの Blender・glTF・Unreal Engine ファイルを提供。 [![][repo]](https://github.com/kevintngo/handcraft) ![][mit]
     - [CMU Motion Capture Database](https://sites.google.com/a/cgspeed.com/cgspeed/motion-capture)：Carnegie Mellon Universityによる`.bvh`形式の無料人体モーションキャプチャアニメーション2,500点以上。
     - [ACCAD Open Motion Project](https://accad.osu.edu/research/motion-lab/mocap-system-and-data)：Ohio State Universityによる移動・武道・日常動作などを網羅したオープンモーションキャプチャアーカイブ（`.bvh` / `.c3d`）。
     - [Bandai Namco Research Motiondataset](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset)：Bandai Namco Researchが個人・学術利用向けに公開した大規模なスタイライズド人体モーションキャプチャデータセット。

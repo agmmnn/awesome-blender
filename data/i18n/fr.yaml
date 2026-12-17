@@ -771,6 +771,8 @@ entries:
     description: Auto-rigging gratuit et milliers d'animations de personnages téléchargeables pour le jeu vidéo, le cinéma et les workflows Blender.
   quaternius-universal-animation-library:
     description: Pack gratuit d'animations humanoïdes game-ready distribué aux formats propres `FBX` et `GLB`.
+  handcraft:
+    description: Bibliothèque open-source d'animations de mains et de prises à 60 ips pour les deux mains, avec aperçu 3D et ajustement de rig dans le navigateur, ainsi que fichiers natifs Blender, glTF et Unreal Engine.
   cmu-motion-capture-database:
     description: Plus de 2 500 animations de capture de mouvement humain gratuites au format `.bvh` de l'Université Carnegie-Mellon.
   accad-open-motion-project:

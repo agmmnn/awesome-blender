@@ -23,6 +23,17 @@ entries:
     - animation
     - game-assets
     added: '2026-11-18'
+  - id: handcraft
+    title: Handcraft
+    url: https://kevintngo.github.io/handcraft/
+    description: Open-source library of 60 fps hand and grip animations for both hands with browser 3D preview, rig fitting, and native Blender, glTF, and Unreal Engine files.
+    repo: https://github.com/kevintngo/handcraft
+    license: mit
+    tags:
+    - animation
+    - rigging
+    - game-assets
+    added: '2026-12-17'
   - id: cmu-motion-capture-database
     title: CMU Motion Capture Database
     url: https://sites.google.com/a/cgspeed.com/cgspeed/motion-capture

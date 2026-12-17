@@ -782,6 +782,8 @@ entries:
     description: Oyunlar, filmler ve Blender iş akışları için ücretsiz otomatik rigging ve indirilebilir binlerce karakter animasyonu.
   quaternius-universal-animation-library:
     description: Temiz `FBX` ve `GLB` formatlarında sunulan, oyun uyumlu ücretsiz insansı (humanoid) animasyon paketi.
+  handcraft:
+    description: Her iki el için 60 fps el ve kavrama animasyonları sunan açık kaynaklı kütüphane; tarayıcıda 3D önizleme, rig uyarlaması ve doğal Blender, glTF ile Unreal Engine dosyaları içerir.
   cmu-motion-capture-database:
     description: Carnegie Mellon Üniversitesi'nden `.bvh` formatında 2.500'den fazla ücretsiz insan hareket yakalama (mocap) animasyonu.
   accad-open-motion-project:

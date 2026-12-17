@@ -99,13 +99,13 @@
 
 ### [✨ Recently Added](docs/RECENT.md)
 
+- **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Animation`](#%ef%b8%8f-mocapanimation) — Open-source library of 60 fps hand and grip animations for… _(Dec 17)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Generator/Builder`](#-generatorbuilder) — Open-source WebGL2 and offline procedural tree… _(Dec 14)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Open-source registry of game-engine and graphics… _(Dec 14)_
 - **[foil](https://github.com/codepawl/foil)** [`3D Tools`](#-3d-tools) — Automatic UV unwrapping and atlas packing in Rust (CLI, library, and… _(Dec 14)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Synthetic Data & Benchmarks`](#-synthetic-data--benchmarks) — Pairs Blender scene and animation… _(Dec 13)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Lightweight pure-Rust headless B-rep 3D modeling engine… _(Dec 9)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Agent-ready open-source 3D stack with a unified… _(Dec 9)_
-- **[Grab3D](https://grab3d.com)** [`3D Models`](#-3d-models) — 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads… _(Dec 8)_
 
 <!-- RECENT:END -->
 
@@ -477,6 +477,7 @@
 - Free Mocap & Animation Libraries:
     - [Mixamo](https://www.mixamo.com/) : Free auto-rigging and thousands of downloadable character animations for games, film, and Blender workflows.
     - [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html) : Free game-ready humanoid animation pack distributed in clean `FBX` and `GLB` formats. ![][zero]
+    - [Handcraft](https://kevintngo.github.io/handcraft/) : Open-source library of 60 fps hand and grip animations for both hands with browser 3D preview, rig fitting, and native Blender, glTF, and Unreal Engine files. [![][repo]](https://github.com/kevintngo/handcraft) ![][mit]
     - [CMU Motion Capture Database](https://sites.google.com/a/cgspeed.com/cgspeed/motion-capture) : 2,500+ free human motion capture animations in `.bvh` format from Carnegie Mellon University.
     - [ACCAD Open Motion Project](https://accad.osu.edu/research/motion-lab/mocap-system-and-data) : Open motion capture archive (`.bvh` / `.c3d`) from Ohio State University covering locomotion, martial arts, and everyday motions.
     - [Bandai Namco Research Motiondataset](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset) : Large stylized human motion-capture dataset released by Bandai Namco Research for personal and academic use.

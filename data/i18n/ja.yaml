@@ -791,6 +791,8 @@ entries:
     description: ゲーム、映像、Blenderワークフロー向けの無料自動リギングおよび数千点のダウンロード可能なキャラクターアニメーション。
   quaternius-universal-animation-library:
     description: クリーンな`FBX`および`GLB`形式で配布されている、ゲーム向けの無料ヒューマノイドアニメーションパック。
+  handcraft:
+    description: 左右両手対応のオープンソース 60 fps 手・グリップアニメーションライブラリ。ブラウザでの 3D プレビューやリグ調整に加え、ネイティブの Blender・glTF・Unreal Engine ファイルを提供。
   cmu-motion-capture-database:
     description: Carnegie Mellon Universityによる`.bvh`形式の無料人体モーションキャプチャアニメーション2,500点以上。
   accad-open-motion-project:

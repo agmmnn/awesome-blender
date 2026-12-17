@@ -784,6 +784,8 @@ entries:
     description: Бесплатный авто-риггинг и тысячи анимаций персонажей для игр, кино и работы в Blender.
   quaternius-universal-animation-library:
     description: Бесплатный game-ready набор анимаций гуманоидов в чистых форматах `FBX` и `GLB`.
+  handcraft:
+    description: Открытая библиотека анимаций кистей и хватов (60 fps) для обеих рук с 3D-просмотром и подгонкой рига в браузере, а также нативными файлами для Blender, glTF и Unreal Engine.
   cmu-motion-capture-database:
     description: 2 500+ бесплатных мокап-анимаций человека в формате `.bvh` от Университета Карнеги — Меллона.
   accad-open-motion-project:

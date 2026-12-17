@@ -643,6 +643,8 @@ entries:
     description: 免费自动骨骼绑定与数千套可下载角色动画库，适用于游戏、影视与 Blender 工作流。
   quaternius-universal-animation-library:
     description: 提供干净的 `FBX` 与 `GLB` 格式免费游戏级人形角色动画包。
+  handcraft:
+    description: 开源的 60 fps 双手与抓握动画库，支持浏览器 3D 预览、骨架适配，并提供原生 Blender、glTF 与 Unreal Engine 文件。
   cmu-motion-capture-database:
     description: 卡内基梅隆大学 2,500+ 组免费人类 `.bvh` 动作捕捉数据。
   accad-open-motion-project:

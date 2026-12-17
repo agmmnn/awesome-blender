@@ -1,6 +1,6 @@
 # Awesome Blender — Full Catalog
 
-> Complete plain-Markdown index of 604 curated Blender add-ons, AI & MCP workflows, 3D assets, standalone tools, tutorials, and community links (572 free, 32 paid, 211 GitHub repos, 54 Blender Extensions). Index: https://awesome-blender.vercel.app/llms.txt
+> Complete plain-Markdown index of 605 curated Blender add-ons, AI & MCP workflows, 3D assets, standalone tools, tutorials, and community links (573 free, 32 paid, 212 GitHub repos, 54 Blender Extensions). Index: https://awesome-blender.vercel.app/llms.txt
 ## Add-ons
 
 - [Blender Extensions Platform](https://extensions.blender.org/)
@@ -397,6 +397,7 @@
 
 - [Mixamo](https://www.mixamo.com/): Free auto-rigging and thousands of downloadable character animations for games, film, and Blender workflows.
 - [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html): Free game-ready humanoid animation pack distributed in clean `FBX` and `GLB` formats. `[ZERO]`
+- [Handcraft](https://kevintngo.github.io/handcraft/): Open-source library of 60 fps hand and grip animations for both hands with browser 3D preview, rig fitting, and native Blender, glTF, and Unreal Engine files. `[MIT]` ([Repository](https://github.com/kevintngo/handcraft))
 - [CMU Motion Capture Database](https://sites.google.com/a/cgspeed.com/cgspeed/motion-capture): 2,500+ free human motion capture animations in `.bvh` format from Carnegie Mellon University.
 - [ACCAD Open Motion Project](https://accad.osu.edu/research/motion-lab/mocap-system-and-data): Open motion capture archive (`.bvh` / `.c3d`) from Ohio State University covering locomotion, martial arts, and everyday motions.
 - [Bandai Namco Research Motiondataset](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset): Large stylized human motion-capture dataset released by Bandai Namco Research for personal and academic use. `[open-source]`

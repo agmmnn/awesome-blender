@@ -1,6 +1,6 @@
 # Resources
 
-> 134 curated entries across 8 categories. Index: https://awesome-blender.vercel.app/llms.txt
+> 135 curated entries across 8 categories. Index: https://awesome-blender.vercel.app/llms.txt
 
 ## 3D Models
 
@@ -72,6 +72,7 @@
 
 - [Mixamo](https://www.mixamo.com/): Free auto-rigging and thousands of downloadable character animations for games, film, and Blender workflows.
 - [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html): Free game-ready humanoid animation pack distributed in clean `FBX` and `GLB` formats. `[ZERO]`
+- [Handcraft](https://kevintngo.github.io/handcraft/): Open-source library of 60 fps hand and grip animations for both hands with browser 3D preview, rig fitting, and native Blender, glTF, and Unreal Engine files. `[MIT]` ([Repository](https://github.com/kevintngo/handcraft))
 - [CMU Motion Capture Database](https://sites.google.com/a/cgspeed.com/cgspeed/motion-capture): 2,500+ free human motion capture animations in `.bvh` format from Carnegie Mellon University.
 - [ACCAD Open Motion Project](https://accad.osu.edu/research/motion-lab/mocap-system-and-data): Open motion capture archive (`.bvh` / `.c3d`) from Ohio State University covering locomotion, martial arts, and everyday motions.
 - [Bandai Namco Research Motiondataset](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset): Large stylized human motion-capture dataset released by Bandai Namco Research for personal and academic use. `[open-source]`

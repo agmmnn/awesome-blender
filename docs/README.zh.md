@@ -99,13 +99,13 @@
 
 ### [✨ 最近新增](RECENT.md)
 
+- **[Handcraft](https://kevintngo.github.io/handcraft/)** [`动作捕捉/动画`](#%ef%b8%8f-动作捕捉动画) — 开源的 60 fps 双手与抓握动画库，支持浏览器 3D 预览、骨架适… _(12月17日)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`生成器/构建器`](#-生成器构建器) — 开源的 WebGL2 / 离线程序化树木、植物与岩石生成器，内… _(12月14日)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向编程智能体的开源游戏引擎与图形工程指南目录，每… _(12月14日)_
 - **[foil](https://github.com/codepawl/foil)** [`3D工具`](#-3d工具) — 基于 Rust 的自动 UV 展开与图集打包工具（支持 CLI、库与 WebAssembly）… _(12月14日)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`合成数据与评测基准`](#-合成数据与评测基准) — Pairs Blender scene and animation prompts… _(12月13日)_
 - **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向 AI 智能体的轻量级纯 Rust 无头 B-rep 3D 建模引擎、CLI… _(12月9日)_
 - **[wrong.systems](https://wrong.systems/)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向 AI 智能体的开源 3D 技术栈，提供统一 MCP 服务器… _(12月9日)_
-- **[Grab3D](https://grab3d.com)** [`3D模型`](#-3d模型) — 3,000+ CC0 3D 模型，提供 .blend、GLB、FBX、OBJ 与 USDZ 下载，包含统一… _(12月8日)_
 
 <!-- RECENT:END -->
 
@@ -477,6 +477,7 @@
 - 免费动作捕捉与动画库：
     - [Mixamo](https://www.mixamo.com/)：免费自动骨骼绑定与数千套可下载角色动画库，适用于游戏、影视与 Blender 工作流。
     - [Quaternius Universal Animation Library](https://quaternius.com/packs/universalanimationlibrary.html)：提供干净的 `FBX` 与 `GLB` 格式免费游戏级人形角色动画包。![][zero]
+    - [Handcraft](https://kevintngo.github.io/handcraft/)：开源的 60 fps 双手与抓握动画库，支持浏览器 3D 预览、骨架适配，并提供原生 Blender、glTF 与 Unreal Engine 文件。[![][repo]](https://github.com/kevintngo/handcraft) ![][mit]
     - [CMU Motion Capture Database](https://sites.google.com/a/cgspeed.com/cgspeed/motion-capture)：卡内基梅隆大学 2,500+ 组免费人类 `.bvh` 动作捕捉数据。
     - [ACCAD Open Motion Project](https://accad.osu.edu/research/motion-lab/mocap-system-and-data)：俄亥俄州立大学开放动作捕捉档案馆（`.bvh` / `.c3d`），涵盖行走、武术和日常动作。
     - [Bandai Namco Research Motiondataset](https://github.com/BandaiNamcoResearchInc/Bandai-Namco-Research-Motiondataset)：万代南梦宫研发部门发布的大型风格化人体动作捕捉数据集，供研究与个人使用。
