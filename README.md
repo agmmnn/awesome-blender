@@ -633,6 +633,7 @@
     - [Blockbench](https://blockbench.net/) : Open-source low-poly and pixel-textured 3D model editor with native glTF/OBJ workflows for Blender and game engines. [![][repo]](https://github.com/JannisX11/blockbench) ![][gpl]
     - [TrenchBroom](https://trenchbroom.github.io/) : Open-source brush-based 3D level editor widely used for fast architectural blockouts and indie game environments exported to Blender. [![][repo]](https://github.com/TrenchBroom/TrenchBroom) ![][gpl]
     - [Sweet Home 3D](https://www.sweethome3d.com/) : Free interior design application for drawing floor plans, arranging furniture, and exporting 3D room layouts. [![][repo]](https://sourceforge.net/projects/sweethome3d/files/)
+    - [TrueDraft CAD](https://www.truedraftcad.com/) : Open-source browser-based 2D/3D architectural floor plan CAD studio with `.OBJ`/`.MTL`, watertight `.STL`, and `.DXF` export workflows for Blender. [![][repo]](https://github.com/truedraftcad/truedraft-cad) ![][gpl]
 - Mesh Processing, Retopology & Voxels:
     - [MeshLab](https://www.meshlab.net/) : Open-source system for processing, cleaning, and converting 3D triangular meshes. [![][repo]](https://github.com/cnr-isti-vclab/meshlab) ![][gpl]
     - [CloudCompare](https://www.cloudcompare.org/) : Open-source 3D point-cloud and triangular mesh processing suite for scan alignment, inspection, and decimation. [![][repo]](https://github.com/CloudCompare/CloudCompare) ![][gpl]
