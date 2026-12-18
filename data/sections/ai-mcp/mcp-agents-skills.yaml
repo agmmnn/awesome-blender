@@ -300,3 +300,8 @@ entries:
     mcp: true
     cli: true
   added: '2026-12-14'
+- id: blender-gemini-chat-mcp
+  title: Web Chat Blender MCP
+  url: https://github.com/primesoul-web/blender-gemini-chat-mcp
+  description: Connects Gemini Web, Claude, ChatGPT, and local MCP clients directly to Blender 3.3–5.3 with 114 built-in tools over OAuth 2.1 + PKCE, without requiring external API keys.
+  license: gpl
