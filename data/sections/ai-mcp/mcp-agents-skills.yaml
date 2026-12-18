@@ -300,3 +300,21 @@ entries:
     mcp: true
     cli: true
   added: '2026-12-14'
+- id: sunfield
+  title: Sunfield
+  url: https://sunfield.dev/
+  description: Hosted headless Blender 5.2.5 LTS GPU sandboxes, Cycles OptiX rendering, and 18-tool Streamable HTTP Remote MCP + Python SDK for autonomous 3D agents and batch pipelines (zero-egress isolation, BVHTree inspection, multi-engine FBX/USDZ/GLB export, $1.00 free starter credit).
+  repo: https://github.com/Strange-Metal/sunfield-sdk
+  license: mit
+  paid: true
+  install: web
+  blender:
+    min: '5.2'
+  tags:
+  - rendering
+  - mcp-server
+  - llm-agent
+  agent:
+    mcp: true
+    python_api: true
+    headless: true
