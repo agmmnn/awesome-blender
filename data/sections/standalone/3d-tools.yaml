@@ -157,6 +157,12 @@ entries:
     - animation
     - physics
     added: '2020-08-12'
+  - id: clayvoyant
+    title: Clayvoyant
+    url: https://xibbax.github.io/clayvoyant/
+    description: Open-source Python and Blender 4.2+ CLI that sculpts signed-distance clay characters and films voiced stop-motion from YAML scripts.
+    repo: https://github.com/xIBBAx/clayvoyant
+    license: mit
   - id: vroid-studio
     title: VRoid Studio
     url: https://vroid.com/en/studio
