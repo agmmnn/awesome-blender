@@ -26,6 +26,81 @@ export function formatCompactStars(stars: number): string {
     return String(stars);
 }
 
+function escapeRegExp(value: string) {
+    return value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+export function highlightMatches(text: string, query: string): React.ReactNode {
+    const terms = Array.from(
+        new Set(
+            query
+                .trim()
+                .split(/\s+/)
+                .map((term) => term.trim())
+                .filter(Boolean)
+        )
+    ).sort((a, b) => b.length - a.length);
+    if (terms.length === 0) return text;
+    const pattern = new RegExp(`(${terms.map(escapeRegExp).join("|")})`, "gi");
+    return text.split(pattern).map((part, index) =>
+        index % 2 === 1 ? (
+            <mark key={index} className="search-hit">
+                {part}
+            </mark>
+        ) : (
+            <React.Fragment key={index}>{part}</React.Fragment>
+        )
+    );
+}
+
+function flyBookmarkToSaved(button: HTMLButtonElement) {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const target = document.getElementById("saved-counter");
+    if (!target || typeof button.animate !== "function") return;
+    const from = button.getBoundingClientRect();
+    const to = target.getBoundingClientRect();
+    const dx = to.left + to.width / 2 - (from.left + from.width / 2);
+    const dy = to.top + to.height / 2 - (from.top + from.height / 2);
+    const ghost = document.createElement("span");
+    ghost.className = "bookmark-flight";
+    ghost.setAttribute("aria-hidden", "true");
+    ghost.style.left = `${from.left + from.width / 2 - 9}px`;
+    ghost.style.top = `${from.top + from.height / 2 - 9}px`;
+    const svg = button.querySelector("svg");
+    if (svg) {
+        ghost.appendChild(svg.cloneNode(true));
+    } else {
+        ghost.textContent = "★";
+    }
+    document.body.appendChild(ghost);
+    const cleanup = () => ghost.remove();
+    try {
+        const animation = ghost.animate(
+            [
+                { opacity: 1, transform: "translate(0, 0) scale(1) rotate(0deg)" },
+                {
+                    opacity: 1,
+                    transform: `translate(${dx * 0.38}px, ${dy * 0.24 - 42}px) scale(1.22) rotate(-14deg)`,
+                    offset: 0.38,
+                },
+                {
+                    opacity: 0.12,
+                    transform: `translate(${dx}px, ${dy}px) scale(0.28) rotate(18deg)`,
+                },
+            ],
+            {
+                duration: 540,
+                easing: "cubic-bezier(0.32, 0.72, 0, 1)",
+                fill: "forwards",
+            }
+        );
+        animation.finished.catch(() => {}).finally(cleanup);
+    } catch {
+        cleanup();
+    }
+    window.setTimeout(cleanup, 900);
+}
+
 export interface UpdatedDateInfo {
     shortLabel: string;
     monthYear: string;
@@ -87,6 +162,7 @@ interface DirectoryCardProps {
     lang: Locale;
     localeBundle: LocaleBundle | null;
     isStarred: boolean;
+    highlightQuery?: string;
     activeCategory?: string;
     onToggleStar: (id: string) => void;
     onOpenDetail: (item: DirectoryItem) => void;
@@ -102,6 +178,7 @@ export const DirectoryCard = React.memo(function DirectoryCard({
     lang,
     localeBundle,
     isStarred,
+    highlightQuery = "",
     activeCategory,
     onToggleStar,
     onOpenDetail,
@@ -136,7 +213,6 @@ export const DirectoryCard = React.memo(function DirectoryCard({
             l.url.includes("extensions.blender.org")
         )?.url ??
         (item.url?.includes("extensions.blender.org") ? item.url : null);
-    const mediaLabel = item.mediaType ? copy.mediaLabels[item.mediaType] : null;
     const showAvatar = Boolean(item.avatarUrl) && !avatarError;
     const showPreview = Boolean(item.previewImageUrl) && !previewError;
     const updatedInfo = formatUpdatedInfo(item.githubPushedAt, lang);
@@ -156,11 +232,36 @@ export const DirectoryCard = React.memo(function DirectoryCard({
         }
     };
 
+    const handleBookmarkClick = (event: React.MouseEvent<HTMLButtonElement>) => {
+        const wasSaved = isStarred;
+        onToggleStar(item.id);
+        if (!wasSaved) flyBookmarkToSaved(event.currentTarget);
+    };
+
+    const handleTilt = (event: React.PointerEvent<HTMLElement>) => {
+        if (event.pointerType === "touch") return;
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        const element = event.currentTarget;
+        const rect = element.getBoundingClientRect();
+        const x = (event.clientX - rect.left) / rect.width - 0.5;
+        const y = (event.clientY - rect.top) / rect.height - 0.5;
+        element.style.setProperty("--tilt-x", `${(-y * 4.2).toFixed(2)}deg`);
+        element.style.setProperty("--tilt-y", `${(x * 4.8).toFixed(2)}deg`);
+        element.style.setProperty("--tilt-glare-x", `${(x * 100 + 50).toFixed(0)}%`);
+        element.style.setProperty("--tilt-glare-y", `${(y * 100 + 50).toFixed(0)}%`);
+    };
+
+    const resetTilt = (event: React.PointerEvent<HTMLElement>) => {
+        const element = event.currentTarget;
+        element.style.setProperty("--tilt-x", "0deg");
+        element.style.setProperty("--tilt-y", "0deg");
+    };
+
     const facts: React.ReactNode[] = [
         <span
             key="price"
             className={cn(
-                "font-semibold",
+                "meta-fact-price font-medium",
                 item.isPaid ? "meta-price-paid" : "meta-price-free"
             )}
             title={item.isPaid ? copy.paidTooltip : copy.freeTooltip}
@@ -168,26 +269,6 @@ export const DirectoryCard = React.memo(function DirectoryCard({
             {item.isPaid ? copy.paidBadge : copy.freeBadge}
         </span>,
     ];
-
-    if (item.isNew) {
-        facts.push(
-            <span
-                key="new"
-                className="meta-new font-semibold"
-                title={addedLabel ? copy.addedOn(addedLabel) : undefined}
-            >
-                {landing.newTag}
-            </span>
-        );
-    }
-
-    if (mediaLabel) {
-        facts.push(
-            <span key="media" className="text-muted-foreground">
-                {mediaLabel}
-            </span>
-        );
-    }
 
     item.licenses.forEach((lic) => {
         const info = copy.licenseShort[lic];
@@ -211,10 +292,10 @@ export const DirectoryCard = React.memo(function DirectoryCard({
                 onClick={stopCardOpen}
                 onKeyDown={stopCardOpen}
                 title={copy.githubStarsTooltip(item.githubStars, updatedInfo)}
-                className="inline-flex items-center gap-1 transition-colors hover:text-foreground"
+                className="meta-stars inline-flex shrink-0 items-center gap-1 transition-colors hover:text-foreground"
             >
                 <Star
-                    className="size-3 fill-[#e0a13c] text-[#e0a13c]"
+                    className="size-2.5 fill-current"
                     aria-hidden="true"
                 />
                 <span className="tabular-nums">
@@ -233,8 +314,8 @@ export const DirectoryCard = React.memo(function DirectoryCard({
                     updatedInfo.relativeLabel
                 )}
                 className={cn(
-                    "meta-updated",
-                    updatedInfo.isStale && "opacity-55"
+                    "meta-updated truncate",
+                    updatedInfo.isStale && "opacity-60"
                 )}
             >
                 {landing.updatedLabel(updatedInfo.shortLabel)}
@@ -248,9 +329,19 @@ export const DirectoryCard = React.memo(function DirectoryCard({
             tabIndex={0}
             onClick={() => onOpenDetail(item)}
             onKeyDown={openFromKeyboard}
+            onPointerMove={handleTilt}
+            onPointerLeave={resetTilt}
             aria-label={`${title} — ${fullCategoryLabel}`}
-            className="resource-card group flex cursor-pointer flex-col self-start p-4 text-left text-card-foreground"
+            className="resource-card group relative flex cursor-pointer flex-col self-start p-4 text-left text-card-foreground"
         >
+            {item.isNew && (
+                <span
+                    className="new-corner-badge"
+                    title={addedLabel ? copy.addedOn(addedLabel) : landing.newTag}
+                >
+                    {landing.newTag}
+                </span>
+            )}
             <div className="flex items-start gap-3">
                 {showAvatar ? (
                     <img
@@ -261,7 +352,12 @@ export const DirectoryCard = React.memo(function DirectoryCard({
                         loading="lazy"
                         decoding="async"
                         onError={() => setAvatarError(true)}
-                        className="resource-logo size-12 shrink-0 rounded-[10px] object-contain"
+                        className={cn(
+                            "resource-logo size-12 shrink-0 object-contain",
+                            item.avatarUrl?.startsWith("https://github.com/")
+                                ? "rounded-[9px]"
+                                : "rounded-none"
+                        )}
                     />
                 ) : (
                     <span
@@ -296,7 +392,7 @@ export const DirectoryCard = React.memo(function DirectoryCard({
                     )}
 
                     <h3 className="mt-0.5 line-clamp-2 text-[16px] font-semibold leading-[1.3] tracking-[-0.012em] text-foreground">
-                        {title}
+                        {highlightMatches(title, highlightQuery)}
                     </h3>
                     {item.domainLabel && (
                         <p className="mt-0.5 truncate text-[12px] text-muted-foreground">
@@ -332,7 +428,7 @@ export const DirectoryCard = React.memo(function DirectoryCard({
                         <TooltipTrigger asChild>
                             <button
                                 type="button"
-                                onClick={() => onToggleStar(item.id)}
+                                onClick={handleBookmarkClick}
                                 aria-pressed={isStarred}
                                 title={
                                     isStarred
@@ -381,18 +477,18 @@ export const DirectoryCard = React.memo(function DirectoryCard({
 
             {description && (
                 <p className="resource-card__description mt-3 line-clamp-2 text-[13px] leading-[1.6] text-foreground/72">
-                    {description}
+                    {highlightMatches(description, highlightQuery)}
                 </p>
             )}
 
-            <div className="mt-auto flex items-end justify-between gap-3 pt-4">
-                <div className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-1 text-[12px] leading-5 text-muted-foreground">
+            <div className="mt-auto flex items-center justify-between gap-2 pt-3.5">
+                <div className="meta-facts flex min-w-0 flex-1 items-center gap-x-1.5 overflow-hidden whitespace-nowrap text-[11px] leading-5 text-muted-foreground">
                     {facts.map((fact, index) => (
                         <React.Fragment key={index}>
                             {index > 0 && (
                                 <span
                                     aria-hidden="true"
-                                    className="text-border"
+                                    className="shrink-0 text-border"
                                 >
                                     ·
                                 </span>

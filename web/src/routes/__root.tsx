@@ -28,7 +28,7 @@ export const Route = createRootRoute({
       {
         name: "theme-color",
         media: "(prefers-color-scheme: dark)",
-        content: "#141414",
+        content: "#1d1d1d",
       },
       {
         name: "robots",
@@ -86,7 +86,7 @@ function RootComponent() {
         <HeadContent />
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{var m=document.querySelector('meta[name="color-scheme"]');var s=localStorage.getItem("color-scheme");if(m)m.content=s??"light dark";document.documentElement.dataset.theme=(s==="dark"||s==="light")?s:(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");}catch(e){}`,
+            __html: `try{var d=document.documentElement;var m=document.querySelector('meta[name="color-scheme"]');var st=localStorage.getItem("blender-shading");if(st!=="solid"&&st!=="material"&&st!=="wireframe")st=window.matchMedia("(prefers-color-scheme: light)").matches?"material":"solid";d.dataset.shading=st;d.dataset.theme=st==="material"?"light":"dark";if(m)m.content=st==="material"?"light":"dark";}catch(e){}`,
           }}
         />
       </head>

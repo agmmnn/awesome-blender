@@ -8,6 +8,7 @@ import {
     ChevronRight,
     ExternalLink,
     Link2,
+    Maximize2,
     Scale,
     Star,
     X,
@@ -46,6 +47,10 @@ interface ItemDetailDialogProps {
     onNext?: () => void;
     onClose?: () => void;
     onToggleStar: (id: string) => void;
+    onSelectBreadcrumb?: (
+        item: DirectoryItem,
+        target: "section" | "category"
+    ) => void;
     onSelectCategory: (
         sectionId: DirectoryItem["sectionId"],
         categorySlug: string,
@@ -66,18 +71,66 @@ export function ItemDetailDialog({
     onNext,
     onClose,
     onToggleStar,
+    onSelectBreadcrumb,
     onSelectCategory,
     onOpenDetail,
 }: ItemDetailDialogProps) {
     const [copied, setCopied] = React.useState(false);
     const [avatarError, setAvatarError] = React.useState(false);
+    const [failedImages, setFailedImages] = React.useState<Set<string>>(
+        () => new Set()
+    );
+    const [failedLargeImages, setFailedLargeImages] = React.useState<Set<string>>(
+        () => new Set()
+    );
+    const [galleryIndex, setGalleryIndex] = React.useState(0);
+    const [lightboxOpen, setLightboxOpen] = React.useState(false);
     const scrollRef = React.useRef<HTMLDivElement | null>(null);
     const copy = getCopy(lang);
     const landing = getLandingCopy(lang);
 
+    const gallery = React.useMemo(() => {
+        if (!item) return [];
+        const urls =
+            item.previewImageUrls && item.previewImageUrls.length > 0
+                ? item.previewImageUrls
+                : item.previewImageUrl
+                  ? [item.previewImageUrl]
+                  : [];
+        return urls.filter((url) => !failedImages.has(url));
+    }, [item, failedImages]);
+    const galleryCursor = Math.min(galleryIndex, Math.max(0, gallery.length - 1));
+    const rawGalleryImage = gallery[galleryCursor] ?? null;
+    const highResCandidate =
+        rawGalleryImage &&
+        rawGalleryImage === item?.previewImageUrl &&
+        rawGalleryImage.includes("/hqdefault.jpg")
+            ? rawGalleryImage.replace("/hqdefault.jpg", "/maxresdefault.jpg")
+            : rawGalleryImage;
+    const galleryImage =
+        highResCandidate && !failedLargeImages.has(highResCandidate)
+            ? highResCandidate
+            : rawGalleryImage;
+    const stepGallery = (direction: number) => {
+        if (gallery.length < 2) return;
+        setGalleryIndex(
+            (galleryCursor + direction + gallery.length) % gallery.length
+        );
+    };
+    const stripColon = (value: string) => value.replace(/[:：]\s*$/, "");
+    const licenseExplanation = (value: string) => {
+        const match = value.match(/^[^—–]{1,28}[—–]\s*(.+)$/);
+        return match ? match[1] : value;
+    };
+
+
     React.useEffect(() => {
         setCopied(false);
         setAvatarError(false);
+        setFailedImages(new Set());
+        setFailedLargeImages(new Set());
+        setGalleryIndex(0);
+        setLightboxOpen(false);
         scrollRef.current?.scrollTo({ top: 0 });
     }, [item?.id]);
 
@@ -94,6 +147,27 @@ export function ItemDetailDialog({
             const dialog = dialogRef.current;
             if (!dialog || !dialog.open) return;
             if (e.metaKey || e.ctrlKey || e.altKey) return;
+            if (lightboxOpen) {
+                if (e.key === "Escape") {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    setLightboxOpen(false);
+                    return;
+                }
+                if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+                    if (gallery.length > 1) {
+                        e.preventDefault();
+                        setGalleryIndex((index) => {
+                            const current = Math.min(index, gallery.length - 1);
+                            return (
+                                (current + (e.key === "ArrowLeft" ? -1 : 1) + gallery.length) %
+                                gallery.length
+                            );
+                        });
+                    }
+                    return;
+                }
+            }
             if (e.key === "ArrowLeft" && onPrev) {
                 e.preventDefault();
                 dialog.focus();
@@ -106,7 +180,7 @@ export function ItemDetailDialog({
         };
         window.addEventListener("keydown", onKeyDown);
         return () => window.removeEventListener("keydown", onKeyDown);
-    }, [dialogRef, onPrev, onNext]);
+    }, [dialogRef, onPrev, onNext, lightboxOpen, gallery.length]);
 
     const handleCopyLink = React.useCallback(() => {
         if (!item || typeof window === "undefined") return;
@@ -321,10 +395,30 @@ export function ItemDetailDialog({
                                 )}
 
                                 <div className="min-w-0 flex-1">
-                                    <p className="drawer-eyebrow">
-                                        {sectionName}{" "}
-                                        <span className="opacity-50">/</span>{" "}
-                                        {categoryName}
+                                    <p className="drawer-eyebrow flex flex-wrap items-center gap-x-1.5 gap-y-0.5">
+                                        <button
+                                            type="button"
+                                            title={`Filter by ${sectionName}`}
+                                            onClick={() =>
+                                                item &&
+                                                onSelectBreadcrumb?.(item, "section")
+                                            }
+                                            className="drawer-crumb cursor-pointer"
+                                        >
+                                            {sectionName}
+                                        </button>
+                                        <span className="opacity-50" aria-hidden="true">/</span>
+                                        <button
+                                            type="button"
+                                            title={`Filter by ${categoryName}`}
+                                            onClick={() =>
+                                                item &&
+                                                onSelectBreadcrumb?.(item, "category")
+                                            }
+                                            className="drawer-crumb cursor-pointer"
+                                        >
+                                            {categoryName}
+                                        </button>
                                     </p>
                                     <h2
                                         id="item-detail-title"
@@ -363,26 +457,6 @@ export function ItemDetailDialog({
                                         </span>
                                         <span className="meta-new font-semibold">
                                             {landing.newTag}
-                                        </span>
-                                    </>
-                                )}
-                                {item.licenses.length > 0 && (
-                                    <>
-                                        <span
-                                            aria-hidden="true"
-                                            className="text-border"
-                                        >
-                                            ·
-                                        </span>
-                                        <span>
-                                            {item.licenses
-                                                .map(
-                                                    (lic) =>
-                                                        copy.licenseShort[lic]
-                                                            ?.label ??
-                                                        lic.toUpperCase()
-                                                )
-                                                .join(" / ")}
                                         </span>
                                     </>
                                 )}
@@ -438,14 +512,76 @@ export function ItemDetailDialog({
                         </div>
 
                         <div className="space-y-7 px-5 pb-7 pt-5 sm:px-7">
-                            {item.previewImageUrl && (
-                                <div className="overflow-hidden rounded-xl border border-border/70 bg-muted/40">
-                                    <img
-                                        src={item.previewImageUrl}
-                                        alt={title}
-                                        decoding="async"
-                                        className="max-h-64 w-full object-cover"
-                                    />
+                            {galleryImage && (
+                                <div className="detail-gallery">
+                                    <button
+                                        type="button"
+                                        onClick={() => setLightboxOpen(true)}
+                                        aria-label={`Open larger preview of ${title}`}
+                                        className="detail-preview-button pressable group block w-full cursor-zoom-in overflow-hidden rounded-xl border border-border/70 bg-muted/40"
+                                    >
+                                        <img
+                                            key={galleryImage}
+                                            src={galleryImage}
+                                            alt={title}
+                                            decoding="async"
+                                            onError={() => {
+                                                if (galleryImage && galleryImage !== rawGalleryImage) {
+                                                    const highRes = galleryImage;
+                                                    setFailedLargeImages((previous) => {
+                                                        const next = new Set(previous);
+                                                        next.add(highRes);
+                                                        return next;
+                                                    });
+                                                } else if (rawGalleryImage) {
+                                                    const failed = rawGalleryImage;
+                                                    setFailedImages((previous) => {
+                                                        const next = new Set(previous);
+                                                        next.add(failed);
+                                                        return next;
+                                                    });
+                                                }
+                                            }}
+                                            className="max-h-72 w-full object-cover transition-transform duration-300 group-hover:scale-[1.015]"
+                                        />
+                                        <span className="detail-preview-action">
+                                            <Maximize2 className="size-3" />
+                                            Enlarge preview
+                                        </span>
+                                    </button>
+                                    {gallery.length > 1 && (
+                                        <div
+                                            className="detail-gallery-strip"
+                                            role="group"
+                                            aria-label="Preview gallery"
+                                        >
+                                            {gallery.map((url, index) => (
+                                                <button
+                                                    key={url}
+                                                    type="button"
+                                                    aria-pressed={index === galleryCursor}
+                                                    aria-label={`Show preview ${index + 1} of ${gallery.length}`}
+                                                    onClick={() => setGalleryIndex(index)}
+                                                    className="detail-gallery-thumb pressable cursor-pointer overflow-hidden rounded-lg border"
+                                                >
+                                                    <img
+                                                        src={url}
+                                                        alt=""
+                                                        loading="lazy"
+                                                        decoding="async"
+                                                        onError={() =>
+                                                            setFailedImages((previous) => {
+                                                                const next = new Set(previous);
+                                                                next.add(url);
+                                                                return next;
+                                                            })
+                                                        }
+                                                        className="size-full object-cover"
+                                                    />
+                                                </button>
+                                            ))}
+                                        </div>
+                                    )}
                                 </div>
                             )}
 
@@ -454,7 +590,7 @@ export function ItemDetailDialog({
                                     id="detail-description-heading"
                                     className="filter-heading"
                                 >
-                                    {copy.descriptionHeading}
+                                    {stripColon(copy.descriptionHeading)}
                                 </h3>
                                 <p className="mt-2.5 text-[15px] leading-[1.75] text-foreground/90">
                                     {description}
@@ -483,14 +619,15 @@ export function ItemDetailDialog({
                                                     className="size-3"
                                                     aria-hidden="true"
                                                 />
-                                                {copy.licenseHeading}
+                                                {stripColon(copy.licenseHeading)}
                                             </h3>
                                             <ul className="mt-2 space-y-1.5 text-[13px] leading-6 text-foreground/85">
                                                 {item.licenses.map((lic) => (
                                                     <li key={lic}>
-                                                        {copy.licenseLong[
-                                                            lic
-                                                        ] ?? lic.toUpperCase()}
+                                                        {licenseExplanation(
+                                                            copy.licenseLong[lic] ??
+                                                                lic.toUpperCase()
+                                                        )}
                                                     </li>
                                                 ))}
                                             </ul>
@@ -502,7 +639,7 @@ export function ItemDetailDialog({
                                         item.secondaryLinks.length > 0) && (
                                         <div>
                                             <h3 className="filter-heading">
-                                                {copy.linksHeading}
+                                                {stripColon(copy.linksHeading)}
                                             </h3>
                                             <div className="mt-2.5 flex flex-wrap gap-2">
                                                 {extensionLink && (
@@ -606,7 +743,7 @@ export function ItemDetailDialog({
                                     <div className="flex items-baseline justify-between gap-3">
                                         <h3
                                             id="related-heading"
-                                            className="font-editorial text-[21px] font-bold tracking-[-0.015em] text-foreground"
+                                            className="filter-heading text-foreground"
                                         >
                                             {landing.relatedHeading}
                                         </h3>
@@ -690,11 +827,6 @@ export function ItemDetailDialog({
 
                     <footer className="flex shrink-0 items-center justify-between gap-2 border-t border-border bg-card px-4 py-3.5 sm:px-5">
                         <div className="flex items-center gap-2">
-                            <form method="dialog">
-                                <Button type="submit" variant="ghost" size="sm">
-                                    {copy.close}
-                                </Button>
-                            </form>
                             <Button
                                 type="button"
                                 variant="outline"
@@ -728,6 +860,60 @@ export function ItemDetailDialog({
                             </Button>
                         )}
                     </footer>
+
+                    {lightboxOpen && galleryImage && (
+                        <div
+                            className="detail-lightbox"
+                            role="dialog"
+                            aria-modal="true"
+                            aria-label={`${title} preview`}
+                            onClick={(event) => {
+                                if (event.target === event.currentTarget) {
+                                    setLightboxOpen(false);
+                                }
+                            }}
+                        >
+                            <div className="detail-lightbox-top">
+                                <span className="detail-lightbox-count">
+                                    {gallery.length > 1
+                                        ? `${galleryCursor + 1} / ${gallery.length}`
+                                        : "Preview"}
+                                </span>
+                                <button
+                                    type="button"
+                                    aria-label={copy.close}
+                                    autoFocus
+                                    onClick={() => setLightboxOpen(false)}
+                                    className="detail-lightbox-close pressable grid size-9 place-items-center rounded-lg"
+                                >
+                                    <X className="size-4" />
+                                </button>
+                            </div>
+                            <div className="detail-lightbox-stage">
+                                {gallery.length > 1 && (
+                                    <button
+                                        type="button"
+                                        aria-label="Previous preview"
+                                        onClick={() => stepGallery(-1)}
+                                        className="detail-lightbox-nav pressable grid size-10 place-items-center rounded-full"
+                                    >
+                                        <ChevronLeft className="size-5" />
+                                    </button>
+                                )}
+                                <img src={galleryImage} alt={`${title} — enlarged preview ${galleryCursor + 1}`} />
+                                {gallery.length > 1 && (
+                                    <button
+                                        type="button"
+                                        aria-label="Next preview"
+                                        onClick={() => stepGallery(1)}
+                                        className="detail-lightbox-nav pressable grid size-10 place-items-center rounded-full"
+                                    >
+                                        <ChevronRight className="size-5" />
+                                    </button>
+                                )}
+                            </div>
+                        </div>
+                    )}
                 </>
             )}
         </dialog>

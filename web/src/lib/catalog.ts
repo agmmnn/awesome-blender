@@ -75,6 +75,11 @@ interface LiteCatalogData {
 }
 
 const rawCatalog = rawCatalogJson as unknown as LiteCatalogData;
+// Official app marks that are more reliable than generic favicon lookups.
+const AVATAR_OVERRIDES: Record<string, string> = {
+    blockbench: "https://blockbench.net/favicon.png",
+};
+
 const githubMetaMap = rawGithubMetaJson as unknown as Record<
   string,
   GithubRepoMeta
@@ -129,6 +134,7 @@ export interface DirectoryItem extends LiteCatalogEntry {
   githubPushedAt: string | null;
   avatarUrl: string | null;
   previewImageUrl: string | null;
+  previewImageUrls: string[];
   domainLabel: string | null;
   searchText: string;
 }
@@ -164,16 +170,31 @@ function deriveVisualMeta(entry: LiteCatalogEntry) {
     } catch {}
   }
 
-  const avatarUrl = githubOwner
-    ? `https://github.com/${githubOwner}.png?size=72`
-    : hostname
-      ? `https://www.google.com/s2/favicons?domain=${hostname}&sz=64`
-      : null;
+  // Project-owned sites give a more accurate high-res mark than the maintainer's
+  // personal GitHub avatar (for example, Blockbench uses its own cube favicon).
+  // GitHub Pages only inherits the owner avatar, so keep that useful fallback.
+  const isGithub = hostname === "github.com";
+  const isGithubPages = Boolean(hostname?.endsWith(".github.io"));
+  const faviconUrl = hostname
+    ? `https://www.google.com/s2/favicons?domain=${hostname}&sz=128`
+    : null;
+  const avatarUrl =
+    AVATAR_OVERRIDES[entry.id] ??
+    (hostname && !isGithub && !isGithubPages
+      ? faviconUrl
+      : githubOwner
+        ? `https://github.com/${githubOwner}.png?size=128`
+        : faviconUrl);
 
   const ytId = extractYoutubeVideoId(entry.url);
-  const previewImageUrl = ytId
-    ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg`
-    : ghMeta?.customOgImage ?? null;
+  const previewImageUrls = ytId
+    ? ["hqdefault", "hq1", "hq2", "hq3"].map(
+        (name) => `https://i.ytimg.com/vi/${ytId}/${name}.jpg`
+      )
+    : ghMeta?.customOgImage
+      ? [ghMeta.customOgImage]
+      : [];
+  const previewImageUrl = previewImageUrls[0] ?? null;
 
   const domainLabel =
     hostname === "github.com" && entry.githubRepo
@@ -185,6 +206,7 @@ function deriveVisualMeta(entry: LiteCatalogEntry) {
     githubPushedAt: ghMeta?.pushedAt ?? null,
     avatarUrl,
     previewImageUrl,
+    previewImageUrls,
     domainLabel,
   };
 }

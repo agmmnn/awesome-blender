@@ -41,7 +41,7 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         heroTitle: "A hand-picked directory for Blender creators.",
         heroSubtitle:
             "Find add-ons, AI tools, 3D assets, tutorials and communities — then narrow them by price, source and license.",
-        heroSearchPlaceholder: "Search tools & assets…",
+        heroSearchPlaceholder: "Press F3 to search…",
         resourcesCount: (count) => `${count} resources`,
         categoriesCount: (count) => `${count} categories`,
         filtersTitle: "Refine",
@@ -286,4 +286,72 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
 
 export function getLandingCopy(lang: Locale): LandingCopy {
     return LANDING_COPY[lang] ?? LANDING_COPY.en;
+}
+
+export type PersonaId = "modelers" | "animators" | "gamedevs" | "ai";
+
+export const PERSONA_IDS: PersonaId[] = [
+    "modelers",
+    "animators",
+    "gamedevs",
+    "ai",
+];
+
+export interface PersonaCopy {
+    id: PersonaId;
+    label: string;
+    prefix: string;
+    punctuation: string;
+}
+
+const PERSONA_COPY: Record<Locale, Omit<PersonaCopy, "id">[]> = {
+    en: [
+        { label: "modelers", prefix: "A hand-picked directory for Blender", punctuation: "." },
+        { label: "animators", prefix: "A hand-picked directory for Blender", punctuation: "." },
+        { label: "game devs", prefix: "A hand-picked directory for Blender", punctuation: "." },
+        { label: "AI tinkerers", prefix: "A hand-picked directory for Blender", punctuation: "." },
+    ],
+    zh: [
+        { label: "建模师", prefix: "为 Blender 精心挑选的资源目录：", punctuation: "。" },
+        { label: "动画师", prefix: "为 Blender 精心挑选的资源目录：", punctuation: "。" },
+        { label: "游戏开发者", prefix: "为 Blender 精心挑选的资源目录：", punctuation: "。" },
+        { label: "AI 探索者", prefix: "为 Blender 精心挑选的资源目录：", punctuation: "。" },
+    ],
+    ru: [
+        { label: "моделлеры", prefix: "Отобранный вручную каталог для Blender —", punctuation: "." },
+        { label: "аниматоры", prefix: "Отобранный вручную каталог для Blender —", punctuation: "." },
+        { label: "гейм-дизайнеры", prefix: "Отобранный вручную каталог для Blender —", punctuation: "." },
+        { label: "AI-энтузиасты", prefix: "Отобранный вручную каталог для Blender —", punctuation: "." },
+    ],
+    ja: [
+        { label: "モデラー", prefix: "Blender クリエイターのための厳選ディレクトリ —", punctuation: "。" },
+        { label: "アニメーター", prefix: "Blender クリエイターのための厳選ディレクトリ —", punctuation: "。" },
+        { label: "ゲーム開発者", prefix: "Blender クリエイターのための厳選ディレクトリ —", punctuation: "。" },
+        { label: "AI ビルダー", prefix: "Blender クリエイターのための厳選ディレクトリ —", punctuation: "。" },
+    ],
+    es: [
+        { label: "modeladores", prefix: "Un directorio selecto para Blender:", punctuation: "." },
+        { label: "animadores", prefix: "Un directorio selecto para Blender:", punctuation: "." },
+        { label: "desarrolladores de juegos", prefix: "Un directorio selecto para Blender:", punctuation: "." },
+        { label: "entusiastas de la IA", prefix: "Un directorio selecto para Blender:", punctuation: "." },
+    ],
+    fr: [
+        { label: "modeleurs", prefix: "Un répertoire sélectionné pour Blender :", punctuation: "." },
+        { label: "animateurs", prefix: "Un répertoire sélectionné pour Blender :", punctuation: "." },
+        { label: "développeurs de jeux", prefix: "Un répertoire sélectionné pour Blender :", punctuation: "." },
+        { label: "explorateurs IA", prefix: "Un répertoire sélectionné pour Blender :", punctuation: "." },
+    ],
+    tr: [
+        { label: "modelleme sanatçıları", prefix: "Blender için özenle seçilmiş rehber:", punctuation: "." },
+        { label: "animatörler", prefix: "Blender için özenle seçilmiş rehber:", punctuation: "." },
+        { label: "oyun geliştiriciler", prefix: "Blender için özenle seçilmiş rehber:", punctuation: "." },
+        { label: "yapay zeka meraklıları", prefix: "Blender için özenle seçilmiş rehber:", punctuation: "." },
+    ],
+};
+
+export function getPersonaCopy(lang: Locale): PersonaCopy[] {
+    return PERSONA_IDS.map((id, index) => ({
+        id,
+        ...PERSONA_COPY[lang][index],
+    }));
 }

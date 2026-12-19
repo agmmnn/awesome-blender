@@ -2,7 +2,10 @@ import * as React from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import {
     Bookmark,
+    Dices,
     Globe,
+    LayoutGrid,
+    List,
     RotateCcw,
     Search,
     SlidersHorizontal,
@@ -30,12 +33,15 @@ import {
 } from "@/lib/i18n";
 import { buildDirectorySeo, filterDirectoryItems } from "@/lib/seo";
 import { DirectoryCard } from "@/components/directory-card";
+import { CollectionCard, type CollectionId } from "@/components/collection-card";
+import { DirectoryLoading } from "@/components/directory-loading";
+import { SuzanneShrug } from "@/components/suzanne-shrug";
 import {
     FilterSidebar,
     MobileFilterSheet,
     type FilterPatch,
 } from "@/components/filter-panel";
-import { Hero } from "@/components/hero";
+import { Hero, type HeroHandle } from "@/components/hero";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { Button } from "@/components/ui/button";
 import {
@@ -51,7 +57,12 @@ import {
     TooltipProvider,
     TooltipTrigger,
 } from "@/components/ui/tooltip";
-import { getLandingCopy } from "@/lib/landing-copy";
+import {
+    getLandingCopy,
+    getPersonaCopy,
+    PERSONA_IDS,
+    type PersonaId,
+} from "@/lib/landing-copy";
 import { cn } from "@/lib/utils";
 
 const ItemDetailDialog = React.lazy(() =>
@@ -64,6 +75,26 @@ const StackDialog = React.lazy(() =>
         default: m.StackDialog,
     }))
 );
+
+function scrollPastHeroToSearch() {
+    if (typeof window === "undefined") return;
+    const hero = document.querySelector(".hero-v3") as HTMLElement | null;
+    const header = document.querySelector(".site-header") as HTMLElement | null;
+    if (!hero) return;
+    // Park the sticky search dock directly under the masthead so the hero
+    // stays out of view while results are being searched.
+    const target = Math.max(
+        0,
+        hero.offsetTop + hero.offsetHeight - (header?.offsetHeight ?? 0)
+    );
+    const reduceMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches;
+    window.scrollTo({
+        top: target,
+        behavior: reduceMotion ? "auto" : "smooth",
+    });
+}
 
 const INITIAL_VISIBLE_COUNT = 36;
 const VISIBLE_INCREMENT = 36;
@@ -84,6 +115,8 @@ export interface DirectorySearchParams {
     license?: "all" | "gpl" | "mit" | "zero" | "cc";
     recent?: boolean;
     sort?: DirectorySortId;
+    persona?: PersonaId;
+    collection?: CollectionId;
     lang?: Locale;
 }
 
@@ -149,6 +182,18 @@ export const Route = createFileRoute("/")({
             search.sort === "gems"
                 ? search.sort
                 : undefined;
+        const persona =
+            typeof search.persona === "string" &&
+            (PERSONA_IDS as string[]).includes(search.persona)
+                ? (search.persona as PersonaId)
+                : undefined;
+        const collection =
+            search.collection === "open-source" ||
+            search.collection === "ai-mcp" ||
+            search.collection === "modelling" ||
+            search.collection === "learn"
+                ? search.collection
+                : undefined;
         const lang =
             isSupportedLocale(search.lang) && search.lang !== "en"
                 ? search.lang
@@ -164,6 +209,8 @@ export const Route = createFileRoute("/")({
             license,
             recent,
             sort,
+            persona,
+            collection,
             lang,
         };
     },
@@ -205,6 +252,8 @@ export const Route = createFileRoute("/")({
         };
     },
     component: DirectoryPage,
+    pendingComponent: DirectoryLoading,
+    pendingMs: 0,
 });
 
 function DirectoryPage() {
@@ -220,6 +269,8 @@ function DirectoryPage() {
     const activeLicense = search.license ?? "all";
     const activeRecent = Boolean(search.recent);
     const activeSort: DirectorySortId = search.sort ?? "added";
+    const activePersona: PersonaId | undefined = search.persona;
+    const activeCollection: CollectionId | undefined = search.collection;
     const lang: Locale = resolveLocale(search.lang);
     const copy = getCopy(lang);
     const query = search.q ?? "";
@@ -234,7 +285,11 @@ function DirectoryPage() {
     );
     const [stackMounted, setStackMounted] = React.useState(false);
     const [mobileFiltersOpen, setMobileFiltersOpen] = React.useState(false);
+    const [showFilterRail, setShowFilterRail] = React.useState(true);
+    const [viewMode, setViewMode] = React.useState<"grid" | "list">("grid");
+    const [rollPending, setRollPending] = React.useState(false);
 
+    const heroRef = React.useRef<HeroHandle | null>(null);
     const searchInputRef = React.useRef<HTMLInputElement | null>(null);
     const searchDebounceRef = React.useRef<ReturnType<
         typeof setTimeout
@@ -433,15 +488,16 @@ function DirectoryPage() {
     React.useEffect(() => {
         const onKeyDown = (e: KeyboardEvent) => {
             if (
-                (e.key === "/" &&
-                    document.activeElement !== searchInputRef.current &&
-                    !e.metaKey &&
-                    !e.ctrlKey) ||
-                ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k")
+                (e.key === "F3" ||
+                    (e.key === "/" &&
+                        document.activeElement !== searchInputRef.current)) &&
+                !e.metaKey &&
+                !e.ctrlKey
             ) {
                 e.preventDefault();
                 searchInputRef.current?.focus();
                 searchInputRef.current?.select();
+                scrollPastHeroToSearch();
             }
         };
         window.addEventListener("keydown", onKeyDown);
@@ -452,7 +508,25 @@ function DirectoryPage() {
         (patch: Partial<DirectorySearchParams>) => {
             navigate({
                 search: (prev) => {
-                    const next = { ...prev, ...patch };
+                    const merged = { ...prev, ...patch };
+                    const scopeChanged = [
+                        "section",
+                        "category",
+                        "subgroup",
+                        "price",
+                        "platform",
+                        "license",
+                        "recent",
+                        "sort",
+                    ].some((key) => Object.prototype.hasOwnProperty.call(patch, key));
+                    const next = {
+                        ...merged,
+                        collection:
+                            scopeChanged &&
+                            !Object.prototype.hasOwnProperty.call(patch, "collection")
+                                ? undefined
+                                : merged.collection,
+                    };
                     return {
                         section:
                             next.section && next.section !== "all"
@@ -484,6 +558,17 @@ function DirectoryPage() {
                             next.sort && next.sort !== "added"
                                 ? next.sort
                                 : undefined,
+                        persona:
+                            next.persona && PERSONA_IDS.includes(next.persona)
+                                ? next.persona
+                                : undefined,
+                        collection:
+                            next.collection === "open-source" ||
+                            next.collection === "ai-mcp" ||
+                            next.collection === "modelling" ||
+                            next.collection === "learn"
+                                ? next.collection
+                                : undefined,
                         lang:
                             isSupportedLocale(next.lang) && next.lang !== "en"
                                 ? next.lang
@@ -492,9 +577,30 @@ function DirectoryPage() {
                 },
                 replace: true,
                 resetScroll: false,
+                hash: "",
             });
         },
         [navigate]
+    );
+
+    const handleDetailBreadcrumb = React.useCallback(
+        (
+            targetItem: DirectoryItem,
+            target: "section" | "category"
+        ) => {
+            setDetailItem(null);
+            updateSearch({
+                section: targetItem.sectionId,
+                category:
+                    target === "category"
+                        ? targetItem.categorySlug
+                        : undefined,
+                subgroup: undefined,
+                persona: undefined,
+                collection: undefined,
+            });
+        },
+        [updateSearch]
     );
 
     const handleSelectCardCategory = React.useCallback(
@@ -528,38 +634,54 @@ function DirectoryPage() {
         );
     }, [activeCategory, visibleCategories]);
 
-    const filteredItems = React.useMemo(
-        () =>
+    const filteredItems = React.useMemo(() => {
+        const base = filterDirectoryItems(
+            {
+                section: activeSection,
+                category: activeCategory,
+                subgroup: activeSubgroup,
+                price: activePrice,
+                platform: activePlatform,
+                license: activeLicense,
+                recent: activeRecent,
+                sort: activeSort,
+                q: deferredSearchInput,
+                lang,
+            },
+            deferredSearchInput,
+            localeBundle
+        );
+        if (!activePersona) return base;
+        const personaQuery: Partial<DirectorySearchParams> =
+            activePersona === "modelers"
+                ? { section: "add-ons", category: "modeling" }
+                : activePersona === "animators"
+                  ? { section: "add-ons", category: "animation" }
+                  : activePersona === "gamedevs"
+                    ? { section: "add-ons", category: "gamedev" }
+                    : { section: "ai-mcp" };
+        const allowed = new Set(
             filterDirectoryItems(
-                {
-                    section: activeSection,
-                    category: activeCategory,
-                    subgroup: activeSubgroup,
-                    price: activePrice,
-                    platform: activePlatform,
-                    license: activeLicense,
-                    recent: activeRecent,
-                    sort: activeSort,
-                    q: deferredSearchInput,
-                    lang,
-                },
+                { ...personaQuery, sort: "stars" },
                 deferredSearchInput,
                 localeBundle
-            ),
-        [
-            activeSection,
-            activeCategory,
-            activeSubgroup,
-            activePrice,
-            activePlatform,
-            activeLicense,
-            activeRecent,
-            activeSort,
-            deferredSearchInput,
-            lang,
-            localeBundle,
-        ]
-    );
+            ).map((item) => item.id)
+        );
+        return base.filter((item) => allowed.has(item.id));
+    }, [
+        activeSection,
+        activeCategory,
+        activeSubgroup,
+        activePrice,
+        activePlatform,
+        activeLicense,
+        activeRecent,
+        activeSort,
+        activePersona,
+        deferredSearchInput,
+        lang,
+        localeBundle,
+    ]);
 
     React.useEffect(() => {
         setVisibleCount(INITIAL_VISIBLE_COUNT);
@@ -572,6 +694,8 @@ function DirectoryPage() {
         activeLicense,
         activeRecent,
         activeSort,
+        activePersona,
+        activeCollection,
         deferredSearchInput,
     ]);
 
@@ -647,18 +771,23 @@ function DirectoryPage() {
         ]
     );
 
-    const hasActiveFilters =
-        activeSection !== "all" ||
+    const hasRefinements =
         activeCategory !== "all" ||
         activeSubgroup !== "all" ||
         activePrice !== "all" ||
         activePlatform !== "all" ||
         activeLicense !== "all" ||
-        activeRecent ||
-        activeSort !== "added" ||
-        searchInput.trim() !== "";
+        activeRecent;
 
-    const handleResetFilters = () => {
+    const hasAnyNonDefault =
+        activeSection !== "all" ||
+        hasRefinements ||
+        activeSort !== "added" ||
+        Boolean(activePersona) ||
+        Boolean(activeCollection) ||
+        Boolean(searchInput.trim());
+
+    const handleResetFilters = React.useCallback(() => {
         if (searchDebounceRef.current) {
             clearTimeout(searchDebounceRef.current);
             searchDebounceRef.current = null;
@@ -674,18 +803,12 @@ function DirectoryPage() {
             license: undefined,
             recent: undefined,
             sort: undefined,
+            persona: undefined,
+            collection: undefined,
         });
-    };
+    }, [updateSearch]);
 
     const landing = getLandingCopy(lang);
-    const hasRefinements =
-        activeCategory !== "all" ||
-        activeSubgroup !== "all" ||
-        activePrice !== "all" ||
-        activePlatform !== "all" ||
-        activeLicense !== "all" ||
-        activeRecent;
-
     const activeRefinementCount = [
         activeCategory !== "all",
         activeSubgroup !== "all",
@@ -700,17 +823,6 @@ function DirectoryPage() {
         activeSection !== "all" ||
         Boolean(selectedCategoryObj) ||
         activeSubgroup !== "all";
-
-    const resetPanelFilters = React.useCallback(() => {
-        updateSearch({
-            category: undefined,
-            subgroup: undefined,
-            price: undefined,
-            platform: undefined,
-            license: undefined,
-            recent: undefined,
-        });
-    }, [updateSearch]);
 
     const handleHeroSearchChange = React.useCallback(
         (value: string) => {
@@ -768,14 +880,13 @@ function DirectoryPage() {
     };
 
     const discoveryLenses: Array<{ id: DirectorySortId; label: string }> = [
-        { id: "added", label: landing.lensJustAdded },
         { id: "trending", label: landing.lensTrending },
         { id: "updated", label: landing.lensRecentlyUpdated },
         { id: "gems", label: landing.lensHiddenGems },
     ];
 
     const curatedCollections: Array<{
-        id: string;
+        id: CollectionId;
         index: string;
         label: string;
         count: number;
@@ -786,14 +897,14 @@ function DirectoryPage() {
             index: "01",
             label: landing.collectionOpenSource,
             count: filterDirectoryItems({ platform: "open-source" }).length,
-            search: { platform: "open-source", sort: "stars" },
+            search: { platform: "open-source" },
         },
         {
             id: "ai-mcp",
             index: "02",
             label: landing.collectionAi,
             count: filterDirectoryItems({ section: "ai-mcp" }).length,
-            search: { section: "ai-mcp", sort: "stars" },
+            search: { section: "ai-mcp" },
         },
         {
             id: "modelling",
@@ -803,7 +914,7 @@ function DirectoryPage() {
                 section: "add-ons",
                 category: "modeling",
             }).length,
-            search: { section: "add-ons", category: "modeling", sort: "stars" },
+            search: { section: "add-ons", category: "modeling" },
         },
         {
             id: "learn",
@@ -813,22 +924,88 @@ function DirectoryPage() {
                 section: "tutorials",
                 category: "beginning",
             }).length,
-            search: {
-                section: "tutorials",
-                category: "beginning",
-                sort: "added",
-            },
+            search: { section: "tutorials", category: "beginning" },
         },
     ];
 
-    const showCollections =
-        !query &&
-        !searchInput.trim() &&
-        activeSection === "all" &&
-        !hasRefinements;
-
     const langParam = lang !== "en" ? lang : undefined;
-    const countLabel = copy.showingCount(filteredItems.length);
+    const activeCollectionObj =
+        curatedCollections.find((collection) => collection.id === activeCollection) ?? null;
+    const activePersonaObj = activePersona
+        ? getPersonaCopy(lang).find((persona) => persona.id === activePersona) ?? null
+        : null;
+    const activeSectionObj = DIRECTORY_DATA.sections.find(
+        (section) => section.id === activeSection
+    );
+    const resultContext = activePersonaObj
+        ? activePersonaObj.label
+        : activeCollectionObj
+          ? activeCollectionObj.label
+          : selectedCategoryObj
+            ? `${activeSectionObj ? getSectionTitle(activeSectionObj, localeBundle) + " / " : ""}${getCategoryTitle(selectedCategoryObj, localeBundle)}`
+            : activeSectionObj
+              ? getSectionTitle(activeSectionObj, localeBundle)
+              : deferredSearchInput.trim()
+                ? `Search: “${deferredSearchInput.trim()}”`
+                : landing.discoveryTitle;
+    const itemUnit: Record<Locale, string> = {
+        en: "items",
+        zh: "项资源",
+        ru: "ресурсов",
+        ja: "件",
+        es: "recursos",
+        fr: "éléments",
+        tr: "kaynak",
+    };
+
+    const clearCollection = (id: CollectionId) => {
+        const patch: Partial<DirectorySearchParams> = { collection: undefined };
+        if (id === "open-source") patch.platform = undefined;
+        if (id === "ai-mcp") patch.section = undefined;
+        if (id === "modelling" || id === "learn") {
+            patch.section = undefined;
+            patch.category = undefined;
+            patch.subgroup = undefined;
+        }
+        updateSearch(patch);
+    };
+
+    const handleSelectCollection = (collection: (typeof curatedCollections)[number]) => {
+        if (activeCollection === collection.id) {
+            clearCollection(collection.id);
+            return;
+        }
+        if (searchDebounceRef.current) {
+            clearTimeout(searchDebounceRef.current);
+            searchDebounceRef.current = null;
+        }
+        setSearchInput("");
+        updateSearch({
+            section: undefined,
+            category: undefined,
+            subgroup: undefined,
+            platform: undefined,
+            price: undefined,
+            license: undefined,
+            recent: undefined,
+            sort: undefined,
+            q: undefined,
+            persona: undefined,
+            ...collection.search,
+            collection: collection.id,
+        });
+    };
+
+    const sortLabels: Record<string, string> = {
+        trending: landing.sortTrending,
+        updated: copy.sortUpdated,
+        gems: landing.sortHiddenGems,
+        curated: copy.sortCurated,
+        stars: copy.sortStars,
+        extensions: copy.sortExtensions,
+        free: copy.sortFree,
+        name: copy.sortName,
+    };
 
     const sortControl = (
         <Select
@@ -861,9 +1038,84 @@ function DirectoryPage() {
         </Select>
     );
 
+    const triggerRandomResource = React.useCallback(async () => {
+        if (rollPending) return;
+        const pool = filteredItems.length > 0 ? filteredItems : DIRECTORY_DATA.items;
+        if (pool.length === 0) return;
+        const chosen = pool[Math.floor(Math.random() * pool.length)];
+        setRollPending(true);
+        try {
+            await (heroRef.current?.rollCube() ?? Promise.resolve());
+            handleOpenDetail(chosen);
+        } finally {
+            setRollPending(false);
+        }
+    }, [filteredItems, handleOpenDetail, rollPending]);
+
+    // Blender-style keyboard map: Tab layout, N sidebar/filters, R random resource.
+    React.useEffect(() => {
+        const onShortcut = (event: KeyboardEvent) => {
+            if (
+                event.defaultPrevented ||
+                event.metaKey ||
+                event.ctrlKey ||
+                event.altKey ||
+                document.querySelector("dialog[open]")
+            ) {
+                return;
+            }
+            const target = event.target as HTMLElement | null;
+            if (
+                target?.closest(
+                    "input, textarea, select, [contenteditable='true']"
+                )
+            ) {
+                return;
+            }
+            if (event.key === "Tab" && !event.shiftKey) {
+                // Shift+Tab always remains native focus navigation. When focus is
+                // already on a control, Tab also moves on normally.
+                if (
+                    target?.closest(
+                        "a, button, [role='button'], [tabindex]:not([tabindex='-1'])"
+                    )
+                ) {
+                    return;
+                }
+                event.preventDefault();
+                setViewMode((mode) => (mode === "grid" ? "list" : "grid"));
+                // After delivering the layout shortcut, hand keyboard users
+                // straight into the normal focus order at the masthead.
+                window.requestAnimationFrame(() => {
+                    document
+                        .querySelector<HTMLElement>("[data-keyboard-start]")
+                        ?.focus({ preventScroll: true });
+                });
+                return;
+            }
+            if (event.repeat) return;
+            const key = event.key.toLowerCase();
+            if (key === "n") {
+                event.preventDefault();
+                if (window.matchMedia("(min-width: 1280px)").matches) {
+                    setShowFilterRail((visible) => !visible);
+                } else {
+                    setMobileFiltersOpen((open) => !open);
+                }
+                return;
+            }
+            if (key === "r") {
+                event.preventDefault();
+                void triggerRandomResource();
+            }
+        };
+        window.addEventListener("keydown", onShortcut);
+        return () => window.removeEventListener("keydown", onShortcut);
+    }, [triggerRandomResource]);
+
     return (
         <TooltipProvider delayDuration={0}>
-            <div className="flex min-h-screen w-full flex-col overflow-x-clip">
+            <div className="app-shell flex min-h-screen w-full flex-col overflow-x-clip">
                 {/* Persistent editorial masthead */}
                 <header className="site-header sticky top-0 z-50 w-full">
                     <div className="mx-auto flex h-14 w-full max-w-[1440px] items-center gap-3 px-4 sm:h-16 sm:px-6 lg:px-8">
@@ -879,6 +1131,7 @@ function DirectoryPage() {
                                 setSearchInput("");
                             }}
                             aria-label="Awesome Blender Home"
+                            data-keyboard-start
                             className="pressable flex shrink-0 items-center rounded-lg"
                         >
                             <img
@@ -973,6 +1226,7 @@ function DirectoryPage() {
                                             {copy.saved}
                                         </span>
                                         <span
+                                            id="saved-counter"
                                             className={cn(
                                                 "text-xs font-bold tabular-nums",
                                                 starredIds.length > 0
@@ -1028,9 +1282,15 @@ function DirectoryPage() {
                 <main className="flex w-full flex-1 flex-col">
                     {/* Compact, full-bleed editorial hero */}
                     <Hero
+                        ref={heroRef}
                         landing={landing}
+                        lang={lang}
                         totalCount={DIRECTORY_DATA.totalCount}
                         categoriesCount={DIRECTORY_DATA.categories.length}
+                        activePersona={activePersona}
+                        onSelectPersona={(persona) =>
+                            updateSearch({ persona })
+                        }
                     />
 
                     {/* Live search stays docked beneath the masthead while browsing */}
@@ -1066,33 +1326,7 @@ function DirectoryPage() {
                                                 event.target.value
                                             )
                                         }
-                                        onFocus={() => {
-                                            const hero = document.querySelector(
-                                                ".hero-canopy"
-                                            ) as HTMLElement | null;
-                                            const header = document.querySelector(
-                                                ".site-header"
-                                            ) as HTMLElement | null;
-                                            if (!hero) return;
-                                            // Park the search dock under the header
-                                            // so the hero is fully out of view.
-                                            const target = Math.max(
-                                                0,
-                                                hero.offsetTop +
-                                                    hero.offsetHeight -
-                                                    (header?.offsetHeight ?? 0)
-                                            );
-                                            const reduceMotion =
-                                                window.matchMedia(
-                                                    "(prefers-reduced-motion: reduce)"
-                                                ).matches;
-                                            window.scrollTo({
-                                                top: target,
-                                                behavior: reduceMotion
-                                                    ? "auto"
-                                                    : "smooth",
-                                            });
-                                        }}
+                                        onFocus={scrollPastHeroToSearch}
                                         placeholder={
                                             landing.heroSearchPlaceholder
                                         }
@@ -1111,7 +1345,7 @@ function DirectoryPage() {
                                         </button>
                                     ) : (
                                         <kbd className="search-kbd hidden sm:inline-flex">
-                                            /
+                                            F3
                                         </kbd>
                                     )}
                                 </div>
@@ -1150,29 +1384,31 @@ function DirectoryPage() {
                         </h2>
 
                         <div className="flex items-start gap-7 xl:gap-8">
-                            <FilterSidebar
-                                categories={visibleCategories}
-                                selectedCategory={selectedCategoryObj}
-                                activeSection={activeSection}
-                                activeCategory={activeCategory}
-                                activeSubgroup={activeSubgroup}
-                                activePrice={activePrice}
-                                activePlatform={activePlatform}
-                                activeLicense={activeLicense}
-                                activeRecent={activeRecent}
-                                hasActiveFilters={hasRefinements}
-                                copy={copy}
-                                landing={landing}
-                                localeBundle={localeBundle}
-                                onUpdate={
-                                    updateSearch as (patch: FilterPatch) => void
-                                }
-                                onReset={resetPanelFilters}
-                            />
+                            {showFilterRail && (
+                                <FilterSidebar
+                                    categories={visibleCategories}
+                                    selectedCategory={selectedCategoryObj}
+                                    activeSection={activeSection}
+                                    activeCategory={activeCategory}
+                                    activeSubgroup={activeSubgroup}
+                                    activePrice={activePrice}
+                                    activePlatform={activePlatform}
+                                    activeLicense={activeLicense}
+                                    activeRecent={activeRecent}
+                                    hasActiveFilters={false}
+                                    copy={copy}
+                                    landing={landing}
+                                    localeBundle={localeBundle}
+                                    onUpdate={
+                                        updateSearch as (patch: FilterPatch) => void
+                                    }
+                                    onReset={handleResetFilters}
+                                />
+                            )}
 
                             <div className="min-w-0 flex-1">
-                                {/* Editorial discovery lenses */}
-                                <div className="flex flex-wrap items-center justify-between gap-x-5 gap-y-1 border-b border-border/80">
+                                {/* Discovery lenses — the sort control lives with results */}
+                                <div className="flex items-center justify-between gap-4 border-b border-border/80">
                                     <div
                                         role="group"
                                         aria-label={landing.discoveryTitle}
@@ -1182,9 +1418,7 @@ function DirectoryPage() {
                                             <button
                                                 key={lens.id}
                                                 type="button"
-                                                aria-pressed={
-                                                    activeSort === lens.id
-                                                }
+                                                aria-pressed={activeSort === lens.id}
                                                 data-lens={lens.id}
                                                 onClick={() =>
                                                     updateSearch({
@@ -1200,188 +1434,233 @@ function DirectoryPage() {
                                             </button>
                                         ))}
                                     </div>
+                                </div>
 
-                                    <div className="hidden shrink-0 items-center pb-1 sm:flex">
+                                {/* Colourful curated collections always occupy the same band */}
+                                <section
+                                    aria-label={landing.collectionsTitle}
+                                    className="collections-band"
+                                >
+                                    <div className="collection-cards">
+                                        {curatedCollections.map((collection) => (
+                                            <CollectionCard
+                                                key={collection.id}
+                                                id={collection.id}
+                                                index={collection.index}
+                                                label={collection.label}
+                                                count={collection.count}
+                                                active={activeCollection === collection.id}
+                                                onClick={() =>
+                                                    handleSelectCollection(collection)
+                                                }
+                                            />
+                                        ))}
+                                    </div>
+                                </section>
+
+                                {/* Contextual result title, sort and layout toggle */}
+                                <div className="results-toolbar">
+                                    <div className="min-w-0">
+                                        <p className="results-kicker">{landing.discoveryTitle}</p>
+                                        <h3 className="results-context">
+                                            <span className="truncate">{resultContext}</span>
+                                            <span className="results-sep" aria-hidden="true">·</span>
+                                            <span className="whitespace-nowrap font-semibold tabular-nums text-foreground">
+                                                {filteredItems.length} {itemUnit[lang]}
+                                            </span>
+                                        </h3>
+                                    </div>
+                                    <div className="results-actions">
                                         {sortControl}
+                                        <div
+                                            className="view-switcher"
+                                            role="group"
+                                            aria-label="Results layout"
+                                        >
+                                            <button
+                                                type="button"
+                                                aria-label="Masonry cards"
+                                                aria-pressed={viewMode === "grid"}
+                                                title="Masonry view (Tab)"
+                                                onClick={() => setViewMode("grid")}
+                                                className="view-switch-btn pressable"
+                                            >
+                                                <LayoutGrid className="size-3.5" />
+                                            </button>
+                                            <button
+                                                type="button"
+                                                aria-label="List view"
+                                                aria-pressed={viewMode === "list"}
+                                                title="List view (Tab)"
+                                                onClick={() => setViewMode("list")}
+                                                className="view-switch-btn pressable"
+                                            >
+                                                <List className="size-3.5" />
+                                            </button>
+                                        </div>
                                     </div>
                                 </div>
 
-                                {/* Quiet, editorial collection shortcuts */}
-                                {showCollections && (
-                                    <div className="no-scrollbar flex items-center gap-6 overflow-x-auto border-b border-border/70 py-3">
-                                        <span className="filter-heading shrink-0">
-                                            {landing.collectionsTitle}
-                                        </span>
-                                        <div className="flex items-center gap-6">
-                                            {curatedCollections.map(
-                                                (collection) => (
-                                                    <button
-                                                        key={collection.id}
-                                                        type="button"
-                                                        onClick={() =>
-                                                            updateSearch(
-                                                                collection.search
-                                                            )
-                                                        }
-                                                        className="collection-link cursor-pointer"
-                                                    >
-                                                        <span className="collection-index">
-                                                            {collection.index}
-                                                        </span>
-                                                        <span className="collection-name">
-                                                            {collection.label}
-                                                        </span>
-                                                        <span className="text-[10.5px] font-normal tabular-nums text-muted-foreground">
-                                                            {collection.count}
-                                                        </span>
-                                                    </button>
-                                                )
-                                            )}
-                                        </div>
-                                    </div>
-                                )}
+                                {/* One fixed-height row of removable active filters */}
+                                <div className="active-filters" aria-label="Active filters">
+                                    <span className="active-filters-label">Filters</span>
+                                    <div className="active-chips no-scrollbar" aria-live="polite">
+                                        {activeCollectionObj && (
+                                            <ActiveFilterChip
+                                                accentCollection={activeCollectionObj.id}
+                                                onClick={() => clearCollection(activeCollectionObj.id)}
+                                            >
+                                                {activeCollectionObj.label}
+                                            </ActiveFilterChip>
+                                        )}
 
-                                {/* Result count, removable filters and reset */}
-                                <div className="mt-3.5 flex min-h-7 flex-wrap items-center gap-x-2 gap-y-2 text-xs text-muted-foreground">
-                                    <span className="mr-1 whitespace-nowrap">
-                                        {countLabel.prefix}
-                                        <strong className="font-semibold tabular-nums text-foreground">
-                                            {filteredItems.length}
-                                        </strong>
-                                        {countLabel.suffix}
-                                    </span>
+                                        {activePersonaObj && (
+                                            <ActiveFilterChip
+                                                onClick={() => updateSearch({ persona: undefined })}
+                                            >
+                                                <span
+                                                    className="chip-persona-dot"
+                                                    data-persona={activePersonaObj.id}
+                                                    aria-hidden="true"
+                                                />
+                                                {activePersonaObj.label}
+                                            </ActiveFilterChip>
+                                        )}
 
-                                    {selectedCategoryObj && (
-                                        <ActiveFilterChip
-                                            onClick={() =>
-                                                updateSearch({
-                                                    category: undefined,
-                                                    subgroup: undefined,
-                                                })
-                                            }
-                                        >
-                                            {getCategoryTitle(
-                                                selectedCategoryObj,
-                                                localeBundle
-                                            )}
-                                        </ActiveFilterChip>
-                                    )}
-
-                                    {selectedCategoryObj &&
-                                        activeSubgroup !== "all" &&
-                                        (() => {
-                                            const sg =
-                                                selectedCategoryObj.subgroups.find(
-                                                    (s) =>
-                                                        s.id === activeSubgroup
-                                                );
-                                            if (!sg) return null;
-                                            return (
+                                        {activeSectionObj &&
+                                            activeCollectionObj?.search.section !== activeSectionObj.id && (
                                                 <ActiveFilterChip
                                                     onClick={() =>
                                                         updateSearch({
+                                                            section: undefined,
+                                                            category: undefined,
                                                             subgroup: undefined,
                                                         })
                                                     }
                                                 >
-                                                    {getSubgroupTitle(
-                                                        selectedCategoryObj.id,
-                                                        sg,
-                                                        localeBundle
-                                                    )}
+                                                    {getSectionTitle(activeSectionObj, localeBundle)}
                                                 </ActiveFilterChip>
-                                            );
-                                        })()}
+                                            )}
 
-                                    {activePrice !== "all" && (
-                                        <ActiveFilterChip
-                                            onClick={() =>
-                                                updateSearch({
-                                                    price: undefined,
-                                                })
-                                            }
-                                        >
-                                            {activePrice === "free"
-                                                ? copy.chipFree
-                                                : copy.chipPaid}
-                                        </ActiveFilterChip>
-                                    )}
+                                        {selectedCategoryObj &&
+                                            !(
+                                                activeCollectionObj?.search.category ===
+                                                    selectedCategoryObj.slug &&
+                                                activeCollectionObj?.search.section ===
+                                                    activeSection
+                                            ) && (
+                                                <ActiveFilterChip
+                                                    onClick={() =>
+                                                        updateSearch({
+                                                            category: undefined,
+                                                            subgroup: undefined,
+                                                        })
+                                                    }
+                                                >
+                                                    {getCategoryTitle(selectedCategoryObj, localeBundle)}
+                                                </ActiveFilterChip>
+                                            )}
 
-                                    {activePlatform !== "all" && (
-                                        <ActiveFilterChip
-                                            onClick={() =>
-                                                updateSearch({
-                                                    platform: undefined,
-                                                })
-                                            }
-                                        >
-                                            {platformChipLabel[
-                                                activePlatform
-                                            ] ?? activePlatform}
-                                        </ActiveFilterChip>
-                                    )}
+                                        {selectedCategoryObj &&
+                                            activeSubgroup !== "all" &&
+                                            !(
+                                                activeCollectionObj?.search.category ===
+                                                selectedCategoryObj.slug
+                                            ) &&
+                                            (() => {
+                                                const sg = selectedCategoryObj.subgroups.find(
+                                                    (entry) => entry.id === activeSubgroup
+                                                );
+                                                if (!sg) return null;
+                                                return (
+                                                    <ActiveFilterChip
+                                                        onClick={() =>
+                                                            updateSearch({ subgroup: undefined })
+                                                        }
+                                                    >
+                                                        {getSubgroupTitle(
+                                                            selectedCategoryObj.id,
+                                                            sg,
+                                                            localeBundle
+                                                        )}
+                                                    </ActiveFilterChip>
+                                                );
+                                            })()}
 
-                                    {activeRecent && (
-                                        <ActiveFilterChip
-                                            onClick={() =>
-                                                updateSearch({
-                                                    recent: undefined,
-                                                })
-                                            }
-                                        >
-                                            {copy.chipNew}
-                                        </ActiveFilterChip>
-                                    )}
+                                        {activePrice !== "all" && (
+                                            <ActiveFilterChip
+                                                onClick={() => updateSearch({ price: undefined })}
+                                            >
+                                                {activePrice === "free" ? copy.chipFree : copy.chipPaid}
+                                            </ActiveFilterChip>
+                                        )}
 
-                                    {activeLicense !== "all" && (
-                                        <ActiveFilterChip
-                                            onClick={() =>
-                                                updateSearch({
-                                                    license: undefined,
-                                                })
-                                            }
-                                        >
-                                            {licenseChipLabel[activeLicense] ??
-                                                activeLicense}
-                                        </ActiveFilterChip>
-                                    )}
+                                        {activePlatform !== "all" &&
+                                            activeCollectionObj?.search.platform !== activePlatform && (
+                                                <ActiveFilterChip
+                                                    onClick={() => updateSearch({ platform: undefined })}
+                                                >
+                                                    {platformChipLabel[activePlatform] ?? activePlatform}
+                                                </ActiveFilterChip>
+                                            )}
 
-                                    {searchInput.trim() && (
-                                        <ActiveFilterChip
-                                            onClick={() => {
-                                                if (searchDebounceRef.current) {
-                                                    clearTimeout(
-                                                        searchDebounceRef.current
-                                                    );
-                                                    searchDebounceRef.current =
-                                                        null;
-                                                }
-                                                setSearchInput("");
-                                                updateSearch({ q: undefined });
-                                            }}
-                                        >
-                                            “{searchInput.trim()}”
-                                        </ActiveFilterChip>
-                                    )}
+                                        {activeRecent && (
+                                            <ActiveFilterChip
+                                                onClick={() => updateSearch({ recent: undefined })}
+                                            >
+                                                {copy.chipNew}
+                                            </ActiveFilterChip>
+                                        )}
 
-                                    {(hasRefinements ||
-                                        Boolean(searchInput.trim())) && (
-                                        <button
-                                            type="button"
-                                            onClick={handleResetFilters}
-                                            className="pressable text-brand ml-0.5 cursor-pointer text-[11.5px] font-semibold underline-offset-4 hover:underline"
-                                        >
-                                            {copy.resetAll}
-                                        </button>
-                                    )}
-                                    <div className="ml-auto flex shrink-0 items-center sm:hidden">
-                                        {sortControl}
+                                        {activeLicense !== "all" && (
+                                            <ActiveFilterChip
+                                                onClick={() => updateSearch({ license: undefined })}
+                                            >
+                                                {licenseChipLabel[activeLicense] ?? activeLicense}
+                                            </ActiveFilterChip>
+                                        )}
+
+                                        {searchInput.trim() && (
+                                            <ActiveFilterChip
+                                                onClick={() => {
+                                                    if (searchDebounceRef.current) {
+                                                        clearTimeout(searchDebounceRef.current);
+                                                        searchDebounceRef.current = null;
+                                                    }
+                                                    setSearchInput("");
+                                                    updateSearch({ q: undefined });
+                                                }}
+                                            >
+                                                “{searchInput.trim()}”
+                                            </ActiveFilterChip>
+                                        )}
+
+                                        {activeSort !== "added" && (
+                                            <ActiveFilterChip
+                                                onClick={() => updateSearch({ sort: undefined })}
+                                            >
+                                                {sortLabels[activeSort] ?? activeSort}
+                                            </ActiveFilterChip>
+                                        )}
                                     </div>
+                                    <button
+                                        type="button"
+                                        onClick={handleResetFilters}
+                                        disabled={!hasAnyNonDefault}
+                                        tabIndex={hasAnyNonDefault ? 0 : -1}
+                                        className="active-reset pressable"
+                                    >
+                                        <RotateCcw className="size-3" />
+                                        {copy.resetAll}
+                                    </button>
                                 </div>
 
                                 {filteredItems.length > 0 ? (
                                     <>
-                                        <div className="mt-1 grid grid-cols-1 items-start gap-3.5 md:grid-cols-2 lg:grid-cols-3">
+                                        <div
+                                            className="resources-masonry mt-3"
+                                            data-view={viewMode}
+                                        >
                                             {visibleItems.map((item) => (
                                                 <DirectoryCard
                                                     key={item.id}
@@ -1391,6 +1670,7 @@ function DirectoryPage() {
                                                     isStarred={starredSet.has(
                                                         item.id
                                                     )}
+                                                    highlightQuery={deferredSearchInput.trim()}
                                                     activeCategory={
                                                         activeCategory
                                                     }
@@ -1435,14 +1715,7 @@ function DirectoryPage() {
                                     </>
                                 ) : (
                                     <div className="mt-4 flex flex-col items-center justify-center rounded-xl border border-dashed border-border bg-card/35 px-6 py-16 text-center">
-                                        <img
-                                            src="/art/pixel-island.webp"
-                                            alt=""
-                                            width={268}
-                                            height={363}
-                                            loading="lazy"
-                                            className="h-24 w-auto opacity-85"
-                                        />
+                                        <SuzanneShrug />
                                         <p className="mt-4 font-editorial text-[24px] font-bold tracking-[-0.015em] text-foreground">
                                             {copy.emptyTitle}
                                         </p>
@@ -1575,6 +1848,52 @@ function DirectoryPage() {
                     </div>
                 </footer>
 
+                <div
+                    className="blender-statusbar"
+                    role="region"
+                    aria-label="Blender-style shortcuts"
+                >
+                    <div className="statusbar-inner">
+                        <div className="statusbar-shortcuts">
+                            <span className="statusbar-item">
+                                <kbd>F3</kbd>
+                                <span>Search</span>
+                            </span>
+                            <span className="statusbar-item statusbar-optional">
+                                <kbd>Tab</kbd>
+                                <span>Grid / List</span>
+                            </span>
+                            <span className="statusbar-item">
+                                <kbd>N</kbd>
+                                <span>Filters</span>
+                            </span>
+                            <span className="statusbar-item statusbar-optional">
+                                <kbd>X</kbd>
+                                <span>Delete cube</span>
+                            </span>
+                            <span className="statusbar-item statusbar-wide">
+                                <kbd>Esc</kbd>
+                                <span>Close panel</span>
+                            </span>
+                            <span className="statusbar-item statusbar-wide">
+                                <kbd>↑ ↓</kbd>
+                                <span>Browse in drawer</span>
+                            </span>
+                        </div>
+                        <button
+                            type="button"
+                            onClick={() => void triggerRandomResource()}
+                            disabled={rollPending}
+                            title="Roll the default cube and open a random resource (R)"
+                            className="statusbar-random pressable"
+                        >
+                            <Dices className="size-3.5" aria-hidden="true" />
+                            <span>{rollPending ? "Rolling cube…" : "Random resource"}</span>
+                            <kbd>R</kbd>
+                        </button>
+                    </div>
+                </div>
+
                 {stackMounted && (
                     <React.Suspense fallback={null}>
                         <StackDialog
@@ -1608,6 +1927,7 @@ function DirectoryPage() {
                             onNext={handleNextDetail}
                             onClose={handleCloseDetail}
                             onToggleStar={toggleStar}
+                            onSelectBreadcrumb={handleDetailBreadcrumb}
                             onSelectCategory={handleSelectCardCategory}
                             onOpenDetail={handleOpenDetail}
                         />
@@ -1626,12 +1946,12 @@ function DirectoryPage() {
                     activePlatform={activePlatform}
                     activeLicense={activeLicense}
                     activeRecent={activeRecent}
-                    hasActiveFilters={hasRefinements}
+                    hasActiveFilters={false}
                     copy={copy}
                     landing={landing}
                     localeBundle={localeBundle}
                     onUpdate={updateSearch as (patch: FilterPatch) => void}
-                    onReset={resetPanelFilters}
+                    onReset={handleResetFilters}
                     resultCount={filteredItems.length}
                 />
             </div>
@@ -1642,15 +1962,18 @@ function DirectoryPage() {
 function ActiveFilterChip({
     children,
     onClick,
+    accentCollection,
 }: {
     children: React.ReactNode;
     onClick: () => void;
+    accentCollection?: string;
 }) {
     return (
         <button
             type="button"
             onClick={onClick}
-            className="pressable inline-flex h-7 cursor-pointer items-center gap-1.5 rounded-md border border-border/85 bg-card/60 px-2.5 text-[11.5px] font-medium text-foreground/85 hover:border-primary/30 hover:text-foreground"
+            data-collection={accentCollection}
+            className="active-filter-chip pressable inline-flex h-7 shrink-0 cursor-pointer items-center gap-1.5 rounded-md border px-2 text-[11px] font-semibold"
         >
             <span>{children}</span>
             <X className="size-3 text-muted-foreground" aria-hidden="true" />

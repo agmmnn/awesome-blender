@@ -76,6 +76,44 @@ function GroupHeading({ children }: { children: ReactNode }) {
     return <h3 className="filter-heading mb-3 px-0.5">{children}</h3>;
 }
 
+function FilterOption({
+    active,
+    label,
+    count,
+    onClick,
+    small = false,
+    title,
+}: {
+    active: boolean;
+    label: string;
+    count: number;
+    onClick: () => void;
+    small?: boolean;
+    title?: string;
+}) {
+    return (
+        <button
+            type="button"
+            aria-pressed={active}
+            title={title ?? label}
+            onClick={onClick}
+            className={cn(
+                "filter-option flex w-full cursor-pointer items-center gap-2 rounded-lg px-2 text-left transition-colors",
+                small ? "py-1 text-[12px] leading-snug" : "py-[6px] text-[13px]",
+                active && "is-active"
+            )}
+        >
+            <span className="filter-option-mark grid size-3.5 shrink-0 place-items-center rounded-[4px] border transition-colors">
+                {active && <Check className="size-2.5" strokeWidth={3.2} />}
+            </span>
+            <span className="min-w-0 flex-1 truncate">{label}</span>
+            <span className="shrink-0 text-[10.5px] font-normal tabular-nums text-muted-foreground">
+                {count}
+            </span>
+        </button>
+    );
+}
+
 function FilterBody({
     categories,
     selectedCategory,
@@ -117,46 +155,22 @@ function FilterBody({
         }
     }
 
-    const priceOptions: Array<{ value: PriceFilter; label: string }> = [
-        { value: "all", label: copy.all },
-        { value: "free", label: copy.freeBadge },
-        { value: "paid", label: copy.paidBadge },
+    const priceOptions: Array<{ value: PriceFilter; label: string; count: number }> = [
+        { value: "all", label: copy.all, count: DIRECTORY_DATA.totalCount },
+        { value: "free", label: copy.freeBadge, count: DIRECTORY_DATA.items.filter((i) => i.isFree).length },
+        { value: "paid", label: copy.paidBadge, count: DIRECTORY_DATA.items.filter((i) => i.isPaid).length },
     ];
 
-    const sourceOptions: Array<{
-        value: PlatformFilter;
-        label: string;
-        count: number;
-    }> = [
-        {
-            value: "all",
-            label: copy.sourcesAll,
-            count: DIRECTORY_DATA.totalCount,
-        },
-        {
-            value: "extensions",
-            label: landing.sourceExtensions,
-            count: PLATFORM_COUNTS.extensions,
-        },
+    const sourceOptions: Array<{ value: PlatformFilter; label: string; count: number }> = [
+        { value: "all", label: copy.sourcesAll, count: DIRECTORY_DATA.totalCount },
+        { value: "extensions", label: landing.sourceExtensions, count: PLATFORM_COUNTS.extensions },
         { value: "github", label: "GitHub", count: PLATFORM_COUNTS.github },
-        {
-            value: "open-source",
-            label: copy.openSource,
-            count: PLATFORM_COUNTS["open-source"],
-        },
-        {
-            value: "superhive",
-            label: "Superhive",
-            count: PLATFORM_COUNTS.superhive,
-        },
+        { value: "open-source", label: copy.openSource, count: PLATFORM_COUNTS["open-source"] },
+        { value: "superhive", label: "Superhive", count: PLATFORM_COUNTS.superhive },
         { value: "gumroad", label: "Gumroad", count: PLATFORM_COUNTS.gumroad },
     ];
 
-    const licenseOptions: Array<{
-        value: LicenseFilter;
-        label: string;
-        count: number;
-    }> = [
+    const licenseOptions: Array<{ value: LicenseFilter; label: string; count: number }> = [
         { value: "all", label: copy.all, count: DIRECTORY_DATA.totalCount },
         { value: "gpl", label: "GPL", count: LICENSE_COUNTS.gpl },
         { value: "mit", label: "MIT", count: LICENSE_COUNTS.mit },
@@ -165,62 +179,34 @@ function FilterBody({
     ];
 
     return (
-        <div className="space-y-6">
+        <div className="space-y-5">
             {showSections && (
                 <>
                     <section aria-label="Primary sections">
                         <GroupHeading>{landing.discoveryTitle}</GroupHeading>
                         <div className="space-y-0.5">
                             {[
-                                { id: "all" as const, label: copy.all },
+                                { id: "all" as const, label: copy.all, count: DIRECTORY_DATA.totalCount },
                                 ...DIRECTORY_DATA.sections.map((sec) => ({
                                     id: sec.id,
                                     label: getSectionTitle(sec, localeBundle),
+                                    count: sec.itemCount,
                                 })),
-                            ].map((option) => {
-                                const isActive = activeSection === option.id;
-                                const count =
-                                    option.id === "all"
-                                        ? DIRECTORY_DATA.totalCount
-                                        : (DIRECTORY_DATA.sections.find(
-                                              (s) => s.id === option.id
-                                          )?.itemCount ?? 0);
-                                return (
-                                    <button
-                                        key={option.id}
-                                        type="button"
-                                        aria-pressed={isActive}
-                                        onClick={() =>
-                                            onUpdate({
-                                                section:
-                                                    option.id === "all"
-                                                        ? undefined
-                                                        : option.id,
-                                                category: undefined,
-                                                subgroup: undefined,
-                                            })
-                                        }
-                                        className="filter-link filter-link--brand flex w-full cursor-pointer items-center justify-between gap-2 py-[6px] text-left text-[13px]"
-                                    >
-                                        <span className="flex min-w-0 items-center gap-2.5">
-                                            <span
-                                                className={cn(
-                                                    "size-1 shrink-0 rounded-full bg-primary transition-opacity",
-                                                    isActive
-                                                        ? "opacity-100"
-                                                        : "opacity-0"
-                                                )}
-                                            />
-                                            <span className="truncate">
-                                                {option.label}
-                                            </span>
-                                        </span>
-                                        <span className="shrink-0 text-[11px] font-normal tabular-nums text-muted-foreground">
-                                            {count}
-                                        </span>
-                                    </button>
-                                );
-                            })}
+                            ].map((option) => (
+                                <FilterOption
+                                    key={option.id}
+                                    active={activeSection === option.id}
+                                    label={option.label}
+                                    count={option.count}
+                                    onClick={() =>
+                                        onUpdate({
+                                            section: option.id === "all" ? undefined : option.id,
+                                            category: undefined,
+                                            subgroup: undefined,
+                                        })
+                                    }
+                                />
+                            ))}
                         </div>
                     </section>
                     <div className="filter-divider" />
@@ -229,29 +215,23 @@ function FilterBody({
 
             <section aria-label={landing.categoriesTitle}>
                 <GroupHeading>
-                    {activeSection === "all"
-                        ? landing.topCategoriesTitle
-                        : landing.categoriesTitle}
+                    {activeSection === "all" ? landing.topCategoriesTitle : landing.categoriesTitle}
                 </GroupHeading>
                 <div className="space-y-0.5">
                     {categoryList.map((cat) => {
                         const isActive =
-                            activeCategory === cat.slug &&
-                            activeSection === cat.sectionId;
+                            activeCategory === cat.slug && activeSection === cat.sectionId;
                         const catLabel = getCategoryTitle(cat, localeBundle);
                         return (
                             <div key={cat.id}>
-                                <button
-                                    type="button"
-                                    aria-pressed={isActive}
-                                    title={catLabel}
+                                <FilterOption
+                                    active={isActive}
+                                    label={catLabel}
+                                    count={cat.itemCount}
                                     onClick={() =>
                                         onUpdate(
                                             isActive
-                                                ? {
-                                                      category: undefined,
-                                                      subgroup: undefined,
-                                                  }
+                                                ? { category: undefined, subgroup: undefined }
                                                 : {
                                                       section: cat.sectionId,
                                                       category: cat.slug,
@@ -259,75 +239,26 @@ function FilterBody({
                                                   }
                                         )
                                     }
-                                    className="filter-link flex w-full cursor-pointer items-center justify-between gap-2 py-[6px] text-left text-[13px]"
-                                >
-                                    <span className="flex min-w-0 items-center gap-2.5">
-                                        <span
-                                            className={cn(
-                                                "size-1 shrink-0 rounded-full bg-primary transition-opacity",
-                                                isActive
-                                                    ? "opacity-100"
-                                                    : "opacity-0"
-                                            )}
-                                        />
-                                        <span className="truncate">
-                                            {catLabel}
-                                        </span>
-                                    </span>
-                                    <span className="shrink-0 text-[11px] font-normal tabular-nums text-muted-foreground">
-                                        {cat.itemCount}
-                                    </span>
-                                </button>
-
-                                {isActive &&
-                                    selectedCategory &&
-                                    selectedCategory.subgroups.length > 0 && (
-                                        <div className="ml-[3px] mt-1 space-y-0.5 border-l border-border py-0.5 pl-3">
-                                            {selectedCategory.subgroups.map(
-                                                (sg) => {
-                                                    const subActive =
-                                                        activeSubgroup ===
-                                                        sg.id;
-                                                    return (
-                                                        <button
-                                                            key={sg.id}
-                                                            type="button"
-                                                            aria-pressed={
-                                                                subActive
-                                                            }
-                                                            onClick={() =>
-                                                                onUpdate({
-                                                                    subgroup:
-                                                                        subActive
-                                                                            ? undefined
-                                                                            : sg.id,
-                                                                })
-                                                            }
-                                                            className={cn(
-                                                                "flex w-full cursor-pointer items-center justify-between gap-2 rounded-md py-1 text-left text-[12px] leading-snug transition-colors",
-                                                                subActive
-                                                                    ? "font-semibold text-primary"
-                                                                    : "font-normal text-muted-foreground hover:text-foreground"
-                                                            )}
-                                                        >
-                                                            <span className="line-clamp-2">
-                                                                {getSubgroupTitle(
-                                                                    selectedCategory.id,
-                                                                    sg,
-                                                                    localeBundle
-                                                                )}
-                                                            </span>
-                                                            <span className="shrink-0 text-[10px] tabular-nums opacity-70">
-                                                                {subgroupCounts.get(
-                                                                    sg.id
-                                                                ) ?? 0}
-                                                            </span>
-                                                        </button>
-                                                    );
+                                />
+                                {isActive && selectedCategory && selectedCategory.subgroups.length > 0 && (
+                                    <div className="ml-4 mt-0.5 space-y-0.5 border-l border-border pl-2">
+                                        {selectedCategory.subgroups.map((sg) => (
+                                            <FilterOption
+                                                key={sg.id}
+                                                small
+                                                active={activeSubgroup === sg.id}
+                                                label={getSubgroupTitle(selectedCategory.id, sg, localeBundle)}
+                                                count={subgroupCounts.get(sg.id) ?? 0}
+                                                onClick={() =>
+                                                    onUpdate({
+                                                        subgroup:
+                                                            activeSubgroup === sg.id ? undefined : sg.id,
+                                                    })
                                                 }
-                                            )}
-                                        </div>
-                                    )}
+                                            />
+                                        ))}
+                                    </div>
+                                )}
                             </div>
                         );
                     })}
@@ -338,115 +269,39 @@ function FilterBody({
 
             <section aria-label={landing.pricingTitle}>
                 <GroupHeading>{landing.pricingTitle}</GroupHeading>
-                <div
-                    className="flex items-center gap-5"
-                    role="group"
-                    aria-label={landing.pricingTitle}
-                >
-                    {priceOptions.map((option) => {
-                        const isActive = activePrice === option.value;
-                        return (
-                            <button
-                                key={option.value}
-                                type="button"
-                                aria-pressed={isActive}
-                                onClick={() =>
-                                    onUpdate({ price: option.value })
-                                }
-                                className={cn(
-                                    "cursor-pointer border-b-2 pb-1 text-[13px] transition-colors",
-                                    isActive
-                                        ? "border-primary font-semibold text-foreground"
-                                        : "border-transparent font-medium text-muted-foreground hover:text-foreground"
-                                )}
-                            >
-                                {option.label}
-                            </button>
-                        );
-                    })}
+                <div className="space-y-0.5" role="group" aria-label={landing.pricingTitle}>
+                    {priceOptions.map((option) => (
+                        <FilterOption
+                            key={option.value}
+                            active={activePrice === option.value}
+                            label={option.label}
+                            count={option.count}
+                            onClick={() => onUpdate({ price: option.value })}
+                        />
+                    ))}
+                    <FilterOption
+                        active={activeRecent}
+                        label={landing.newArrivals}
+                        count={DIRECTORY_DATA.newCount}
+                        onClick={() => onUpdate({ recent: !activeRecent })}
+                    />
                 </div>
-
-                <button
-                    type="button"
-                    aria-pressed={activeRecent}
-                    onClick={() => onUpdate({ recent: !activeRecent })}
-                    className="mt-3.5 flex w-full cursor-pointer items-center justify-between gap-2 text-left text-[13px] text-foreground/80 transition-colors hover:text-foreground"
-                >
-                    <span className="flex items-center gap-2.5">
-                        <span
-                            className={cn(
-                                "grid size-4 shrink-0 place-items-center rounded-[4px] border transition-colors",
-                                activeRecent
-                                    ? "border-primary bg-primary text-primary-foreground"
-                                    : "border-input bg-transparent"
-                            )}
-                        >
-                            {activeRecent && (
-                                <Check className="size-3" strokeWidth={3} />
-                            )}
-                        </span>
-                        <span>{landing.newArrivals}</span>
-                    </span>
-                    <span className="text-[11px] tabular-nums text-muted-foreground">
-                        {DIRECTORY_DATA.newCount}
-                    </span>
-                </button>
             </section>
 
             <div className="filter-divider" />
 
             <section aria-label={landing.sourcesTitle}>
                 <GroupHeading>{landing.sourcesTitle}</GroupHeading>
-                <div
-                    className="space-y-0.5"
-                    role="group"
-                    aria-label={landing.sourcesTitle}
-                >
-                    {sourceOptions.map((option) => {
-                        const isActive = activePlatform === option.value;
-                        return (
-                            <button
-                                key={option.value}
-                                type="button"
-                                aria-pressed={isActive}
-                                onClick={() =>
-                                    onUpdate({ platform: option.value })
-                                }
-                                className={cn(
-                                    "flex w-full cursor-pointer items-center justify-between gap-3 py-[6px] text-left text-[13px] transition-colors",
-                                    isActive
-                                        ? "font-semibold text-foreground"
-                                        : "font-medium text-foreground/75 hover:text-foreground"
-                                )}
-                            >
-                                <span className="flex min-w-0 items-center gap-2.5">
-                                    <span
-                                        className={cn(
-                                            "grid size-3.5 shrink-0 place-items-center rounded-full border transition-colors",
-                                            isActive
-                                                ? "border-primary"
-                                                : "border-input"
-                                        )}
-                                    >
-                                        <span
-                                            className={cn(
-                                                "size-1.5 rounded-full bg-primary transition-opacity",
-                                                isActive
-                                                    ? "opacity-100"
-                                                    : "opacity-0"
-                                            )}
-                                        />
-                                    </span>
-                                    <span className="truncate">
-                                        {option.label}
-                                    </span>
-                                </span>
-                                <span className="shrink-0 text-[11px] font-normal tabular-nums text-muted-foreground">
-                                    {option.count}
-                                </span>
-                            </button>
-                        );
-                    })}
+                <div className="space-y-0.5" role="group" aria-label={landing.sourcesTitle}>
+                    {sourceOptions.map((option) => (
+                        <FilterOption
+                            key={option.value}
+                            active={activePlatform === option.value}
+                            label={option.label}
+                            count={option.count}
+                            onClick={() => onUpdate({ platform: option.value })}
+                        />
+                    ))}
                 </div>
             </section>
 
@@ -454,26 +309,16 @@ function FilterBody({
 
             <section aria-label={landing.licensesTitle}>
                 <GroupHeading>{landing.licensesTitle}</GroupHeading>
-                <div className="flex flex-wrap gap-x-5 gap-y-2">
-                    {licenseOptions.map((option) => {
-                        const isActive = activeLicense === option.value;
-                        return (
-                            <button
-                                key={option.value}
-                                type="button"
-                                aria-pressed={isActive}
-                                onClick={() =>
-                                    onUpdate({ license: option.value })
-                                }
-                                className="filter-link flex cursor-pointer items-baseline gap-1.5 text-[13px]"
-                            >
-                                <span>{option.label}</span>
-                                <span className="text-[10.5px] font-normal tabular-nums opacity-70">
-                                    {option.count}
-                                </span>
-                            </button>
-                        );
-                    })}
+                <div className="space-y-0.5" role="group" aria-label={landing.licensesTitle}>
+                    {licenseOptions.map((option) => (
+                        <FilterOption
+                            key={option.value}
+                            active={activeLicense === option.value}
+                            label={option.label}
+                            count={option.count}
+                            onClick={() => onUpdate({ license: option.value })}
+                        />
+                    ))}
                 </div>
             </section>
         </div>
