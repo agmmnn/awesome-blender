@@ -108,6 +108,7 @@ export const DirectoryCard = React.memo(function DirectoryCard({
     onSelectCategory,
 }: DirectoryCardProps) {
     const [avatarError, setAvatarError] = React.useState(false);
+    const [previewError, setPreviewError] = React.useState(false);
     const copy = getCopy(lang);
     const landing = getLandingCopy(lang);
 
@@ -137,6 +138,7 @@ export const DirectoryCard = React.memo(function DirectoryCard({
         (item.url?.includes("extensions.blender.org") ? item.url : null);
     const mediaLabel = item.mediaType ? copy.mediaLabels[item.mediaType] : null;
     const showAvatar = Boolean(item.avatarUrl) && !avatarError;
+    const showPreview = Boolean(item.previewImageUrl) && !previewError;
     const updatedInfo = formatUpdatedInfo(item.githubPushedAt, lang);
     const addedLabel = item.addedAt
         ? formatAddedDate(item.addedAt, lang)
@@ -247,7 +249,7 @@ export const DirectoryCard = React.memo(function DirectoryCard({
             onClick={() => onOpenDetail(item)}
             onKeyDown={openFromKeyboard}
             aria-label={`${title} — ${fullCategoryLabel}`}
-            className="resource-card group flex h-full cursor-pointer flex-col p-4 text-left text-card-foreground"
+            className="resource-card group flex cursor-pointer flex-col self-start p-4 text-left text-card-foreground"
         >
             <div className="flex items-start gap-3">
                 {showAvatar ? (
@@ -364,8 +366,21 @@ export const DirectoryCard = React.memo(function DirectoryCard({
                 </div>
             </div>
 
+            {showPreview && (
+                <div className="resource-card__preview mt-3.5">
+                    <img
+                        src={item.previewImageUrl!}
+                        alt={title}
+                        loading="lazy"
+                        decoding="async"
+                        draggable={false}
+                        onError={() => setPreviewError(true)}
+                    />
+                </div>
+            )}
+
             {description && (
-                <p className="mt-3 line-clamp-2 text-[13px] leading-[1.6] text-foreground/72">
+                <p className="resource-card__description mt-3 line-clamp-2 text-[13px] leading-[1.6] text-foreground/72">
                     {description}
                 </p>
             )}

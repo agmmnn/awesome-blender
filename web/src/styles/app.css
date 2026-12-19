@@ -683,6 +683,28 @@
     transition: transform 260ms var(--ease-out);
 }
 
+.resource-card__description {
+    min-height: 2.6em;
+}
+
+.resource-card__preview {
+    aspect-ratio: 16 / 9;
+    max-height: 148px;
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid color-mix(in oklab, var(--border) 82%, transparent);
+    border-radius: 10px;
+    background: var(--muted);
+}
+
+.resource-card__preview img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 480ms var(--ease-out);
+}
+
 @media (hover: hover) and (pointer: fine) {
     .resource-card:hover {
         transform: translateY(-3px);
@@ -694,6 +716,9 @@
     }
     .resource-card:hover .resource-logo {
         transform: translateY(-1px) rotate(-1.5deg) scale(1.025);
+    }
+    .resource-card:hover .resource-card__preview img {
+        transform: scale(1.035);
     }
     .resource-card:hover .resource-open {
         color: var(--primary);

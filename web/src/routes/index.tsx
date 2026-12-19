@@ -1381,7 +1381,7 @@ function DirectoryPage() {
 
                                 {filteredItems.length > 0 ? (
                                     <>
-                                        <div className="mt-1 grid grid-cols-1 gap-3.5 md:grid-cols-2 lg:grid-cols-3">
+                                        <div className="mt-1 grid grid-cols-1 items-start gap-3.5 md:grid-cols-2 lg:grid-cols-3">
                                             {visibleItems.map((item) => (
                                                 <DirectoryCard
                                                     key={item.id}
