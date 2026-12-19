@@ -8,7 +8,12 @@
  *   catalog_overview   sections, categories, tags and filter values
  */
 
-import { normalizeClientName, recordMcpUsage, type McpUsageEvent } from "./usage";
+import {
+  MAX_TOOL_EVENTS_PER_REQUEST,
+  normalizeClientName,
+  recordMcpUsage,
+  type McpUsageEvent,
+} from "./usage";
 import catalogJson from "@/data/catalog.json";
 import lexiconJson from "@/data/search_lexicon.json";
 import githubMetaJson from "@/data/github_meta.json";
@@ -515,16 +520,24 @@ export async function handleMcpRequest(request: Request): Promise<Response> {
 }
 
 /** Which tool was called and which client connected; nothing else is kept. */
+// Counts at most one connection and a few tool calls per request, whatever
+// the batch size, so a single request cannot inflate the numbers.
 function usageEvents(messages: RpcMessage[]): McpUsageEvent[] {
   const events: McpUsageEvent[] = [];
+  let tools = 0;
+  let client = false;
   for (const msg of messages) {
     if (!msg || typeof msg !== "object") continue;
-    if (msg.method === "tools/call") {
+    if (msg.method === "tools/call" && tools < MAX_TOOL_EVENTS_PER_REQUEST) {
       const name = String(msg.params?.name ?? "");
-      if (HANDLERS[name]) events.push({ kind: "tool", name });
-    } else if (msg.method === "initialize") {
+      if (Object.hasOwn(HANDLERS, name)) {
+        events.push({ kind: "tool", name });
+        tools += 1;
+      }
+    } else if (msg.method === "initialize" && !client) {
       const info = msg.params?.clientInfo as { name?: unknown } | undefined;
       events.push({ kind: "client", name: normalizeClientName(info?.name) });
+      client = true;
     }
   }
   return events;

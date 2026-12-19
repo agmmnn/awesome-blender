@@ -36,15 +36,136 @@ async function pipeline(commands: Array<Array<string | number>>, timeoutMs = 800
 
 const utcDay = (date = new Date()) => date.toISOString().slice(0, 10);
 
-/** Keep client names to a short, plain label ("claude-code", "cursor-vscode"). */
+/**
+ * Known MCP clients, matched against the name a client reports. Anything else
+ * is counted as "other", so callers cannot add arbitrary names to the store
+ * or to the public stats page.
+ */
+/** Match an exact token bounded by non-letters (handles "pi", "pi-cli", "pi_agent", not "copilot"). */
+const token = (pattern: string) => new RegExp(`(?<![a-z])(?:${pattern})(?![a-z])`);
+
+const KNOWN_CLIENTS: Array<[RegExp, string]> = [
+    // Coding agents & IDEs (aligned with vercel-labs/skills + popular MCP IDEs)
+    [/claude[- _]?code/, "claude-code"],
+    [/claude/, "claude"],
+    [/antigravity/, "antigravity"],
+    [/cursor/, "cursor"],
+    [/windsurf|codeium/, "windsurf"],
+    [/codex/, "codex"],
+    [/github[- _]?copilot|copilot/, "github-copilot"],
+    [/visual studio code|vscode/, "vscode"],
+    [/gemini/, "gemini"],
+    [/roo[- _]?code|roo[- _]?cline/, "roo-code"],
+    [token("roo"), "roo-code"],
+    [/kilo[- _]?code/, "kilo-code"],
+    [token("kilo"), "kilo-code"],
+    [/cline/, "cline"],
+    [/opencode/, "opencode"],
+    [/openhands/, "openhands"],
+    [/openclaw/, "openclaw"],
+    [/aider/, "aider"],
+    [/augment/, "augment"],
+    [/continue/, "continue"],
+    [/kiro/, "kiro"],
+    [/junie/, "junie"],
+    [/jetbrains|intellij|pycharm|webstorm|goland|clion|rider|phpstorm/, "jetbrains"],
+    [token("zed"), "zed"],
+    [token("warp"), "warp"],
+    [token("amp|ampcode"), "amp"],
+    [/goose/, "goose"],
+    [/t3[- _]?code/, "t3-code"],
+    [/trae/, "trae"],
+    [/qoder/, "qoder"],
+    [/qwen/, "qwen-code"],
+    [/kimi/, "kimi-code"],
+    [/kimchi/, "kimchi"],
+    [/minimax/, "minimax-code"],
+    [/mistral[- _]?vibe/, "mistral-vibe"],
+    [/deepseek/, "deepseek"],
+    [/grok/, "grok"],
+    [/factory|droid/, "droid"],
+    [/devin/, "devin"],
+    [/replit/, "replit"],
+    [/code[- _]?buddy/, "codebuddy"],
+    [/code[- _]?studio/, "codestudio"],
+    [/code[- _]?arts/, "codearts"],
+    [/code[- _]?maker/, "codemaker"],
+    [/command[- _]?code/, "command-code"],
+    [/autohand/, "autohand"],
+    [/deep[- _]?agents/, "deepagents"],
+    [/dexto/, "dexto"],
+    [/firebender/, "firebender"],
+    [/forge[- _]?code/, "forgecode"],
+    [/crush/, "crush"],
+    [/hermes/, "hermes"],
+    [/iflow/, "iflow"],
+    [/inference[._ -]?sh/, "inference-sh"],
+    [/lingma/, "lingma"],
+    [/moxby/, "moxby"],
+    [/neovate/, "neovate"],
+    [/pochi/, "pochi"],
+    [/posit/, "posit-assistant"],
+    [/promptscript/, "promptscript"],
+    [/reasonix/, "reasonix"],
+    [/rovo[- _]?dev/, "rovodev"],
+    [/sarvam/, "sarvam-code"],
+    [/tabnine/, "tabnine"],
+    [/terramind/, "terramind"],
+    [/tinycloud/, "tinycloud"],
+    [/zcode/, "zcode"],
+    [/zencoder/, "zencoder"],
+    [/zenflow/, "zenflow"],
+    [/astrbot/, "astrbot"],
+    [/cortex/, "cortex"],
+    [/amazon[- _]?q|aws[- _]?q/, "amazon-q"],
+    [/sourcegraph/, "sourcegraph"],
+    [/avante|codecompanion|neovim|nvim/, "neovim"],
+    [/xcode/, "xcode"],
+    [token("kode"), "kode"],
+    [token("adal"), "adal"],
+    [token("ibm[- _]?bob|bob"), "ibm-bob"],
+    [token("eve"), "eve"],
+    [token("fx"), "fx"],
+    [token("jazz"), "jazz"],
+    [token("loaf"), "loaf"],
+    [token("mux"), "mux"],
+    [token("ona"), "ona"],
+    [token("pi"), "pi"],
+
+    // Chat apps, desktop hosts, automation & dev tools
+    [/openai|chatgpt/, "chatgpt"],
+    [/perplexity/, "perplexity"],
+    [/raycast/, "raycast"],
+    [/lm[- _]?studio/, "lm-studio"],
+    [/cherry[- _]?studio/, "cherry-studio"],
+    [/libre[- _]?chat/, "librechat"],
+    [/open[- _]?webui/, "open-webui"],
+    [/anything[- _]?llm/, "anythingllm"],
+    [/typing[- _]?mind/, "typingmind"],
+    [/msty/, "msty"],
+    [/5ire/, "5ire"],
+    [token("jan"), "jan"],
+    [/mcpjam/, "mcpjam"],
+    [/inspector/, "mcp-inspector"],
+    [/smithery/, "smithery"],
+    [token("n8n"), "n8n"],
+    [/zapier/, "zapier"],
+    [/langchain|langgraph/, "langchain"],
+    [/pydantic/, "pydantic-ai"],
+    [/llamaindex/, "llamaindex"],
+    [/mastra/, "mastra"],
+    [/blender/, "blender"],
+];
+
 export function normalizeClientName(name: unknown) {
-    const clean = String(name ?? "")
-        .toLowerCase()
-        .replace(/[^a-z0-9._ -]/g, "")
-        .trim()
-        .slice(0, 40);
-    return clean || "unknown";
+    const reported = String(name ?? "").toLowerCase().slice(0, 80);
+    if (!reported.trim()) return "unknown";
+    return KNOWN_CLIENTS.find(([pattern]) => pattern.test(reported))?.[1] ?? "other";
 }
+
+/** Upper bounds per request, so one large batch cannot inflate the counts. */
+export const MAX_TOOL_EVENTS_PER_REQUEST = 10;
+const TOP_NAMES = 20;
 
 export interface McpUsageEvent {
     kind: "tool" | "client";
@@ -55,10 +176,17 @@ export interface McpUsageEvent {
 export async function recordMcpUsage(events: McpUsageEvent[]) {
     if (events.length === 0 || !redisConfig()) return;
     const day = utcDay();
-    const commands: Array<Array<string | number>> = [];
+    const counts = new Map<string, Map<string, number>>();
     for (const event of events) {
         const key = `mcp:${event.kind === "tool" ? "tools" : "clients"}:${day}`;
-        commands.push(["HINCRBY", key, event.name, 1], ["EXPIRE", key, RETENTION_SECONDS]);
+        const fields = counts.get(key) ?? new Map<string, number>();
+        fields.set(event.name, (fields.get(event.name) ?? 0) + 1);
+        counts.set(key, fields);
+    }
+    const commands: Array<Array<string | number>> = [];
+    for (const [key, fields] of counts) {
+        for (const [name, count] of fields) commands.push(["HINCRBY", key, name, count]);
+        commands.push(["EXPIRE", key, RETENTION_SECONDS]);
     }
     try {
         await pipeline(commands);
@@ -125,9 +253,11 @@ export async function readMcpUsage(): Promise<McpUsageStats> {
         daily,
         tools: Object.entries(tools)
             .map(([name, calls]) => ({ name, calls }))
-            .sort((a, b) => b.calls - a.calls),
+            .sort((a, b) => b.calls - a.calls)
+            .slice(0, TOP_NAMES),
         clients: Object.entries(clients)
             .map(([name, connections]) => ({ name, connections }))
-            .sort((a, b) => b.connections - a.connections),
+            .sort((a, b) => b.connections - a.connections)
+            .slice(0, TOP_NAMES),
     };
 }

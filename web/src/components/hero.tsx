@@ -18,6 +18,7 @@ interface HeroProps {
     onSelectNewArrivals: () => void;
     activePersona?: PersonaId;
     onSelectPersona: (persona: PersonaId) => void;
+    onOpenMcp: () => void;
 }
 
 export interface HeroHandle {
@@ -46,6 +47,7 @@ export const Hero = React.forwardRef<HeroHandle, HeroProps>(function Hero(
         onSelectNewArrivals,
         activePersona,
         onSelectPersona,
+        onOpenMcp,
     },
     ref
 ) {
@@ -264,6 +266,17 @@ export const Hero = React.forwardRef<HeroHandle, HeroProps>(function Hero(
                                     <span className="hero-stat-label">{stat.label}</span>
                                 </div>
                             ))}
+                            <button
+                                type="button"
+                                onClick={onOpenMcp}
+                                className="hero-stat hero-stat--mcp"
+                                style={{ "--tilt": "-1.5deg" } as React.CSSProperties}
+                                aria-haspopup="dialog"
+                            >
+                                <span className="hero-stat-value">MCP</span>
+                                <span className="hero-stat-label">{landing.mcpBadgeLabel}</span>
+                                <ArrowUpRight className="hero-sticker-arrow size-3.5" aria-hidden="true" />
+                            </button>
                         </div>
                     </div>
 

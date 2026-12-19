@@ -84,6 +84,11 @@ const StackDialog = React.lazy(() =>
         default: m.StackDialog,
     }))
 );
+const McpDialog = React.lazy(() =>
+    import("@/components/mcp-dialog").then((m) => ({
+        default: m.McpDialog,
+    }))
+);
 
 function scrollPastHeroToSearch() {
     if (typeof window === "undefined") return;
@@ -330,6 +335,7 @@ function DirectoryPage() {
         null
     );
     const [stackMounted, setStackMounted] = React.useState(false);
+    const [mcpMounted, setMcpMounted] = React.useState(false);
     const [mobileFiltersOpen, setMobileFiltersOpen] = React.useState(false);
     const [showFilterRail, setShowFilterRail] = React.useState(true);
     const [viewMode, setViewMode] = React.useState<"grid" | "list">("grid");
@@ -356,6 +362,7 @@ function DirectoryPage() {
         typeof setTimeout
     > | null>(null);
     const stackDialogRef = React.useRef<HTMLDialogElement | null>(null);
+    const mcpDialogRef = React.useRef<HTMLDialogElement | null>(null);
     const detailDialogRef = React.useRef<HTMLDialogElement | null>(null);
     const loadMoreSentinelRef = React.useRef<HTMLDivElement | null>(null);
 
@@ -487,6 +494,21 @@ function DirectoryPage() {
             stackDialogRef.current.showModal();
         }
     }, [stackMounted]);
+
+    const handleOpenMcp = React.useCallback(() => {
+        setMcpMounted(true);
+        requestAnimationFrame(() => {
+            if (mcpDialogRef.current && !mcpDialogRef.current.open) {
+                mcpDialogRef.current.showModal();
+            }
+        });
+    }, []);
+
+    React.useEffect(() => {
+        if (mcpMounted && mcpDialogRef.current && !mcpDialogRef.current.open) {
+            mcpDialogRef.current.showModal();
+        }
+    }, [mcpMounted]);
 
     const handleOpenDetail = React.useCallback(
         (item: DirectoryItem) => {
@@ -1398,6 +1420,7 @@ function DirectoryPage() {
                         onSelectPersona={(persona) =>
                             updateSearch({ persona })
                         }
+                        onOpenMcp={handleOpenMcp}
                     />
 
                     {/* Live search stays docked beneath the masthead while browsing */}
@@ -2063,6 +2086,15 @@ function DirectoryPage() {
                             localeBundle={localeBundle}
                             onRemoveItem={toggleStar}
                             onClearAll={clearStars}
+                        />
+                    </React.Suspense>
+                )}
+
+                {mcpMounted && (
+                    <React.Suspense fallback={null}>
+                        <McpDialog
+                            dialogRef={mcpDialogRef}
+                            totalCount={DIRECTORY_DATA.totalCount}
                         />
                     </React.Suspense>
                 )}

@@ -8,6 +8,7 @@ export interface LandingCopy {
     newThisWeekLabel: (count: number) => string;
     resourcesCount: (count: number) => string;
     categoriesCount: (count: number) => string;
+    mcpBadgeLabel: string;
     filtersTitle: string;
     filtersButton: string;
     categoriesTitle: string;
@@ -51,6 +52,7 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         newThisWeekLabel: (count) => `${count} new this week`,
         resourcesCount: (count) => `${count} resources`,
         categoriesCount: (count) => `${count} categories`,
+        mcpBadgeLabel: "AI agents",
         filtersTitle: "Refine",
         filtersButton: "Filters",
         categoriesTitle: "Category",
@@ -92,6 +94,7 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         newThisWeekLabel: (count) => `本周新增 ${count} 个`,
         resourcesCount: (count) => `${count} 个资源`,
         categoriesCount: (count) => `${count} 个分类`,
+        mcpBadgeLabel: "AI 代理",
         filtersTitle: "筛选",
         filtersButton: "筛选",
         categoriesTitle: "分类",
@@ -133,6 +136,7 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         newThisWeekLabel: (count) => `+${count} новых на этой неделе`,
         resourcesCount: (count) => `Ресурсов: ${count}`,
         categoriesCount: (count) => `Категорий: ${count}`,
+        mcpBadgeLabel: "ИИ-агенты",
         filtersTitle: "Уточнить",
         filtersButton: "Фильтры",
         categoriesTitle: "Категория",
@@ -174,6 +178,7 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         newThisWeekLabel: (count) => `今週の新着 ${count} 件`,
         resourcesCount: (count) => `${count} 件のリソース`,
         categoriesCount: (count) => `${count} カテゴリー`,
+        mcpBadgeLabel: "AIエージェント",
         filtersTitle: "絞り込み",
         filtersButton: "フィルター",
         categoriesTitle: "カテゴリー",
@@ -215,6 +220,7 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         newThisWeekLabel: (count) => `${count} novedades esta semana`,
         resourcesCount: (count) => `${count} recursos`,
         categoriesCount: (count) => `${count} categorías`,
+        mcpBadgeLabel: "Agentes IA",
         filtersTitle: "Filtrar",
         filtersButton: "Filtros",
         categoriesTitle: "Categoría",
@@ -257,6 +263,7 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         newThisWeekLabel: (count) => `${count} nouveautés cette semaine`,
         resourcesCount: (count) => `${count} ressources`,
         categoriesCount: (count) => `${count} catégories`,
+        mcpBadgeLabel: "Agents IA",
         filtersTitle: "Affiner",
         filtersButton: "Filtres",
         categoriesTitle: "Catégorie",
@@ -298,6 +305,7 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         newThisWeekLabel: (count) => `Bu hafta ${count} yeni`,
         resourcesCount: (count) => `${count} kaynak`,
         categoriesCount: (count) => `${count} kategori`,
+        mcpBadgeLabel: "AI ajanları",
         filtersTitle: "Daralt",
         filtersButton: "Filtreler",
         categoriesTitle: "Kategori",

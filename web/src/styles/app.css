@@ -1945,6 +1945,19 @@ input[type="search"]::-webkit-search-decoration {
 .hero-stat:hover { transform: rotate(0deg) translateY(-3px); }
 .hero-stat-value { font-family: "Unbounded Variable", var(--font-editorial-stack); font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
 .hero-stat-label { color: var(--muted-foreground); font-size: 12px; font-weight: 600; }
+.hero-stat--mcp {
+    cursor: pointer;
+    border-color: light-dark(#d7c5f7, #4a3f6b);
+    background: light-dark(#f3ecfe, #28233a);
+    color: light-dark(#472686, #dcc9ff);
+    box-shadow: 0 3px 0 light-dark(#d7c5f7, #191526);
+}
+.hero-stat--mcp .hero-stat-value { font-size: 16px; letter-spacing: 0.01em; }
+.hero-stat--mcp .hero-stat-label { color: light-dark(#5b3d96, #c6b0f5); }
+.hero-stat--mcp .hero-sticker-arrow { opacity: 0.78; }
+.hero-stat--mcp:hover .hero-sticker-arrow { transform: translate(2px, -2px); opacity: 1; }
+.hero-stat--mcp:active { transform: rotate(0deg) translateY(0) scale(0.98); }
+.hero-stat--mcp:focus-visible { outline: 2px solid var(--select-bright); outline-offset: 3px; }
 .hero-key {
     display: inline-grid;
     min-width: 26px;
@@ -2108,6 +2121,8 @@ input[type="search"]::-webkit-search-decoration {
 :root[data-shading="wireframe"] .hero-timeline { background: #161616; border-color: #505a68; }
 :root[data-shading="wireframe"] .hero-window .hero-viewport { background: transparent; }
 :root[data-shading="wireframe"] .hero-stat { background: transparent; border-style: dashed; border-color: #505a68; box-shadow: none; }
+:root[data-shading="wireframe"] .hero-stat--mcp,
+:root[data-shading="wireframe"] .hero-stat--mcp .hero-stat-label { color: var(--foreground); }
 
 @media (prefers-reduced-motion: reduce) {
     .hero-pop, .persona-letter, .robot-bubble-inner, .hero-timeline-key, .hero-timeline-action { animation: none; }
