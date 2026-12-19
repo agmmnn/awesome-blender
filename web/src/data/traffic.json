@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:41:28Z",
+  "updatedAt": "2026-12-19T23:03:40Z",
   "repo": "agmmnn/awesome-blender",
   "github": {
     "daily": [
@@ -653,7 +653,7 @@
         {
           "login": "agmmnn",
           "avatar": "https://avatars.githubusercontent.com/u/16024979?v=4",
-          "contributions": 81
+          "contributions": 88
         },
         {
           "login": "Tarek-Hasan",
@@ -891,14 +891,14 @@
       },
       {
         "date": "2026-12-19",
-        "pageviews": 33,
-        "visitors": 26
+        "pageviews": 37,
+        "visitors": 27
       }
     ],
     "window": {
       "days": 30,
-      "pageviews": 459,
-      "visitors": 349
+      "pageviews": 463,
+      "visitors": 350
     },
     "referrers": [
       {
