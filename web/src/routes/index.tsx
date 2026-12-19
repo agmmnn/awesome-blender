@@ -1,5 +1,5 @@
 import * as React from "react";
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   ArrowUpDown,
   Bookmark,
@@ -44,7 +44,6 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
-import { Tabs, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import {
   Tooltip,
   TooltipContent,
@@ -618,6 +617,7 @@ function DirectoryPage() {
     });
   };
 
+  const langParam = lang !== "en" ? lang : undefined;
   const countLabel = copy.showingCount(filteredItems.length);
 
   return (
@@ -628,9 +628,17 @@ function DirectoryPage() {
           <div className="mx-auto flex h-16 sm:h-18 w-full max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
             {/* Brand */}
             <div className="flex items-center shrink-0">
-              <button
-                type="button"
-                onClick={handleResetFilters}
+              <Link
+                to="/"
+                search={{ lang: langParam }}
+                replace
+                onClick={() => {
+                  if (searchDebounceRef.current) {
+                    clearTimeout(searchDebounceRef.current);
+                    searchDebounceRef.current = null;
+                  }
+                  setSearchInput("");
+                }}
                 aria-label="Awesome Blender Home"
                 className="pressable flex items-center text-left cursor-pointer shrink-0"
               >
@@ -643,43 +651,49 @@ function DirectoryPage() {
                   decoding="async"
                   className="h-7 sm:h-8 w-auto object-contain shrink-0 drop-shadow-[0_1px_1.5px_rgba(0,0,0,0.28)]"
                 />
-              </button>
+              </Link>
             </div>
 
             {/* Primary Section Tabs (Desktop) */}
-            <div className="hidden xl:flex items-center min-w-0 shrink overflow-x-auto no-scrollbar">
-              <Tabs
-                value={activeSection}
-                onValueChange={(val) =>
-                  updateSearch({
-                    section: val as DirectorySearchParams["section"],
-                    category: undefined,
-                    subgroup: undefined,
-                  })
-                }
-              >
-                <TabsList className="h-8 p-0.5">
-                  <TabsTrigger value="all" className="px-2.5 gap-1">
-                    <span>{copy.all}</span>
-                    <span className="rounded bg-foreground/10 px-1 py-0.2 text-[10px] font-semibold text-foreground/85 tabular-nums">
-                      {DIRECTORY_DATA.totalCount}
-                    </span>
-                  </TabsTrigger>
-                  {DIRECTORY_DATA.sections.map((sec) => (
-                    <TabsTrigger
+            <nav
+              aria-label="Directory sections"
+              className="hidden xl:flex items-center min-w-0 shrink overflow-x-auto no-scrollbar"
+            >
+              <div className="bg-muted text-muted-foreground inline-flex h-8 w-fit items-center justify-center rounded-lg p-0.5">
+                <Link
+                  to="/"
+                  search={{ lang: langParam }}
+                  replace
+                  data-state={activeSection === "all" ? "active" : "inactive"}
+                  aria-current={activeSection === "all" ? "page" : undefined}
+                  className="pressable data-[state=active]:bg-background data-[state=active]:text-foreground inline-flex h-[calc(100%-1px)] items-center justify-center gap-1 rounded-md border border-transparent px-2.5 py-1 text-xs font-medium whitespace-nowrap outline-none focus-visible:ring-2 focus-visible:ring-ring/50 data-[state=active]:shadow-2xs cursor-pointer"
+                >
+                  <span>{copy.all}</span>
+                  <span className="rounded bg-foreground/10 px-1 py-0.2 text-[10px] font-semibold text-foreground/85 tabular-nums">
+                    {DIRECTORY_DATA.totalCount}
+                  </span>
+                </Link>
+                {DIRECTORY_DATA.sections.map((sec) => {
+                  const isActive = activeSection === sec.id;
+                  return (
+                    <Link
                       key={sec.id}
-                      value={sec.id}
-                      className="px-2.5 gap-1"
+                      to="/"
+                      search={{ section: sec.id, lang: langParam }}
+                      replace
+                      data-state={isActive ? "active" : "inactive"}
+                      aria-current={isActive ? "page" : undefined}
+                      className="pressable data-[state=active]:bg-background data-[state=active]:text-foreground inline-flex h-[calc(100%-1px)] items-center justify-center gap-1 rounded-md border border-transparent px-2.5 py-1 text-xs font-medium whitespace-nowrap outline-none focus-visible:ring-2 focus-visible:ring-ring/50 data-[state=active]:shadow-2xs cursor-pointer"
                     >
                       <span>{getSectionTitle(sec, localeBundle)}</span>
                       <span className="rounded bg-foreground/10 px-1 py-0.2 text-[10px] font-semibold text-foreground/85 tabular-nums">
                         {sec.itemCount}
                       </span>
-                    </TabsTrigger>
-                  ))}
-                </TabsList>
-              </Tabs>
-            </div>
+                    </Link>
+                  );
+                })}
+              </div>
+            </nav>
 
             {/* Right Actions */}
             <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
@@ -806,29 +820,36 @@ function DirectoryPage() {
           </div>
 
           {/* Mobile & Tablet Section Switcher */}
-          <div className="xl:hidden">
-            <Tabs
-              value={activeSection}
-              onValueChange={(val) =>
-                updateSearch({
-                  section: val as DirectorySearchParams["section"],
-                  category: undefined,
-                  subgroup: undefined,
-                })
-              }
-            >
-              <TabsList className="w-full max-w-full overflow-x-auto no-scrollbar justify-start sm:justify-center">
-                <TabsTrigger value="all" className="shrink-0">
-                  {copy.all}
-                </TabsTrigger>
-                {DIRECTORY_DATA.sections.map((sec) => (
-                  <TabsTrigger key={sec.id} value={sec.id} className="shrink-0">
+          <nav aria-label="Directory sections" className="xl:hidden">
+            <div className="bg-muted text-muted-foreground inline-flex h-9 w-full max-w-full items-center justify-start sm:justify-center overflow-x-auto no-scrollbar rounded-lg p-1">
+              <Link
+                to="/"
+                search={{ lang: langParam }}
+                replace
+                data-state={activeSection === "all" ? "active" : "inactive"}
+                aria-current={activeSection === "all" ? "page" : undefined}
+                className="pressable data-[state=active]:bg-background data-[state=active]:text-foreground inline-flex h-[calc(100%-1px)] shrink-0 items-center justify-center gap-1.5 rounded-md border border-transparent px-3 py-1 text-xs font-medium whitespace-nowrap outline-none focus-visible:ring-2 focus-visible:ring-ring/50 data-[state=active]:shadow-2xs cursor-pointer"
+              >
+                {copy.all}
+              </Link>
+              {DIRECTORY_DATA.sections.map((sec) => {
+                const isActive = activeSection === sec.id;
+                return (
+                  <Link
+                    key={sec.id}
+                    to="/"
+                    search={{ section: sec.id, lang: langParam }}
+                    replace
+                    data-state={isActive ? "active" : "inactive"}
+                    aria-current={isActive ? "page" : undefined}
+                    className="pressable data-[state=active]:bg-background data-[state=active]:text-foreground inline-flex h-[calc(100%-1px)] shrink-0 items-center justify-center gap-1.5 rounded-md border border-transparent px-3 py-1 text-xs font-medium whitespace-nowrap outline-none focus-visible:ring-2 focus-visible:ring-ring/50 data-[state=active]:shadow-2xs cursor-pointer"
+                  >
                     {getSectionTitle(sec, localeBundle)}
-                  </TabsTrigger>
-                ))}
-              </TabsList>
-            </Tabs>
-          </div>
+                  </Link>
+                );
+              })}
+            </div>
+          </nav>
 
           {/* Search & Faceted Filters Row */}
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between min-w-0">
@@ -960,15 +981,23 @@ function DirectoryPage() {
           <div className="space-y-2 min-w-0 w-full">
             <ScrollablePillBar ariaLabel="Categories">
               <Button
-                type="button"
+                asChild
                 variant={activeCategory === "all" ? "default" : "outline"}
                 size="xs"
-                onClick={() =>
-                  updateSearch({ category: undefined, subgroup: undefined })
-                }
                 className="rounded-full shrink-0"
               >
-                {copy.allCategories}
+                <Link
+                  to="/"
+                  search={{
+                    section:
+                      activeSection !== "all" ? activeSection : undefined,
+                    lang: langParam,
+                  }}
+                  replace
+                  aria-current={activeCategory === "all" ? "page" : undefined}
+                >
+                  {copy.allCategories}
+                </Link>
               </Button>
 
               {visibleCategories.map((cat) => {
@@ -976,30 +1005,45 @@ function DirectoryPage() {
                 return (
                   <Button
                     key={cat.id}
-                    type="button"
+                    asChild
                     variant={isSelected ? "default" : "outline"}
                     size="xs"
-                    onClick={() =>
-                      updateSearch({
-                        category: isSelected ? undefined : cat.slug,
-                        subgroup: undefined,
-                      })
-                    }
                     className="rounded-full shrink-0"
                   >
-                    <span>
-                      {cat.emoji ? `${cat.emoji} ` : ""}
-                      {getCategoryTitle(cat, localeBundle)}
-                    </span>
-                    <span
-                      className={`text-[11px] font-semibold ${
+                    <Link
+                      to="/"
+                      search={
                         isSelected
-                          ? "text-primary-foreground/85"
-                          : "text-foreground/75"
-                      }`}
+                          ? {
+                              section:
+                                activeSection !== "all"
+                                  ? activeSection
+                                  : undefined,
+                              lang: langParam,
+                            }
+                          : {
+                              section: cat.sectionId,
+                              category: cat.slug,
+                              lang: langParam,
+                            }
+                      }
+                      replace
+                      aria-current={isSelected ? "page" : undefined}
                     >
-                      {cat.itemCount}
-                    </span>
+                      <span>
+                        {cat.emoji ? `${cat.emoji} ` : ""}
+                        {getCategoryTitle(cat, localeBundle)}
+                      </span>
+                      <span
+                        className={`text-[11px] font-semibold ${
+                          isSelected
+                            ? "text-primary-foreground/85"
+                            : "text-foreground/75"
+                        }`}
+                      >
+                        {cat.itemCount}
+                      </span>
+                    </Link>
                   </Button>
                 );
               })}
@@ -1300,50 +1344,83 @@ function DirectoryPage() {
 
         {/* Minimal Footer */}
         <footer className="w-full border-t border-border py-6 text-xs text-foreground/75">
-          <div className="mx-auto flex w-full max-w-7xl flex-col items-center justify-between gap-2 px-4 sm:flex-row sm:px-6 lg:px-8">
-            <p>Awesome Blender Directory — {copy.footerTagline}</p>
-            <div className="flex items-center gap-4">
-              <a
-                href="https://github.com/agmmnn/awesome-blender"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-foreground underline-offset-4 hover:underline"
-              >
-                GitHub
-              </a>
-              <a
-                href="https://extensions.blender.org"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-foreground underline-offset-4 hover:underline"
-              >
-                Blender Extensions
-              </a>
-              <a
-                href="https://github.com/agmmnn/awesome-blender/blob/master/docs/RECENT.md"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-foreground underline-offset-4 hover:underline"
-              >
-                {copy.footerRecent}
-              </a>
-              <a
-                href="/feed.xml"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-foreground underline-offset-4 hover:underline"
-              >
-                RSS
-              </a>
-              <a
-                href="/llms.txt"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-foreground underline-offset-4 hover:underline"
-              >
-                llms.txt
-              </a>
+          <div className="mx-auto flex w-full max-w-7xl flex-col gap-3 px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col items-center justify-between gap-2 sm:flex-row">
+              <p>Awesome Blender Directory — {copy.footerTagline}</p>
+              <div className="flex flex-wrap items-center justify-center gap-4">
+                <a
+                  href="https://github.com/agmmnn/awesome-blender"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-foreground underline-offset-4 hover:underline"
+                >
+                  GitHub
+                </a>
+                <a
+                  href="https://extensions.blender.org"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-foreground underline-offset-4 hover:underline"
+                >
+                  Blender Extensions
+                </a>
+                <a
+                  href="https://github.com/agmmnn/awesome-blender/blob/master/docs/RECENT.md"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-foreground underline-offset-4 hover:underline"
+                >
+                  {copy.footerRecent}
+                </a>
+                <a
+                  href="/feed.xml"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-foreground underline-offset-4 hover:underline"
+                >
+                  RSS
+                </a>
+                <a
+                  href="/llms.txt"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-foreground underline-offset-4 hover:underline"
+                >
+                  llms.txt
+                </a>
+              </div>
             </div>
+            <nav
+              aria-label={copy.languageAria}
+              className="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1 text-[11px] text-muted-foreground"
+            >
+              {SUPPORTED_LOCALES.map((loc) => {
+                const isCurrent = loc === lang;
+                return (
+                  <Link
+                    key={loc}
+                    to="/"
+                    search={{
+                      section:
+                        activeSection !== "all" ? activeSection : undefined,
+                      category:
+                        activeCategory !== "all" ? activeCategory : undefined,
+                      lang: loc !== "en" ? loc : undefined,
+                    }}
+                    replace
+                    hrefLang={LOCALE_META[loc].htmlLang}
+                    aria-current={isCurrent ? "page" : undefined}
+                    className={
+                      isCurrent
+                        ? "font-medium text-foreground"
+                        : "hover:text-foreground underline-offset-4 hover:underline"
+                    }
+                  >
+                    {LOCALE_META[loc].nativeLabel}
+                  </Link>
+                );
+              })}
+            </nav>
           </div>
         </footer>
 

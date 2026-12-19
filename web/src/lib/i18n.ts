@@ -431,15 +431,15 @@ export const UI_COPY: Record<Locale, UiCopy> = {
     seoDefaultSubtitle:
       "Curated Blender add-ons, AI & MCP tools, 3D assets, HDRIs, standalone software, tutorials, and community hubs.",
     seoDefaultTitle: (total, siteName) =>
-      `${siteName} — ${total} Curated Blender Add-ons, AI & MCP & 3D Tools`,
+      `${siteName} — ${total} Free & Open-Source Blender Add-ons, 3D Assets & MCP Tools`,
     seoSearchHeading: (q) => `Search results for “${q}”`,
     seoSearchSubtitle: (q, count) =>
       `Found ${count} Blender add-ons, assets, or tools matching “${q}”.`,
     seoSearchTitle: (q, siteName) => `Search “${q}” — ${siteName} Directory`,
     seoCategorySubtitle: (_secName, catName, sgName) =>
-      `Curated Blender tools, assets, and guides in ${sgName ? `${sgName} (${catName})` : catName}.`,
+      `Curated free & open-source Blender tools, assets, and guides in ${sgName ? `${sgName} (${catName})` : catName}.`,
     seoCategoryTitle: (heading, count, secName, siteName) =>
-      `${heading} (${count}) — Blender ${secName} | ${siteName}`,
+      `${count} Blender ${heading} (${secName}) — Free & Open-Source | ${siteName}`,
     seoSectionSubtitle: (sectionId, secName) => {
       if (sectionId === "ai-mcp") {
         return "Curated Blender AI, MCP server, agent, generative 3D, and benchmark tools.";
@@ -453,7 +453,7 @@ export const UI_COPY: Record<Locale, UiCopy> = {
       return `Curated downloadable Blender ${secName.toLowerCase()}. Filter by license, platform, and pricing.`;
     },
     seoSectionTitle: (secName, count, siteName) =>
-      `Blender ${secName} (${count}) — ${siteName} Directory`,
+      `${count} Free & Open-Source Blender ${secName} — ${siteName}`,
   },
   zh: {
     all: "全部",
@@ -1293,15 +1293,15 @@ export const UI_COPY: Record<Locale, UiCopy> = {
     seoDefaultSubtitle:
       "Özenle seçilmiş Blender eklentileri, AI ve MCP araçları, 3D varlıklar, HDRI'lar, bağımsız yazılımlar, eğitimler ve topluluklar.",
     seoDefaultTitle: (total, siteName) =>
-      `${siteName} — ${total} Seçkin Blender Eklentisi, AI/MCP ve 3D Aracı`,
+      `${siteName} — ${total} Ücretsiz ve Açık Kaynak Blender Eklentisi, 3D Varlık & MCP`,
     seoSearchHeading: (q) => `“${q}” için arama sonuçları`,
     seoSearchSubtitle: (q, count) =>
       `Awesome Blender dizininde “${q}” ile eşleşen ${count} Blender eklentisi veya kaynağı bulundu.`,
     seoSearchTitle: (q, siteName) => `Arama: “${q}” — ${siteName}`,
     seoCategorySubtitle: (secName, catName, sgName) =>
-      `${secName} içindeki ${sgName ? `${sgName} (${catName})` : catName} için seçilmiş Blender araçları ve kaynakları.`,
+      `${secName} içindeki ${sgName ? `${sgName} (${catName})` : catName} için ücretsiz ve açık kaynak Blender araçları.`,
     seoCategoryTitle: (heading, count, secName, siteName) =>
-      `${heading} (${count}) — ${secName} | ${siteName}`,
+      `${count} Blender ${heading} (${secName}) — Ücretsiz & Açık Kaynak | ${siteName}`,
     seoSectionSubtitle: (sectionId, secName) => {
       if (sectionId === "ai-mcp") {
         return "Blender için seçkin yapay zekâ, MCP sunucuları, ajanlar, üretken 3D ve kıyaslama araçları.";

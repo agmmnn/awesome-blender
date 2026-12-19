@@ -52,20 +52,26 @@ EXCLUDED_DIRECTORY_CATEGORIES = {
 
 
 def build_sitemap_xml(catalog: dict[str, Any], site_url: str) -> str:
-    """Generate a bilingual sitemap.xml for indexable directory views."""
+    """Generate a multilingual sitemap.xml with lastmod dates for indexable directory views."""
     base = site_url.rstrip("/")
 
     def add_lang_param(url: str, lang: str) -> str:
         sep = "&" if "?" in url else "?"
         return f"{url}{sep}lang={lang}"
 
-    entries: list[tuple[str, str, str]] = [(f"{base}/", "weekly", "1.0")]
+    def max_added(items: list[dict[str, Any]]) -> str | None:
+        dates = [str(e["addedAt"]) for e in items if e.get("addedAt")]
+        return max(dates) if dates else None
+
+    entries: list[tuple[str, str, str, str | None]] = []
+    all_dir_items: list[dict[str, Any]] = []
+    section_entries: list[tuple[str, str, str, str | None]] = []
 
     for sec in catalog["sections"]:
         if sec["id"] not in DIRECTORY_SECTION_IDS:
             continue
-        sec_url = f"{base}/?section={sec['id']}"
-        entries.append((sec_url, "weekly", "0.9"))
+        sec_items: list[dict[str, Any]] = []
+        cat_entries: list[tuple[str, str, str, str | None]] = []
 
         for cat in sec["categories"]:
             if cat["id"] in EXCLUDED_DIRECTORY_CATEGORIES:
@@ -75,14 +81,23 @@ def build_sitemap_xml(catalog: dict[str, Any], site_url: str) -> str:
             ]
             if not valid_items:
                 continue
+            sec_items.extend(valid_items)
             cat_url = f"{base}/?section={sec['id']}&category={cat['slug']}"
-            entries.append((cat_url, "weekly", "0.8"))
+            cat_entries.append((cat_url, "weekly", "0.8", max_added(valid_items)))
+
+        all_dir_items.extend(sec_items)
+        sec_url = f"{base}/?section={sec['id']}"
+        section_entries.append((sec_url, "weekly", "0.9", max_added(sec_items)))
+        section_entries.extend(cat_entries)
+
+    entries.append((f"{base}/", "weekly", "1.0", max_added(all_dir_items)))
+    entries.extend(section_entries)
 
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
     ]
-    for url, changefreq, priority in entries:
+    for url, changefreq, priority, lastmod in entries:
         esc_en = html.escape(url, quote=True)
         alt_lines = [f'    <xhtml:link rel="alternate" hreflang="en" href="{esc_en}" />']
         for lang in rm.LANGS:
@@ -91,16 +106,21 @@ def build_sitemap_xml(catalog: dict[str, Any], site_url: str) -> str:
             esc_lang = html.escape(add_lang_param(url, lang), quote=True)
             alt_lines.append(f'    <xhtml:link rel="alternate" hreflang="{lang}" href="{esc_lang}" />')
         alt_lines.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{esc_en}" />')
-        lines.extend(
+        url_block = [
+            "  <url>",
+            f"    <loc>{esc_en}</loc>",
+            *alt_lines,
+        ]
+        if lastmod:
+            url_block.append(f"    <lastmod>{lastmod}</lastmod>")
+        url_block.extend(
             [
-                "  <url>",
-                f"    <loc>{esc_en}</loc>",
-                *alt_lines,
                 f"    <changefreq>{changefreq}</changefreq>",
                 f"    <priority>{priority}</priority>",
                 "  </url>",
             ]
         )
+        lines.extend(url_block)
     lines.append("</urlset>")
     return "\n".join(lines) + "\n"
 
