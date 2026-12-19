@@ -1,0 +1,218 @@
+{
+  "polyquilt-fork": {
+    "iconUrl": "https://extensions.blender.org/media/images/61/6109d0adf27bf56a0384712f53424306ca01145bd5e8e279ca06d5ab643dc7e6.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/6a/6afd3a0d7999e5806a88cdfdaadc7cc0d0a869ece8037b15c66edef76f5a4178_1920x1080.webp"
+  },
+  "mesh-mesh-align-plus": {
+    "iconUrl": "https://extensions.blender.org/media/images/bd/bd751b5837d30a9c6aad8477dd9d1ea2a450e474f94420d15c948f45fe9bb738.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/27/27db335aaadb3ff9c883acaa650e8cda7690668b6a83ea80d7264c2cc5429662_1920x1080.webp"
+  },
+  "bonsai": {
+    "iconUrl": "https://extensions.blender.org/media/images/78/7889aca32312989ff5ab647544690e8247aa6160594917c9c164cd05009bce56_QfjjbLi.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/df/dfab2aaaf651ac3a04af85b906749b0d31cbbec2c497250825738b4f9a2e13b0_1920x1080.webp"
+  },
+  "f2": {
+    "iconUrl": null,
+    "previewImageUrl": null
+  },
+  "auto-mirror": {
+    "iconUrl": null,
+    "previewImageUrl": null
+  },
+  "tinycad-mesh-tools": {
+    "iconUrl": null,
+    "previewImageUrl": null
+  },
+  "tissue": {
+    "iconUrl": null,
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/0f/0fa37eb38719ce74f9f921ac4ebbe7a0aa1c8bdca45fa86cd842f20f8f5aa22a_1920x1080.webp"
+  },
+  "looptools": {
+    "iconUrl": null,
+    "previewImageUrl": null
+  },
+  "cad-sketcher": {
+    "iconUrl": "https://extensions.blender.org/media/images/04/0416a5f1cbb46316b4374d3f0f3d44639070064d0a7d7610b0aafe8b37b869a9.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/7e/7efae3488ac9d1c0d86081ae2391310b3ada0724ec3ff51689f006bf63c17106_1920x1080.webp"
+  },
+  "print3d-toolbox": {
+    "iconUrl": "https://extensions.blender.org/media/images/e6/e6e13f257feb9c7258cf1cc414b395851402c4cc13a854680ac92c538604d04c.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/2d/2dab2b333e8ba2fc87cc0340a2f17e7a628872dbaa1e9013dc002cfff268f441_1920x1080.webp"
+  },
+  "snapsplit": {
+    "iconUrl": "https://extensions.blender.org/media/images/16/16820111795b551c4b40e5bf440e8f75967b19863f7893273cec7802981dabd5.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/d2/d223efdf18b319916edbf18729b60d3e56876f157e387a51b8b2875638e40b18_1920x1080.webp"
+  },
+  "click-joints": {
+    "iconUrl": "https://extensions.blender.org/media/images/c3/c37206033b9ebd59d9f2962ca2a2034655604255e4e426cee5ad8a79cab5d0f7.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/b5/b58fc8acf9709f7c9478a1f5443c5cfccedad019b299b7d8ba7a9a96b5ea4cbc_1920x1080.webp"
+  },
+  "bool-tool": {
+    "iconUrl": "https://extensions.blender.org/media/images/a5/a5a16c5a6b79990fabb241c304b73ecf1cf9b78da7ae93ee6fc08fe188835093.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/68/68471593d11eba450028cbd9b92406707c9fdd2d459ff2664b24d6ee75edc8ae_1920x1080.webp"
+  },
+  "nd": {
+    "iconUrl": "https://extensions.blender.org/media/images/8e/8ea2163202fec4d4a18c0a0cb0f0f8c50a70056ef3e9d0be2f5dccf98ccf6993.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/96/9669627e91f32ea0a5ab7e2f7dfdc86e7d5d3017e30abe5c7df6b806ea4fe36b_1920x1080.webp"
+  },
+  "edgeflow": {
+    "iconUrl": "https://extensions.blender.org/media/images/0f/0ff7c3dc2ed99a8b0dac5b12bbcb4f54c9436d177e8fe45796ded0b6fec1ad29.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/4f/4f24f9e182577de49b1ce72b19629d3938eba089a1dada5d3410e93dc774e60f_1920x1080.webp"
+  },
+  "mpfb": {
+    "iconUrl": "https://extensions.blender.org/media/images/ac/ac0cb05a8edf0a322d685f7e0589d61a982051d50cc96d41b71782915bb1897c.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/ea/ea708bee8ac02ec0f41472bb0d78c5ed580951c8711c10dcc7a067c81cc4c488_1920x1080.webp"
+  },
+  "modular-tree": {
+    "iconUrl": "https://extensions.blender.org/media/images/cd/cd8e81f5ccec298dd18d05b395df306bc19f2ae46eb1528229e3e65d19ceba10.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/e8/e8cb1926ae81f83b97ae1ed8621a5a729873c2043bf199f729781fefd3767f87_1920x1080.webp"
+  },
+  "sapling-tree-gen": {
+    "iconUrl": "https://extensions.blender.org/media/images/9a/9a30613c0af567c30df30dbe9fe709fe8cb2f8e3af2280609baafde2776b591a.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/3e/3e092d5d066e59bd651fa8ec897126d3ff1e0006f32d812600d9dd0473dcfa72_1920x1080.webp"
+  },
+  "ivygen": {
+    "iconUrl": null,
+    "previewImageUrl": null
+  },
+  "archimesh": {
+    "iconUrl": null,
+    "previewImageUrl": null
+  },
+  "mesh-maze": {
+    "iconUrl": "https://extensions.blender.org/media/images/39/3933b6e32f5b5c6fc72adfa577a602552de7dcd2c4d76eb18a2ea6c34685cea5.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/37/373dcbbdcfe8f21eca3e32c9c8b0b342e93f214f2c3f0ccd82d2a0cb10620937_1920x1080.webp"
+  },
+  "bagapie": {
+    "iconUrl": "https://extensions.blender.org/media/images/15/1572be0dcd37ed3731b5b047ff47bd542f55ebe32ad1401d78197487f6cc2965.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/6a/6a35f58b5c6539e00942971115bc04a5319d76a1db85f2c632db9010bf9fb831_1920x1080.webp"
+  },
+  "magic-uv": {
+    "iconUrl": null,
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/5e/5e38b3bc1d59e9bf21cac97570259655911b587f8806c0265b841601556ea8bc_1920x1080.webp"
+  },
+  "uvgami": {
+    "iconUrl": "https://extensions.blender.org/media/images/01/01b2c358b717c97420c681942a37dc23b9dc45eb4c6d4deea1a7815e14e05ad7_4KcneP9.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/2f/2fec7d4b2740810c2ef690d7374d22c2ce79443477654dc6d4dcaa6b4c8b2218_1920x1080.webp"
+  },
+  "texel-density-checker": {
+    "iconUrl": "https://extensions.blender.org/media/images/a3/a3c7695ddf3ab11f58610acffee035f93e557b1566957292760cae0f6dbd10d7.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/6e/6e2894f1fbcf7ef0a6f595f51154e057f1f6824a4a2158529d72fff2f24f48fc_1920x1080.webp"
+  },
+  "ucupaint": {
+    "iconUrl": "https://extensions.blender.org/media/images/82/826ae623f2ae12d067be6b206967488b14760e177e535ffd8eabb9bf1214b95f.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/ad/ad3765881a0d45a754b2ab5ea1efcdc0de5f685ea768b9cdb823541d5f730b7a_1920x1080.webp"
+  },
+  "sun-position": {
+    "iconUrl": "https://extensions.blender.org/media/images/bf/bf572e6eb199e8342d32f910c1b7e1932dc479a32350f1fc1476fd7e3203ce02.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/6a/6ac13fd616482d059a10a713ca03608875253d4f0501793fc6e36538113d142f_1920x1080.webp"
+  },
+  "eevee-projectors": {
+    "iconUrl": "https://extensions.blender.org/media/images/59/59a7026da7481d22ffa2fad4ada0a0443a98452742d169791c05e47fd34828c2.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/50/505c6a42fcba267ef849184be500d9333b87df91460f05fff6f888146d938225_1920x1080.webp"
+  },
+  "camera-shakify": {
+    "iconUrl": "https://extensions.blender.org/media/images/42/425b0eb33150021cba7a8776bfdf78f86b9da00655dc9fdaefb46957234c20c3.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/15/15bde4655270f00b8c0200869fa19a16c3543c9430d0930420ceafe1f75512de_1920x1080.webp"
+  },
+  "power-sequencer": {
+    "iconUrl": null,
+    "previewImageUrl": null
+  },
+  "blender-lut-exporter": {
+    "iconUrl": "https://extensions.blender.org/media/images/da/dada4e0bcb36eac1e8aeb33200e90014fe06b903d71c0b607f225eced6288200.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/45/45aa945600eac13a1d992789d13cea14b78d4e4468916f6f5fdab0ef864e8b46_1920x1080.webp"
+  },
+  "pseudo-rendering-farm": {
+    "iconUrl": "https://extensions.blender.org/media/images/ef/ef1ed9b456b17075f856456983858a4e2e9a84f289456d72acd29af4ac9c6241.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/12/12b247c48fad8ebf439e9a187cf7ca4334349633a9cc16f0611c1168641e2012_1920x1080.webp"
+  },
+  "commotion": {
+    "iconUrl": "https://extensions.blender.org/media/images/84/84ffa596771b91175da9a1c374c2d2f10fcb4d34ed94d3f29b49a9042e11f130.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/0e/0e39991ff75a8f37cd61bc4b55f26fa6711659a5e1001dfffbb423e3af6f2d46_1920x1080.webp"
+  },
+  "nla-midi-copier": {
+    "iconUrl": "https://extensions.blender.org/media/images/75/752245b26e9b003258cafc1c9a64900b0694e71447fef407d69a033b94afc26c.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/13/13a74f924096280019e0430655919d3621891ae30c1fdc9f32f92286a7349386_1920x1080.webp"
+  },
+  "cloudrig": {
+    "iconUrl": "https://extensions.blender.org/media/images/7c/7c4e85c4180b8739a5c9fd7072adcf17a6d041edfebf162a9d9a0f5d4d0cbae3.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/44/441a6b7ff4462a51ccd89cc05534137287c36079e3acd478346c62a9f22199fc_1920x1080.webp"
+  },
+  "wiggle-bones": {
+    "iconUrl": "https://extensions.blender.org/media/images/2a/2afa9da6f8c2d4494004b77d2350724a8919abbdd0916fd733e6f7266ae571b0.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/6a/6ace2b442a037a6a6bb38e1129a250c45113be1bc68d77b8abc9b08749c37837_1920x1080.webp"
+  },
+  "bone-widget": {
+    "iconUrl": "https://extensions.blender.org/media/images/cd/cdc3774c8b290971fde63db2c89ac5c5126dcad2aa2a94f62220aeedbaf4e853.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/da/da9412f854ee155f45694ddd38197332055ee580a8c9b4e1e603fe61b56ef42e_1920x1080.webp"
+  },
+  "molecularnodes": {
+    "iconUrl": "https://extensions.blender.org/media/images/5b/5b301a11a184f1cac6b11c59b2050eadd47ea4340a2395ae8402ece33f789923.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/a9/a9ddeab9fc1b212004b57b59132318771c2af2642f52bf8ccc3715939d919a64_1920x1080.webp"
+  },
+  "cell-fracture": {
+    "iconUrl": null,
+    "previewImageUrl": null
+  },
+  "act-game-asset-creation-toolset": {
+    "iconUrl": "https://extensions.blender.org/media/images/bd/bd47a84db8330f4415f34f15bef67a8581f5c645fdd041e3c88922be80c25bff_appFH5k.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/8a/8a053318e556864aeaa875b23faacd413b28c3d7adbba13db572aea9f1ae354e_1920x1080.webp"
+  },
+  "vrm": {
+    "iconUrl": "https://extensions.blender.org/media/images/15/1504e8cc89f4e367a06988967e1b92b8ba3418a3b9d745027fb00741bfef7489.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/2e/2e701f1f8cd21cecaff650bb89569cc75dd0537f1cf6ba0ac919b5a824d873c6_1920x1080.webp"
+  },
+  "openskp-import-export": {
+    "iconUrl": "https://extensions.blender.org/media/images/2d/2d4aefc8b79992b19999d168568d0ab4a08d0bfd84bd5f8d2eec65b0846d95aa.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/7b/7b99af0de4d24d70468bdcd0168425950450c36f09c4cbee57e2359d5e4b2b25_1920x1080.webp"
+  },
+  "export-paper-model": {
+    "iconUrl": "https://extensions.blender.org/media/images/1a/1ab189cd53117fb7b7388861c81a6f7cec263547a504047cc88fd440bdc52040.png",
+    "previewImageUrl": null
+  },
+  "export-object-dimensions": {
+    "iconUrl": "https://extensions.blender.org/media/images/74/747d10c35b4bbedbec305e1debe8820fec8ed333a01c51cbc862b4a1696acf12.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/9b/9ba58ea056d9e7c2712deccb9d297b4389f83fc5cb76384c41a7d88a67afc7b0_1920x1080.webp"
+  },
+  "multi-user": {
+    "iconUrl": "https://extensions.blender.org/media/images/13/13633992a129b461f307280c3020d1270a6bd477fb1e4329496151d3c4d28bad.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/c1/c1d625726ac8d785398ef7d78531e69d9d496632d678392b40a2f9b234dbbfde_1920x1080.webp"
+  },
+  "font-selector": {
+    "iconUrl": "https://extensions.blender.org/media/images/02/027019e957212d341dca7e531a54476d6bb998f5ae3f1a8486e251a5ca5e7cfc_7Jpe6gp.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/5d/5d05087ff57525057705b2ee552a58c5da43344a296fa7241c7e19c1fb07f36b_1920x1080.webp"
+  },
+  "simple-renaming-panel": {
+    "iconUrl": "https://extensions.blender.org/media/images/a7/a70014f63c6d36072d38b7bf3686a5962413015ccf65ad928b6cc2068728b6e5.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/c2/c258ffe4c2ddce7c7e33a8978c5569f92aef0f01bfb358ef7cec09c5ee6e2a40_1920x1080.webp"
+  },
+  "lodify-optimizer": {
+    "iconUrl": "https://extensions.blender.org/media/images/5b/5b83c8dc9db160ec9f0230af1e92617b8dea128a6f3f2f0f95860a6800349a96.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/a5/a59187699926076473aa2a44f55773492da84009879f8df42261521635b4c5ca_1920x1080.webp"
+  },
+  "modifier-list-fork": {
+    "iconUrl": "https://extensions.blender.org/media/images/70/707eabc1bcbd90aeb56aa36703fcbab5ae8ca31b74060dde9f34d6a5e0a7158e.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/0b/0b4c0e397495d8e0f44432afd8e6e849260ab339b5b42e8579fa427509237714_1920x1080.webp"
+  },
+  "copy-attributes-menu": {
+    "iconUrl": null,
+    "previewImageUrl": null
+  },
+  "amaranth": {
+    "iconUrl": "https://extensions.blender.org/media/images/76/768632226dfce9fe28ee5d983d4a1459b9dfdc5f201833d2d900a926c635da7e.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/72/72280ce435dca2c0715afa60c28cd9b2d668fd73fae9265a9f3b19637f94f72d_1920x1080.webp"
+  },
+  "screencast-keys": {
+    "iconUrl": null,
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/df/df873a136c739557e0f84711c2dafc55f5cd67840f1d446fc03ba508ed96eb1c_1920x1080.webp"
+  },
+  "nodepie": {
+    "iconUrl": "https://extensions.blender.org/media/images/8e/8e0714de9e69582b32eae458bcd74397df1c161fdcfd223a0c18bb6162aa9f5c.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/7b/7b6e1544a9b797b075d9f77330e5ee1a23ab94509d2be8a35cc7d0b5bedee03e_1920x1080.webp"
+  },
+  "node-to-python": {
+    "iconUrl": "https://extensions.blender.org/media/images/22/22235475c90c24ad243234369ce1ac1c7a92a6c358213def5440bda846308ea1.png",
+    "previewImageUrl": "https://extensions.blender.org/media/thumbnails/da/da7e052b8800aef99f36be2ba726359c8c5bc6b8b3b5ebda3653f03dbe29f57e_1920x1080.webp"
+  }
+}

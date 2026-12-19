@@ -1,5 +1,6 @@
 import rawCatalogJson from "@/data/directory_lite.json";
 import rawGithubMetaJson from "@/data/github_meta.json";
+import rawExtensionVisualsJson from "@/data/extension_visuals.json";
 import type {
   LicenseCode,
   Locale,
@@ -49,6 +50,10 @@ export interface LiteCatalogEntry {
   githubRepo: string | null;
   blenderExtensionId: string | null;
   addedAt?: string | null;
+  install?: string | null;
+  engines?: string[];
+  agent?: string[];
+  blenderMin?: string;
 }
 
 interface LiteCatalogCategory {
@@ -74,7 +79,22 @@ interface LiteCatalogData {
   sections: LiteCatalogSection[];
 }
 
+interface ExtensionVisual {
+    iconUrl: string | null;
+    previewImageUrl: string | null;
+}
+
+const extensionVisualMap = rawExtensionVisualsJson as unknown as Record<
+    string,
+    ExtensionVisual
+>;
+
 const rawCatalog = rawCatalogJson as unknown as LiteCatalogData;
+// Official app marks that are more reliable than generic favicon lookups.
+const AVATAR_OVERRIDES: Record<string, string> = {
+    blockbench: "https://blockbench.net/favicon.png",
+};
+
 const githubMetaMap = rawGithubMetaJson as unknown as Record<
   string,
   GithubRepoMeta
@@ -94,6 +114,8 @@ export type DirectorySectionId =
 export type DirectorySortId =
   | "curated"
   | "added"
+  | "trending"
+  | "gems"
   | "stars"
   | "updated"
   | "extensions"
@@ -127,6 +149,7 @@ export interface DirectoryItem extends LiteCatalogEntry {
   githubPushedAt: string | null;
   avatarUrl: string | null;
   previewImageUrl: string | null;
+  previewImageUrls: string[];
   domainLabel: string | null;
   searchText: string;
 }
@@ -162,16 +185,40 @@ function deriveVisualMeta(entry: LiteCatalogEntry) {
     } catch {}
   }
 
-  const avatarUrl = githubOwner
-    ? `https://github.com/${githubOwner}.png?size=72`
-    : hostname
-      ? `https://www.google.com/s2/favicons?domain=${hostname}&sz=64`
-      : null;
+  // Project-owned sites give a more accurate high-res mark than the maintainer's
+  // personal GitHub avatar (for example, Blockbench uses its own cube favicon).
+  // GitHub Pages only inherits the owner avatar, so keep that useful fallback.
+  const isGithub = hostname === "github.com";
+  const isGithubPages = Boolean(hostname?.endsWith(".github.io"));
+  const faviconUrl = hostname
+    ? `https://www.google.com/s2/favicons?domain=${hostname}&sz=128`
+    : null;
+  const extensionVisual = entry.blenderExtensionId
+    ? extensionVisualMap[entry.blenderExtensionId] ?? null
+    : null;
+  const extensionMark =
+    extensionVisual?.iconUrl ?? extensionVisual?.previewImageUrl ?? null;
+
+  const avatarUrl =
+    AVATAR_OVERRIDES[entry.id] ??
+    extensionMark ??
+    (hostname && !isGithub && !isGithubPages
+      ? faviconUrl
+      : githubOwner
+        ? `https://github.com/${githubOwner}.png?size=128`
+        : faviconUrl);
 
   const ytId = extractYoutubeVideoId(entry.url);
-  const previewImageUrl = ytId
-    ? `https://i.ytimg.com/vi/${ytId}/hqdefault.jpg`
-    : ghMeta?.customOgImage ?? null;
+  const previewImageUrls = ytId
+    ? ["hqdefault", "hq1", "hq2", "hq3"].map(
+        (name) => `https://i.ytimg.com/vi/${ytId}/${name}.jpg`
+      )
+    : extensionVisual?.previewImageUrl
+      ? [extensionVisual.previewImageUrl]
+      : ghMeta?.customOgImage
+        ? [ghMeta.customOgImage]
+        : [];
+  const previewImageUrl = previewImageUrls[0] ?? null;
 
   const domainLabel =
     hostname === "github.com" && entry.githubRepo
@@ -183,6 +230,7 @@ function deriveVisualMeta(entry: LiteCatalogEntry) {
     githubPushedAt: ghMeta?.pushedAt ?? null,
     avatarUrl,
     previewImageUrl,
+    previewImageUrls,
     domainLabel,
   };
 }

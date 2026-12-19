@@ -574,6 +574,8 @@ def build_directory_lite(catalog: dict[str, Any]) -> dict[str, Any]:
         "githubRepo",
         "blenderExtensionId",
         "addedAt",
+        "install",
+        "engines",
     )
     lite_sections = []
     for sec in catalog["sections"]:
@@ -590,6 +592,12 @@ def build_directory_lite(catalog: dict[str, Any]) -> dict[str, Any]:
                 item = {k: e[k] for k in scalar_fields if k in e}
                 item["title"] = e["title"]["en"]
                 item["description"] = e["description"]["en"]
+                agent = [k for k, v in (e.get("agent") or {}).items() if v]
+                if agent:
+                    item["agent"] = sorted(agent)
+                blender_min = (e.get("blender") or {}).get("min")
+                if blender_min:
+                    item["blenderMin"] = blender_min
                 if e.get("subgroup"):
                     item["subgroup"] = e["subgroup"]["en"]
                 item["secondaryLinks"] = [

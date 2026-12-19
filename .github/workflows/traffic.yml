@@ -1,0 +1,48 @@
+name: Snapshot Traffic
+
+# GitHub keeps only 14 days of traffic; a daily snapshot builds up the
+# long-term history shown on the site's /stats page.
+on:
+    schedule:
+        - cron: "30 3 * * *" # every day at 03:30 UTC
+    workflow_dispatch:
+
+permissions:
+    contents: write
+
+concurrency:
+    group: traffic-snapshot
+    cancel-in-progress: false
+
+jobs:
+    snapshot:
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v4
+
+            - name: Check the traffic token
+              env:
+                  TRAFFIC_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+              run: |
+                  if [ -z "$TRAFFIC_TOKEN" ]; then
+                      echo "::error::Add a TRAFFIC_TOKEN secret: a fine-grained token for this repository with Administration: read, or a classic token with the repo scope. The traffic API needs push access, which GITHUB_TOKEN cannot get."
+                      exit 1
+                  fi
+
+            - name: Snapshot GitHub and Vercel traffic
+              env:
+                  GH_TOKEN: ${{ secrets.TRAFFIC_TOKEN }}
+                  VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+              run: python3 scripts/traffic.py
+
+            - name: Commit the snapshot
+              run: |
+                  git config user.name "github-actions[bot]"
+                  git config user.email "41898982+github-actions[bot]@users.noreply.github.com"
+                  git add web/src/data/traffic.json
+                  if git diff --cached --quiet; then
+                      echo "No traffic changes to commit."
+                      exit 0
+                  fi
+                  git commit -m "chore: snapshot traffic stats"
+                  git push

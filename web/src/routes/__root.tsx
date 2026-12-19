@@ -8,9 +8,14 @@ import {
   useRouterState,
 } from "@tanstack/react-router";
 import { Analytics } from "@vercel/analytics/react";
+import { polyfillCountryFlagEmojis } from "country-flag-emoji-polyfill";
+import flagFontUrl from "country-flag-emoji-polyfill/dist/TwemojiCountryFlags.woff2?url";
 import { LOCALE_META, resolveLocale } from "@/lib/i18n";
 import { OG_IMAGE_URL, SITE_NAME } from "@/lib/seo";
 import appCss from "@/styles/app.css?url";
+import "@fontsource-variable/bricolage-grotesque/wght.css";
+import "@fontsource-variable/dm-sans/wght.css";
+import "@fontsource-variable/unbounded/wght.css";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -21,12 +26,12 @@ export const Route = createRootRoute({
       {
         name: "theme-color",
         media: "(prefers-color-scheme: light)",
-        content: "#ffffff",
+        content: "#f6f1e8",
       },
       {
         name: "theme-color",
         media: "(prefers-color-scheme: dark)",
-        content: "#1b1b1f",
+        content: "#1d1d1d",
       },
       {
         name: "robots",
@@ -78,13 +83,18 @@ function RootComponent() {
   });
   const htmlLang = LOCALE_META[resolveLocale(rawLang)].htmlLang;
 
+  // Windows has no flag emoji; load a small flag-only font there, from our own origin.
+  React.useEffect(() => {
+    polyfillCountryFlagEmojis("Twemoji Country Flags", flagFontUrl);
+  }, []);
+
   return (
     <html lang={htmlLang} suppressHydrationWarning>
       <head>
         <HeadContent />
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{var m=document.querySelector('meta[name="color-scheme"]');if(m)m.content=localStorage.getItem("color-scheme")??"light dark";}catch(e){}`,
+            __html: `try{var d=document.documentElement;var m=document.querySelector('meta[name="color-scheme"]');var st=localStorage.getItem("blender-shading");if(st!=="solid"&&st!=="material"&&st!=="wireframe")st=window.matchMedia("(prefers-color-scheme: light)").matches?"material":"solid";d.dataset.shading=st;d.dataset.theme=st==="material"?"light":"dark";if(m)m.content=st==="material"?"light":"dark";}catch(e){}`,
           }}
         />
       </head>

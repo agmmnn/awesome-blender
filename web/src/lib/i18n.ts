@@ -5,6 +5,8 @@ export interface LocaleMeta {
   code: Locale;
   shortLabel: string;
   nativeLabel: string;
+  /** Flag emoji shown beside the language name. */
+  flag: string;
   htmlLang: string;
   ogLocale: string;
 }
@@ -12,6 +14,7 @@ export interface LocaleMeta {
 export const LOCALE_META: Record<Locale, LocaleMeta> = {
   en: {
     code: "en",
+    flag: "🇬🇧",
     shortLabel: "EN",
     nativeLabel: "English",
     htmlLang: "en",
@@ -19,6 +22,7 @@ export const LOCALE_META: Record<Locale, LocaleMeta> = {
   },
   zh: {
     code: "zh",
+    flag: "🇨🇳",
     shortLabel: "中文",
     nativeLabel: "简体中文",
     htmlLang: "zh-CN",
@@ -26,6 +30,7 @@ export const LOCALE_META: Record<Locale, LocaleMeta> = {
   },
   ru: {
     code: "ru",
+    flag: "🇷🇺",
     shortLabel: "RU",
     nativeLabel: "Русский",
     htmlLang: "ru",
@@ -33,6 +38,7 @@ export const LOCALE_META: Record<Locale, LocaleMeta> = {
   },
   ja: {
     code: "ja",
+    flag: "🇯🇵",
     shortLabel: "日本語",
     nativeLabel: "日本語",
     htmlLang: "ja",
@@ -40,6 +46,7 @@ export const LOCALE_META: Record<Locale, LocaleMeta> = {
   },
   es: {
     code: "es",
+    flag: "🇪🇸",
     shortLabel: "ES",
     nativeLabel: "Español",
     htmlLang: "es",
@@ -47,6 +54,7 @@ export const LOCALE_META: Record<Locale, LocaleMeta> = {
   },
   fr: {
     code: "fr",
+    flag: "🇫🇷",
     shortLabel: "FR",
     nativeLabel: "Français",
     htmlLang: "fr",
@@ -54,6 +62,7 @@ export const LOCALE_META: Record<Locale, LocaleMeta> = {
   },
   tr: {
     code: "tr",
+    flag: "🇹🇷",
     shortLabel: "TR",
     nativeLabel: "Türkçe",
     htmlLang: "tr",
@@ -326,7 +335,7 @@ export const UI_COPY: Record<Locale, UiCopy> = {
     chipNew: "✨ New",
     sortAdded: "Sort: Recently Added",
     sortCurated: "Sort: Curated",
-    sortStars: "Sort: Most Stars",
+    sortStars: "Sort: Most stars",
     sortUpdated: "Sort: Recently Updated",
     sortExtensions: "Sort: Extensions First",
     sortFree: "Sort: Open Source & Free",
