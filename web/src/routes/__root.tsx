@@ -11,6 +11,8 @@ import { Analytics } from "@vercel/analytics/react";
 import { LOCALE_META, resolveLocale } from "@/lib/i18n";
 import { OG_IMAGE_URL, SITE_NAME } from "@/lib/seo";
 import appCss from "@/styles/app.css?url";
+import "@fontsource-variable/bricolage-grotesque/wght.css";
+import "@fontsource-variable/dm-sans/wght.css";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -21,12 +23,12 @@ export const Route = createRootRoute({
       {
         name: "theme-color",
         media: "(prefers-color-scheme: light)",
-        content: "#ffffff",
+        content: "#f6f1e8",
       },
       {
         name: "theme-color",
         media: "(prefers-color-scheme: dark)",
-        content: "#1b1b1f",
+        content: "#141414",
       },
       {
         name: "robots",
@@ -84,7 +86,7 @@ function RootComponent() {
         <HeadContent />
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{var m=document.querySelector('meta[name="color-scheme"]');if(m)m.content=localStorage.getItem("color-scheme")??"light dark";}catch(e){}`,
+            __html: `try{var m=document.querySelector('meta[name="color-scheme"]');var s=localStorage.getItem("color-scheme");if(m)m.content=s??"light dark";document.documentElement.dataset.theme=(s==="dark"||s==="light")?s:(window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");}catch(e){}`,
           }}
         />
       </head>

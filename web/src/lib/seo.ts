@@ -25,6 +25,35 @@ export const SITE_URL = (
 ).replace(/\/+$/, "");
 export const OG_IMAGE_URL = `${SITE_URL}/og-image.jpg`;
 
+const DAY_MS = 86_400_000;
+
+// Discovery lenses are derived from the directory's own GitHub metadata, using
+// the newest recorded push as the reference point so SSR and the client agree.
+const LATEST_ACTIVITY_MS = DIRECTORY_DATA.items.reduce(
+  (latest, item) => Math.max(latest, Date.parse(item.githubPushedAt ?? "") || 0),
+  0
+);
+
+const TRENDING_SCORES = new Map<string, number>();
+const GEM_SCORES = new Map<string, number>();
+
+for (const item of DIRECTORY_DATA.items) {
+  const pushedMs = Date.parse(item.githubPushedAt ?? "") || 0;
+  const ageDays = pushedMs ? Math.max(0, (LATEST_ACTIVITY_MS - pushedMs) / DAY_MS) : Infinity;
+  const activity = Number.isFinite(ageDays) ? Math.max(0, 5 - ageDays / 21) : 0;
+  const stars = item.githubStars ?? 0;
+  const freshBonus = item.isNew ? 0.35 : 0;
+
+  TRENDING_SCORES.set(
+    item.id,
+    Math.log10(stars + 1) * 2.35 + activity + freshBonus
+  );
+
+  if (stars >= 30 && stars <= 500 && ageDays <= 180) {
+    GEM_SCORES.set(item.id, activity + (500 - stars) / 800);
+  }
+}
+
 export interface SeoFilterInput {
   section?: "all" | DirectorySectionId;
   category?: string;
@@ -94,11 +123,27 @@ export function filterDirectoryItems(
     return true;
   });
 
+  const visible =
+    activeSort === "gems" ? filtered.filter((item) => GEM_SCORES.has(item.id)) : filtered;
+
   if (activeSort === "curated") {
-    return filtered;
+    return visible;
   }
 
-  return [...filtered].sort((a, b) => {
+  return [...visible].sort((a, b) => {
+    if (activeSort === "trending") {
+      return (
+        (TRENDING_SCORES.get(b.id) ?? 0) - (TRENDING_SCORES.get(a.id) ?? 0) ||
+        (b.githubStars ?? -1) - (a.githubStars ?? -1) ||
+        a.line - b.line
+      );
+    }
+    if (activeSort === "gems") {
+      return (
+        (GEM_SCORES.get(b.id) ?? 0) - (GEM_SCORES.get(a.id) ?? 0) ||
+        a.line - b.line
+      );
+    }
     if (activeSort === "added") {
       const aAdded = a.addedAt ?? "";
       const bAdded = b.addedAt ?? "";

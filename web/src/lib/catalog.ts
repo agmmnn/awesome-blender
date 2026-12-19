@@ -94,6 +94,8 @@ export type DirectorySectionId =
 export type DirectorySortId =
   | "curated"
   | "added"
+  | "trending"
+  | "gems"
   | "stars"
   | "updated"
   | "extensions"

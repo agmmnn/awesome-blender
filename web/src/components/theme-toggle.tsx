@@ -25,7 +25,11 @@ export function ThemeToggle() {
   const [scheme, setScheme] = React.useState<"dark" | "light">("dark");
 
   React.useEffect(() => {
-    const sync = () => setScheme(getRenderedScheme());
+    const sync = () => {
+      const next = getRenderedScheme();
+      setScheme(next);
+      document.documentElement.dataset.theme = next;
+    };
     sync();
 
     const mq = window.matchMedia("(prefers-color-scheme: dark)");
@@ -72,6 +76,7 @@ export function ThemeToggle() {
     }
 
     setScheme(target);
+    document.documentElement.dataset.theme = target;
   };
 
   return (
@@ -80,6 +85,7 @@ export function ThemeToggle() {
       variant="outline"
       size="icon"
       onClick={handleToggle}
+      className="chrome-icon-button h-9 w-9"
       aria-label={
         scheme === "dark" ? "Switch to light theme" : "Switch to dark theme"
       }
