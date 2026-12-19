@@ -300,3 +300,7 @@ entries:
     mcp: true
     cli: true
   added: '2026-12-14'
+- id: mifblender
+  title: MifBlender
+  url: https://github.com/mifsopo1/MifBlender
+  description: 'Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back.'
