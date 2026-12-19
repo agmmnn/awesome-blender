@@ -413,14 +413,14 @@ export const DirectoryCard = React.memo(function DirectoryCard({
                                     href={extensionLink}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    title={copy.extTooltip}
+                                    title="Blender Extension"
                                     aria-label={copy.extAria}
                                     className="pressable grid size-8 place-items-center rounded-lg text-primary transition-colors hover:bg-primary/10"
                                 >
                                     <Blocks className="size-[15px]" />
                                 </a>
                             </TooltipTrigger>
-                            <TooltipContent>{copy.extTooltip}</TooltipContent>
+                            <TooltipContent>Blender Extension</TooltipContent>
                         </Tooltip>
                     )}
 

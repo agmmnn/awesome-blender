@@ -111,6 +111,29 @@ export function ItemDetailDialog({
         highResCandidate && !failedLargeImages.has(highResCandidate)
             ? highResCandidate
             : rawGalleryImage;
+    const licenseLinks = item
+        ? item.secondaryLinks
+              .map((link, index) => ({
+                  ...link,
+                  label:
+                      getItemSecondaryLinkLabel(item, index, localeBundle) ||
+                      link.label ||
+                      "",
+              }))
+              .filter((link) => link.type === "license")
+        : [];
+    const marketLinks = item
+        ? item.secondaryLinks
+              .map((link, index) => ({
+                  ...link,
+                  label:
+                      getItemSecondaryLinkLabel(item, index, localeBundle) ||
+                      link.label ||
+                      "",
+              }))
+              .filter((link) => link.type === "market")
+        : [];
+
     const stepGallery = (direction: number) => {
         if (gallery.length < 2) return;
         setGalleryIndex(
@@ -597,13 +620,15 @@ export function ItemDetailDialog({
                                 </p>
                             </section>
 
-                            {(item.licenses.length > 0 ||
+                            {(addedLabel ||
+                                item.licenses.length > 0 ||
+                                licenseLinks.length > 0 ||
                                 extensionLink ||
                                 githubUrl ||
-                                item.secondaryLinks.length > 0 ||
-                                addedLabel) && (
+                                marketLinks.length > 0 ||
+                                item.url) && (
                                 <section
-                                    aria-label={copy.linksHeading}
+                                    aria-label="License and resource links"
                                     className="space-y-5 border-t border-border/70 pt-6"
                                 >
                                     {addedLabel && (
@@ -612,7 +637,8 @@ export function ItemDetailDialog({
                                         </p>
                                     )}
 
-                                    {item.licenses.length > 0 && (
+                                    {(item.licenses.length > 0 ||
+                                        licenseLinks.length > 0) && (
                                         <div>
                                             <h3 className="filter-heading flex items-center gap-1.5">
                                                 <Scale
@@ -621,47 +647,76 @@ export function ItemDetailDialog({
                                                 />
                                                 {stripColon(copy.licenseHeading)}
                                             </h3>
-                                            <ul className="mt-2 space-y-1.5 text-[13px] leading-6 text-foreground/85">
-                                                {item.licenses.map((lic) => (
-                                                    <li key={lic}>
-                                                        {licenseExplanation(
-                                                            copy.licenseLong[lic] ??
-                                                                lic.toUpperCase()
-                                                        )}
-                                                    </li>
-                                                ))}
-                                            </ul>
+                                            {item.licenses.length > 0 && (
+                                                <ul className="mt-2 space-y-1.5 text-[13px] leading-6 text-foreground/85">
+                                                    {item.licenses.map((lic) => (
+                                                        <li key={lic}>
+                                                            {licenseExplanation(
+                                                                copy.licenseLong[
+                                                                    lic
+                                                                ] ??
+                                                                    lic.toUpperCase()
+                                                            )}
+                                                        </li>
+                                                    ))}
+                                                </ul>
+                                            )}
+                                            {licenseLinks.length > 0 && (
+                                                <div className="mt-2.5 flex flex-wrap gap-2">
+                                                    {licenseLinks.map((link, index) => (
+                                                        <Button
+                                                            key={`license-${link.url}-${index}`}
+                                                            asChild
+                                                            variant="outline"
+                                                            size="sm"
+                                                        >
+                                                            <a
+                                                                href={link.url}
+                                                                target="_blank"
+                                                                rel="noopener noreferrer"
+                                                            >
+                                                                <Scale className="size-3" />
+                                                                <span>
+                                                                    {link.label}
+                                                                </span>
+                                                                <ExternalLink className="size-3 opacity-55" />
+                                                            </a>
+                                                        </Button>
+                                                    ))}
+                                                </div>
+                                            )}
                                         </div>
                                     )}
 
-                                    {(extensionLink ||
+                                    {(item.url ||
                                         githubUrl ||
-                                        item.secondaryLinks.length > 0) && (
+                                        extensionLink ||
+                                        marketLinks.length > 0) && (
                                         <div>
                                             <h3 className="filter-heading">
                                                 {stripColon(copy.linksHeading)}
                                             </h3>
                                             <div className="mt-2.5 flex flex-wrap gap-2">
-                                                {extensionLink && (
-                                                    <Button
-                                                        asChild
-                                                        variant="outline"
-                                                        size="sm"
-                                                    >
-                                                        <a
-                                                            href={extensionLink}
-                                                            target="_blank"
-                                                            rel="noopener noreferrer"
+                                                {item.url &&
+                                                    item.url !== extensionLink &&
+                                                    item.url !== githubUrl && (
+                                                        <Button
+                                                            asChild
+                                                            variant="outline"
+                                                            size="sm"
                                                         >
-                                                            <Blocks className="size-3.5" />
-                                                            <span>
-                                                                Blender
-                                                                Extensions
-                                                            </span>
-                                                            <ExternalLink className="size-3 opacity-55" />
-                                                        </a>
-                                                    </Button>
-                                                )}
+                                                            <a
+                                                                href={item.url}
+                                                                target="_blank"
+                                                                rel="noopener noreferrer"
+                                                            >
+                                                                <span>
+                                                                    {copy.openWebsite}
+                                                                </span>
+                                                                <ExternalLink className="size-3 opacity-55" />
+                                                            </a>
+                                                        </Button>
+                                                    )}
 
                                                 {githubUrl && (
                                                     <Button
@@ -683,52 +738,59 @@ export function ItemDetailDialog({
                                                                 <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
                                                             </svg>
                                                             <span className="max-w-[210px] truncate">
-                                                                {
-                                                                    item.githubRepo
-                                                                }
+                                                                {item.githubRepo}
                                                             </span>
                                                             <ExternalLink className="size-3 opacity-55" />
                                                         </a>
                                                     </Button>
                                                 )}
 
-                                                {item.secondaryLinks.map(
-                                                    (link, idx) => {
-                                                        if (
-                                                            link.url ===
-                                                                extensionLink ||
-                                                            link.url ===
-                                                                githubUrl
-                                                        ) {
-                                                            return null;
-                                                        }
-                                                        return (
-                                                            <Button
-                                                                key={`${link.url}-${idx}`}
-                                                                asChild
-                                                                variant="outline"
-                                                                size="sm"
-                                                            >
-                                                                <a
-                                                                    href={
-                                                                        link.url
-                                                                    }
-                                                                    target="_blank"
-                                                                    rel="noopener noreferrer"
-                                                                >
-                                                                    <span>
-                                                                        {getItemSecondaryLinkLabel(
-                                                                            item,
-                                                                            idx,
-                                                                            localeBundle
-                                                                        )}
-                                                                    </span>
-                                                                    <ExternalLink className="size-3 opacity-55" />
-                                                                </a>
-                                                            </Button>
-                                                        );
-                                                    }
+                                                {extensionLink && (
+                                                    <Button
+                                                        asChild
+                                                        variant="outline"
+                                                        size="sm"
+                                                    >
+                                                        <a
+                                                            href={extensionLink}
+                                                            target="_blank"
+                                                            rel="noopener noreferrer"
+                                                        >
+                                                            <Blocks className="size-3.5" />
+                                                            <span>
+                                                                Blender Extensions
+                                                            </span>
+                                                            <ExternalLink className="size-3 opacity-55" />
+                                                        </a>
+                                                    </Button>
                                                 )}
+
+                                                {marketLinks.map((link, index) => {
+                                                    if (
+                                                        link.url === extensionLink ||
+                                                        link.url === githubUrl ||
+                                                        link.url === item.url
+                                                    ) {
+                                                        return null;
+                                                    }
+                                                    return (
+                                                        <Button
+                                                            key={`market-${link.url}-${index}`}
+                                                            asChild
+                                                            variant="outline"
+                                                            size="sm"
+                                                        >
+                                                            <a
+                                                                href={link.url}
+                                                                target="_blank"
+                                                                rel="noopener noreferrer"
+                                                            >
+                                                                <span>{link.label}</span>
+                                                                <ExternalLink className="size-3 opacity-55" />
+                                                            </a>
+                                                        </Button>
+                                                    );
+                                                })}
                                             </div>
                                         </div>
                                     )}

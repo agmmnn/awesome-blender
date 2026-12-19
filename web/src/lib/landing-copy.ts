@@ -5,6 +5,7 @@ export interface LandingCopy {
     heroTitle: string;
     heroSubtitle: string;
     heroSearchPlaceholder: string;
+    newThisWeekLabel: (count: number) => string;
     resourcesCount: (count: number) => string;
     categoriesCount: (count: number) => string;
     filtersTitle: string;
@@ -41,7 +42,8 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         heroTitle: "A hand-picked directory for Blender creators.",
         heroSubtitle:
             "Find add-ons, AI tools, 3D assets, tutorials and communities — then narrow them by price, source and license.",
-        heroSearchPlaceholder: "Press F3 to search…",
+        heroSearchPlaceholder: "Press / to search…",
+        newThisWeekLabel: (count) => `${count} new this week`,
         resourcesCount: (count) => `${count} resources`,
         categoriesCount: (count) => `${count} categories`,
         filtersTitle: "Refine",
@@ -55,7 +57,7 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         closeFilters: "Show results",
         sourceExtensions: "Blender Extensions",
         discoveryTitle: "Discover",
-        lensJustAdded: "Just added",
+        lensJustAdded: "Newest",
         lensTrending: "Trending",
         lensRecentlyUpdated: "Recently updated",
         lensHiddenGems: "Hidden gems",
@@ -76,7 +78,8 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         heroTitle: "为 Blender 创作者精心挑选的资源目录。",
         heroSubtitle:
             "发现插件、AI 工具、3D 资产、教程与社区，并按价格、来源和许可证精细筛选。",
-        heroSearchPlaceholder: "搜索工具、资产、教程…",
+        heroSearchPlaceholder: "按 / 搜索工具、资产…",
+        newThisWeekLabel: (count) => `本周新增 ${count} 个`,
         resourcesCount: (count) => `${count} 个资源`,
         categoriesCount: (count) => `${count} 个分类`,
         filtersTitle: "筛选",
@@ -111,7 +114,8 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         heroTitle: "Отобранный вручную каталог для творцов Blender.",
         heroSubtitle:
             "Находите аддоны, AI-инструменты, 3D-ассеты, туториалы и сообщества — и уточняйте подборку по цене, источнику и лицензии.",
-        heroSearchPlaceholder: "Поиск по коллекции…",
+        heroSearchPlaceholder: "Нажмите / для поиска…",
+        newThisWeekLabel: (count) => `+${count} новых на этой неделе`,
         resourcesCount: (count) => `Ресурсов: ${count}`,
         categoriesCount: (count) => `Категорий: ${count}`,
         filtersTitle: "Уточнить",
@@ -146,7 +150,8 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         heroTitle: "Blender クリエイターのための、手で選んだディレクトリ。",
         heroSubtitle:
             "アドオン、AI ツール、3D アセット、チュートリアル、コミュニティを見つけて、価格・配布元・ライセンスで絞り込めます。",
-        heroSearchPlaceholder: "ツールを検索…",
+        heroSearchPlaceholder: "/ を押して検索…",
+        newThisWeekLabel: (count) => `今週の新着 ${count} 件`,
         resourcesCount: (count) => `${count} 件のリソース`,
         categoriesCount: (count) => `${count} カテゴリー`,
         filtersTitle: "絞り込み",
@@ -181,7 +186,8 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         heroTitle: "Un directorio selecto para creadores de Blender.",
         heroSubtitle:
             "Encuentra complementos, herramientas de IA, recursos 3D, tutoriales y comunidades, y acótalos por precio, fuente y licencia.",
-        heroSearchPlaceholder: "Buscar recursos…",
+        heroSearchPlaceholder: "Pulsa / para buscar…",
+        newThisWeekLabel: (count) => `${count} novedades esta semana`,
         resourcesCount: (count) => `${count} recursos`,
         categoriesCount: (count) => `${count} categorías`,
         filtersTitle: "Filtrar",
@@ -217,7 +223,8 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
             "Un répertoire choisi sur mesure pour les créateurs Blender.",
         heroSubtitle:
             "Trouvez des add-ons, des outils IA, des ressources 3D, des tutoriels et des communautés — puis affinez par prix, source et licence.",
-        heroSearchPlaceholder: "Rechercher un outil…",
+        heroSearchPlaceholder: "Appuyez sur / pour rechercher…",
+        newThisWeekLabel: (count) => `${count} nouveautés cette semaine`,
         resourcesCount: (count) => `${count} ressources`,
         categoriesCount: (count) => `${count} catégories`,
         filtersTitle: "Affiner",
@@ -252,7 +259,8 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         heroTitle: "Blender yaratıcıları için elden geçmiş bir rehber.",
         heroSubtitle:
             "Eklentileri, AI araçlarını, 3D varlıkları, eğitimleri ve toplulukları keşfedin; fiyat, kaynak ve lisansa göre daraltın.",
-        heroSearchPlaceholder: "Araç ve varlık ara…",
+        heroSearchPlaceholder: "/ ile ara…",
+        newThisWeekLabel: (count) => `Bu hafta ${count} yeni`,
         resourcesCount: (count) => `${count} kaynak`,
         categoriesCount: (count) => `${count} kategori`,
         filtersTitle: "Daralt",

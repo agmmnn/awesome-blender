@@ -29,6 +29,10 @@ export async function mountHeroViewport(
     options: MountOptions
 ): Promise<HeroViewportHandle> {
     const THREE = await import("three");
+    const [{ GLTFLoader }, { DRACOLoader }] = await Promise.all([
+        import("three/examples/jsm/loaders/GLTFLoader.js"),
+        import("three/examples/jsm/loaders/DRACOLoader.js"),
+    ]);
     if (!container.isConnected) {
         return {
             setPersona: () => {},
@@ -49,6 +53,7 @@ export async function mountHeroViewport(
     let lastFrame = performance.now();
     let raf = 0;
 
+    const exportMode = new URLSearchParams(window.location.search).has("exportHero");
     const scene = new THREE.Scene();
     const camera = new THREE.PerspectiveCamera(34, 1, 0.1, 100);
     let renderer: ThreeNS.WebGLRenderer;
@@ -57,6 +62,7 @@ export async function mountHeroViewport(
             alpha: true,
             antialias: true,
             powerPreference: "high-performance",
+            preserveDrawingBuffer: exportMode,
         });
     } catch {
         return {
@@ -68,7 +74,9 @@ export async function mountHeroViewport(
     }
     renderer.setClearColor(0x000000, 0);
     renderer.autoClear = false;
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, exportMode ? 2 : 1.75));
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.18;
@@ -80,6 +88,16 @@ export async function mountHeroViewport(
     scene.add(hemi);
     const keyLight = new THREE.DirectionalLight(0xfff2df, 3.1);
     keyLight.position.set(4.5, 7.5, 5.5);
+    keyLight.castShadow = true;
+    keyLight.shadow.mapSize.set(1024, 1024);
+    keyLight.shadow.camera.left = -5;
+    keyLight.shadow.camera.right = 5;
+    keyLight.shadow.camera.top = 5;
+    keyLight.shadow.camera.bottom = -5;
+    keyLight.shadow.camera.near = 1;
+    keyLight.shadow.camera.far = 20;
+    keyLight.shadow.bias = -0.0006;
+    keyLight.shadow.normalBias = 0.025;
     scene.add(keyLight);
     const rimLight = new THREE.DirectionalLight(0xff9b52, 1.35);
     rimLight.position.set(-5.5, 3.2, -3.5);
@@ -95,6 +113,18 @@ export async function mountHeroViewport(
     gridMaterial.transparent = true;
     gridMaterial.depthWrite = false;
     scene.add(grid);
+    const shadowMat = new THREE.ShadowMaterial({
+        color: 0x000000,
+        opacity: 0.24,
+        transparent: true,
+        depthWrite: false,
+    });
+    const shadowFloor = new THREE.Mesh(new THREE.PlaneGeometry(14, 14), shadowMat);
+    shadowFloor.rotation.x = -Math.PI / 2;
+    shadowFloor.position.y = 0.002;
+    shadowFloor.receiveShadow = true;
+    shadowFloor.renderOrder = -1;
+    scene.add(shadowFloor);
 
     // ── Axis gizmo (separate corner pass over the transparent canvas) ─────
     const axisScene = new THREE.Scene();
@@ -150,7 +180,7 @@ export async function mountHeroViewport(
         wireframe: true,
     });
     const knot = new THREE.Mesh(
-        new THREE.TorusKnotGeometry(0.58, 0.2, 72, 11),
+        new THREE.TorusKnotGeometry(0.56, 0.19, 48, 8),
         knotMat
     );
     (knotMat as ThreeNS.Material & { userData: Record<string, unknown> }).userData.forceWireframe = true;
@@ -289,67 +319,47 @@ export async function mountHeroViewport(
         scene.add(group);
     });
 
-    // ── Suzanne easter egg (primitive-built monkey bust) ──────────────────
+    // ── Suzanne easter egg — real Blender Suzanne mesh (Draco GLB) ────────
     const suzanne = new THREE.Group();
     suzanne.position.set(-1.02, 0, 0);
     suzanne.visible = false;
-    const clayMat = new THREE.MeshStandardMaterial({
-        color: 0xd9a26a,
-        roughness: 0.6,
-        metalness: 0.02,
-        flatShading: false,
-    });
-    const darkClay = new THREE.MeshStandardMaterial({
-        color: 0x643511,
-        roughness: 0.72,
-    });
-    const eyeWhiteMat = new THREE.MeshStandardMaterial({ color: 0xfff6e8, roughness: 0.35 });
-    const eyeDarkMat = new THREE.MeshBasicMaterial({ color: 0x241408 });
-    const head = new THREE.Mesh(new THREE.SphereGeometry(0.61, 28, 20), clayMat);
-    head.scale.set(1.03, 0.91, 0.86);
-    head.position.set(0, 1.18, 0);
-    suzanne.add(head);
-    for (const side of [-1, 1]) {
-        const ear = new THREE.Mesh(new THREE.TorusGeometry(0.19, 0.07, 9, 20), clayMat);
-        ear.position.set(side * 0.64, 1.24, 0);
-        ear.rotation.y = side * 0.2;
-        suzanne.add(ear);
-        const innerEar = new THREE.Mesh(new THREE.CircleGeometry(0.115, 16), darkClay);
-        innerEar.position.set(side * 0.654, 1.24, 0.06);
-        innerEar.rotation.y = side * 0.2;
-        suzanne.add(innerEar);
-    }
-    const brow = new THREE.Mesh(new THREE.SphereGeometry(0.32, 18, 12), clayMat);
-    brow.scale.set(1.35, 0.32, 0.58);
-    brow.position.set(0, 1.39, 0.31);
-    suzanne.add(brow);
-    const muzzle = new THREE.Mesh(new THREE.SphereGeometry(0.32, 20, 14), clayMat);
-    muzzle.scale.set(1.18, 0.74, 0.82);
-    muzzle.position.set(0, 0.98, 0.39);
-    suzanne.add(muzzle);
-    const suzanneEyes: Array<{ group: ThreeNS.Group; baseX: number }> = [];
-    for (const [index, x] of [-0.172, 0.172].entries()) {
-        const eyeGroup = new THREE.Group();
-        eyeGroup.position.set(x, 1.245, 0.535);
-        const white = new THREE.Mesh(new THREE.SphereGeometry(0.108, 16, 12), eyeWhiteMat);
-        white.scale.set(1, 1, 0.58);
-        eyeGroup.add(white);
-        const pupil = new THREE.Mesh(new THREE.SphereGeometry(0.047, 12, 8), eyeDarkMat);
-        pupil.position.set(0, 0, 0.056);
-        eyeGroup.add(pupil);
-        suzanne.add(eyeGroup);
-        suzanneEyes.push({ group: eyeGroup, baseX: x + index * 0 });
-    }
-    for (const x of [-0.055, 0.055]) {
-        const nostril = new THREE.Mesh(new THREE.SphereGeometry(0.032, 8, 6), darkClay);
-        nostril.position.set(x, 0.985, 0.65);
-        nostril.scale.set(1, 0.7, 0.5);
-        suzanne.add(nostril);
-    }
-    const chin = new THREE.Mesh(new THREE.CylinderGeometry(0.36, 0.27, 0.58, 12), clayMat);
-    chin.position.set(0, 0.29, -0.02);
-    suzanne.add(chin);
     scene.add(suzanne);
+    const suzanneMat = new THREE.MeshStandardMaterial({
+        color: 0xff8c1a,
+        roughness: 0.78,
+        metalness: 0,
+        flatShading: true,
+    });
+    const dracoLoader = new DRACOLoader();
+    dracoLoader.setDecoderPath("/draco/");
+    const gltfLoader = new GLTFLoader();
+    gltfLoader.setDRACOLoader(dracoLoader);
+    try {
+        const gltf = await gltfLoader.loadAsync("/models/suzanne-draco.glb");
+        const meshRoot = gltf.scene;
+        meshRoot.traverse((object) => {
+            const mesh = object as ThreeNS.Mesh;
+            if (!mesh.isMesh) return;
+            mesh.material = suzanneMat;
+            mesh.castShadow = true;
+            mesh.receiveShadow = false;
+            mesh.frustumCulled = false;
+        });
+        meshRoot.updateMatrixWorld(true);
+        const bounds = new THREE.Box3().setFromObject(meshRoot);
+        const size = bounds.getSize(new THREE.Vector3());
+        const targetHeight = 1.56;
+        meshRoot.scale.setScalar(targetHeight / Math.max(0.001, size.y));
+        meshRoot.updateMatrixWorld(true);
+        const scaledBounds = new THREE.Box3().setFromObject(meshRoot);
+        meshRoot.position.x -= (scaledBounds.min.x + scaledBounds.max.x) / 2;
+        meshRoot.position.z -= (scaledBounds.min.z + scaledBounds.max.z) / 2;
+        meshRoot.position.y -= scaledBounds.min.y;
+        suzanne.add(meshRoot);
+    } catch {
+        // A failed asset fetch should never break the rest of the viewport.
+    }
+    dracoLoader.dispose();
 
     // ── State ─────────────────────────────────────────────────────────────
     let suzanneActive = false;
@@ -401,7 +411,7 @@ export async function mountHeroViewport(
                 wireframe?: boolean;
             };
             if (!material?.color) return;
-            if (material === cubeMat || material === eyeMatS || material === eyeDarkMat) return;
+            if (material === cubeMat || material === suzanneMat) return;
             if (material.color.getHex() === 0xf4f7fb) return;
             const isOrangeNode = persona === "ai" && material.color.getHex() === 0xff8c1a;
             material.color.setHex(isOrangeNode ? 0xff8c1a : accent);
@@ -419,8 +429,12 @@ export async function mountHeroViewport(
         });
         graphLines.material.color.setHex(accent);
         graphLines.material.opacity = wireframe ? 0.85 : light ? 0.72 : 0.58;
-        darkClay.color.setHex(light ? 0x8a4b1e : 0x6f3c16);
-        clayMat.color.setHex(light ? 0xb97945 : 0xd9a26a);
+        suzanneMat.color.setHex(wireframe ? 0xff9a45 : light ? 0xd95a10 : 0xff8c1a);
+        if (suzanneMat.wireframe !== wireframe) {
+            suzanneMat.wireframe = wireframe;
+            suzanneMat.needsUpdate = true;
+        }
+        shadowMat.opacity = wireframe ? 0.12 : light ? 0.2 : 0.3;
         dirty = true;
     };
 
@@ -480,12 +494,12 @@ export async function mountHeroViewport(
             suzanneLanded = true;
         } else {
             suzanne.position.set(-0.82, 5.35, 0.16);
-            suzanne.rotation.set(0.16, 0.1, -0.14);
-            suzanneRotX = 0.16;
-            suzanneRotZ = -0.14;
+            suzanne.rotation.set(0, 0, 0);
+            suzanneRotX = 0;
+            suzanneRotZ = 0;
             suzanneVy = 0.55;
-            suzanneVrX = 1.15;
-            suzanneVrZ = -0.78;
+            suzanneVrX = 0;
+            suzanneVrZ = 0;
             suzanneActive = true;
             suzanneLanded = false;
         }
@@ -692,13 +706,6 @@ export async function mountHeroViewport(
                 suzanne.rotation.y += (pointer.x * 0.16 - suzanne.rotation.y) * Math.min(1, dt * 5);
                 suzanne.position.x += (-1.02 - suzanne.position.x) * Math.min(1, dt * 9);
                 dirty = true;
-            }
-            // Suzanne's eyes follow the cursor even before the egg is opened.
-            if (suzanne.visible) {
-                suzanneEyes.forEach((eye, index) => {
-                    eye.group.position.x = eye.baseX + pointer.x * 0.027 + (index === 0 ? 0.175 : -0.175) * 0;
-                    eye.group.position.y = 1.245 - pointer.y * 0.018;
-                });
             }
             dirty = true;
         }

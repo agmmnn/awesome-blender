@@ -326,7 +326,7 @@ export const UI_COPY: Record<Locale, UiCopy> = {
     chipNew: "✨ New",
     sortAdded: "Sort: Recently Added",
     sortCurated: "Sort: Curated",
-    sortStars: "Sort: Most Stars",
+    sortStars: "Sort: Most stars",
     sortUpdated: "Sort: Recently Updated",
     sortExtensions: "Sort: Extensions First",
     sortFree: "Sort: Open Source & Free",

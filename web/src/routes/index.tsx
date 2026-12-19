@@ -287,7 +287,22 @@ function DirectoryPage() {
     const [mobileFiltersOpen, setMobileFiltersOpen] = React.useState(false);
     const [showFilterRail, setShowFilterRail] = React.useState(true);
     const [viewMode, setViewMode] = React.useState<"grid" | "list">("grid");
+    const [masonryColumnCount, setMasonryColumnCount] = React.useState(3);
     const [rollPending, setRollPending] = React.useState(false);
+
+    React.useEffect(() => {
+        const wide = window.matchMedia("(min-width: 1024px)");
+        const medium = window.matchMedia("(min-width: 640px)");
+        const syncColumns = () =>
+            setMasonryColumnCount(wide.matches ? 3 : medium.matches ? 2 : 1);
+        syncColumns();
+        wide.addEventListener("change", syncColumns);
+        medium.addEventListener("change", syncColumns);
+        return () => {
+            wide.removeEventListener("change", syncColumns);
+            medium.removeEventListener("change", syncColumns);
+        };
+    }, []);
 
     const heroRef = React.useRef<HeroHandle | null>(null);
     const searchInputRef = React.useRef<HTMLInputElement | null>(null);
@@ -488,9 +503,8 @@ function DirectoryPage() {
     React.useEffect(() => {
         const onKeyDown = (e: KeyboardEvent) => {
             if (
-                (e.key === "F3" ||
-                    (e.key === "/" &&
-                        document.activeElement !== searchInputRef.current)) &&
+                e.key === "/" &&
+                document.activeElement !== searchInputRef.current &&
                 !e.metaKey &&
                 !e.ctrlKey
             ) {
@@ -705,6 +719,31 @@ function DirectoryPage() {
     );
     const hasMoreItems = visibleCount < filteredItems.length;
 
+    // JS masonry distributes sorted items in order to the shortest column.
+    // The first N items always occupy the first visual row left-to-right.
+    const masonryColumns = React.useMemo(() => {
+        if (masonryColumnCount <= 1) return [visibleItems];
+        const columnLength = Math.min(
+            masonryColumnCount,
+            Math.max(1, visibleItems.length)
+        );
+        const columns: DirectoryItem[][] = Array.from(
+            { length: columnLength },
+            () => []
+        );
+        const heights = new Array<number>(columnLength).fill(0);
+        for (const item of visibleItems) {
+            let target = 0;
+            for (let index = 1; index < columnLength; index += 1) {
+                if (heights[index] < heights[target] - 0.5) target = index;
+            }
+            columns[target].push(item);
+            heights[target] += item.previewImageUrl ? 354 : 204;
+        }
+        return columns;
+    }, [visibleItems, masonryColumnCount]);
+    const cardColumns = viewMode === "list" ? [visibleItems] : masonryColumns;
+
     React.useEffect(() => {
         const sentinel = loadMoreSentinelRef.current;
         if (!sentinel || !hasMoreItems) return;
@@ -880,8 +919,13 @@ function DirectoryPage() {
     };
 
     const discoveryLenses: Array<{ id: DirectorySortId; label: string }> = [
+        { id: "added", label: landing.lensJustAdded },
         { id: "trending", label: landing.lensTrending },
         { id: "updated", label: landing.lensRecentlyUpdated },
+        {
+            id: "stars",
+            label: copy.sortStars.replace(/^[^:：]+[:：]\s*/, ""),
+        },
         { id: "gems", label: landing.lensHiddenGems },
     ];
 
@@ -996,47 +1040,18 @@ function DirectoryPage() {
         });
     };
 
+    const cleanSortLabel = (label: string) =>
+        label.replace(/^[^:：]+[:：]\s*/, "");
     const sortLabels: Record<string, string> = {
-        trending: landing.sortTrending,
-        updated: copy.sortUpdated,
-        gems: landing.sortHiddenGems,
-        curated: copy.sortCurated,
-        stars: copy.sortStars,
-        extensions: copy.sortExtensions,
-        free: copy.sortFree,
-        name: copy.sortName,
+        trending: cleanSortLabel(landing.sortTrending),
+        updated: cleanSortLabel(copy.sortUpdated),
+        gems: cleanSortLabel(landing.sortHiddenGems),
+        curated: cleanSortLabel(copy.sortCurated),
+        stars: cleanSortLabel(copy.sortStars),
+        extensions: cleanSortLabel(copy.sortExtensions),
+        free: cleanSortLabel(copy.sortFree),
+        name: cleanSortLabel(copy.sortName),
     };
-
-    const sortControl = (
-        <Select
-            value={activeSort}
-            onValueChange={(val) =>
-                updateSearch({
-                    sort: val as DirectorySearchParams["sort"],
-                })
-            }
-        >
-            <SelectTrigger
-                aria-label="Sort items"
-                className="h-8 gap-1 border-transparent bg-transparent px-2 text-[12px] font-medium text-muted-foreground shadow-none hover:bg-muted hover:text-foreground"
-            >
-                <SelectValue />
-            </SelectTrigger>
-            <SelectContent align="end">
-                <SelectItem value="added">{copy.sortAdded}</SelectItem>
-                <SelectItem value="trending">{landing.sortTrending}</SelectItem>
-                <SelectItem value="updated">{copy.sortUpdated}</SelectItem>
-                <SelectItem value="gems">{landing.sortHiddenGems}</SelectItem>
-                <SelectItem value="curated">{copy.sortCurated}</SelectItem>
-                <SelectItem value="stars">{copy.sortStars}</SelectItem>
-                <SelectItem value="extensions">
-                    {copy.sortExtensions}
-                </SelectItem>
-                <SelectItem value="free">{copy.sortFree}</SelectItem>
-                <SelectItem value="name">{copy.sortName}</SelectItem>
-            </SelectContent>
-        </Select>
-    );
 
     const triggerRandomResource = React.useCallback(async () => {
         if (rollPending) return;
@@ -1287,6 +1302,19 @@ function DirectoryPage() {
                         lang={lang}
                         totalCount={DIRECTORY_DATA.totalCount}
                         categoriesCount={DIRECTORY_DATA.categories.length}
+                        newCount={DIRECTORY_DATA.newCount}
+                        onSelectNewArrivals={() => {
+                            updateSearch({ recent: true });
+                            window.requestAnimationFrame(() => {
+                                const reduce = window.matchMedia(
+                                    "(prefers-reduced-motion: reduce)"
+                                ).matches;
+                                document.getElementById("directory")?.scrollIntoView({
+                                    behavior: reduce ? "auto" : "smooth",
+                                    block: "start",
+                                });
+                            });
+                        }}
                         activePersona={activePersona}
                         onSelectPersona={(persona) =>
                             updateSearch({ persona })
@@ -1345,7 +1373,7 @@ function DirectoryPage() {
                                         </button>
                                     ) : (
                                         <kbd className="search-kbd hidden sm:inline-flex">
-                                            F3
+                                            /
                                         </kbd>
                                     )}
                                 </div>
@@ -1461,7 +1489,6 @@ function DirectoryPage() {
                                 {/* Contextual result title, sort and layout toggle */}
                                 <div className="results-toolbar">
                                     <div className="min-w-0">
-                                        <p className="results-kicker">{landing.discoveryTitle}</p>
                                         <h3 className="results-context">
                                             <span className="truncate">{resultContext}</span>
                                             <span className="results-sep" aria-hidden="true">·</span>
@@ -1471,7 +1498,6 @@ function DirectoryPage() {
                                         </h3>
                                     </div>
                                     <div className="results-actions">
-                                        {sortControl}
                                         <div
                                             className="view-switcher"
                                             role="group"
@@ -1503,7 +1529,9 @@ function DirectoryPage() {
 
                                 {/* One fixed-height row of removable active filters */}
                                 <div className="active-filters" aria-label="Active filters">
-                                    <span className="active-filters-label">Filters</span>
+                                    {hasAnyNonDefault && (
+                                        <span className="active-filters-label">Filters</span>
+                                    )}
                                     <div className="active-chips no-scrollbar" aria-live="polite">
                                         {activeCollectionObj && (
                                             <ActiveFilterChip
@@ -1608,7 +1636,7 @@ function DirectoryPage() {
                                             <ActiveFilterChip
                                                 onClick={() => updateSearch({ recent: undefined })}
                                             >
-                                                {copy.chipNew}
+                                                {landing.newArrivals}
                                             </ActiveFilterChip>
                                         )}
 
@@ -1661,27 +1689,34 @@ function DirectoryPage() {
                                             className="resources-masonry mt-3"
                                             data-view={viewMode}
                                         >
-                                            {visibleItems.map((item) => (
-                                                <DirectoryCard
-                                                    key={item.id}
-                                                    item={item}
-                                                    lang={lang}
-                                                    localeBundle={localeBundle}
-                                                    isStarred={starredSet.has(
-                                                        item.id
-                                                    )}
-                                                    highlightQuery={deferredSearchInput.trim()}
-                                                    activeCategory={
-                                                        activeCategory
-                                                    }
-                                                    onToggleStar={toggleStar}
-                                                    onOpenDetail={
-                                                        handleOpenDetail
-                                                    }
-                                                    onSelectCategory={
-                                                        handleSelectCardCategory
-                                                    }
-                                                />
+                                            {cardColumns.map((column, columnIndex) => (
+                                                <div
+                                                    className="masonry-column"
+                                                    key={columnIndex}
+                                                >
+                                                    {column.map((item) => (
+                                                        <DirectoryCard
+                                                            key={item.id}
+                                                            item={item}
+                                                            lang={lang}
+                                                            localeBundle={localeBundle}
+                                                            isStarred={starredSet.has(
+                                                                item.id
+                                                            )}
+                                                            highlightQuery={deferredSearchInput.trim()}
+                                                            activeCategory={
+                                                                activeCategory
+                                                            }
+                                                            onToggleStar={toggleStar}
+                                                            onOpenDetail={
+                                                                handleOpenDetail
+                                                            }
+                                                            onSelectCategory={
+                                                                handleSelectCardCategory
+                                                            }
+                                                        />
+                                                    ))}
+                                                </div>
                                             ))}
                                         </div>
 
@@ -1856,7 +1891,7 @@ function DirectoryPage() {
                     <div className="statusbar-inner">
                         <div className="statusbar-shortcuts">
                             <span className="statusbar-item">
-                                <kbd>F3</kbd>
+                                <kbd>/</kbd>
                                 <span>Search</span>
                             </span>
                             <span className="statusbar-item statusbar-optional">

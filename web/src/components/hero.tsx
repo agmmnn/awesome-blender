@@ -13,6 +13,8 @@ interface HeroProps {
     lang: Locale;
     totalCount: number;
     categoriesCount: number;
+    newCount: number;
+    onSelectNewArrivals: () => void;
     activePersona?: PersonaId;
     onSelectPersona: (persona: PersonaId) => void;
 }
@@ -33,35 +35,14 @@ function useReducedMotion() {
     return reduced;
 }
 
-function PosterCube() {
-    return (
-        <svg
-            viewBox="0 0 440 330"
-            className="hero-poster-svg"
-            aria-hidden="true"
-        >
-            <g className="hero-poster-grid" stroke="currentColor" fill="none" strokeWidth="1">
-                <path d="M30 282 170 190M92 294 225 208M158 298 280 226M235 298 340 240M318 292 405 250" opacity=".32" />
-                <path d="M64 252 383 252M36 274 418 274M8 296 438 296" opacity=".22" />
-                <path d="M110 224 384 224M140 205 356 205M171 188 327 188" opacity=".18" />
-            </g>
-            <g transform="translate(219 171)">
-                <path d="M0-53 66-19 0 15-66-19Z" fill="#ffb051" />
-                <path d="M-66-19 0 15 0 96-66 62Z" fill="#e96714" />
-                <path d="M66-19 0 15 0 96 66 62Z" fill="#ff8c1a" />
-                <path d="M0-53 66-19 0 15-66-19Z M-66-19 0 15 0 96-66 62Z M66-19 0 15 0 96 66 62Z" fill="none" stroke="#52280a" strokeOpacity=".48" strokeWidth="1.6" strokeLinejoin="round" />
-                <path d="M0-53V15M0 15V96M-66-19 0-53 66-19M-66-19 0 15 66-19M0 96V15" fill="none" stroke="#3d1d07" strokeOpacity=".26" />
-            </g>
-        </svg>
-    );
-}
-
 export const Hero = React.forwardRef<HeroHandle, HeroProps>(function Hero(
     {
         landing,
         lang,
         totalCount,
         categoriesCount,
+        newCount,
+        onSelectNewArrivals,
         activePersona,
         onSelectPersona,
     },
@@ -207,14 +188,17 @@ export const Hero = React.forwardRef<HeroHandle, HeroProps>(function Hero(
             <div className="relative z-10 mx-auto w-full max-w-[1440px] px-5 pb-7 pt-7 sm:px-8 sm:pb-8 sm:pt-9 lg:px-10 lg:pb-9 lg:pt-10">
                 <div className="grid items-center gap-6 lg:grid-cols-[minmax(0,1.02fr)_minmax(0,0.98fr)] lg:gap-4 xl:gap-8">
                     <div className="hero-copy-layer relative z-20 max-w-[730px]">
-                        <p className="hero-reveal hero-eyebrow-v3 flex items-center gap-2.5 text-[10.5px] font-bold uppercase tracking-[0.17em] sm:text-[11px]">
-                            <span className="hero-eyebrow-mark" aria-hidden="true">
-                                <span />
-                                <span />
-                                <span />
-                            </span>
-                            {landing.heroEyebrow}
-                        </p>
+                        {newCount > 0 && (
+                            <button
+                                type="button"
+                                onClick={onSelectNewArrivals}
+                                className="hero-status-pill pressable hero-reveal inline-flex cursor-pointer items-center gap-2 rounded-full"
+                                style={{ "--reveal-delay": "0ms" } as React.CSSProperties}
+                            >
+                                <span className="hero-status-dot" aria-hidden="true" />
+                                <span>{landing.newThisWeekLabel(newCount)}</span>
+                            </button>
+                        )}
 
                         <h1
                             id="hero-title"
@@ -284,11 +268,28 @@ export const Hero = React.forwardRef<HeroHandle, HeroProps>(function Hero(
                             )}
                         >
                             <div className="hero-poster pointer-events-none" aria-hidden="true">
-                                <PosterCube />
-                            </div>
-                            <div className="hero-viewport-tag pointer-events-none">
-                                <span className="hero-live-dot" />
-                                User Perspective
+                                <img
+                                    src="/art/hero-poster-light.webp"
+                                    alt=""
+                                    width={1302}
+                                    height={848}
+                                    loading="eager"
+                                    decoding="async"
+                                    fetchPriority="high"
+                                    draggable={false}
+                                    className="hero-poster-img hero-poster-img--light"
+                                />
+                                <img
+                                    src="/art/hero-poster-dark.webp"
+                                    alt=""
+                                    width={1302}
+                                    height={848}
+                                    loading="lazy"
+                                    decoding="async"
+                                    fetchPriority="high"
+                                    draggable={false}
+                                    className="hero-poster-img hero-poster-img--dark"
+                                />
                             </div>
                             <div className="hero-viewport-hint pointer-events-none">
                                 {cubeDeleted

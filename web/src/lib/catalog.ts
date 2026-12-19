@@ -1,5 +1,6 @@
 import rawCatalogJson from "@/data/directory_lite.json";
 import rawGithubMetaJson from "@/data/github_meta.json";
+import rawExtensionVisualsJson from "@/data/extension_visuals.json";
 import type {
   LicenseCode,
   Locale,
@@ -73,6 +74,16 @@ interface LiteCatalogSection {
 interface LiteCatalogData {
   sections: LiteCatalogSection[];
 }
+
+interface ExtensionVisual {
+    iconUrl: string | null;
+    previewImageUrl: string | null;
+}
+
+const extensionVisualMap = rawExtensionVisualsJson as unknown as Record<
+    string,
+    ExtensionVisual
+>;
 
 const rawCatalog = rawCatalogJson as unknown as LiteCatalogData;
 // Official app marks that are more reliable than generic favicon lookups.
@@ -178,8 +189,15 @@ function deriveVisualMeta(entry: LiteCatalogEntry) {
   const faviconUrl = hostname
     ? `https://www.google.com/s2/favicons?domain=${hostname}&sz=128`
     : null;
+  const extensionVisual = entry.blenderExtensionId
+    ? extensionVisualMap[entry.blenderExtensionId] ?? null
+    : null;
+  const extensionMark =
+    extensionVisual?.iconUrl ?? extensionVisual?.previewImageUrl ?? null;
+
   const avatarUrl =
     AVATAR_OVERRIDES[entry.id] ??
+    extensionMark ??
     (hostname && !isGithub && !isGithubPages
       ? faviconUrl
       : githubOwner
@@ -191,9 +209,11 @@ function deriveVisualMeta(entry: LiteCatalogEntry) {
     ? ["hqdefault", "hq1", "hq2", "hq3"].map(
         (name) => `https://i.ytimg.com/vi/${ytId}/${name}.jpg`
       )
-    : ghMeta?.customOgImage
-      ? [ghMeta.customOgImage]
-      : [];
+    : extensionVisual?.previewImageUrl
+      ? [extensionVisual.previewImageUrl]
+      : ghMeta?.customOgImage
+        ? [ghMeta.customOgImage]
+        : [];
   const previewImageUrl = previewImageUrls[0] ?? null;
 
   const domainLabel =

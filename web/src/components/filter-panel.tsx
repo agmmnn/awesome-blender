@@ -78,23 +78,30 @@ function GroupHeading({ children }: { children: ReactNode }) {
 
 function FilterOption({
     active,
+    checked = active,
     label,
     count,
     onClick,
     small = false,
     title,
+    control = "checkbox",
 }: {
     active: boolean;
+    checked?: boolean;
     label: string;
     count: number;
     onClick: () => void;
     small?: boolean;
     title?: string;
+    control?: "checkbox" | "radio";
 }) {
+    const isRadio = control === "radio";
     return (
         <button
             type="button"
-            aria-pressed={active}
+            {...(isRadio
+                ? { role: "radio" as const, "aria-checked": checked }
+                : { "aria-pressed": active })}
             title={title ?? label}
             onClick={onClick}
             className={cn(
@@ -103,8 +110,18 @@ function FilterOption({
                 active && "is-active"
             )}
         >
-            <span className="filter-option-mark grid size-3.5 shrink-0 place-items-center rounded-[4px] border transition-colors">
-                {active && <Check className="size-2.5" strokeWidth={3.2} />}
+            <span
+                className={cn(
+                    "filter-option-mark grid size-3.5 shrink-0 place-items-center border transition-colors",
+                    isRadio ? "rounded-full" : "rounded-[4px]"
+                )}
+            >
+                {active &&
+                    (isRadio ? (
+                        <span className="filter-option-dot block size-[6px] rounded-full" />
+                    ) : (
+                        <Check className="size-2.5" strokeWidth={3.2} />
+                    ))}
             </span>
             <span className="min-w-0 flex-1 truncate">{label}</span>
             <span className="shrink-0 text-[10.5px] font-normal tabular-nums text-muted-foreground">
@@ -184,7 +201,7 @@ function FilterBody({
                 <>
                     <section aria-label="Primary sections">
                         <GroupHeading>{landing.discoveryTitle}</GroupHeading>
-                        <div className="space-y-0.5">
+                        <div className="space-y-0.5" role="radiogroup" aria-label="Primary sections">
                             {[
                                 { id: "all" as const, label: copy.all, count: DIRECTORY_DATA.totalCount },
                                 ...DIRECTORY_DATA.sections.map((sec) => ({
@@ -195,7 +212,9 @@ function FilterBody({
                             ].map((option) => (
                                 <FilterOption
                                     key={option.id}
-                                    active={activeSection === option.id}
+                                    control="radio"
+                                    active={option.id !== "all" && activeSection === option.id}
+                                    checked={activeSection === option.id}
                                     label={option.label}
                                     count={option.count}
                                     onClick={() =>
@@ -269,16 +288,20 @@ function FilterBody({
 
             <section aria-label={landing.pricingTitle}>
                 <GroupHeading>{landing.pricingTitle}</GroupHeading>
-                <div className="space-y-0.5" role="group" aria-label={landing.pricingTitle}>
+                <div className="space-y-0.5" role="radiogroup" aria-label={landing.pricingTitle}>
                     {priceOptions.map((option) => (
                         <FilterOption
                             key={option.value}
-                            active={activePrice === option.value}
+                            control="radio"
+                            active={option.value !== "all" && activePrice === option.value}
+                            checked={activePrice === option.value}
                             label={option.label}
                             count={option.count}
                             onClick={() => onUpdate({ price: option.value })}
                         />
                     ))}
+                </div>
+                <div className="mt-1 space-y-0.5">
                     <FilterOption
                         active={activeRecent}
                         label={landing.newArrivals}
@@ -292,11 +315,13 @@ function FilterBody({
 
             <section aria-label={landing.sourcesTitle}>
                 <GroupHeading>{landing.sourcesTitle}</GroupHeading>
-                <div className="space-y-0.5" role="group" aria-label={landing.sourcesTitle}>
+                <div className="space-y-0.5" role="radiogroup" aria-label={landing.sourcesTitle}>
                     {sourceOptions.map((option) => (
                         <FilterOption
                             key={option.value}
-                            active={activePlatform === option.value}
+                            control="radio"
+                            active={option.value !== "all" && activePlatform === option.value}
+                            checked={activePlatform === option.value}
                             label={option.label}
                             count={option.count}
                             onClick={() => onUpdate({ platform: option.value })}
@@ -309,11 +334,13 @@ function FilterBody({
 
             <section aria-label={landing.licensesTitle}>
                 <GroupHeading>{landing.licensesTitle}</GroupHeading>
-                <div className="space-y-0.5" role="group" aria-label={landing.licensesTitle}>
+                <div className="space-y-0.5" role="radiogroup" aria-label={landing.licensesTitle}>
                     {licenseOptions.map((option) => (
                         <FilterOption
                             key={option.value}
-                            active={activeLicense === option.value}
+                            control="radio"
+                            active={option.value !== "all" && activeLicense === option.value}
+                            checked={activeLicense === option.value}
                             label={option.label}
                             count={option.count}
                             onClick={() => onUpdate({ license: option.value })}
