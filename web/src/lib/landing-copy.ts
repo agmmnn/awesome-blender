@@ -15,6 +15,11 @@ export interface LandingCopy {
     pricingTitle: string;
     sourcesTitle: string;
     licensesTitle: string;
+    installTitle: string;
+    engineTitle: string;
+    agentTitle: string;
+    blenderTitle: string;
+    anyOption: string;
     newArrivals: string;
     closeFilters: string;
     sourceExtensions: string;
@@ -53,6 +58,11 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         pricingTitle: "Pricing",
         sourcesTitle: "Source",
         licensesTitle: "License",
+        installTitle: "Install from",
+        engineTitle: "Game engine",
+        agentTitle: "Agent-ready",
+        blenderTitle: "Works with Blender",
+        anyOption: "Any",
         newArrivals: "New arrivals",
         closeFilters: "Show results",
         sourceExtensions: "Blender Extensions",
@@ -89,6 +99,11 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         pricingTitle: "价格",
         sourcesTitle: "来源",
         licensesTitle: "许可证",
+        installTitle: "安装方式",
+        engineTitle: "游戏引擎",
+        agentTitle: "适配 AI 代理",
+        blenderTitle: "兼容 Blender 版本",
+        anyOption: "不限",
         newArrivals: "新上架",
         closeFilters: "查看结果",
         sourceExtensions: "Blender 扩展",
@@ -125,6 +140,11 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         pricingTitle: "Цена",
         sourcesTitle: "Источник",
         licensesTitle: "Лицензия",
+        installTitle: "Установка",
+        engineTitle: "Игровой движок",
+        agentTitle: "Для AI-агентов",
+        blenderTitle: "Работает с Blender",
+        anyOption: "Любой",
         newArrivals: "Новинки",
         closeFilters: "Показать результаты",
         sourceExtensions: "Blender Extensions",
@@ -161,6 +181,11 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         pricingTitle: "料金",
         sourcesTitle: "配布元",
         licensesTitle: "ライセンス",
+        installTitle: "インストール方法",
+        engineTitle: "ゲームエンジン",
+        agentTitle: "AIエージェント対応",
+        blenderTitle: "対応 Blender",
+        anyOption: "すべて",
         newArrivals: "新着",
         closeFilters: "結果を表示",
         sourceExtensions: "Blender Extensions",
@@ -197,6 +222,11 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         pricingTitle: "Precio",
         sourcesTitle: "Fuente",
         licensesTitle: "Licencia",
+        installTitle: "Instalación",
+        engineTitle: "Motor de juego",
+        agentTitle: "Listo para agentes",
+        blenderTitle: "Compatible con Blender",
+        anyOption: "Cualquiera",
         newArrivals: "Novedades",
         closeFilters: "Ver resultados",
         sourceExtensions: "Blender Extensions",
@@ -234,6 +264,11 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         pricingTitle: "Prix",
         sourcesTitle: "Source",
         licensesTitle: "Licence",
+        installTitle: "Installation",
+        engineTitle: "Moteur de jeu",
+        agentTitle: "Prêt pour les agents",
+        blenderTitle: "Compatible Blender",
+        anyOption: "Tous",
         newArrivals: "Nouveautés",
         closeFilters: "Voir les résultats",
         sourceExtensions: "Blender Extensions",
@@ -270,6 +305,11 @@ const LANDING_COPY: Record<Locale, LandingCopy> = {
         pricingTitle: "Fiyat",
         sourcesTitle: "Kaynak",
         licensesTitle: "Lisans",
+        installTitle: "Kurulum",
+        engineTitle: "Oyun motoru",
+        agentTitle: "Ajan uyumlu",
+        blenderTitle: "Blender uyumu",
+        anyOption: "Hepsi",
         newArrivals: "Yeni gelenler",
         closeFilters: "Sonuçları göster",
         sourceExtensions: "Blender Extensions",

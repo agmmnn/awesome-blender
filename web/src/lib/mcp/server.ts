@@ -8,6 +8,7 @@
  *   catalog_overview   sections, categories, tags and filter values
  */
 
+import { normalizeClientName, recordMcpUsage, type McpUsageEvent } from "./usage";
 import catalogJson from "@/data/catalog.json";
 import lexiconJson from "@/data/search_lexicon.json";
 import githubMetaJson from "@/data/github_meta.json";
@@ -496,16 +497,35 @@ export async function handleMcpRequest(request: Request): Promise<Response> {
   } catch {
     return json(rpcError(null, -32700, "Parse error"), 400);
   }
+  const messages = (Array.isArray(body) ? body : [body]) as RpcMessage[];
+  // Count in parallel with the reply; recordMcpUsage never throws.
+  const counting = recordMcpUsage(usageEvents(messages));
   if (Array.isArray(body)) {
-    const replies = body
-      .map((m) => handleMessage(m as RpcMessage))
-      .filter(Boolean);
+    const replies = messages.map((m) => handleMessage(m)).filter(Boolean);
+    await counting;
     return replies.length
       ? json(replies)
       : new Response(null, { status: 202, headers: CORS });
   }
   const reply = handleMessage(body as RpcMessage);
+  await counting;
   return reply
     ? json(reply)
     : new Response(null, { status: 202, headers: CORS });
+}
+
+/** Which tool was called and which client connected; nothing else is kept. */
+function usageEvents(messages: RpcMessage[]): McpUsageEvent[] {
+  const events: McpUsageEvent[] = [];
+  for (const msg of messages) {
+    if (!msg || typeof msg !== "object") continue;
+    if (msg.method === "tools/call") {
+      const name = String(msg.params?.name ?? "");
+      if (HANDLERS[name]) events.push({ kind: "tool", name });
+    } else if (msg.method === "initialize") {
+      const info = msg.params?.clientInfo as { name?: unknown } | undefined;
+      events.push({ kind: "client", name: normalizeClientName(info?.name) });
+    }
+  }
+  return events;
 }

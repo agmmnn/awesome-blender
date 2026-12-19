@@ -93,13 +93,35 @@ export function ThemeToggle() {
         return () => mq.removeEventListener("change", sync);
     }, []);
 
-    const choose = (next: ShadingMode) => {
+    const choose = React.useCallback((next: ShadingMode) => {
         setMode(next);
         applyShading(next);
         try {
             localStorage.setItem("blender-shading", next);
         } catch {}
-    };
+    }, []);
+
+    // Z cycles shading like Blender's Z pie; Shift+Z toggles wireframe.
+    const lastSolidRef = React.useRef<ShadingMode>("solid");
+    React.useEffect(() => {
+        if (mode !== "wireframe") lastSolidRef.current = mode;
+    }, [mode]);
+    React.useEffect(() => {
+        const onKeyDown = (event: KeyboardEvent) => {
+            if (event.key.toLowerCase() !== "z" || event.metaKey || event.ctrlKey || event.altKey) return;
+            const target = event.target as HTMLElement | null;
+            if (target?.closest("input, textarea, select, [contenteditable='true']")) return;
+            event.preventDefault();
+            if (event.shiftKey) {
+                choose(mode === "wireframe" ? lastSolidRef.current : "wireframe");
+                return;
+            }
+            const order = MODES.map((item) => item.id);
+            choose(order[(order.indexOf(mode) + 1) % order.length]);
+        };
+        window.addEventListener("keydown", onKeyDown);
+        return () => window.removeEventListener("keydown", onKeyDown);
+    }, [mode, choose]);
 
     return (
         <div
@@ -114,14 +136,17 @@ export function ThemeToggle() {
                             type="button"
                             aria-label={`${item.label} shading`}
                             aria-pressed={mode === item.id}
-                            title={`${item.label} — ${item.hint}`}
+                            title={`${item.label} — ${item.hint} (Z to cycle)`}
                             onClick={() => choose(item.id)}
                             className="shading-mode-btn pressable grid size-7 cursor-pointer place-items-center rounded-md"
                         >
                             <ShadingGlyph mode={item.id} />
                         </button>
                     </TooltipTrigger>
-                    <TooltipContent>{item.label}</TooltipContent>
+                    <TooltipContent>
+                        {item.label}
+                        <span className="ml-1.5 opacity-60">Z</span>
+                    </TooltipContent>
                 </Tooltip>
             ))}
         </div>

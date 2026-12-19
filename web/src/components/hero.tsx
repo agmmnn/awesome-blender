@@ -1,4 +1,5 @@
 import * as React from "react";
+import { ArrowUpRight, Pause, Play, Sparkles } from "lucide-react";
 import {
     getPersonaCopy,
     type PersonaCopy,
@@ -57,6 +58,7 @@ export const Hero = React.forwardRef<HeroHandle, HeroProps>(function Hero(
     const [dismissed, setDismissed] = React.useState(false);
     const [ready, setReady] = React.useState(false);
     const [cubeDeleted, setCubeDeleted] = React.useState(false);
+    const [poked, setPoked] = React.useState(false);
     const heroRef = React.useRef<HTMLElement | null>(null);
     const mountRef = React.useRef<HTMLDivElement | null>(null);
     const apiRef = React.useRef<HeroViewportHandle | null>(null);
@@ -96,6 +98,9 @@ export const Hero = React.forwardRef<HeroHandle, HeroProps>(function Hero(
                 onReady: () => {
                     if (!cancelled) setReady(true);
                 },
+                onRobotPoke: () => {
+                    if (!cancelled) setPoked(true);
+                },
             });
             if (cancelled) {
                 handle.dispose();
@@ -132,6 +137,13 @@ export const Hero = React.forwardRef<HeroHandle, HeroProps>(function Hero(
 
     React.useImperativeHandle(ref, () => ({ rollCube }), [rollCube]);
 
+    const deleteCube = React.useCallback(() => {
+        setDismissed(true);
+        setCubeDeleted(true);
+        if (apiRef.current) apiRef.current.deleteCube();
+        else queuedDeleteRef.current = true;
+    }, []);
+
     // Easter egg: X removes the default cube and drops Suzanne in with physics.
     React.useEffect(() => {
         const onKeyDown = (event: KeyboardEvent) => {
@@ -159,20 +171,22 @@ export const Hero = React.forwardRef<HeroHandle, HeroProps>(function Hero(
             if (rect.bottom < 90 || rect.top > window.innerHeight - 40) return;
             if (cubeDeleted) return;
             event.preventDefault();
-            setDismissed(true);
-            if (apiRef.current) {
-                apiRef.current.deleteCube();
-                setCubeDeleted(true);
-            } else {
-                queuedDeleteRef.current = true;
-                setCubeDeleted(true);
-            }
+            deleteCube();
         };
         window.addEventListener("keydown", onKeyDown);
         return () => window.removeEventListener("keydown", onKeyDown);
-    }, [cubeDeleted]);
+    }, [cubeDeleted, deleteCube]);
 
     const prefixParts = current.prefix.split(/(Blender)/g);
+    const splitCount = (text: string, count: number) => {
+        const label = text.replace(String(count), "").trim();
+        return { value: count, label };
+    };
+    const stats = [
+        splitCount(landing.resourcesCount(totalCount), totalCount),
+        splitCount(landing.categoriesCount(categoriesCount), categoriesCount),
+    ];
+    const bubbleText = cubeDeleted ? "Suzanne?!" : poked ? null : "Poke me!";
 
     return (
         <section
@@ -180,33 +194,31 @@ export const Hero = React.forwardRef<HeroHandle, HeroProps>(function Hero(
             id="hero"
             aria-labelledby="hero-title"
             data-persona={current.id}
-            className="hero-canopy hero-v3 relative w-full"
+            className="hero-canopy hero-v3 hero-fun relative w-full"
         >
-            {/* A faint viewport grid printed directly on the hero layer. */}
             <div aria-hidden="true" className="hero-grid-pattern absolute inset-0" />
+            <div aria-hidden="true" className="hero-fun-glow" />
 
-            <div className="relative z-10 mx-auto w-full max-w-[1440px] px-5 pb-7 pt-7 sm:px-8 sm:pb-8 sm:pt-9 lg:px-10 lg:pb-9 lg:pt-10">
-                <div className="grid items-center gap-6 lg:grid-cols-[minmax(0,1.02fr)_minmax(0,0.98fr)] lg:gap-4 xl:gap-8">
-                    <div className="hero-copy-layer relative z-20 max-w-[730px]">
+            <div className="relative z-10 mx-auto w-full max-w-[1440px] px-5 pb-8 pt-7 sm:px-8 sm:pt-9 lg:px-10 lg:pb-10 lg:pt-10">
+                <div className="hero-fun-grid">
+                    <div className="hero-copy-layer relative z-20 min-w-0">
                         {newCount > 0 && (
                             <button
                                 type="button"
                                 onClick={onSelectNewArrivals}
-                                className="hero-status-pill pressable hero-reveal inline-flex cursor-pointer items-center gap-2 rounded-full"
+                                className="hero-sticker hero-pop"
                                 style={{ "--reveal-delay": "0ms" } as React.CSSProperties}
                             >
-                                <span className="hero-status-dot" aria-hidden="true" />
+                                <Sparkles className="size-3.5" aria-hidden="true" />
                                 <span>{landing.newThisWeekLabel(newCount)}</span>
+                                <ArrowUpRight className="hero-sticker-arrow size-3.5" aria-hidden="true" />
                             </button>
                         )}
 
-                        <h1
-                            id="hero-title"
-                            className="hero-v3-title mt-4 font-editorial text-[clamp(34px,4.15vw,60px)] font-extrabold leading-[0.98] tracking-[-0.045em]"
-                        >
+                        <h1 id="hero-title" className="hero-fun-title">
                             {prefixParts.map((part, index) =>
                                 part === "Blender" ? (
-                                    <span key={index} className="hero-v3-brand">
+                                    <span key={index} className="hero-fun-brand">
                                         {part}
                                     </span>
                                 ) : (
@@ -222,21 +234,18 @@ export const Hero = React.forwardRef<HeroHandle, HeroProps>(function Hero(
                                 aria-label={`Filter the directory for ${current.label}`}
                                 aria-pressed={activePersona === current.id}
                                 title={`Click to filter for ${current.label}`}
-                                className="persona-swap persona-button cursor-pointer"
+                                className="persona-pill"
                             >
-                                <span
-                                    key={current.id}
-                                    className="persona-swap-inner"
-                                >
-                                    <span
-                                        className="persona-outline"
-                                        aria-hidden="true"
-                                    >
-                                        {current.label}
-                                    </span>
-                                    <span className="persona-solid">
-                                        {current.label}
-                                    </span>
+                                <span key={current.id} className="persona-pill-text">
+                                    {Array.from(current.label).map((char, index) => (
+                                        <span
+                                            key={index}
+                                            className="persona-letter"
+                                            style={{ "--i": index } as React.CSSProperties}
+                                        >
+                                            {char === " " ? "\u00a0" : char}
+                                        </span>
+                                    ))}
                                 </span>
                             </button>
                             <span className="persona-punctuation" aria-hidden="true">
@@ -244,23 +253,26 @@ export const Hero = React.forwardRef<HeroHandle, HeroProps>(function Hero(
                             </span>
                         </h1>
 
-                        <p className="hero-reveal hero-subtitle-v3 mt-4 max-w-[550px] text-[15px] font-medium leading-[1.6] sm:text-[16px] sm:leading-7">
+                        <p className="hero-reveal hero-subtitle-v3 hero-fun-subtitle">
                             {landing.heroSubtitle}
                         </p>
 
-                        <p className="hero-reveal hero-meta-v3 mt-4 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-semibold">
-                            <span>{landing.resourcesCount(totalCount)}</span>
-                            <span aria-hidden="true" className="hero-meta-sep">·</span>
-                            <span>{landing.categoriesCount(categoriesCount)}</span>
-                        </p>
+                        <div className="hero-pop hero-stats" style={{ "--reveal-delay": "120ms" } as React.CSSProperties}>
+                            {stats.map((stat, index) => (
+                                <div key={stat.label} className="hero-stat" style={{ "--tilt": index % 2 ? "2deg" : "-2deg" } as React.CSSProperties}>
+                                    <span className="hero-stat-value">{stat.value}</span>
+                                    <span className="hero-stat-label">{stat.label}</span>
+                                </div>
+                            ))}
+                        </div>
                     </div>
 
-                    <div className="hero-viewport-wrap relative z-10">
+                    <HeroWindow reducedMotion={reducedMotion}>
                         <div
                             ref={mountRef}
                             tabIndex={0}
                             role="application"
-                            aria-label="Interactive Blender viewport. Drag or use arrow keys to orbit. Press X to delete the default cube."
+                            aria-label="Interactive Blender viewport. Drag or use arrow keys to orbit. Click the robot for a trick. Press X to delete the default cube."
                             className={cnReady(
                                 "hero-viewport",
                                 ready && "is-ready",
@@ -291,18 +303,213 @@ export const Hero = React.forwardRef<HeroHandle, HeroProps>(function Hero(
                                     className="hero-poster-img hero-poster-img--dark"
                                 />
                             </div>
+                            <RobotBubble apiRef={apiRef} ready={ready} text={bubbleText} />
                             <div className="hero-viewport-hint pointer-events-none">
-                                {cubeDeleted
-                                    ? "Suzanne says hi! · Drag to orbit"
-                                    : "Drag to orbit · Press X"}
+                                Drag to orbit
                             </div>
                         </div>
-                    </div>
+                        <button
+                            type="button"
+                            onClick={deleteCube}
+                            disabled={cubeDeleted}
+                            className="hero-cube-chip"
+                            title="Delete the default cube (X)"
+                        >
+                            <kbd className="hero-key">X</kbd>
+                            <span>{cubeDeleted ? "Cube deleted" : "Delete cube"}</span>
+                        </button>
+                        <HeroTimeline apiRef={apiRef} ready={ready} />
+                    </HeroWindow>
                 </div>
             </div>
         </section>
     );
 });
+
+/** A Blender-window frame around the viewport that tilts toward the cursor. */
+function HeroWindow({
+    reducedMotion,
+    children,
+}: {
+    reducedMotion: boolean;
+    children: React.ReactNode;
+}) {
+    const ref = React.useRef<HTMLDivElement | null>(null);
+    const onMove = (event: React.PointerEvent<HTMLDivElement>) => {
+        const el = ref.current;
+        if (!el || reducedMotion || event.buttons) return;
+        const rect = el.getBoundingClientRect();
+        const x = (event.clientX - rect.left) / rect.width - 0.5;
+        const y = (event.clientY - rect.top) / rect.height - 0.5;
+        el.style.setProperty("--tilt-x", `${(-y * 3).toFixed(2)}deg`);
+        el.style.setProperty("--tilt-y", `${(x * 4).toFixed(2)}deg`);
+    };
+    const onLeave = () => {
+        ref.current?.style.setProperty("--tilt-x", "0deg");
+        ref.current?.style.setProperty("--tilt-y", "0deg");
+    };
+    return (
+        <div className="hero-window-stage hero-pop" style={{ "--reveal-delay": "80ms" } as React.CSSProperties}>
+            <div ref={ref} className="hero-window" onPointerMove={onMove} onPointerLeave={onLeave}>
+                {children}
+            </div>
+        </div>
+    );
+}
+
+/** Speech bubble pinned above the robot's head. */
+function RobotBubble({
+    apiRef,
+    ready,
+    text,
+}: {
+    apiRef: React.RefObject<HeroViewportHandle | null>;
+    ready: boolean;
+    text: string | null;
+}) {
+    const ref = React.useRef<HTMLDivElement | null>(null);
+    React.useEffect(() => {
+        if (!ready || !text) return;
+        let raf = 0;
+        const loop = () => {
+            raf = requestAnimationFrame(loop);
+            const anchor = apiRef.current?.getRobotAnchor();
+            const el = ref.current;
+            if (!el) return;
+            if (!anchor) {
+                el.style.opacity = "0";
+                return;
+            }
+            el.style.opacity = "";
+            // Keep the bubble (about 36px tall) inside the viewport's top edge.
+            const y = Math.max(46, anchor.y);
+            el.style.transform = `translate(${anchor.x.toFixed(1)}px, ${y.toFixed(1)}px)`;
+        };
+        raf = requestAnimationFrame(loop);
+        return () => cancelAnimationFrame(raf);
+    }, [apiRef, ready, text]);
+    if (!ready || !text) return null;
+    return (
+        <div ref={ref} className="robot-bubble" aria-hidden="true">
+            <span key={text} className="robot-bubble-inner">
+                {text}
+            </span>
+        </div>
+    );
+}
+
+/** Blender-style timeline: play/pause, action name, keyframes, scrubbable playhead. */
+function HeroTimeline({
+    apiRef,
+    ready,
+}: {
+    apiRef: React.RefObject<HeroViewportHandle | null>;
+    ready: boolean;
+}) {
+    const trackRef = React.useRef<HTMLDivElement | null>(null);
+    const headRef = React.useRef<HTMLDivElement | null>(null);
+    const frameRef = React.useRef<HTMLSpanElement | null>(null);
+    const [clip, setClip] = React.useState<{ name: string; duration: number } | null>(null);
+    const [playing, setPlaying] = React.useState(true);
+    const scrubbing = React.useRef(false);
+
+    React.useEffect(() => {
+        if (!ready) return;
+        let raf = 0;
+        let lastName = "";
+        let lastPlaying = true;
+        const loop = () => {
+            raf = requestAnimationFrame(loop);
+            const state = apiRef.current?.getTimeline();
+            if (!state) return;
+            if (state.name !== lastName) {
+                lastName = state.name;
+                setClip({ name: state.name, duration: state.duration });
+            }
+            if (state.playing !== lastPlaying) {
+                lastPlaying = state.playing;
+                setPlaying(state.playing);
+            }
+            const progress = state.duration > 0 ? state.time / state.duration : 0;
+            if (headRef.current) headRef.current.style.left = `${(progress * 100).toFixed(2)}%`;
+            if (frameRef.current) frameRef.current.textContent = String(Math.round(state.time * 24));
+        };
+        raf = requestAnimationFrame(loop);
+        return () => cancelAnimationFrame(raf);
+    }, [apiRef, ready]);
+
+    const scrubTo = (clientX: number) => {
+        const track = trackRef.current;
+        if (!track) return;
+        const rect = track.getBoundingClientRect();
+        apiRef.current?.scrub((clientX - rect.left) / rect.width);
+    };
+
+    const keyCount = clip ? Math.max(2, Math.round(clip.duration / 0.5) + 1) : 0;
+    const keyframes = Array.from({ length: keyCount }, (_, index) => index / Math.max(1, keyCount - 1));
+    const totalFrames = clip ? Math.round(clip.duration * 24) : 0;
+
+    return (
+        <div className={cnReady("hero-timeline", !ready && "is-loading")}>
+            <button
+                type="button"
+                className="hero-timeline-play"
+                aria-label={playing ? "Pause animation" : "Play animation"}
+                onClick={() => apiRef.current?.setPlaying(!playing)}
+                disabled={!ready}
+            >
+                {playing ? <Pause className="size-3" /> : <Play className="size-3" />}
+            </button>
+            <span key={clip?.name} className="hero-timeline-action">
+                {clip?.name ?? "Idle"}
+            </span>
+            <div
+                ref={trackRef}
+                className="hero-timeline-track"
+                role="slider"
+                aria-label="Scrub the robot animation"
+                aria-valuemin={0}
+                aria-valuemax={totalFrames}
+                tabIndex={ready ? 0 : -1}
+                onPointerDown={(event) => {
+                    scrubbing.current = true;
+                    event.currentTarget.setPointerCapture(event.pointerId);
+                    scrubTo(event.clientX);
+                }}
+                onPointerMove={(event) => {
+                    if (scrubbing.current) scrubTo(event.clientX);
+                }}
+                onPointerUp={() => {
+                    scrubbing.current = false;
+                }}
+                onKeyDown={(event) => {
+                    if (event.key === " " || event.key === "Enter") {
+                        event.preventDefault();
+                        apiRef.current?.setPlaying(!playing);
+                    }
+                }}
+            >
+                <div className="hero-timeline-ruler" aria-hidden="true" />
+                {keyframes.map((position, index) => (
+                    <span
+                        key={`${clip?.name}-${index}`}
+                        className="hero-timeline-key"
+                        style={{ left: `${position * 100}%`, "--i": index } as React.CSSProperties}
+                        aria-hidden="true"
+                    />
+                ))}
+                <div ref={headRef} className="hero-timeline-head" aria-hidden="true">
+                    <span ref={frameRef} className="hero-timeline-frame">
+                        0
+                    </span>
+                </div>
+            </div>
+            <span className="hero-timeline-end" aria-hidden="true">
+                {totalFrames}
+            </span>
+        </div>
+    );
+}
 
 function cnReady(...classes: Array<string | false | undefined>) {
     return classes.filter(Boolean).join(" ");

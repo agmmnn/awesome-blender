@@ -8,11 +8,14 @@ import {
   useRouterState,
 } from "@tanstack/react-router";
 import { Analytics } from "@vercel/analytics/react";
+import { polyfillCountryFlagEmojis } from "country-flag-emoji-polyfill";
+import flagFontUrl from "country-flag-emoji-polyfill/dist/TwemojiCountryFlags.woff2?url";
 import { LOCALE_META, resolveLocale } from "@/lib/i18n";
 import { OG_IMAGE_URL, SITE_NAME } from "@/lib/seo";
 import appCss from "@/styles/app.css?url";
 import "@fontsource-variable/bricolage-grotesque/wght.css";
 import "@fontsource-variable/dm-sans/wght.css";
+import "@fontsource-variable/unbounded/wght.css";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -79,6 +82,11 @@ function RootComponent() {
     select: (s) => (s.location.search as { lang?: string } | undefined)?.lang,
   });
   const htmlLang = LOCALE_META[resolveLocale(rawLang)].htmlLang;
+
+  // Windows has no flag emoji; load a small flag-only font there, from our own origin.
+  React.useEffect(() => {
+    polyfillCountryFlagEmojis("Twemoji Country Flags", flagFontUrl);
+  }, []);
 
   return (
     <html lang={htmlLang} suppressHydrationWarning>

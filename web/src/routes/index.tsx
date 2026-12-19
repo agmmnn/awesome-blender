@@ -2,8 +2,8 @@ import * as React from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import {
     Bookmark,
+    ChartNoAxesColumn,
     Dices,
-    Globe,
     LayoutGrid,
     List,
     RotateCcw,
@@ -40,6 +40,15 @@ import {
     FilterSidebar,
     MobileFilterSheet,
     type FilterPatch,
+    type InstallFilter,
+    type EngineFilter,
+    type AgentFilter,
+    type BlenderFilter,
+    INSTALL_FILTERS,
+    ENGINE_FILTERS,
+    AGENT_FILTERS,
+    BLENDER_FILTERS,
+    matchesEnrichmentFilters,
 } from "@/components/filter-panel";
 import { Hero, type HeroHandle } from "@/components/hero";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -114,6 +123,10 @@ export interface DirectorySearchParams {
         | "gumroad";
     license?: "all" | "gpl" | "mit" | "zero" | "cc";
     recent?: boolean;
+    install?: InstallFilter;
+    engine?: EngineFilter;
+    agent?: AgentFilter;
+    blender?: BlenderFilter;
     sort?: DirectorySortId;
     persona?: PersonaId;
     collection?: CollectionId;
@@ -164,6 +177,17 @@ export const Route = createFileRoute("/")({
             search.license === "cc"
                 ? search.license
                 : undefined;
+        const pick = <T extends string>(value: unknown, allowed: T[]) =>
+            typeof value === "string" && (allowed as string[]).includes(value)
+                ? (value as T)
+                : undefined;
+        const install = pick(search.install, INSTALL_FILTERS);
+        const engine = pick(search.engine, ENGINE_FILTERS);
+        const agent = pick(search.agent, AGENT_FILTERS);
+        const blender = pick(
+            typeof search.blender === "number" ? search.blender.toFixed(1) : search.blender,
+            BLENDER_FILTERS
+        );
         const recent =
             search.recent === true ||
             search.recent === "1" ||
@@ -208,6 +232,10 @@ export const Route = createFileRoute("/")({
             platform,
             license,
             recent,
+            install,
+            engine,
+            agent,
+            blender,
             sort,
             persona,
             collection,
@@ -268,6 +296,24 @@ function DirectoryPage() {
     const activePlatform = search.platform ?? "all";
     const activeLicense = search.license ?? "all";
     const activeRecent = Boolean(search.recent);
+    const activeInstall: InstallFilter = search.install ?? "all";
+    const activeEngine: EngineFilter = search.engine ?? "all";
+    const activeAgent: AgentFilter = search.agent ?? "all";
+    const activeBlender: BlenderFilter = search.blender ?? "all";
+    const enrichmentFilters = React.useMemo(
+        () => ({
+            install: activeInstall,
+            engine: activeEngine,
+            agent: activeAgent,
+            blender: activeBlender,
+        }),
+        [activeInstall, activeEngine, activeAgent, activeBlender]
+    );
+    const hasEnrichmentFilter =
+        activeInstall !== "all" ||
+        activeEngine !== "all" ||
+        activeAgent !== "all" ||
+        activeBlender !== "all";
     const activeSort: DirectorySortId = search.sort ?? "added";
     const activePersona: PersonaId | undefined = search.persona;
     const activeCollection: CollectionId | undefined = search.collection;
@@ -531,6 +577,10 @@ function DirectoryPage() {
                         "platform",
                         "license",
                         "recent",
+                        "install",
+                        "engine",
+                        "agent",
+                        "blender",
                         "sort",
                     ].some((key) => Object.prototype.hasOwnProperty.call(patch, key));
                     const next = {
@@ -568,6 +618,13 @@ function DirectoryPage() {
                                 ? next.license
                                 : undefined,
                         recent: next.recent ? true : undefined,
+                        install:
+                            next.install && next.install !== "all" ? next.install : undefined,
+                        engine:
+                            next.engine && next.engine !== "all" ? next.engine : undefined,
+                        agent: next.agent && next.agent !== "all" ? next.agent : undefined,
+                        blender:
+                            next.blender && next.blender !== "all" ? next.blender : undefined,
                         sort:
                             next.sort && next.sort !== "added"
                                 ? next.sort
@@ -664,6 +721,8 @@ function DirectoryPage() {
             },
             deferredSearchInput,
             localeBundle
+        ).filter(
+            (item) => !hasEnrichmentFilter || matchesEnrichmentFilters(item, enrichmentFilters)
         );
         if (!activePersona) return base;
         const personaQuery: Partial<DirectorySearchParams> =
@@ -695,6 +754,8 @@ function DirectoryPage() {
         deferredSearchInput,
         lang,
         localeBundle,
+        hasEnrichmentFilter,
+        enrichmentFilters,
     ]);
 
     React.useEffect(() => {
@@ -711,6 +772,7 @@ function DirectoryPage() {
         activePersona,
         activeCollection,
         deferredSearchInput,
+        enrichmentFilters,
     ]);
 
     const visibleItems = React.useMemo(
@@ -816,7 +878,8 @@ function DirectoryPage() {
         activePrice !== "all" ||
         activePlatform !== "all" ||
         activeLicense !== "all" ||
-        activeRecent;
+        activeRecent ||
+        hasEnrichmentFilter;
 
     const hasAnyNonDefault =
         activeSection !== "all" ||
@@ -841,6 +904,10 @@ function DirectoryPage() {
             platform: undefined,
             license: undefined,
             recent: undefined,
+            install: undefined,
+            engine: undefined,
+            agent: undefined,
+            blender: undefined,
             sort: undefined,
             persona: undefined,
             collection: undefined,
@@ -855,6 +922,10 @@ function DirectoryPage() {
         activePlatform !== "all",
         activeLicense !== "all",
         activeRecent,
+        activeInstall !== "all",
+        activeEngine !== "all",
+        activeAgent !== "all",
+        activeBlender !== "all",
     ].filter(Boolean).length;
 
     const hasBrowseScope =
@@ -1162,7 +1233,7 @@ function DirectoryPage() {
 
                         <nav
                             aria-label="Directory sections"
-                            className="ml-3 hidden h-full items-center gap-6 xl:flex 2xl:gap-7"
+                            className="workspace-tabs ml-3 hidden h-full items-end gap-0.5 xl:flex"
                         >
                             <Link
                                 to="/"
@@ -1213,7 +1284,9 @@ function DirectoryPage() {
                                     aria-label={copy.languageAria}
                                     className="h-9 gap-1.5 border-transparent bg-transparent px-2 text-xs font-semibold text-[#f3eadf] shadow-none hover:bg-white/[0.08] hover:text-[#fff8ee]"
                                 >
-                                    <Globe className="size-3.5 shrink-0 text-[#b7ab9d]" />
+                                    <span aria-hidden="true" className="flag-emoji text-[15px] leading-none">
+                                        {LOCALE_META[lang].flag}
+                                    </span>
                                     <SelectValue>
                                         {LOCALE_META[lang].shortLabel}
                                     </SelectValue>
@@ -1221,6 +1294,9 @@ function DirectoryPage() {
                                 <SelectContent align="end">
                                     {SUPPORTED_LOCALES.map((loc) => (
                                         <SelectItem key={loc} value={loc}>
+                                            <span aria-hidden="true" className="flag-emoji mr-1.5">
+                                                {LOCALE_META[loc].flag}
+                                            </span>
                                             {LOCALE_META[loc].nativeLabel}
                                         </SelectItem>
                                     ))}
@@ -1230,6 +1306,7 @@ function DirectoryPage() {
                             <Tooltip>
                                 <TooltipTrigger asChild>
                                     <Button
+                                        id="saved-counter"
                                         type="button"
                                         variant="ghost"
                                         size="sm"
@@ -1240,23 +1317,25 @@ function DirectoryPage() {
                                         <span className="hidden text-xs font-semibold lg:inline">
                                             {copy.saved}
                                         </span>
-                                        <span
-                                            id="saved-counter"
-                                            className={cn(
-                                                "text-xs font-bold tabular-nums",
-                                                starredIds.length > 0
-                                                    ? "text-[#ff9a62]"
-                                                    : "text-[#b7ab9d]"
-                                            )}
-                                        >
-                                            {starredIds.length}
-                                        </span>
+                                        {starredIds.length > 0 && (
+                                            <span className="text-xs font-bold tabular-nums text-[#ff9a62]">
+                                                {starredIds.length}
+                                            </span>
+                                        )}
                                     </Button>
                                 </TooltipTrigger>
                                 <TooltipContent>
                                     {copy.savedTooltip}
                                 </TooltipContent>
                             </Tooltip>
+
+                            <Link
+                                to="/stats"
+                                className="pressable hidden h-9 items-center gap-1.5 rounded-lg px-2.5 text-xs font-semibold text-[#cbbfb1] transition-colors hover:bg-white/[0.08] hover:text-[#f6eee3] md:inline-flex"
+                            >
+                                <ChartNoAxesColumn className="size-4" aria-hidden="true" />
+                                Stats
+                            </Link>
 
                             <Tooltip>
                                 <TooltipTrigger asChild>
@@ -1423,6 +1502,10 @@ function DirectoryPage() {
                                     activePlatform={activePlatform}
                                     activeLicense={activeLicense}
                                     activeRecent={activeRecent}
+                                    activeInstall={activeInstall}
+                                    activeEngine={activeEngine}
+                                    activeAgent={activeAgent}
+                                    activeBlender={activeBlender}
                                     hasActiveFilters={false}
                                     copy={copy}
                                     landing={landing}
@@ -1648,6 +1731,38 @@ function DirectoryPage() {
                                             </ActiveFilterChip>
                                         )}
 
+                                        {activeInstall !== "all" && (
+                                            <ActiveFilterChip
+                                                onClick={() => updateSearch({ install: undefined })}
+                                            >
+                                                {landing.installTitle}: {activeInstall}
+                                            </ActiveFilterChip>
+                                        )}
+
+                                        {activeAgent !== "all" && (
+                                            <ActiveFilterChip
+                                                onClick={() => updateSearch({ agent: undefined })}
+                                            >
+                                                {landing.agentTitle}: {activeAgent.replace("_", " ")}
+                                            </ActiveFilterChip>
+                                        )}
+
+                                        {activeEngine !== "all" && (
+                                            <ActiveFilterChip
+                                                onClick={() => updateSearch({ engine: undefined })}
+                                            >
+                                                {activeEngine}
+                                            </ActiveFilterChip>
+                                        )}
+
+                                        {activeBlender !== "all" && (
+                                            <ActiveFilterChip
+                                                onClick={() => updateSearch({ blender: undefined })}
+                                            >
+                                                Blender {activeBlender}+
+                                            </ActiveFilterChip>
+                                        )}
+
                                         {searchInput.trim() && (
                                             <ActiveFilterChip
                                                 onClick={() => {
@@ -1806,6 +1921,12 @@ function DirectoryPage() {
                                 >
                                     GitHub
                                 </a>
+                                <Link
+                                    to="/stats"
+                                    className="transition-colors hover:text-foreground"
+                                >
+                                    Open stats
+                                </Link>
                                 <a
                                     href="https://extensions.blender.org"
                                     target="_blank"
@@ -1906,6 +2027,10 @@ function DirectoryPage() {
                                 <kbd>X</kbd>
                                 <span>Delete cube</span>
                             </span>
+                            <span className="statusbar-item statusbar-optional">
+                                <kbd>Z</kbd>
+                                <span>Shading</span>
+                            </span>
                             <span className="statusbar-item statusbar-wide">
                                 <kbd>Esc</kbd>
                                 <span>Close panel</span>
@@ -1981,6 +2106,10 @@ function DirectoryPage() {
                     activePlatform={activePlatform}
                     activeLicense={activeLicense}
                     activeRecent={activeRecent}
+                    activeInstall={activeInstall}
+                    activeEngine={activeEngine}
+                    activeAgent={activeAgent}
+                    activeBlender={activeBlender}
                     hasActiveFilters={false}
                     copy={copy}
                     landing={landing}

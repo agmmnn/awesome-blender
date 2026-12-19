@@ -1,17 +1,43 @@
 import type * as ThreeNS from "three";
 import type { PersonaId } from "@/lib/landing-copy";
 
+export interface HeroTimelineState {
+    name: string;
+    time: number;
+    duration: number;
+    playing: boolean;
+}
+
 export interface HeroViewportHandle {
     setPersona: (persona: PersonaId) => void;
     deleteCube: () => void;
     rollCube: () => Promise<void>;
+    /** The robot's current animation clip, for the timeline strip. */
+    getTimeline: () => HeroTimelineState | null;
+    /** Jump the current clip to `progress` (0–1) and pause it. */
+    scrub: (progress: number) => void;
+    setPlaying: (playing: boolean) => void;
+    /** Robot head position in container pixels, for the speech bubble. */
+    getRobotAnchor: () => { x: number; y: number } | null;
     dispose: () => void;
 }
 
 interface MountOptions {
     persona: PersonaId;
     onReady?: () => void;
+    onRobotPoke?: () => void;
 }
+
+const NOOP_HANDLE: HeroViewportHandle = {
+    setPersona: () => {},
+    deleteCube: () => {},
+    rollCube: async () => {},
+    getTimeline: () => null,
+    scrub: () => {},
+    setPlaying: () => {},
+    getRobotAnchor: () => null,
+    dispose: () => {},
+};
 
 const ACCENTS: Record<PersonaId, { dark: number; light: number }> = {
     modelers: { dark: 0xff8c1a, light: 0xd9570a },
@@ -24,22 +50,40 @@ function easeOutCubic(t: number) {
     return 1 - Math.pow(1 - t, 3);
 }
 
+function easeOutBack(t: number) {
+    const c1 = 2.2;
+    return 1 + (c1 + 1) * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2);
+}
+
+function easeOutBounce(t: number) {
+    const n = 7.5625;
+    const d = 2.75;
+    if (t < 1 / d) return n * t * t;
+    if (t < 2 / d) return n * (t -= 1.5 / d) * t + 0.75;
+    if (t < 2.5 / d) return n * (t -= 2.25 / d) * t + 0.9375;
+    return n * (t -= 2.625 / d) * t + 0.984375;
+}
+
+// What the robot does when the hero word changes.
+const PERSONA_EMOTE: Record<PersonaId, string> = {
+    modelers: "ThumbsUp",
+    animators: "Dance",
+    gamedevs: "Punch",
+    ai: "Yes",
+};
+
 export async function mountHeroViewport(
     container: HTMLElement,
     options: MountOptions
 ): Promise<HeroViewportHandle> {
     const THREE = await import("three");
-    const [{ GLTFLoader }, { DRACOLoader }] = await Promise.all([
+    const [{ GLTFLoader }, { DRACOLoader }, { MeshoptDecoder }] = await Promise.all([
         import("three/examples/jsm/loaders/GLTFLoader.js"),
         import("three/examples/jsm/loaders/DRACOLoader.js"),
+        import("three/examples/jsm/libs/meshopt_decoder.module.js"),
     ]);
     if (!container.isConnected) {
-        return {
-            setPersona: () => {},
-            deleteCube: () => {},
-            rollCube: async () => {},
-            dispose: () => {},
-        };
+        return NOOP_HANDLE;
     }
 
     const root = document.documentElement;
@@ -65,12 +109,7 @@ export async function mountHeroViewport(
             preserveDrawingBuffer: exportMode,
         });
     } catch {
-        return {
-            setPersona: () => {},
-            deleteCube: () => {},
-            rollCube: async () => {},
-            dispose: () => {},
-        };
+        return NOOP_HANDLE;
     }
     renderer.setClearColor(0x000000, 0);
     renderer.autoClear = false;
@@ -314,9 +353,14 @@ export async function mountHeroViewport(
     ai.add(graphLines);
     personaRoots.set("ai", ai);
 
+    // The robot now owns the persona slot; persona props float behind it.
+    const propAnchor = new THREE.Group();
+    propAnchor.position.set(1.05, 1.05, -1.5);
+    propAnchor.scale.setScalar(0.6);
+    scene.add(propAnchor);
     personaRoots.forEach((group) => {
         group.visible = false;
-        scene.add(group);
+        propAnchor.add(group);
     });
 
     // ── Suzanne easter egg — real Blender Suzanne mesh (Draco GLB) ────────
@@ -334,6 +378,7 @@ export async function mountHeroViewport(
     dracoLoader.setDecoderPath("/draco/");
     const gltfLoader = new GLTFLoader();
     gltfLoader.setDRACOLoader(dracoLoader);
+    gltfLoader.setMeshoptDecoder(MeshoptDecoder);
     try {
         const gltf = await gltfLoader.loadAsync("/models/suzanne-draco.glb");
         const meshRoot = gltf.scene;
@@ -361,6 +406,98 @@ export async function mountHeroViewport(
     }
     dracoLoader.dispose();
 
+    // ── Robot mascot — "RobotExpressive" by Quaternius (CC0) ──────────────
+    const ROBOT_BASE = { x: 1.02, z: 0.2, ry: 0.22 };
+    const robot = new THREE.Group();
+    robot.position.set(ROBOT_BASE.x, 0, ROBOT_BASE.z);
+    robot.rotation.y = ROBOT_BASE.ry;
+    robot.visible = false;
+    scene.add(robot);
+    let mixer: ThreeNS.AnimationMixer | null = null;
+    const actions = new Map<string, ThreeNS.AnimationAction>();
+    let currentAction: ThreeNS.AnimationAction | null = null;
+    let headBone: ThreeNS.Object3D | null = null;
+    const headRest = new THREE.Quaternion();
+    let face: { mesh: ThreeNS.Mesh; surprised: number } | null = null;
+    let robotMain: ThreeNS.MeshStandardMaterial | null = null;
+    const robotMaterials = new Set<ThreeNS.MeshStandardMaterial>();
+    const robotTint = new THREE.Color(ACCENTS[persona].dark);
+    let robotDrop = 1; // 0 → 1 while falling in
+    let robotHop = 1; // 0 → 1 during a persona hop
+    let surprise = 0;
+    let waveCooldown = 2;
+    let clipPaused = false;
+
+    const playClip = (name: string, once = false) => {
+        const next = actions.get(name);
+        if (!next || !mixer) return;
+        if (next === currentAction && !once) return;
+        next.reset();
+        next.setEffectiveWeight(1);
+        next.setEffectiveTimeScale(1);
+        if (once) {
+            next.setLoop(THREE.LoopOnce, 1);
+            next.clampWhenFinished = true;
+        } else {
+            next.setLoop(THREE.LoopRepeat, Infinity);
+        }
+        next.play();
+        if (currentAction && currentAction !== next) currentAction.crossFadeTo(next, 0.22, false);
+        currentAction = next;
+    };
+
+    gltfLoader
+        .loadAsync("/models/robot.glb")
+        .then((gltf) => {
+            if (disposed) return;
+            const model = gltf.scene;
+            model.traverse((object) => {
+                if ((object as ThreeNS.Bone).isBone && !headBone && /^Head/.test(object.name)) {
+                    headBone = object;
+                }
+                const mesh = object as ThreeNS.Mesh;
+                if (!mesh.isMesh) return;
+                mesh.castShadow = true;
+                mesh.frustumCulled = false;
+                const materials = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+                materials.forEach((material) => {
+                    const standard = material as ThreeNS.MeshStandardMaterial;
+                    if (!standard.isMeshStandardMaterial) return;
+                    standard.flatShading = true;
+                    standard.roughness = Math.max(standard.roughness, 0.45);
+                    standard.needsUpdate = true;
+                    robotMaterials.add(standard);
+                    if (standard.name === "Main") robotMain = standard;
+                });
+                const surprised = mesh.morphTargetDictionary?.Surprised;
+                if (surprised !== undefined) face = { mesh, surprised };
+            });
+            model.updateMatrixWorld(true);
+            const bounds = new THREE.Box3().setFromObject(model);
+            const size = bounds.getSize(new THREE.Vector3());
+            model.scale.setScalar(1.95 / Math.max(0.001, size.y));
+            model.updateMatrixWorld(true);
+            const scaled = new THREE.Box3().setFromObject(model);
+            model.position.x -= (scaled.min.x + scaled.max.x) / 2;
+            model.position.z -= (scaled.min.z + scaled.max.z) / 2;
+            model.position.y -= scaled.min.y;
+            robot.add(model);
+            mixer = new THREE.AnimationMixer(model);
+            gltf.animations.forEach((clip) => actions.set(clip.name, mixer!.clipAction(clip)));
+            mixer.addEventListener("finished", (event) => {
+                if (event.action === currentAction) playClip("Idle");
+            });
+            playClip("Idle");
+            mixer.update(0);
+            if (headBone) headRest.copy((headBone as ThreeNS.Object3D).quaternion);
+            robot.visible = true;
+            robotDrop = reduced ? 1 : 0;
+            applyThemeAndPersona();
+        })
+        .catch(() => {
+            // The scene still works without the mascot.
+        });
+
     // ── State ─────────────────────────────────────────────────────────────
     let suzanneActive = false;
     let suzanneVy = 0;
@@ -373,6 +510,41 @@ export async function mountHeroViewport(
         | { elapsed: number; duration: number; resolve: () => void }
         | null = null;
     const pointer = { x: 0, y: 0 };
+    let shake = 0;
+
+    // ── Click reactions ───────────────────────────────────────────────────
+    const raycaster = new THREE.Raycaster();
+    const isShown = (object: ThreeNS.Object3D | null) => {
+        for (let node = object; node; node = node.parent) if (!node.visible) return false;
+        return true;
+    };
+    const ROBOT_TRICKS = ["Jump", "Dance", "Yes", "ThumbsUp", "Wave"];
+    let lastTrick = "";
+    const pokeAt = (clientX: number, clientY: number) => {
+        const rect = container.getBoundingClientRect();
+        raycaster.setFromCamera(
+            new THREE.Vector2(
+                ((clientX - rect.left) / rect.width) * 2 - 1,
+                -((clientY - rect.top) / rect.height) * 2 + 1
+            ),
+            camera
+        );
+        if (robot.visible && raycaster.intersectObject(robot, true).length > 0) {
+            const tricks = ROBOT_TRICKS.filter((trick) => trick !== lastTrick);
+            lastTrick = tricks[Math.floor(Math.random() * tricks.length)];
+            clipPaused = false;
+            playClip(lastTrick, true);
+            robotHop = 0;
+            surprise = 0.8;
+            options.onRobotPoke?.();
+            return;
+        }
+        if (isShown(cubeGroup) && raycaster.intersectObject(cubeGroup, true).length > 0) {
+            void rollCube();
+            shake = Math.max(shake, 0.35);
+        }
+    };
+
     const orbit = { theta: 0.46, phi: 1.12, radius: 8.3, dragging: false, lastX: 0, lastY: 0 };
     const viewportTarget = new THREE.Vector3(0, 0.78, 0);
 
@@ -435,6 +607,13 @@ export async function mountHeroViewport(
             suzanneMat.needsUpdate = true;
         }
         shadowMat.opacity = wireframe ? 0.12 : light ? 0.2 : 0.3;
+        robotTint.setHex(accent);
+        robotMaterials.forEach((material) => {
+            if (material.wireframe !== wireframe) {
+                material.wireframe = wireframe;
+                material.needsUpdate = true;
+            }
+        });
         dirty = true;
     };
 
@@ -444,6 +623,10 @@ export async function mountHeroViewport(
             group.visible = id === persona;
         });
         entrance = animate && !reduced ? 0 : 1;
+        if (animate && !reduced && robot.visible) {
+            robotHop = 0;
+            playClip(PERSONA_EMOTE[persona], true);
+        }
         applyThemeAndPersona();
     };
 
@@ -532,7 +715,10 @@ export async function mountHeroViewport(
     intersectionObserver.observe(container);
 
     // ── Orbit interaction ─────────────────────────────────────────────────
+    const press = { x: 0, y: 0 };
     const onPointerDown = (event: PointerEvent) => {
+        press.x = event.clientX;
+        press.y = event.clientY;
         orbit.dragging = true;
         orbit.lastX = event.clientX;
         orbit.lastY = event.clientY;
@@ -555,9 +741,31 @@ export async function mountHeroViewport(
             updateCamera();
         } else if (!reduced) {
             dirty = true;
+            if (waveCooldown <= 0 && robot.visible) {
+                const rect2 = container.getBoundingClientRect();
+                raycaster.setFromCamera(
+                    new THREE.Vector2(
+                        ((event.clientX - rect2.left) / rect2.width) * 2 - 1,
+                        -((event.clientY - rect2.top) / rect2.height) * 2 + 1
+                    ),
+                    camera
+                );
+                waveCooldown = 0.12;
+                if (raycaster.intersectObject(robot, true).length > 0) {
+                    playClip("Wave", true);
+                    waveCooldown = 5;
+                }
+            }
         }
     };
     const onPointerUp = (event: PointerEvent) => {
+        if (
+            event.type === "pointerup" &&
+            orbit.dragging &&
+            Math.hypot(event.clientX - press.x, event.clientY - press.y) < 5
+        ) {
+            pokeAt(event.clientX, event.clientY);
+        }
         orbit.dragging = false;
         container.classList.remove("is-dragging");
         try {
@@ -596,6 +804,12 @@ export async function mountHeroViewport(
                 suzanne.position.y = 0;
                 suzanne.rotation.set(0, 0, 0);
             }
+            robotDrop = 1;
+            robotHop = 1;
+            robot.position.y = 0;
+            robot.scale.set(1, 1, 1);
+            shake = 0;
+            updateCamera();
             ball.position.set(0, 0.52, 0);
             ball.scale.set(1, 1, 1);
             entrance = 1;
@@ -636,13 +850,13 @@ export async function mountHeroViewport(
                 if (progress >= 1) finishRoll();
             }
             // Persona entrance and per-object motion.
-            entrance = Math.min(1, entrance + dt / 0.3);
-            const enter = easeOutCubic(entrance);
+            entrance = Math.min(1, entrance + dt / 0.7);
+            const enter = easeOutBack(entrance);
             const lookY = pointer.x * 0.2;
             const lookX = pointer.y * 0.1;
             const active = personaRoots.get(persona)!;
             const idle = Math.sin(time * 0.9);
-            active.scale.setScalar(0.58 + enter * 0.42);
+            active.scale.setScalar(Math.max(0.001, enter));
             active.visible = true;
 
             // Shared cursor-follow lean.
@@ -677,6 +891,38 @@ export async function mountHeroViewport(
                 });
             }
 
+            // Robot: mixer, drop-in bounce, persona hop, head look, tint, face.
+            waveCooldown -= dt;
+            if (mixer && robot.visible) {
+                if (headBone) headBone.quaternion.copy(headRest);
+                mixer.update(clipPaused ? 0 : dt);
+                if (headBone) headRest.copy(headBone.quaternion);
+                robotDrop = Math.min(1, robotDrop + dt / 0.95);
+                robotHop = Math.min(1, robotHop + dt / 0.42);
+                const drop = (1 - easeOutBounce(robotDrop)) * 3.2;
+                const hop = Math.sin(robotHop * Math.PI) * 0.42;
+                robot.position.y = drop + hop;
+                const squash = robotHop < 1 ? Math.sin(robotHop * Math.PI * 2) * 0.08 : 0;
+                robot.scale.set(1 - squash, 1 + squash, 1 - squash);
+                robot.rotation.y += (ROBOT_BASE.ry + pointer.x * 0.35 - robot.rotation.y) * Math.min(1, dt * 4);
+                if (headBone) {
+                    headBone.rotateY(pointer.x * 0.45);
+                    headBone.rotateX(pointer.y * 0.3);
+                }
+                robotMain?.color.lerp(robotTint, Math.min(1, dt * 5));
+                surprise = Math.max(0, surprise - dt * 0.9);
+                if (face?.mesh.morphTargetInfluences) {
+                    face.mesh.morphTargetInfluences[face.surprised] = Math.min(1, surprise * 1.6);
+                }
+            }
+            if (shake > 0.002) {
+                updateCamera();
+                camera.position.x += (Math.random() - 0.5) * shake * 0.16;
+                camera.position.y += (Math.random() - 0.5) * shake * 0.12;
+                shake *= Math.exp(-dt * 8);
+                if (shake <= 0.002) updateCamera();
+            }
+
             // Suzanne physics.
             if (suzanneActive) {
                 suzanneVy -= 16.5 * dt;
@@ -688,6 +934,11 @@ export async function mountHeroViewport(
                 if (suzanne.position.y <= 0) {
                     suzanne.position.y = 0;
                     if (Math.abs(suzanneVy) > 1.25) {
+                        if (Math.abs(suzanneVy) > 5) {
+                            shake = Math.max(shake, 1);
+                            surprise = 1.4;
+                            playClip("Jump", true);
+                        }
                         suzanneVy = -suzanneVy * 0.4;
                         suzanneVrX *= 0.38;
                         suzanneVrZ *= 0.38;
@@ -737,6 +988,45 @@ export async function mountHeroViewport(
         },
         deleteCube,
         rollCube,
+        getTimeline: () => {
+            if (!currentAction) return null;
+            const clip = currentAction.getClip();
+            return {
+                name: clip.name,
+                time: Math.min(currentAction.time, clip.duration),
+                duration: clip.duration,
+                playing: !clipPaused && !reduced,
+            };
+        },
+        scrub: (progress) => {
+            if (!currentAction || !mixer) return;
+            clipPaused = true;
+            currentAction.paused = false;
+            currentAction.enabled = true;
+            currentAction.time = Math.max(0, Math.min(1, progress)) * currentAction.getClip().duration;
+            if (headBone) headBone.quaternion.copy(headRest);
+            mixer.update(0);
+            if (headBone) headRest.copy(headBone.quaternion);
+            dirty = true;
+        },
+        setPlaying: (playing) => {
+            clipPaused = !playing;
+            if (playing && currentAction) {
+                currentAction.paused = false;
+                const clip = currentAction.getClip();
+                if (currentAction.time >= clip.duration - 0.01) playClip("Idle");
+            }
+        },
+        getRobotAnchor: () => {
+            if (!robot.visible) return null;
+            const point = new THREE.Vector3(0, 2.15, 0);
+            robot.localToWorld(point);
+            point.project(camera);
+            return {
+                x: ((point.x + 1) / 2) * container.clientWidth,
+                y: ((1 - point.y) / 2) * container.clientHeight,
+            };
+        },
         dispose: () => {
             disposed = true;
             cancelAnimationFrame(raf);
@@ -751,6 +1041,7 @@ export async function mountHeroViewport(
             container.removeEventListener("pointerleave", onPointerLeave);
             container.removeEventListener("keydown", onKeyDown);
             if (roll) finishRoll();
+            mixer?.stopAllAction();
             scene.traverse((object) => {
                 const candidate = object as ThreeNS.Mesh;
                 if (candidate.geometry) candidate.geometry.dispose();

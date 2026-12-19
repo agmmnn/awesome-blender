@@ -50,6 +50,10 @@ export interface LiteCatalogEntry {
   githubRepo: string | null;
   blenderExtensionId: string | null;
   addedAt?: string | null;
+  install?: string | null;
+  engines?: string[];
+  agent?: string[];
+  blenderMin?: string;
 }
 
 interface LiteCatalogCategory {
