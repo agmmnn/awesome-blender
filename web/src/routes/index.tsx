@@ -390,13 +390,16 @@ function DirectoryPage() {
     const handleCloseDetail = React.useCallback(() => {
         setDetailItem(null);
         if (typeof window !== "undefined" && window.location.hash) {
-            window.history.replaceState(
-                null,
-                "",
-                `${window.location.pathname}${window.location.search}`
-            );
+            // Clear the share hash through the router so it does not treat
+            // the raw history update as navigation and reset scroll to top.
+            navigate({
+                search: (prev) => prev,
+                hash: "",
+                replace: true,
+                resetScroll: false,
+            });
         }
-    }, []);
+    }, [navigate]);
 
     React.useEffect(() => {
         const syncFromHash = () => {
