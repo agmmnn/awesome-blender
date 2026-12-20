@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:39:24Z",
+  "updatedAt": "2026-12-20T14:31:52Z",
   "repo": "agmmnn/awesome-blender",
   "github": {
     "daily": [
@@ -227,8 +227,8 @@
       },
       {
         "date": "2026-12-20",
-        "stars": 8092,
-        "forks": 537
+        "stars": 8096,
+        "forks": 536
       }
     ],
     "starHistory": [
@@ -649,8 +649,8 @@
       },
       {
         "date": "2026-12-01",
-        "added": 302,
-        "total": 8092
+        "added": 306,
+        "total": 8096
       }
     ],
     "createdAt": "2020-01-19",
@@ -908,14 +908,14 @@
       },
       {
         "date": "2026-12-20",
-        "pageviews": 32,
-        "visitors": 6
+        "pageviews": 50,
+        "visitors": 19
       }
     ],
     "window": {
       "days": 30,
-      "pageviews": 516,
-      "visitors": 356
+      "pageviews": 534,
+      "visitors": 369
     },
     "referrers": [
       {
