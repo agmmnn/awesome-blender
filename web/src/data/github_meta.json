@@ -12,13 +12,13 @@
     "isArchived": false
   },
   "agmmnn/awesome-blender": {
-    "stars": 8088,
-    "pushedAt": "2026-12-19",
+    "stars": 8089,
+    "pushedAt": "2026-12-20",
     "customOgImage": "https://repository-images.githubusercontent.com/234972124/23ae135d-fe2c-49a9-a363-7f8a7cfa2282",
     "isArchived": false
   },
   "ahujasid/mcp-for-blender": {
-    "stars": 40095,
+    "stars": 40109,
     "pushedAt": "2026-12-16",
     "customOgImage": null,
     "isArchived": false
@@ -30,7 +30,7 @@
     "isArchived": false
   },
   "AIGODLIKE/ComfyUI-BlenderAI-node": {
-    "stars": 1617,
+    "stars": 1618,
     "pushedAt": "2025-11-28",
     "customOgImage": null,
     "isArchived": false
@@ -54,13 +54,13 @@
     "isArchived": false
   },
   "alexjhetherington/anvil-level-design": {
-    "stars": 722,
+    "stars": 723,
     "pushedAt": "2026-11-26",
     "customOgImage": null,
     "isArchived": false
   },
   "alicevision/meshroom": {
-    "stars": 13216,
+    "stars": 13217,
     "pushedAt": "2026-12-18",
     "customOgImage": "https://repository-images.githubusercontent.com/34405381/7260dde2-2359-4753-8ce0-204f7e37cbbc",
     "isArchived": false
@@ -78,7 +78,7 @@
     "isArchived": false
   },
   "apekshik/anymachine": {
-    "stars": 1669,
+    "stars": 1670,
     "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
@@ -96,7 +96,7 @@
     "isArchived": false
   },
   "armory3d/armorpaint": {
-    "stars": 5594,
+    "stars": 5595,
     "pushedAt": "2026-12-19",
     "customOgImage": null,
     "isArchived": false
@@ -108,13 +108,13 @@
     "isArchived": false
   },
   "ArthurBrussee/brush": {
-    "stars": 5561,
+    "stars": 5560,
     "pushedAt": "2026-12-16",
     "customOgImage": null,
     "isArchived": false
   },
   "audacity/audacity": {
-    "stars": 19382,
+    "stars": 19383,
     "pushedAt": "2026-12-18",
     "customOgImage": null,
     "isArchived": false
@@ -204,7 +204,7 @@
     "isArchived": false
   },
   "carson-katri/dream-textures": {
-    "stars": 8305,
+    "stars": 8306,
     "pushedAt": "2026-09-17",
     "customOgImage": "https://repository-images.githubusercontent.com/534330590/bed2feee-70e9-45a2-ab7c-9c09aaed9eac",
     "isArchived": false
@@ -216,7 +216,7 @@
     "isArchived": false
   },
   "chr15m/jsfxr": {
-    "stars": 511,
+    "stars": 512,
     "pushedAt": "2026-05-05",
     "customOgImage": null,
     "isArchived": false
@@ -240,7 +240,7 @@
     "isArchived": false
   },
   "colmap/colmap": {
-    "stars": 13488,
+    "stars": 13490,
     "pushedAt": "2026-12-19",
     "customOgImage": null,
     "isArchived": false
@@ -277,7 +277,7 @@
   },
   "dcc-mcp/dcc-mcp-blender": {
     "stars": 90,
-    "pushedAt": "2026-12-19",
+    "pushedAt": "2026-12-20",
     "customOgImage": null,
     "isArchived": false
   },
@@ -294,7 +294,7 @@
     "isArchived": false
   },
   "dfranx/SHADERed": {
-    "stars": 4818,
+    "stars": 4819,
     "pushedAt": "2023-09-22",
     "customOgImage": "https://repository-images.githubusercontent.com/149930721/5151b700-9afb-11ea-8f42-4d77299a7301",
     "isArchived": false
@@ -318,13 +318,13 @@
     "isArchived": false
   },
   "domlysz/BlenderGIS": {
-    "stars": 9890,
+    "stars": 9891,
     "pushedAt": "2025-12-20",
     "customOgImage": null,
     "isArchived": false
   },
   "EatTheFuture/camera_shakify": {
-    "stars": 1294,
+    "stars": 1295,
     "pushedAt": "2026-02-07",
     "customOgImage": null,
     "isArchived": false
@@ -336,7 +336,7 @@
     "isArchived": false
   },
   "EL4CTEO/blender-skills": {
-    "stars": 6834,
+    "stars": 6840,
     "pushedAt": "2026-12-16",
     "customOgImage": null,
     "isArchived": false
@@ -360,7 +360,7 @@
     "isArchived": false
   },
   "elithril/blender-kiln": {
-    "stars": 279,
+    "stars": 280,
     "pushedAt": "2026-11-23",
     "customOgImage": "https://repository-images.githubusercontent.com/1198528891/a3811eac-bbec-4364-9eae-e7d118444752",
     "isArchived": false
@@ -378,7 +378,7 @@
     "isArchived": false
   },
   "facebookresearch/audiocraft": {
-    "stars": 24059,
+    "stars": 24060,
     "pushedAt": "2026-03-03",
     "customOgImage": null,
     "isArchived": false
@@ -402,13 +402,13 @@
     "isArchived": false
   },
   "FreeCAD/FreeCAD": {
-    "stars": 36721,
+    "stars": 36723,
     "pushedAt": "2026-12-19",
     "customOgImage": "https://repository-images.githubusercontent.com/5736080/982c5fba-1a6f-4547-a430-96fbb275e6d0",
     "isArchived": false
   },
   "freemocap/freemocap": {
-    "stars": 11094,
+    "stars": 11098,
     "pushedAt": "2026-12-19",
     "customOgImage": null,
     "isArchived": false
@@ -432,7 +432,7 @@
     "isArchived": false
   },
   "gokayfem/glsl-studies": {
-    "stars": 2217,
+    "stars": 2219,
     "pushedAt": "2026-12-14",
     "customOgImage": null,
     "isArchived": false
@@ -463,7 +463,7 @@
   },
   "grizzlypeak3d/DJV": {
     "stars": 1187,
-    "pushedAt": "2026-12-19",
+    "pushedAt": "2026-12-20",
     "customOgImage": null,
     "isArchived": false
   },
@@ -618,13 +618,13 @@
     "isArchived": false
   },
   "Kavex/GameDev-Resources": {
-    "stars": 7252,
+    "stars": 7253,
     "pushedAt": "2026-04-10",
     "customOgImage": null,
     "isArchived": true
   },
   "KDE/krita": {
-    "stars": 10995,
+    "stars": 10997,
     "pushedAt": "2026-12-19",
     "customOgImage": null,
     "isArchived": false
@@ -636,7 +636,7 @@
     "isArchived": false
   },
   "kevintngo/handcraft": {
-    "stars": 130,
+    "stars": 164,
     "pushedAt": "2026-12-17",
     "customOgImage": null,
     "isArchived": false
@@ -672,7 +672,7 @@
     "isArchived": false
   },
   "LuxCoreRender/LuxCore": {
-    "stars": 1358,
+    "stars": 1359,
     "pushedAt": "2026-12-19",
     "customOgImage": null,
     "isArchived": false
@@ -696,19 +696,19 @@
     "isArchived": false
   },
   "mikeroyal/Photogrammetry-Guide": {
-    "stars": 1556,
+    "stars": 1557,
     "pushedAt": "2025-06-27",
     "customOgImage": "https://repository-images.githubusercontent.com/396518665/bbb2a14c-5c99-437c-b78d-bf5f14681f20",
     "isArchived": false
   },
   "mintdotgg/free-3d-models": {
-    "stars": 5,
+    "stars": 6,
     "pushedAt": "2026-12-12",
     "customOgImage": null,
     "isArchived": false
   },
   "mitsuba-renderer/mitsuba3": {
-    "stars": 3056,
+    "stars": 3057,
     "pushedAt": "2026-12-16",
     "customOgImage": null,
     "isArchived": false
@@ -762,7 +762,7 @@
     "isArchived": false
   },
   "nasa/NASA-3D-Resources": {
-    "stars": 3915,
+    "stars": 3916,
     "pushedAt": "2025-06-03",
     "customOgImage": null,
     "isArchived": false
@@ -804,7 +804,7 @@
     "isArchived": false
   },
   "nidorx/matcaps": {
-    "stars": 3427,
+    "stars": 3428,
     "pushedAt": "2025-10-13",
     "customOgImage": "https://repository-images.githubusercontent.com/223796982/4acf3a80-1250-11ea-90b4-877cb5ea7693",
     "isArchived": false
@@ -870,7 +870,7 @@
     "isArchived": false
   },
   "patch-gg/anymove": {
-    "stars": 815,
+    "stars": 816,
     "pushedAt": "2026-11-13",
     "customOgImage": null,
     "isArchived": false
@@ -895,12 +895,12 @@
   },
   "portons/blueprintbin": {
     "stars": 21,
-    "pushedAt": "2026-12-19",
+    "pushedAt": "2026-12-20",
     "customOgImage": null,
     "isArchived": false
   },
   "princeton-vl/infinigen": {
-    "stars": 7609,
+    "stars": 7613,
     "pushedAt": "2026-12-09",
     "customOgImage": null,
     "isArchived": false
@@ -966,13 +966,13 @@
     "isArchived": false
   },
   "RodZill4/material-maker": {
-    "stars": 6594,
+    "stars": 6596,
     "pushedAt": "2026-12-05",
     "customOgImage": "https://repository-images.githubusercontent.com/141905920/177bc2b6-b69a-451a-81b3-bc9e1c5f46f8",
     "isArchived": false
   },
   "rtmandreyev/construct": {
-    "stars": 216,
+    "stars": 217,
     "pushedAt": "2026-12-19",
     "customOgImage": "https://repository-images.githubusercontent.com/1431950299/e2e6951f-23de-44fa-8db6-21d37a0af156",
     "isArchived": false
@@ -990,8 +990,8 @@
     "isArchived": false
   },
   "SamG-Coder/ProcThreeTree": {
-    "stars": 965,
-    "pushedAt": "2026-12-18",
+    "stars": 972,
+    "pushedAt": "2026-12-20",
     "customOgImage": null,
     "isArchived": false
   },
@@ -1080,7 +1080,7 @@
     "isArchived": false
   },
   "storytold/craft-launcher": {
-    "stars": 6175,
+    "stars": 6178,
     "pushedAt": "2026-12-19",
     "customOgImage": null,
     "isArchived": false
@@ -1104,7 +1104,7 @@
     "isArchived": false
   },
   "Tencent-Hunyuan/Hunyuan3D-2": {
-    "stars": 15960,
+    "stars": 15961,
     "pushedAt": "2025-10-28",
     "customOgImage": null,
     "isArchived": false
@@ -1128,7 +1128,7 @@
     "isArchived": false
   },
   "timzhang642/3D-Machine-Learning": {
-    "stars": 10242,
+    "stars": 10243,
     "pushedAt": "2024-07-04",
     "customOgImage": null,
     "isArchived": false
@@ -1140,7 +1140,7 @@
     "isArchived": false
   },
   "TrenchBroom/TrenchBroom": {
-    "stars": 2951,
+    "stars": 2953,
     "pushedAt": "2026-12-19",
     "customOgImage": null,
     "isArchived": false
@@ -1152,7 +1152,7 @@
     "isArchived": false
   },
   "TripoGrowthLab/awesome-astra-prompts": {
-    "stars": 455,
+    "stars": 456,
     "pushedAt": "2026-12-16",
     "customOgImage": null,
     "isArchived": false
@@ -1170,7 +1170,7 @@
     "isArchived": false
   },
   "ucupumar/ucupaint": {
-    "stars": 2375,
+    "stars": 2376,
     "pushedAt": "2026-12-16",
     "customOgImage": null,
     "isArchived": false
@@ -1188,13 +1188,13 @@
     "isArchived": false
   },
   "Upliner/CharMorph": {
-    "stars": 598,
+    "stars": 599,
     "pushedAt": "2026-11-16",
     "customOgImage": null,
     "isArchived": false
   },
   "VAST-AI-Research/UniRig": {
-    "stars": 2696,
+    "stars": 2702,
     "pushedAt": "2026-06-04",
     "customOgImage": null,
     "isArchived": false
@@ -1260,7 +1260,7 @@
     "isArchived": false
   },
   "wrong-nebula/sculta": {
-    "stars": 33125,
+    "stars": 33196,
     "pushedAt": "2026-12-14",
     "customOgImage": null,
     "isArchived": false
