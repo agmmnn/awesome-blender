@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as StatsRouteImport } from './routes/stats'
 import { Route as ApiMcpRouteImport } from './routes/api/mcp'
 import { Route as ApiMcpStatsRouteImport } from './routes/api/mcp-stats'
+import { Route as ApiStatsCardDotsvgRouteImport } from './routes/api/stats-card[.]svg'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -34,18 +35,25 @@ const ApiMcpStatsRoute = ApiMcpStatsRouteImport.update({
   path: '/api/mcp-stats',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiStatsCardDotsvgRoute = ApiStatsCardDotsvgRouteImport.update({
+  id: '/api/stats-card.svg',
+  path: '/api/stats-card.svg',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/stats': typeof StatsRoute
   '/api/mcp': typeof ApiMcpRoute
   '/api/mcp-stats': typeof ApiMcpStatsRoute
+  '/api/stats-card.svg': typeof ApiStatsCardDotsvgRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/stats': typeof StatsRoute
   '/api/mcp': typeof ApiMcpRoute
   '/api/mcp-stats': typeof ApiMcpStatsRoute
+  '/api/stats-card.svg': typeof ApiStatsCardDotsvgRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -53,13 +61,21 @@ export interface FileRoutesById {
   '/stats': typeof StatsRoute
   '/api/mcp': typeof ApiMcpRoute
   '/api/mcp-stats': typeof ApiMcpStatsRoute
+  '/api/stats-card.svg': typeof ApiStatsCardDotsvgRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/stats' | '/api/mcp' | '/api/mcp-stats'
+  fullPaths:
+    '/' | '/stats' | '/api/mcp' | '/api/mcp-stats' | '/api/stats-card.svg'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/stats' | '/api/mcp' | '/api/mcp-stats'
-  id: '__root__' | '/' | '/stats' | '/api/mcp' | '/api/mcp-stats'
+  to: '/' | '/stats' | '/api/mcp' | '/api/mcp-stats' | '/api/stats-card.svg'
+  id:
+    | '__root__'
+    | '/'
+    | '/stats'
+    | '/api/mcp'
+    | '/api/mcp-stats'
+    | '/api/stats-card.svg'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -67,6 +83,7 @@ export interface RootRouteChildren {
   StatsRoute: typeof StatsRoute
   ApiMcpRoute: typeof ApiMcpRoute
   ApiMcpStatsRoute: typeof ApiMcpStatsRoute
+  ApiStatsCardDotsvgRoute: typeof ApiStatsCardDotsvgRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -99,6 +116,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiMcpStatsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/stats-card.svg': {
+      id: '/api/stats-card.svg'
+      path: '/api/stats-card.svg'
+      fullPath: '/api/stats-card.svg'
+      preLoaderRoute: typeof ApiStatsCardDotsvgRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -107,6 +131,7 @@ const rootRouteChildren: RootRouteChildren = {
   StatsRoute: StatsRoute,
   ApiMcpRoute: ApiMcpRoute,
   ApiMcpStatsRoute: ApiMcpStatsRoute,
+  ApiStatsCardDotsvgRoute: ApiStatsCardDotsvgRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -8,6 +8,7 @@
     <p>
         <a href="https://awesome-blender.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Web-Directory-orange.svg?logo=blender&amp;theme=orange&amp;variant=default&amp;size=xs&amp;mode=dark"><img alt="Web Directory" src="https://www.shieldcn.dev/badge/Web-Directory-orange.svg?logo=blender&amp;theme=orange&amp;variant=default&amp;size=xs&amp;mode=light"></picture></a>
         <a href="#ai-agents"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/MCP-Server.svg?logo=lu:Bot&amp;variant=secondary&amp;size=xs&amp;mode=dark"><img alt="MCP Server" src="https://www.shieldcn.dev/badge/MCP-Server.svg?logo=lu:Bot&amp;variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
+        <a href="https://awesome-blender.vercel.app/stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Stats.svg?logo=lu:ChartBar&amp;variant=secondary&amp;size=xs&amp;mode=dark"><img alt="Stats" src="https://www.shieldcn.dev/badge/Stats.svg?logo=lu:ChartBar&amp;variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
         <a href="https://www.blender.org/download/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/badge/Download-Blender.svg?logo=blender&amp;variant=secondary&amp;size=xs&amp;mode=dark"><img alt="Download Blender" src="https://www.shieldcn.dev/badge/Download-Blender.svg?logo=blender&amp;variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
         <a href="https://github.com/agmmnn/awesome-blender/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/github/stars/agmmnn/awesome-blender.svg?variant=secondary&amp;size=xs&amp;mode=dark"><img alt="GitHub Stars" src="https://www.shieldcn.dev/github/stars/agmmnn/awesome-blender.svg?variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
         <a href="https://discord.com/invite/blender"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/discord/online-members/blender.svg?variant=secondary&amp;size=xs&amp;mode=dark"><img alt="Blender Discord Online" src="https://www.shieldcn.dev/discord/online-members/blender.svg?variant=secondary&amp;size=xs&amp;mode=light"></picture></a>
@@ -1135,6 +1136,10 @@ Your contributions are always welcome! ^\_^ If you want to contribute to this li
 
 <p>
     <a href="https://github.com/agmmnn/awesome-blender/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.shieldcn.dev/chart/github/stars/agmmnn/awesome-blender.svg?theme=orange&amp;title=awesome-blender&amp;icon=blender&amp;logo=false&amp;mode=dark"><img alt="Star History Chart" src="https://www.shieldcn.dev/chart/github/stars/agmmnn/awesome-blender.svg?theme=orange&amp;title=awesome-blender&amp;icon=blender&amp;logo=false&amp;mode=light"></picture></a>
+</p>
+
+<p>
+    <a href="https://awesome-blender.vercel.app/stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://awesome-blender.vercel.app/api/stats-card.svg?mode=dark"><img alt="Awesome Blender Open Stats" src="https://awesome-blender.vercel.app/api/stats-card.svg?mode=light"></picture></a>
 </p>
 
 ---
