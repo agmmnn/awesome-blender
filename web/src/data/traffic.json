@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:45:10Z",
+  "updatedAt": "2026-12-20T09:39:24Z",
   "repo": "agmmnn/awesome-blender",
   "github": {
     "daily": [
@@ -100,116 +100,123 @@
         "uniques": 255,
         "clones": 123,
         "cloneUniques": 89
+      },
+      {
+        "date": "2026-12-19",
+        "views": 432,
+        "uniques": 246,
+        "clones": 136,
+        "cloneUniques": 94
       }
     ],
     "window": {
-      "views": 5625,
-      "uniques": 3090,
-      "clones": 2561,
-      "cloneUniques": 1143
+      "views": 5706,
+      "uniques": 3134,
+      "clones": 2617,
+      "cloneUniques": 1171
     },
     "referrers": [
       {
         "name": "github.com",
-        "views": 2146,
-        "uniques": 1460
+        "views": 2159,
+        "uniques": 1448
       },
       {
         "name": "Google",
-        "views": 655,
-        "uniques": 401
+        "views": 652,
+        "uniques": 419
       },
       {
         "name": "t.co",
         "views": 324,
-        "uniques": 245
+        "uniques": 243
       },
       {
         "name": "search.brave.com",
         "views": 94,
-        "uniques": 37
+        "uniques": 42
       },
       {
         "name": "reddit.com",
-        "views": 50,
-        "uniques": 40
+        "views": 47,
+        "uniques": 38
       },
       {
         "name": "chatgpt.com",
-        "views": 41,
-        "uniques": 27
+        "views": 31,
+        "uniques": 26
       },
       {
         "name": "yandex.ru",
-        "views": 24,
-        "uniques": 19
+        "views": 26,
+        "uniques": 22
       },
       {
         "name": "Bing",
-        "views": 23,
-        "uniques": 18
+        "views": 26,
+        "uniques": 19
       },
       {
         "name": "zhurnalus.artlebedev.ru",
-        "views": 16,
-        "uniques": 15
+        "views": 17,
+        "uniques": 16
       },
       {
-        "name": "Baidu",
-        "views": 12,
-        "uniques": 11
+        "name": "DuckDuckGo",
+        "views": 14,
+        "uniques": 12
       }
     ],
     "paths": [
       {
         "path": "/",
-        "views": 4336,
-        "uniques": 2628
+        "views": 4359,
+        "uniques": 2654
       },
       {
         "path": "/blob/master/README_ZH.md",
-        "views": 203,
-        "uniques": 121
+        "views": 192,
+        "uniques": 113
       },
       {
         "path": "/blob/master/docs/README.zh.md",
-        "views": 131,
-        "uniques": 75
+        "views": 152,
+        "uniques": 84
       },
       {
         "path": "/blob/master/README.md",
-        "views": 82,
-        "uniques": 58
+        "views": 88,
+        "uniques": 62
       },
       {
         "path": "/tree/master",
-        "views": 49,
-        "uniques": 38
+        "views": 54,
+        "uniques": 40
       },
       {
         "path": "/issues",
-        "views": 48,
-        "uniques": 33
+        "views": 53,
+        "uniques": 36
       },
       {
         "path": "/tree/master/imgs",
-        "views": 40,
-        "uniques": 33
+        "views": 43,
+        "uniques": 36
       },
       {
         "path": "/pulls",
-        "views": 38,
-        "uniques": 32
+        "views": 30,
+        "uniques": 25
       },
       {
         "path": "/discussions",
-        "views": 27,
-        "uniques": 19
+        "views": 28,
+        "uniques": 18
       },
       {
-        "path": "/tree/master/web",
+        "path": "/blob/master/imgs/1.jpg",
         "views": 26,
-        "uniques": 22
+        "uniques": 25
       }
     ],
     "stars": [
@@ -220,8 +227,8 @@
       },
       {
         "date": "2026-12-20",
-        "stars": 8089,
-        "forks": 536
+        "stars": 8092,
+        "forks": 537
       }
     ],
     "starHistory": [
@@ -642,8 +649,8 @@
       },
       {
         "date": "2026-12-01",
-        "added": 299,
-        "total": 8089
+        "added": 302,
+        "total": 8092
       }
     ],
     "createdAt": "2020-01-19",
@@ -651,13 +658,13 @@
       "contributors": 67,
       "top": [
         {
-          "login": "foggrape",
-          "avatar": "https://avatars.githubusercontent.com/u/268450349?v=4",
-          "contributions": 89
-        },
-        {
           "login": "agmmnn",
           "avatar": "https://avatars.githubusercontent.com/u/16024979?v=4",
+          "contributions": 90
+        },
+        {
+          "login": "foggrape",
+          "avatar": "https://avatars.githubusercontent.com/u/268450349?v=4",
           "contributions": 89
         },
         {
@@ -686,63 +693,63 @@
           "contributions": 2
         },
         {
-          "login": "iamahsanmehmood",
-          "avatar": "https://avatars.githubusercontent.com/u/108397884?v=4",
+          "login": "starryark",
+          "avatar": "https://avatars.githubusercontent.com/u/55562961?v=4",
           "contributions": 1
         },
         {
-          "login": "rtmandreyev",
-          "avatar": "https://avatars.githubusercontent.com/u/269336670?v=4",
+          "login": "vladpereverzyev",
+          "avatar": "https://avatars.githubusercontent.com/u/274091438?v=4",
           "contributions": 1
         },
         {
-          "login": "thedaemon",
-          "avatar": "https://avatars.githubusercontent.com/u/10872386?v=4",
+          "login": "veronicalynn0528",
+          "avatar": "https://avatars.githubusercontent.com/u/252457050?v=4",
           "contributions": 1
         },
         {
-          "login": "BrendanParmer",
-          "avatar": "https://avatars.githubusercontent.com/u/51296046?v=4",
+          "login": "tristan-hm",
+          "avatar": "https://avatars.githubusercontent.com/u/77056966?v=4",
           "contributions": 1
         },
         {
-          "login": "Betakontext",
-          "avatar": "https://avatars.githubusercontent.com/u/196621801?v=4",
+          "login": "ichlubna",
+          "avatar": "https://avatars.githubusercontent.com/u/43234438?v=4",
           "contributions": 1
         },
         {
-          "login": "solumath",
-          "avatar": "https://avatars.githubusercontent.com/u/56552845?v=4",
+          "login": "ThunderCatXp",
+          "avatar": "https://avatars.githubusercontent.com/u/53365307?v=4",
           "contributions": 1
         },
         {
-          "login": "thedebapriyakar",
-          "avatar": "https://avatars.githubusercontent.com/u/40341668?v=4",
+          "login": "leksunski",
+          "avatar": "https://avatars.githubusercontent.com/u/68650849?v=4",
           "contributions": 1
         },
         {
-          "login": "detlefs",
-          "avatar": "https://avatars.githubusercontent.com/u/303976?v=4",
+          "login": "sososasa",
+          "avatar": "https://avatars.githubusercontent.com/u/19984590?v=4",
           "contributions": 1
         },
         {
-          "login": "Ehtisham-Munir",
-          "avatar": "https://avatars.githubusercontent.com/u/132597318?v=4",
+          "login": "samtlyoung",
+          "avatar": "https://avatars.githubusercontent.com/u/16791348?v=4",
           "contributions": 1
         },
         {
-          "login": "ZhianLin",
-          "avatar": "https://avatars.githubusercontent.com/u/25313785?v=4",
+          "login": "Rhysjosmin",
+          "avatar": "https://avatars.githubusercontent.com/u/55994011?v=4",
           "contributions": 1
         },
         {
-          "login": "fgiering",
-          "avatar": "https://avatars.githubusercontent.com/u/35344457?v=4",
+          "login": "samuelsullins",
+          "avatar": "https://avatars.githubusercontent.com/u/47585069?v=4",
           "contributions": 1
         }
       ],
       "mergedPrs": 83,
-      "openPrs": 23,
+      "openPrs": 24,
       "closedIssues": 33,
       "openIssues": 4
     }
@@ -901,20 +908,20 @@
       },
       {
         "date": "2026-12-20",
-        "pageviews": 13,
-        "visitors": 2
+        "pageviews": 32,
+        "visitors": 6
       }
     ],
     "window": {
       "days": 30,
-      "pageviews": 497,
-      "visitors": 352
+      "pageviews": 516,
+      "visitors": 356
     },
     "referrers": [
       {
         "name": "Direct",
         "visitors": 284,
-        "pageviews": 405
+        "pageviews": 407
       },
       {
         "name": "github.com",
@@ -961,12 +968,12 @@
       {
         "name": "/",
         "visitors": 352,
-        "pageviews": 481
+        "pageviews": 482
       },
       {
         "name": "/stats",
         "visitors": 3,
-        "pageviews": 16
+        "pageviews": 17
       }
     ],
     "countries": [
@@ -983,7 +990,7 @@
       {
         "name": "TR",
         "visitors": 26,
-        "pageviews": 90
+        "pageviews": 92
       },
       {
         "name": "ID",
@@ -1429,7 +1436,7 @@
         23
       ],
       [
-        14,
+        16,
         0,
         1,
         3,
@@ -1459,7 +1466,7 @@
       {
         "name": "desktop",
         "visitors": 282,
-        "pageviews": 406
+        "pageviews": 408
       },
       {
         "name": "mobile",
@@ -1481,7 +1488,7 @@
       {
         "name": "Mac",
         "visitors": 80,
-        "pageviews": 158
+        "pageviews": 160
       },
       {
         "name": "Android",
