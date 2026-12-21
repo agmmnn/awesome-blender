@@ -463,6 +463,7 @@
     - [Quaternius's Ultimate Low-Poly Models](https://quaternius.com/index.html), [First Animals by Oxford University](https://sketchfab.com/morethanadodo/collections/first-animals-f7736e90b06a49669e34356b65fb2659), [Wire Wheels Club: Free Car Models](https://wirewheelsclub.com/models/).
 - Other Sites:
     - [Gumroad/free-3d-model](https://gumroad.com/discover?maxPrice=0&query=3d%20model), [Artstation Marketplace/free](https://www.artstation.com/marketplace/game-dev/resources/3d-models?section=trending&price_to=0), [Cubebrush/freebies](https://cubebrush.co/marketplace?freebies=true), [Daz3D/freebies](https://www.daz3d.com/free-3d-models#black), [3dsky.org/free](https://3dsky.org/3dmodels?types=free&page=1), [Models-Resource.com](https://www.models-resource.com/).
+    - [CLIPER](https://github.com/dhhdhdxhxhx252-alt/cliper) : Chrome extension that rips 3D models out of live WebGL pages — meshes, PBR materials and textures exported as GLB/OBJ/STL/USDZ, with an in-page viewer/editor. [![][repo]](https://github.com/dhhdhdxhxhx252-alt/cliper) ![][mit]
 - CAD Models:
     - [GrabCAD](https://grabcad.com/library), [McMaster-Carr](https://www.mcmaster.com/cad-models/).
 - Kitbash Models:
