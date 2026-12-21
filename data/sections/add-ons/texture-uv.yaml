@@ -55,6 +55,17 @@ entries:
     - texturing
     - optimization
     added: '2021-04-26'
+  - id: uvpackmaster
+    title: UVPackmaster
+    url: https://uvpackmaster.com/
+    paid: true
+    description: GPU-accelerated UV packing engine that packs UV islands efficiently.
+    install: marketplace
+    tags:
+    - uv-unwrapping
+    - texturing
+    - optimization
+    added: '2026-12-17'
   - id: uvgami
     title: UVgami
     url: https://extensions.blender.org/add-ons/uvgami/
