@@ -102,11 +102,11 @@
 
 - **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Free MCP server and add-on: Claude, Cursor or any… _(Dec 21)_
 - **[LivePBR](https://livepbr.com/)** [`Textures`](#-textures) — Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+… _(Dec 21)_
+- **[PBR Surface Library](https://pbr.corysimmons.com/)** [`Textures`](#-textures) — Hundreds of free, tileable 1K–4K PBR materials (16-bit… _(Dec 21)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Animation`](#%ef%b8%8f-mocapanimation) — Open-source library of 60 fps hand and grip animations for… _(Dec 17)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Generator/Builder`](#-generatorbuilder) — Open-source WebGL2 and offline procedural tree… _(Dec 14)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Open-source registry of game-engine and graphics… _(Dec 14)_
 - **[foil](https://github.com/codepawl/foil)** [`3D Tools`](#-3d-tools) — Automatic UV unwrapping and atlas packing in Rust (CLI, library, and… _(Dec 14)_
-- **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Synthetic Data & Benchmarks`](#-synthetic-data--benchmarks) — Pairs Blender scene and animation… _(Dec 13)_
 
 <!-- RECENT:END -->
 
@@ -514,6 +514,7 @@
     - [Texture Box](https://texturebox.com/) : We are making free textures for 3D Artists from all over the world. Also, we offer custome texture services.
     - [MatCaps](https://github.com/nidorx/matcaps) : Huge library of matcap PNG textures organized by color.
     - [LivePBR](https://livepbr.com/) : Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+ materials) with browser WebGPU .sbsar parameter tweaking, Vertex Blend packs, and a free Blender 4.2+ add-on. [![][zero]](https://livepbr.com/license/)
+    - [PBR Surface Library](https://pbr.corysimmons.com/) : Hundreds of free, tileable 1K–4K PBR materials (16-bit height, OpenGL normals) generated with ComfyUI's open-weight model, with a 3D browser viewer, Blender/glTF and Unreal export, bulk packs, and a JSON API. [![][repo]](https://github.com/corysimmons/pbr) ![][mit]
 - Freemium, Commercial & Specialized Libraries:
     - [Textures.com](https://www.textures.com/) 💰 : Website that offers digital pictures of all sorts of materials. Sign up for free and download 15 free images every day!
     - [LotPixel](https://www.lotpixel.com/texture-library?credit=free) : Free scan-based textures of interior and exterior materials at up to 8K resolution. For commercial use.

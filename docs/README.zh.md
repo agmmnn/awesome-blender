@@ -100,13 +100,13 @@
 
 ### [✨ 最近新增](RECENT.md)
 
-- **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP、智能体与技能`](#-mcp智能体与技能) — Free MCP server and add-on: Claude, Cursor or any MCP… _(12月21日)_
-- **[LivePBR](https://livepbr.com/)** [`纹理`](#-纹理) — Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+… _(12月21日)_
+- **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 免费的 Blender MCP 服务器与插件：让 Claude、Cursor 等… _(12月21日)_
+- **[LivePBR](https://livepbr.com/)** [`纹理`](#-纹理) — 免费 CC0 4K/16-bit 程序化 PBR 与 OpenPBR 材质库（770+ 材质），支持浏… _(12月21日)_
+- **[PBR Surface Library](https://pbr.corysimmons.com/)** [`纹理`](#-纹理) — 基于 ComfyUI 开放权重模型生成的数百套免费无缝 1K–4K PBR… _(12月21日)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`动作捕捉/动画`](#%ef%b8%8f-动作捕捉动画) — 开源的 60 fps 双手与抓握动画库，支持浏览器 3D 预览、骨架适… _(12月17日)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`生成器/构建器`](#-生成器构建器) — 开源的 WebGL2 / 离线程序化树木、植物与岩石生成器，内… _(12月14日)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向编程智能体的开源游戏引擎与图形工程指南目录，每… _(12月14日)_
 - **[foil](https://github.com/codepawl/foil)** [`3D工具`](#-3d工具) — 基于 Rust 的自动 UV 展开与图集打包工具（支持 CLI、库与 WebAssembly）… _(12月14日)_
-- **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`合成数据与评测基准`](#-合成数据与评测基准) — Pairs Blender scene and animation prompts… _(12月13日)_
 
 <!-- RECENT:END -->
 
@@ -374,7 +374,7 @@
 - [Sculta](https://github.com/wrong-nebula/sculta)：面向 AI 智能体的轻量级纯 Rust 无头 B-rep 3D 建模引擎、CLI 与 MCP 服务器，可作为无头 Blender 的独立替代或互补工具。![][gpl]
 - [wrong.systems](https://wrong.systems/)：面向 AI 智能体的开源 3D 技术栈，提供统一 MCP 服务器与 `llms.txt`，可驱动六个轻量级 Rust/WASM 引擎（CAD、网格修复/UV、绑定、路径追踪、地形、2D 矢量）。
 - [Blueprint Bin](https://blueprintbin.com/)：面向编程智能体的开源游戏引擎与图形工程指南目录，每篇指南精确关联上游源码，并提供远程 MCP、CLI 与网页访问。[![][repo]](https://github.com/portons/blueprintbin) ![][mit]
-- [MifBlender](https://github.com/mifsopo1/MifBlender)：Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back.
+- [MifBlender](https://github.com/mifsopo1/MifBlender)：免费的 Blender MCP 服务器与插件：让 Claude、Cursor 等 MCP 客户端通过 750+ 个带返回校验的类型化工具，在运行中的 Blender 3.6–5.3 中完成建模、绑定、渲染与导出。
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
 
@@ -513,7 +513,8 @@
     - [3DTexel](https://3dtexel.com/pbr-material/)：1,000+ 款手工制作的 4K（部分高达 8K）无缝 PBR 材质，包含风格化与手绘材质。需注册免费账号。[![][zero]](https://3dtexel.com/asset-license/)
     - [Texture Box](https://texturebox.com/)：我们为全世界的3D艺术家制作免费纹理。我们还提供定制纹理服务。
     - [MatCaps](https://github.com/nidorx/matcaps)：由颜色组织的大量matcap PNG纹理库。
-    - [LivePBR](https://livepbr.com/)：Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+ materials) with browser WebGPU .sbsar parameter tweaking, Vertex Blend packs, and a free Blender 4.2+ add-on.[![][zero]](https://livepbr.com/license/)
+    - [LivePBR](https://livepbr.com/)：免费 CC0 4K/16-bit 程序化 PBR 与 OpenPBR 材质库（770+ 材质），支持浏览器 WebGPU 实时调节 .sbsar 参数、Vertex Blend 套装，并提供免费 Blender 4.2+ 插件。[![][zero]](https://livepbr.com/license/)
+    - [PBR Surface Library](https://pbr.corysimmons.com/)：基于 ComfyUI 开放权重模型生成的数百套免费无缝 1K–4K PBR 材质（含 16-bit 高度图与 OpenGL 法线），支持浏览器 3D 预览、Blender/glTF 与 Unreal 导出、批量下载及 JSON API。[![][repo]](https://github.com/corysimmons/pbr) ![][mit]
 - 商业免费专区与专项贴图库：
     - [Textures.com](https://www.textures.com/) 💰：提供各种数字图片的网站。注册后，每天可以免费下载15张免费图片！
     - [LotPixel](https://www.lotpixel.com/texture-library?credit=free)：免费扫描基础纹理的内部和外部材料，高达8K分辨率。商业使用。

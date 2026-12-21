@@ -100,13 +100,13 @@
 
 ### [✨ Añadidos recientemente](RECENT.md)
 
-- **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Free MCP server and add-on: Claude, Cursor or any… _(21 dic)_
-- **[LivePBR](https://livepbr.com/)** [`Texturas`](#-texturas) — Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+… _(21 dic)_
+- **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Servidor MCP y add-on gratuito: Claude, Cursor u… _(21 dic)_
+- **[LivePBR](https://livepbr.com/)** [`Texturas`](#-texturas) — Biblioteca procedural gratuita CC0 de texturas PBR y OpenPBR en… _(21 dic)_
+- **[PBR Surface Library](https://pbr.corysimmons.com/)** [`Texturas`](#-texturas) — Cientos de materiales PBR gratuitos y repetibles en… _(21 dic)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Animación`](#%ef%b8%8f-mocapanimación) — Biblioteca open-source de animaciones de manos y agarres a… _(17 dic)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Generadores y constructores`](#-generadores-y-constructores) — Generador procedural open-source (WebGL2… _(14 dic)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Registro open-source de guías de ingeniería de… _(14 dic)_
 - **[foil](https://github.com/codepawl/foil)** [`Herramientas 3D`](#-herramientas-3d) — Desplegado UV automático y empaquetado de atlas en Rust (CLI… _(14 dic)_
-- **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Datos sintéticos y benchmarks`](#-datos-sintéticos-y-benchmarks) — Combina prompts de escenas y… _(13 dic)_
 
 <!-- RECENT:END -->
 
@@ -374,7 +374,7 @@
 - [Sculta](https://github.com/wrong-nebula/sculta) : Motor ligero de modelado 3D B-rep headless escrito en Rust puro, CLI y servidor MCP para agentes de IA, concebido como alternativa o complemento independiente al Blender headless. ![][gpl]
 - [wrong.systems](https://wrong.systems/) : Stack 3D de código abierto preparado para agentes con un servidor MCP unificado y `llms.txt` para controlar seis motores ligeros en Rust/WASM (CAD, reparación de mallas/UVs, rigging, path tracing, terrenos y vectores 2D).
 - [Blueprint Bin](https://blueprintbin.com/) : Registro open-source de guías de ingeniería de motores gráficos y videojuegos vinculadas al código fuente exacto, disponible por MCP remoto, CLI y web para agentes de programación. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
-- [MifBlender](https://github.com/mifsopo1/MifBlender) : Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back.
+- [MifBlender](https://github.com/mifsopo1/MifBlender) : Servidor MCP y add-on gratuito: Claude, Cursor u otros clientes MCP modelan, hacen rigging, renderizan y exportan en un Blender 3.6–5.3 en ejecución mediante más de 750 herramientas tipadas con verificación de resultados.
 
 <p align="right"><sub><a href="#table">↑ Volver arriba</a></sub></p>
 
@@ -513,7 +513,8 @@
     - [3DTexel](https://3dtexel.com/pbr-material/) : Más de 1.000 materiales PBR sin costuras hechos a mano en 4K (algunos hasta 8K), incluidos estilos estilizados y pintados a mano. Requiere cuenta gratuita. [![][zero]](https://3dtexel.com/asset-license/)
     - [Texture Box](https://texturebox.com/) : Creamos texturas gratuitas para artistas 3D de todo el mundo. También ofrecemos servicios de texturas personalizadas.
     - [MatCaps](https://github.com/nidorx/matcaps) : Enorme biblioteca de texturas matcap en PNG organizadas por color.
-    - [LivePBR](https://livepbr.com/) : Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+ materials) with browser WebGPU .sbsar parameter tweaking, Vertex Blend packs, and a free Blender 4.2+ add-on. [![][zero]](https://livepbr.com/license/)
+    - [LivePBR](https://livepbr.com/) : Biblioteca procedural gratuita CC0 de texturas PBR y OpenPBR en 4K/16-bit (770+ materiales) con ajuste de parámetros .sbsar por WebGPU en el navegador, packs Vertex Blend y add-on gratuito para Blender 4.2+. [![][zero]](https://livepbr.com/license/)
+    - [PBR Surface Library](https://pbr.corysimmons.com/) : Cientos de materiales PBR gratuitos y repetibles en 1K–4K (altura de 16 bits, normales OpenGL) generados con el modelo open-weight de ComfyUI, con visor 3D en navegador, exportación para Blender/glTF y Unreal, packs masivos y API JSON. [![][repo]](https://github.com/corysimmons/pbr) ![][mit]
 - Bibliotecas freemium, comerciales y especializadas:
     - [Textures.com](https://www.textures.com/) 💰 : Sitio web con fotografías digitales de todo tipo de materiales. Regístrate gratis y descarga 15 imágenes gratuitas al día.
     - [LotPixel](https://www.lotpixel.com/texture-library?credit=free) : Texturas gratuitas basadas en escaneos de materiales de interior y exterior en resolución de hasta 8K. Para uso comercial.

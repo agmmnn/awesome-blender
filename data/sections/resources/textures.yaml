@@ -147,6 +147,17 @@ entries:
     - materials
     - procedural
     added: '2026-12-21'
+  - id: pbr-surface-library
+    title: PBR Surface Library
+    url: https://pbr.corysimmons.com/
+    description: Hundreds of free, tileable 1K–4K PBR materials (16-bit height, OpenGL normals) generated with ComfyUI's open-weight model, with a 3D browser viewer, Blender/glTF and Unreal export, bulk packs, and a JSON API.
+    repo: https://github.com/corysimmons/pbr
+    license: mit
+    tags:
+    - texturing
+    - materials
+    - ai-generation
+    added: '2026-12-21'
 - id: freemium-commercial-specialized-libraries
   group: Freemium, Commercial & Specialized Libraries
   entries:

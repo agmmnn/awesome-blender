@@ -100,13 +100,13 @@
 
 ### [✨ 新着](RECENT.md)
 
-- **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — Free MCP server and add-on: Claude, Cursor or… _(12月21日)_
-- **[LivePBR](https://livepbr.com/)** [`テクスチャ`](#-テクスチャ) — Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+… _(12月21日)_
+- **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — 無料の MCP サーバー＆アドオン。Claude・Cursor… _(12月21日)_
+- **[LivePBR](https://livepbr.com/)** [`テクスチャ`](#-テクスチャ) — 770 種以上の CC0 4K/16-bit プロシージャル PBR・OpenPBR テクスチ… _(12月21日)_
+- **[PBR Surface Library](https://pbr.corysimmons.com/)** [`テクスチャ`](#-テクスチャ) — ComfyUI のオープンウェイトモデルで生成された数百種… _(12月21日)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`モーションキャプチャ/アニメーション`](#%ef%b8%8f-モーションキャプチャアニメーション) — 左右両手対応のオープンソース 60 fps… _(12月17日)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`ジェネレーター/ビルダー`](#-ジェネレータービルダー) — 1,360 種以上のプリセット、カスタムシェーダ… _(12月14日)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — ゲームエンジンやグラフィックス技術の実装ガ… _(12月14日)_
 - **[foil](https://github.com/codepawl/foil)** [`3Dツール`](#-3dツール) — 折り目にシームを隠し、歪みを抑えながら高密度にアトラスをパックする… _(12月14日)_
-- **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`合成データ・ベンチマーク`](#-合成データベンチマーク) — Blenderシーンやアニメーションのプロン… _(12月13日)_
 
 <!-- RECENT:END -->
 
@@ -374,7 +374,7 @@
 - [Sculta](https://github.com/wrong-nebula/sculta)：ヘッドレスBlenderの独立した代替・補完ツールとして開発された、純Rust製の軽量ヘッドレスB-rep 3Dモデリングエンジン、CLI、およびAIエージェント向けMCPサーバー。 ![][gpl]
 - [wrong.systems](https://wrong.systems/)：統合MCPサーバーと `llms.txt` を備え、6つの軽量Rust/WASMエンジン（CAD、メッシュ修復/UV、リギング、パストレーシング、地形、2Dベクター）を駆動するエージェント対応オープンソース3Dスタック。
 - [Blueprint Bin](https://blueprintbin.com/)：ゲームエンジンやグラフィックス技術の実装ガイドを正確なソースコード行と紐づけたオープンソースレジストリ。コーディングエージェント向けにリモート MCP・CLI・Web で提供。 [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
-- [MifBlender](https://github.com/mifsopo1/MifBlender)：Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back.
+- [MifBlender](https://github.com/mifsopo1/MifBlender)：無料の MCP サーバー＆アドオン。Claude・Cursor などの MCP クライアントが、実行中の Blender 3.6–5.3 を 750 以上の型付きツールでモデリング・リギング・レンダリング・書き出しまで操作可能。
 
 <p align="right"><sub><a href="#table">↑ トップへ戻る</a></sub></p>
 
@@ -513,7 +513,8 @@
     - [3DTexel](https://3dtexel.com/pbr-material/)：スタイライズドや手描き風も含む1,000点以上の手作りシームレス4K PBRマテリアル（一部最大8K）。無料アカウント登録が必要。 [![][zero]](https://3dtexel.com/asset-license/)
     - [Texture Box](https://texturebox.com/)：世界中の3Dアーティスト向けに無料テクスチャを提供。カスタムテクスチャ制作にも対応。
     - [MatCaps](https://github.com/nidorx/matcaps)：カラー別に整理された膨大なMatCap PNGテクスチャライブラリ。
-    - [LivePBR](https://livepbr.com/)：Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+ materials) with browser WebGPU .sbsar parameter tweaking, Vertex Blend packs, and a free Blender 4.2+ add-on. [![][zero]](https://livepbr.com/license/)
+    - [LivePBR](https://livepbr.com/)：770 種以上の CC0 4K/16-bit プロシージャル PBR・OpenPBR テクスチャライブラリ。ブラウザ上の WebGPU による .sbsar パラメータ調整、Vertex Blend パック、無料の Blender 4.2+ アドオンを提供。 [![][zero]](https://livepbr.com/license/)
+    - [PBR Surface Library](https://pbr.corysimmons.com/)：ComfyUI のオープンウェイトモデルで生成された数百種の無料シームレス 1K–4K PBR マテリアル（16-bit ハイトマップ・OpenGL ノーマル対応）。ブラウザ 3D ビューア、Blender/glTF・Unreal 書き出し、一括パック、JSON API 付き。 [![][repo]](https://github.com/corysimmons/pbr) ![][mit]
 - フリーミアム・商用・特化型ライブラリ：
     - [Textures.com](https://www.textures.com/) 💰：あらゆる素材のデジタル写真を提供するサイト。無料登録で毎日15枚の画像をダウンロード可能。
     - [LotPixel](https://www.lotpixel.com/texture-library?credit=free)：商用利用可能な、最大8K解像度の屋内外向け無料スキャンベーステクスチャ。

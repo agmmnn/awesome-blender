@@ -665,6 +665,8 @@ entries:
     description: 統合MCPサーバーと `llms.txt` を備え、6つの軽量Rust/WASMエンジン（CAD、メッシュ修復/UV、リギング、パストレーシング、地形、2Dベクター）を駆動するエージェント対応オープンソース3Dスタック。
   blueprint-bin:
     description: ゲームエンジンやグラフィックス技術の実装ガイドを正確なソースコード行と紐づけたオープンソースレジストリ。コーディングエージェント向けにリモート MCP・CLI・Web で提供。
+  mifblender:
+    description: 無料の MCP サーバー＆アドオン。Claude・Cursor などの MCP クライアントが、実行中の Blender 3.6–5.3 を 750 以上の型付きツールでモデリング・リギング・レンダリング・書き出しまで操作可能。
   comfyui-blenderai-node:
     description: AIモデル生成・テクスチャ強化・AI支援レンダリングをBlender内で実行できる人気のノードベースComfyUI統合アドオン。
   blenderaistudio:
@@ -843,6 +845,10 @@ entries:
     description: 世界中の3Dアーティスト向けに無料テクスチャを提供。カスタムテクスチャ制作にも対応。
   matcaps:
     description: カラー別に整理された膨大なMatCap PNGテクスチャライブラリ。
+  livepbr:
+    description: 770 種以上の CC0 4K/16-bit プロシージャル PBR・OpenPBR テクスチャライブラリ。ブラウザ上の WebGPU による .sbsar パラメータ調整、Vertex Blend パック、無料の Blender 4.2+ アドオンを提供。
+  pbr-surface-library:
+    description: ComfyUI のオープンウェイトモデルで生成された数百種の無料シームレス 1K–4K PBR マテリアル（16-bit ハイトマップ・OpenGL ノーマル対応）。ブラウザ 3D ビューア、Blender/glTF・Unreal 書き出し、一括パック、JSON API 付き。
   texturescom:
     description: あらゆる素材のデジタル写真を提供するサイト。無料登録で毎日15枚の画像をダウンロード可能。
   lotpixel:

@@ -514,6 +514,8 @@ entries:
     description: 面向 AI 智能体的开源 3D 技术栈，提供统一 MCP 服务器与 `llms.txt`，可驱动六个轻量级 Rust/WASM 引擎（CAD、网格修复/UV、绑定、路径追踪、地形、2D 矢量）。
   blueprint-bin:
     description: 面向编程智能体的开源游戏引擎与图形工程指南目录，每篇指南精确关联上游源码，并提供远程 MCP、CLI 与网页访问。
+  mifblender:
+    description: 免费的 Blender MCP 服务器与插件：让 Claude、Cursor 等 MCP 客户端通过 750+ 个带返回校验的类型化工具，在运行中的 Blender 3.6–5.3 中完成建模、绑定、渲染与导出。
   comfyui-blenderai-node:
     description: Blender 中最受欢迎的节点式 ComfyUI 集成插件，用于 AI 3D 模型生成、纹理增强与 AI 渲染工作流。
   blenderaistudio:
@@ -695,6 +697,10 @@ entries:
     description: 我们为全世界的3D艺术家制作免费纹理。我们还提供定制纹理服务。
   matcaps:
     description: 由颜色组织的大量matcap PNG纹理库。
+  livepbr:
+    description: 免费 CC0 4K/16-bit 程序化 PBR 与 OpenPBR 材质库（770+ 材质），支持浏览器 WebGPU 实时调节 .sbsar 参数、Vertex Blend 套装，并提供免费 Blender 4.2+ 插件。
+  pbr-surface-library:
+    description: 基于 ComfyUI 开放权重模型生成的数百套免费无缝 1K–4K PBR 材质（含 16-bit 高度图与 OpenGL 法线），支持浏览器 3D 预览、Blender/glTF 与 Unreal 导出、批量下载及 JSON API。
   texturescom:
     description: 提供各种数字图片的网站。注册后，每天可以免费下载15张免费图片！
   lotpixel:

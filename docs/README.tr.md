@@ -100,13 +100,13 @@
 
 ### [✨ Son Eklenenler](RECENT.md)
 
-- **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Free MCP server and add-on: Claude, Cursor or… _(21 Ara)_
-- **[LivePBR](https://livepbr.com/)** [`Dokular`](#-dokular) — Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+… _(21 Ara)_
+- **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Ücretsiz MCP sunucusu ve eklentisi: Claude… _(21 Ara)_
+- **[LivePBR](https://livepbr.com/)** [`Dokular`](#-dokular) — Tarayıcıda WebGPU ile .sbsar parametre ayarı, Vertex Blend paketleri… _(21 Ara)_
+- **[PBR Surface Library](https://pbr.corysimmons.com/)** [`Dokular`](#-dokular) — ComfyUI'nin açık ağırlıklı modeliyle üretilmiş yüzlerce… _(21 Ara)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Animasyon`](#%ef%b8%8f-mocapanimasyon) — Her iki el için 60 fps el ve kavrama animasyonları sunan a… _(17 Ara)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Oluşturucu/Üretici`](#-oluşturucuüretici) — 1.360+ hazır şablon, özel shader grafiği, LOD… _(14 Ara)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Oyun motoru ve grafik mühendisliği… _(14 Ara)_
 - **[foil](https://github.com/codepawl/foil)** [`3D Araçlar`](#-3d-araçlar) — Kıvrımlara dikiş gizleyen, esnemeyi düşük tutan ve non-manifold… _(14 Ara)_
-- **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Sentetik Veri ve Benchmarklar`](#-sentetik-veri-ve-benchmarklar) — Blender sahne ve animasyon… _(13 Ara)_
 
 <!-- RECENT:END -->
 
@@ -374,7 +374,7 @@
 - [Sculta](https://github.com/wrong-nebula/sculta) : Başsız Blender'a bağımsız bir alternatif veya yardımcı olarak geliştirilen, yapay zekâ ajanları için hafif, saf Rust tabanlı başsız B-rep 3D modelleme motoru, CLI ve MCP sunucusu. ![][gpl]
 - [wrong.systems](https://wrong.systems/) : Altı hafif Rust/WASM motorunu (CAD, mesh onarımı/UV'ler, rigging, path tracing, arazi, 2D vektör) yönetmek için birleşik bir MCP sunucusu ve `llms.txt` içeren ajana hazır açık kaynaklı 3D yığını.
 - [Blueprint Bin](https://blueprintbin.com/) : Oyun motoru ve grafik mühendisliği tekniklerini birebir kaynak koduna bağlı rehberlerle sunan, kodlama ajanları için uzak MCP, CLI ve web destekli açık kaynak katalog. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
-- [MifBlender](https://github.com/mifsopo1/MifBlender) : Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back.
+- [MifBlender](https://github.com/mifsopo1/MifBlender) : Ücretsiz MCP sunucusu ve eklentisi: Claude, Cursor veya herhangi bir MCP istemcisi, çalışan Blender 3.6–5.3 içinde sonucunu doğrulayan 750+ tipli araçla modelleme, rigging, render ve dışa aktarım yapar.
 
 <p align="right"><sub><a href="#table">↑ Yukarı çık</a></sub></p>
 
@@ -513,7 +513,8 @@
     - [3DTexel](https://3dtexel.com/pbr-material/) : Stilize ve el boyaması seçenekler dahil 4K (bazıları 8K'ya kadar) 1.000'den fazla el yapımı dikişsiz PBR materyal. Ücretsiz hesap gerektirir. [![][zero]](https://3dtexel.com/asset-license/)
     - [Texture Box](https://texturebox.com/) : Dünyanın dört bir yanındaki 3D sanatçıları için ücretsiz dokular üretir ve özel doku hizmetleri sunar.
     - [MatCaps](https://github.com/nidorx/matcaps) : Renge göre düzenlenmiş geniş matcap PNG doku kütüphanesi.
-    - [LivePBR](https://livepbr.com/) : Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+ materials) with browser WebGPU .sbsar parameter tweaking, Vertex Blend packs, and a free Blender 4.2+ add-on. [![][zero]](https://livepbr.com/license/)
+    - [LivePBR](https://livepbr.com/) : Tarayıcıda WebGPU ile .sbsar parametre ayarı, Vertex Blend paketleri ve ücretsiz Blender 4.2+ eklentisi sunan 770+ materyalli ücretsiz CC0 4K/16-bit prosedürel PBR ve OpenPBR doku kütüphanesi. [![][zero]](https://livepbr.com/license/)
+    - [PBR Surface Library](https://pbr.corysimmons.com/) : ComfyUI'nin açık ağırlıklı modeliyle üretilmiş yüzlerce ücretsiz, dikişsiz 1K–4K PBR materyal (16-bit height, OpenGL normal); tarayıcı 3D görüntüleyici, Blender/glTF ve Unreal dışa aktarımı, toplu paketler ve JSON API içerir. [![][repo]](https://github.com/corysimmons/pbr) ![][mit]
 - Freemium, Ticari ve Özel Kütüphaneler:
     - [Textures.com](https://www.textures.com/) 💰 : Her türden materyalin dijital görsellerini sunan web sitesi. Ücretsiz kayıt olup her gün 15 görsel indirebilirsiniz.
     - [LotPixel](https://www.lotpixel.com/texture-library?credit=free) : Ticari kullanıma uygun, 8K çözünürlüğe kadar ücretsiz tarama tabanlı iç ve dış mekân materyal dokuları.

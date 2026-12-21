@@ -24,6 +24,14 @@
       <description>Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+ materials) with browser WebGPU .sbsar parameter tweaking, Vertex Blend packs, and a free Blender 4.2+ add-on. — https://livepbr.com/</description>
     </item>
     <item>
+      <title>PBR Surface Library</title>
+      <link>https://pbr.corysimmons.com/</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#pbr-surface-library</guid>
+      <category>Resources / Textures</category>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Hundreds of free, tileable 1K–4K PBR materials (16-bit height, OpenGL normals) generated with ComfyUI&#x27;s open-weight model, with a 3D browser viewer, Blender/glTF and Unreal export, bulk packs, and a JSON API. — https://pbr.corysimmons.com/</description>
+    </item>
+    <item>
       <title>Handcraft</title>
       <link>https://kevintngo.github.io/handcraft/</link>
       <guid isPermaLink="true">https://awesome-blender.vercel.app/#handcraft</guid>
@@ -398,14 +406,6 @@
       <category>AI &amp; MCP / Synthetic Data &amp; Benchmarks</category>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
       <description>Visual agent benchmark by QwenLM containing 223 tasks and 2,651 criteria evaluating editable 3D Blender scene creation from real-world references. — https://github.com/QwenLM/BlenderWorld</description>
-    </item>
-    <item>
-      <title>BlenderGym</title>
-      <link>https://github.com/richard-guyunqi/BlenderGym-Open</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#blendergym</guid>
-      <category>AI &amp; MCP / Synthetic Data &amp; Benchmarks</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>CVPR VLM benchmark evaluating code-based 3D graphics editing in Blender across 245 scenes (procedural geometry, lighting, materials, blend shapes, and placement). — https://github.com/richard-guyunqi/BlenderGym-Open</description>
     </item>
   </channel>
 </rss>

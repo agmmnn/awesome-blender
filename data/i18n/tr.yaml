@@ -656,6 +656,8 @@ entries:
     description: Altı hafif Rust/WASM motorunu (CAD, mesh onarımı/UV'ler, rigging, path tracing, arazi, 2D vektör) yönetmek için birleşik bir MCP sunucusu ve `llms.txt` içeren ajana hazır açık kaynaklı 3D yığını.
   blueprint-bin:
     description: Oyun motoru ve grafik mühendisliği tekniklerini birebir kaynak koduna bağlı rehberlerle sunan, kodlama ajanları için uzak MCP, CLI ve web destekli açık kaynak katalog.
+  mifblender:
+    description: 'Ücretsiz MCP sunucusu ve eklentisi: Claude, Cursor veya herhangi bir MCP istemcisi, çalışan Blender 3.6–5.3 içinde sonucunu doğrulayan 750+ tipli araçla modelleme, rigging, render ve dışa aktarım yapar.'
   comfyui-blenderai-node:
     description: Yapay zekâ model üretimi, doku iyileştirme ve yapay zekâ destekli render için Blender içinde popüler düğüm tabanlı ComfyUI entegrasyonu.
   blenderaistudio:
@@ -834,6 +836,10 @@ entries:
     description: Dünyanın dört bir yanındaki 3D sanatçıları için ücretsiz dokular üretir ve özel doku hizmetleri sunar.
   matcaps:
     description: Renge göre düzenlenmiş geniş matcap PNG doku kütüphanesi.
+  livepbr:
+    description: Tarayıcıda WebGPU ile .sbsar parametre ayarı, Vertex Blend paketleri ve ücretsiz Blender 4.2+ eklentisi sunan 770+ materyalli ücretsiz CC0 4K/16-bit prosedürel PBR ve OpenPBR doku kütüphanesi.
+  pbr-surface-library:
+    description: ComfyUI'nin açık ağırlıklı modeliyle üretilmiş yüzlerce ücretsiz, dikişsiz 1K–4K PBR materyal (16-bit height, OpenGL normal); tarayıcı 3D görüntüleyici, Blender/glTF ve Unreal dışa aktarımı, toplu paketler ve JSON API içerir.
   texturescom:
     description: Her türden materyalin dijital görsellerini sunan web sitesi. Ücretsiz kayıt olup her gün 15 görsel indirebilirsiniz.
   lotpixel:

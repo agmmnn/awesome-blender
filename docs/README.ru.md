@@ -100,13 +100,13 @@
 
 ### [✨ Недавно добавлено](RECENT.md)
 
-- **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Free MCP server and add-on: Claude, Cursor or any… _(21 дек)_
-- **[LivePBR](https://livepbr.com/)** [`Текстуры`](#-текстуры) — Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+… _(21 дек)_
+- **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Бесплатный MCP-сервер и аддон: Claude, Cursor и друг… _(21 дек)_
+- **[LivePBR](https://livepbr.com/)** [`Текстуры`](#-текстуры) — Бесплатная процедурная CC0-библиотека 4K/16-bit PBR и OpenPBR-текст… _(21 дек)_
+- **[PBR Surface Library](https://pbr.corysimmons.com/)** [`Текстуры`](#-текстуры) — Сотни бесплатных бесшовных 1K–4K PBR-материалов (16-bit… _(21 дек)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Анимация`](#%ef%b8%8f-mocapанимация) — Открытая библиотека анимаций кистей и хватов (60 fps) для о… _(17 дек)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Генераторы/конструкторы`](#-генераторыконструкторы) — Открытый браузерный (WebGL2) и офлайн-генерат… _(14 дек)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Открытый реестр инженерных руководств по игровым… _(14 дек)_
 - **[foil](https://github.com/codepawl/foil)** [`3D-инструменты`](#-3d-инструменты) — Автоматическая UV-развёртка и упаковка атласов на Rust (CLI, биб… _(14 дек)_
-- **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Синтетические данные и бенчмарки`](#-синтетические-данные-и-бенчмарки) — Промпты для сцен и анимаций… _(13 дек)_
 
 <!-- RECENT:END -->
 
@@ -374,7 +374,7 @@
 - [Sculta](https://github.com/wrong-nebula/sculta) : Лёгкий headless B-rep движок 3D-моделирования на чистом Rust, CLI и MCP-сервер для ИИ-агентов, созданный как независимая альтернатива или дополнение к headless Blender. ![][gpl]
 - [wrong.systems](https://wrong.systems/) : Open-source 3D-стек для агентов с единым MCP-сервером и `llms.txt` для управления шестью лёгкими движками на Rust/WASM (CAD, лечение мешей/UV, риггинг, трассировка путей, ландшафты, 2D-вектор).
 - [Blueprint Bin](https://blueprintbin.com/) : Открытый реестр инженерных руководств по игровым движкам и компьютерной графике с привязкой к точному исходному коду — доступен через удалённый MCP, CLI и веб для ИИ-агентов. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
-- [MifBlender](https://github.com/mifsopo1/MifBlender) : Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back.
+- [MifBlender](https://github.com/mifsopo1/MifBlender) : Бесплатный MCP-сервер и аддон: Claude, Cursor и другие MCP-клиенты моделируют, риггают, рендерят и экспортируют в запущенном Blender 3.6–5.3 через 750+ типизированных инструментов с обратной связью.
 
 <p align="right"><sub><a href="#table">↑ Наверх</a></sub></p>
 
@@ -513,7 +513,8 @@
     - [3DTexel](https://3dtexel.com/pbr-material/) : Более 1000 бесшовных PBR-материалов ручной работы в 4K (некоторые до 8K), включая стилизованные и нарисованные вручную. Требуется бесплатный аккаунт. [![][zero]](https://3dtexel.com/asset-license/)
     - [Texture Box](https://texturebox.com/) : Бесплатные текстуры для 3D-художников со всего мира, а также услуги по созданию текстур на заказ.
     - [MatCaps](https://github.com/nidorx/matcaps) : Огромная библиотека маткап-текстур (matcap) в PNG, сгруппированных по цветам.
-    - [LivePBR](https://livepbr.com/) : Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+ materials) with browser WebGPU .sbsar parameter tweaking, Vertex Blend packs, and a free Blender 4.2+ add-on. [![][zero]](https://livepbr.com/license/)
+    - [LivePBR](https://livepbr.com/) : Бесплатная процедурная CC0-библиотека 4K/16-bit PBR и OpenPBR-текстур (770+ материалов) с настройкой .sbsar в браузере через WebGPU, наборами Vertex Blend и бесплатным аддоном для Blender 4.2+. [![][zero]](https://livepbr.com/license/)
+    - [PBR Surface Library](https://pbr.corysimmons.com/) : Сотни бесплатных бесшовных 1K–4K PBR-материалов (16-bit height, OpenGL normal), созданных открытой моделью ComfyUI, с 3D-просмотром в браузере, экспортом для Blender/glTF и Unreal, архивами и JSON API. [![][repo]](https://github.com/corysimmons/pbr) ![][mit]
 - Freemium, коммерческие и специализированные библиотеки:
     - [Textures.com](https://www.textures.com/) 💰 : Сайт с цифровыми фотографиями всевозможных материалов. Бесплатная регистрация даёт возможность скачивать по 15 изображений в день.
     - [LotPixel](https://www.lotpixel.com/texture-library?credit=free) : Бесплатные отсканированные текстуры материалов для интерьеров и экстерьеров в разрешении до 8K. Подходят для коммерческого использования.

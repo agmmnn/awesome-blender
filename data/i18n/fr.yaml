@@ -645,6 +645,8 @@ entries:
     description: Pile 3D open-source prête pour les agents, avec un serveur MCP unifié et `llms.txt` pour piloter six moteurs légers en Rust/WASM (CAO, réparation de maillages/UVs, rigging, path tracing, terrain, vectoriel 2D).
   blueprint-bin:
     description: Répertoire open-source de guides d'ingénierie moteur de jeu et rendu graphique liés au code source exact, accessible via MCP distant, CLI et web pour agents de code.
+  mifblender:
+    description: 'Serveur MCP et add-on gratuit : Claude, Cursor ou tout client MCP modélise, rigge, rend et exporte dans un Blender 3.6 à 5.3 actif via plus de 750 outils typés avec retour d''état.'
   comfyui-blenderai-node:
     description: Intégration nodale populaire de ComfyUI dans Blender pour la génération de modèles IA, l'amélioration de textures et le rendu assisté par IA.
   blenderaistudio:
@@ -823,6 +825,10 @@ entries:
     description: Textures gratuites créées pour les artistes 3D du monde entier, ainsi que des services de textures sur mesure.
   matcaps:
     description: Vaste bibliothèque de textures matcap au format PNG classées par couleur.
+  livepbr:
+    description: Bibliothèque procédurale gratuite CC0 de textures PBR et OpenPBR 4K/16-bit (770+ matériaux) avec réglage WebGPU des paramètres .sbsar dans le navigateur, packs Vertex Blend et add-on gratuit pour Blender 4.2+.
+  pbr-surface-library:
+    description: Des centaines de matériaux PBR gratuits et raccords en 1K–4K (height 16 bits, normales OpenGL) générés avec le modèle open-weight de ComfyUI, avec visionneuse 3D navigateur, export Blender/glTF et Unreal, packs complets et API JSON.
   texturescom:
     description: Site proposant des photos numériques de toutes sortes de matériaux. Inscrivez-vous gratuitement et téléchargez 15 images gratuites chaque jour !
   lotpixel:
