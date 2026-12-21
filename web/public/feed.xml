@@ -16,6 +16,14 @@
       <description>Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back. — https://github.com/mifsopo1/MifBlender</description>
     </item>
     <item>
+      <title>Mesh Repair MCP</title>
+      <link>https://github.com/alphadl/mesh-repair-mcp</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#mesh-repair-mcp</guid>
+      <category>AI &amp; MCP / MCP, Agents &amp; Skills</category>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Local MCP server, CLI, and Python toolkit for inspecting, repairing, and verifying Blender, STL, OBJ, and CAD meshes on copies before export. — https://github.com/alphadl/mesh-repair-mcp</description>
+    </item>
+    <item>
       <title>LivePBR</title>
       <link>https://livepbr.com/</link>
       <guid isPermaLink="true">https://awesome-blender.vercel.app/#livepbr</guid>
@@ -101,7 +109,7 @@
       <guid isPermaLink="true">https://awesome-blender.vercel.app/#mint-free-3d-models</guid>
       <category>Resources / 3D Models</category>
       <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
-      <description>Library of 8,500+ free CC0 3D models in GLB format across 38 categories with browser previews, triangle counts, direct downloads without an account, and a public GitHub catalog. — https://mint.gg/free-3d-models</description>
+      <description>Library of 8,500+ free CC0 3D models in GLB format across 38 categories with browser previews, triangle counts, direct downloads without an account, a public GitHub catalog, and a Blender add-on. — https://mint.gg/free-3d-models</description>
     </item>
     <item>
       <title>Sofa3D Furniture Models</title>
@@ -398,14 +406,6 @@
       <category>AI &amp; MCP / Synthetic Data &amp; Benchmarks</category>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
       <description>NeurIPS 2025 extensible, self-reflective agent framework for all-in-one 3D scene synthesis built on Infinigen and Blender. — https://github.com/Scene-Weaver/SceneWeaver</description>
-    </item>
-    <item>
-      <title>BlenderWorld</title>
-      <link>https://github.com/QwenLM/BlenderWorld</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#blenderworld</guid>
-      <category>AI &amp; MCP / Synthetic Data &amp; Benchmarks</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Visual agent benchmark by QwenLM containing 223 tasks and 2,651 criteria evaluating editable 3D Blender scene creation from real-world references. — https://github.com/QwenLM/BlenderWorld</description>
     </item>
   </channel>
 </rss>

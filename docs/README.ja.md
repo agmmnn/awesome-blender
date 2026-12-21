@@ -101,12 +101,12 @@
 ### [✨ 新着](RECENT.md)
 
 - **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — 無料の MCP サーバー＆アドオン。Claude・Cursor… _(12月21日)_
+- **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — エクスポート前に Blender・STL・OBJ・CAD… _(12月21日)_
 - **[LivePBR](https://livepbr.com/)** [`テクスチャ`](#-テクスチャ) — 770 種以上の CC0 4K/16-bit プロシージャル PBR・OpenPBR テクスチ… _(12月21日)_
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** [`テクスチャ`](#-テクスチャ) — ComfyUI のオープンウェイトモデルで生成された数百種… _(12月21日)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`モーションキャプチャ/アニメーション`](#%ef%b8%8f-モーションキャプチャアニメーション) — 左右両手対応のオープンソース 60 fps… _(12月17日)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`ジェネレーター/ビルダー`](#-ジェネレータービルダー) — 1,360 種以上のプリセット、カスタムシェーダ… _(12月14日)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — ゲームエンジンやグラフィックス技術の実装ガ… _(12月14日)_
-- **[foil](https://github.com/codepawl/foil)** [`3Dツール`](#-3dツール) — 折り目にシームを隠し、歪みを抑えながら高密度にアトラスをパックする… _(12月14日)_
 
 <!-- RECENT:END -->
 
@@ -375,6 +375,7 @@
 - [wrong.systems](https://wrong.systems/)：統合MCPサーバーと `llms.txt` を備え、6つの軽量Rust/WASMエンジン（CAD、メッシュ修復/UV、リギング、パストレーシング、地形、2Dベクター）を駆動するエージェント対応オープンソース3Dスタック。
 - [Blueprint Bin](https://blueprintbin.com/)：ゲームエンジンやグラフィックス技術の実装ガイドを正確なソースコード行と紐づけたオープンソースレジストリ。コーディングエージェント向けにリモート MCP・CLI・Web で提供。 [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 - [MifBlender](https://github.com/mifsopo1/MifBlender)：無料の MCP サーバー＆アドオン。Claude・Cursor などの MCP クライアントが、実行中の Blender 3.6–5.3 を 750 以上の型付きツールでモデリング・リギング・レンダリング・書き出しまで操作可能。
+- [Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)：エクスポート前に Blender・STL・OBJ・CAD メッシュのコピーを検査・修復・検証するローカル MCP サーバー、CLI、Python ツールキット。 ![][mit]
 
 <p align="right"><sub><a href="#table">↑ トップへ戻る</a></sub></p>
 
@@ -438,7 +439,7 @@
     - [Patch Toolbox](https://patch.gg/create/toolbox/assets)：Web・CLI・MCPからアクセスできる、50,000点以上の無料オープンソースなゲーム向け3Dモデル、テクスチャ、リグ済みキャラクターの検索可能ライブラリ。
     - [Polyfork](https://polyfork.dev/)：商用利用可・クレジット不要の無料パラメトリック・ローポリ3Dモデル＆テーマ別キット3,600点以上のライブラリ。ブラウザ上での色・形状調整、GLB/FBX/USDZエクスポート、MCPサーバーに対応。
     - [Grab3D](https://grab3d.com)：.blend・GLB・FBX・OBJ・USDZ形式でダウンロードできるCC0の3Dモデル3,000点以上（統一スタイル・スケールのテーマ別キットや90体のリグ済みキャラクターを含む）。一部の高精細モデルは3D AIモデルで生成し、Blenderでクリーンアップ済み。 [![][zero]](https://grab3d.com/license/)
-    - [Mint Free 3D Models](https://mint.gg/free-3d-models)：38カテゴリにわたる8,500点以上の無料CC0 GLB形式3Dモデルライブラリ。ブラウザプレビュー、三角形ポリゴン数表示、アカウント不要の直接ダウンロード、公開GitHubカタログを提供。 [![][repo]](https://github.com/mintdotgg/free-3d-models) ![][zero]
+    - [Mint Free 3D Models](https://mint.gg/free-3d-models)：38カテゴリにわたる8,500点以上の無料CC0 GLB形式3Dモデルライブラリ。ブラウザプレビュー、三角形ポリゴン数表示、アカウント不要の直接ダウンロード、公開GitHubカタログ、[Blender アドオン](https://github.com/mintdotgg/mint-blender-addon)を提供。 [![][repo]](https://github.com/mintdotgg/free-3d-models) ![][zero]
 - マーケットプレイス・複合ライセンスハブ：
     - [Fab (Quixel Megascans)](https://www.fab.com/)：恒久的に無料化されたQuixel Megascans全ライブラリと、BlenderほかDCCツール向けの無料・商用アセットを収録したEpic Gamesの統合3Dマーケットプレイス。
     - [Sofa3D Furniture Models](https://www.sofa3d.com/3d-models)：実寸スケールの家具・インテリアモデルをGLBまたはOBJ形式でダウンロード可能。各モデルページにCC0またはCC BY 4.0の利用条件とクレジット表記を明記。 ![][cc]

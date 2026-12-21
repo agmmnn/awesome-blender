@@ -667,6 +667,8 @@ entries:
     description: ゲームエンジンやグラフィックス技術の実装ガイドを正確なソースコード行と紐づけたオープンソースレジストリ。コーディングエージェント向けにリモート MCP・CLI・Web で提供。
   mifblender:
     description: 無料の MCP サーバー＆アドオン。Claude・Cursor などの MCP クライアントが、実行中の Blender 3.6–5.3 を 750 以上の型付きツールでモデリング・リギング・レンダリング・書き出しまで操作可能。
+  mesh-repair-mcp:
+    description: エクスポート前に Blender・STL・OBJ・CAD メッシュのコピーを検査・修復・検証するローカル MCP サーバー、CLI、Python ツールキット。
   comfyui-blenderai-node:
     description: AIモデル生成・テクスチャ強化・AI支援レンダリングをBlender内で実行できる人気のノードベースComfyUI統合アドオン。
   blenderaistudio:
@@ -750,7 +752,7 @@ entries:
   grab3d:
     description: .blend・GLB・FBX・OBJ・USDZ形式でダウンロードできるCC0の3Dモデル3,000点以上（統一スタイル・スケールのテーマ別キットや90体のリグ済みキャラクターを含む）。一部の高精細モデルは3D AIモデルで生成し、Blenderでクリーンアップ済み。
   mint-free-3d-models:
-    description: 38カテゴリにわたる8,500点以上の無料CC0 GLB形式3Dモデルライブラリ。ブラウザプレビュー、三角形ポリゴン数表示、アカウント不要の直接ダウンロード、公開GitHubカタログを提供。
+    description: 38カテゴリにわたる8,500点以上の無料CC0 GLB形式3Dモデルライブラリ。ブラウザプレビュー、三角形ポリゴン数表示、アカウント不要の直接ダウンロード、公開GitHubカタログ、[Blender アドオン](https://github.com/mintdotgg/mint-blender-addon)を提供。
   fab-quixel-megascans:
     description: 恒久的に無料化されたQuixel Megascans全ライブラリと、BlenderほかDCCツール向けの無料・商用アセットを収録したEpic Gamesの統合3Dマーケットプレイス。
   sofa3d-furniture-models:

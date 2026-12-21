@@ -101,12 +101,12 @@
 ### [✨ Recently Added](docs/RECENT.md)
 
 - **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Free MCP server and add-on: Claude, Cursor or any… _(Dec 21)_
+- **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Local MCP server, CLI, and Python toolkit for… _(Dec 21)_
 - **[LivePBR](https://livepbr.com/)** [`Textures`](#-textures) — Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+… _(Dec 21)_
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** [`Textures`](#-textures) — Hundreds of free, tileable 1K–4K PBR materials (16-bit… _(Dec 21)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Animation`](#%ef%b8%8f-mocapanimation) — Open-source library of 60 fps hand and grip animations for… _(Dec 17)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Generator/Builder`](#-generatorbuilder) — Open-source WebGL2 and offline procedural tree… _(Dec 14)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, Agents & Skills`](#-mcp-agents--skills) — Open-source registry of game-engine and graphics… _(Dec 14)_
-- **[foil](https://github.com/codepawl/foil)** [`3D Tools`](#-3d-tools) — Automatic UV unwrapping and atlas packing in Rust (CLI, library, and… _(Dec 14)_
 
 <!-- RECENT:END -->
 
@@ -375,6 +375,7 @@
 - [wrong.systems](https://wrong.systems/) : Agent-ready open-source 3D stack with a unified MCP server and `llms.txt` to drive six lightweight Rust/WASM engines (CAD, mesh repair/UVs, rigging, path tracing, terrain, 2D vector).
 - [Blueprint Bin](https://blueprintbin.com/) : Open-source registry of game-engine and graphics engineering guides tied to exact upstream code, served via remote MCP, CLI, and web for coding agents. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 - [MifBlender](https://github.com/mifsopo1/MifBlender) : Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back.
+- [Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp) : Local MCP server, CLI, and Python toolkit for inspecting, repairing, and verifying Blender, STL, OBJ, and CAD meshes on copies before export. ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
@@ -438,7 +439,7 @@
     - [Patch Toolbox](https://patch.gg/create/toolbox/assets) : Searchable library of 50,000+ free, open-source game-ready 3D models, textures, and rigged characters accessible via web, CLI, and MCP.
     - [Polyfork](https://polyfork.dev/) : Library of 3,600+ free parametric low-poly 3D models and themed kits (commercial use, no attribution) with in-browser recoloring/reshaping, GLB/FBX/USDZ export, and an MCP server.
     - [Grab3D](https://grab3d.com) : 3,000+ CC0 3D models with .blend, GLB, FBX, OBJ and USDZ downloads, including themed kits that share one style and scale and 90 rigged characters. Some high-detail models are generated with a 3D AI model and cleaned up in Blender. [![][zero]](https://grab3d.com/license/)
-    - [Mint Free 3D Models](https://mint.gg/free-3d-models) : Library of 8,500+ free CC0 3D models in GLB format across 38 categories with browser previews, triangle counts, direct downloads without an account, and a public GitHub catalog. [![][repo]](https://github.com/mintdotgg/free-3d-models) ![][zero]
+    - [Mint Free 3D Models](https://mint.gg/free-3d-models) : Library of 8,500+ free CC0 3D models in GLB format across 38 categories with browser previews, triangle counts, direct downloads without an account, a public GitHub catalog, and a [Blender add-on](https://github.com/mintdotgg/mint-blender-addon). [![][repo]](https://github.com/mintdotgg/free-3d-models) ![][zero]
 - Marketplaces & Mixed-License Hubs:
     - [Fab (Quixel Megascans)](https://www.fab.com/) : Epic Games' unified 3D marketplace featuring the entire permanently free Quixel Megascans library alongside free and commercial assets for Blender and other DCC tools.
     - [Sofa3D Furniture Models](https://www.sofa3d.com/3d-models) : Download furniture and decor models with real-world dimensions in GLB or OBJ. Model pages identify CC0 or CC BY 4.0 terms and attribution. ![][cc]

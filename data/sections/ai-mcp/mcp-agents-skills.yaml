@@ -311,3 +311,20 @@ entries:
   - mcp-server
   - llm-agent
   added: '2026-12-21'
+- id: mesh-repair-mcp
+  title: Mesh Repair MCP
+  url: https://github.com/alphadl/mesh-repair-mcp
+  description: Local MCP server, CLI, and Python toolkit for inspecting, repairing, and verifying Blender, STL, OBJ, and CAD meshes on copies before export.
+  license: mit
+  install: pip
+  tags:
+  - optimization
+  - cad
+  - 3d-printing
+  - mcp-server
+  - llm-agent
+  agent:
+    mcp: true
+    cli: true
+    python_api: true
+  added: '2026-12-21'

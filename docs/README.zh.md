@@ -101,12 +101,12 @@
 ### [✨ 最近新增](RECENT.md)
 
 - **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 免费的 Blender MCP 服务器与插件：让 Claude、Cursor 等… _(12月21日)_
+- **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 本地 MCP 服务器、CLI 与 Python 工具包，用于在导… _(12月21日)_
 - **[LivePBR](https://livepbr.com/)** [`纹理`](#-纹理) — 免费 CC0 4K/16-bit 程序化 PBR 与 OpenPBR 材质库（770+ 材质），支持浏… _(12月21日)_
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** [`纹理`](#-纹理) — 基于 ComfyUI 开放权重模型生成的数百套免费无缝 1K–4K PBR… _(12月21日)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`动作捕捉/动画`](#%ef%b8%8f-动作捕捉动画) — 开源的 60 fps 双手与抓握动画库，支持浏览器 3D 预览、骨架适… _(12月17日)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`生成器/构建器`](#-生成器构建器) — 开源的 WebGL2 / 离线程序化树木、植物与岩石生成器，内… _(12月14日)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向编程智能体的开源游戏引擎与图形工程指南目录，每… _(12月14日)_
-- **[foil](https://github.com/codepawl/foil)** [`3D工具`](#-3d工具) — 基于 Rust 的自动 UV 展开与图集打包工具（支持 CLI、库与 WebAssembly）… _(12月14日)_
 
 <!-- RECENT:END -->
 
@@ -375,6 +375,7 @@
 - [wrong.systems](https://wrong.systems/)：面向 AI 智能体的开源 3D 技术栈，提供统一 MCP 服务器与 `llms.txt`，可驱动六个轻量级 Rust/WASM 引擎（CAD、网格修复/UV、绑定、路径追踪、地形、2D 矢量）。
 - [Blueprint Bin](https://blueprintbin.com/)：面向编程智能体的开源游戏引擎与图形工程指南目录，每篇指南精确关联上游源码，并提供远程 MCP、CLI 与网页访问。[![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 - [MifBlender](https://github.com/mifsopo1/MifBlender)：免费的 Blender MCP 服务器与插件：让 Claude、Cursor 等 MCP 客户端通过 750+ 个带返回校验的类型化工具，在运行中的 Blender 3.6–5.3 中完成建模、绑定、渲染与导出。
+- [Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)：本地 MCP 服务器、CLI 与 Python 工具包，用于在导出前对 Blender、STL、OBJ 和 CAD 网格副本进行检查、修复与几何校验。![][mit]
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
 
@@ -438,7 +439,7 @@
     - [Patch Toolbox](https://patch.gg/create/toolbox/assets)：聚合 50,000+ 免费开源游戏级 3D 模型、贴图与带骨骼角色的可检索资产库，支持网页、CLI 与 MCP 访问。
     - [Polyfork](https://polyfork.dev/)：包含 3,600+ 免费参数化低多边形 3D 模型与主题套件的资源库（可商用、免署名），支持浏览器内调色/变形、GLB/FBX/USDZ 导出与 MCP 服务器。
     - [Grab3D](https://grab3d.com)：3,000+ CC0 3D 模型，提供 `.blend`、GLB、FBX、OBJ 与 USDZ 下载，包含统一风格和比例的主题套件及 90 个已绑定角色；部分高精度模型由 3D AI 生成并在 Blender 中手工清理。[![][zero]](https://grab3d.com/license/)
-    - [Mint Free 3D Models](https://mint.gg/free-3d-models)：涵盖 38 个类别的 8,500+ 免费 CC0 GLB 3D 模型库，提供浏览器预览、三角面数标注、免账号直链下载与公开 GitHub 目录。[![][repo]](https://github.com/mintdotgg/free-3d-models) ![][zero]
+    - [Mint Free 3D Models](https://mint.gg/free-3d-models)：涵盖 38 个类别的 8,500+ 免费 CC0 GLB 3D 模型库，提供浏览器预览、三角面数标注、免账号直链下载、公开 GitHub 目录及 [Blender 插件](https://github.com/mintdotgg/mint-blender-addon)。[![][repo]](https://github.com/mintdotgg/free-3d-models) ![][zero]
 - 资产市场与综合模型库：
     - [Fab (Quixel Megascans)](https://www.fab.com/)：Epic Games 旗下统一 3D 资产市场，提供完整的永久免费 Quixel Megascans 扫描库及各类免费与商用 Blender 资产。
     - [Sofa3D Furniture Models](https://www.sofa3d.com/3d-models)：按真实世界尺寸提供 GLB 或 OBJ 格式的家具与装饰 3D 模型下载，模型页明确标注 CC0 或 CC BY 4.0 协议及署名要求。![][cc]

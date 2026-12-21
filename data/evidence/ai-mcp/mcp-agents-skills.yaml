@@ -311,6 +311,22 @@ fastmcp-for-blender:
     quote: Download the `.mcpb` from [Releases](https://github.com/sandraschi/blender-mcp/releases/latest)
     checked: '2026-12-13'
     confidence: high
+mesh-repair-mcp:
+  agent:
+    value:
+      mcp: true
+      cli: true
+      python_api: true
+    source: https://api.github.com/repos/alphadl/mesh-repair-mcp
+    quote: Verify CAD exports and repair 3D meshes with a local MCP server, CLI or Python.
+    checked: '2026-12-21'
+    confidence: high
+  install:
+    value: pip
+    source: https://github.com/alphadl/mesh-repair-mcp/blob/HEAD/README.md
+    quote: Install from PyPI
+    checked: '2026-12-21'
+    confidence: high
 mixar:
   agent:
     value:

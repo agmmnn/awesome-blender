@@ -647,6 +647,8 @@ entries:
     description: Répertoire open-source de guides d'ingénierie moteur de jeu et rendu graphique liés au code source exact, accessible via MCP distant, CLI et web pour agents de code.
   mifblender:
     description: 'Serveur MCP et add-on gratuit : Claude, Cursor ou tout client MCP modélise, rigge, rend et exporte dans un Blender 3.6 à 5.3 actif via plus de 750 outils typés avec retour d''état.'
+  mesh-repair-mcp:
+    description: Serveur MCP local, CLI et boîte à outils Python pour inspecter, réparer et vérifier des copies de maillages Blender, STL, OBJ et CAD avant export.
   comfyui-blenderai-node:
     description: Intégration nodale populaire de ComfyUI dans Blender pour la génération de modèles IA, l'amélioration de textures et le rendu assisté par IA.
   blenderaistudio:
@@ -730,7 +732,7 @@ entries:
   grab3d:
     description: Plus de 3 000 modèles 3D CC0 téléchargeables aux formats .blend, GLB, FBX, OBJ et USDZ, dont des kits thématiques à style et échelle uniformes et 90 personnages riggés. Certains modèles très détaillés sont générés par IA 3D puis nettoyés dans Blender.
   mint-free-3d-models:
-    description: Bibliothèque de plus de 8 500 modèles 3D CC0 gratuits au format GLB répartis en 38 catégories, avec aperçu dans le navigateur, nombre de triangles, téléchargement direct sans compte et catalogue GitHub public.
+    description: Bibliothèque de plus de 8 500 modèles 3D CC0 gratuits au format GLB répartis en 38 catégories, avec aperçu dans le navigateur, nombre de triangles, téléchargement direct sans compte, catalogue GitHub public et [add-on Blender](https://github.com/mintdotgg/mint-blender-addon).
   fab-quixel-megascans:
     description: Marketplace 3D unifiée d'Epic Games regroupant l'intégralité de la bibliothèque Quixel Megascans gratuite en permanence, ainsi que des ressources gratuites et commerciales pour Blender et d'autres outils DCC.
   sofa3d-furniture-models:

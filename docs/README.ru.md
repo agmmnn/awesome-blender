@@ -101,12 +101,12 @@
 ### [✨ Недавно добавлено](RECENT.md)
 
 - **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Бесплатный MCP-сервер и аддон: Claude, Cursor и друг… _(21 дек)_
+- **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Локальный MCP-сервер, CLI и Python-инструментар… _(21 дек)_
 - **[LivePBR](https://livepbr.com/)** [`Текстуры`](#-текстуры) — Бесплатная процедурная CC0-библиотека 4K/16-bit PBR и OpenPBR-текст… _(21 дек)_
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** [`Текстуры`](#-текстуры) — Сотни бесплатных бесшовных 1K–4K PBR-материалов (16-bit… _(21 дек)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Анимация`](#%ef%b8%8f-mocapанимация) — Открытая библиотека анимаций кистей и хватов (60 fps) для о… _(17 дек)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Генераторы/конструкторы`](#-генераторыконструкторы) — Открытый браузерный (WebGL2) и офлайн-генерат… _(14 дек)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Открытый реестр инженерных руководств по игровым… _(14 дек)_
-- **[foil](https://github.com/codepawl/foil)** [`3D-инструменты`](#-3d-инструменты) — Автоматическая UV-развёртка и упаковка атласов на Rust (CLI, биб… _(14 дек)_
 
 <!-- RECENT:END -->
 
@@ -375,6 +375,7 @@
 - [wrong.systems](https://wrong.systems/) : Open-source 3D-стек для агентов с единым MCP-сервером и `llms.txt` для управления шестью лёгкими движками на Rust/WASM (CAD, лечение мешей/UV, риггинг, трассировка путей, ландшафты, 2D-вектор).
 - [Blueprint Bin](https://blueprintbin.com/) : Открытый реестр инженерных руководств по игровым движкам и компьютерной графике с привязкой к точному исходному коду — доступен через удалённый MCP, CLI и веб для ИИ-агентов. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 - [MifBlender](https://github.com/mifsopo1/MifBlender) : Бесплатный MCP-сервер и аддон: Claude, Cursor и другие MCP-клиенты моделируют, риггают, рендерят и экспортируют в запущенном Blender 3.6–5.3 через 750+ типизированных инструментов с обратной связью.
+- [Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp) : Локальный MCP-сервер, CLI и Python-инструментарий для проверки, исправления и верификации копий мешей Blender, STL, OBJ и CAD перед экспортом. ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Наверх</a></sub></p>
 
@@ -438,7 +439,7 @@
     - [Patch Toolbox](https://patch.gg/create/toolbox/assets) : Библиотека с поиском из 50 000+ бесплатных open-source game-ready 3D-моделей, текстур и персонажей с ригом, доступная через веб, CLI и MCP.
     - [Polyfork](https://polyfork.dev/) : Библиотека из 3 600+ бесплатных параметрических low-poly 3D-моделей и тематических наборов (для коммерческого использования, без указания авторства) с перекраской и изменением формы в браузере, экспортом в GLB/FBX/USDZ и MCP-сервером.
     - [Grab3D](https://grab3d.com) : 3 000+ 3D-моделей под лицензией CC0 в форматах .blend, GLB, FBX, OBJ и USDZ, включая тематические наборы в едином стиле и масштабе и 90 персонажей с ригом. Часть высокодетализированных моделей сгенерирована 3D ИИ-моделью и доработана в Blender. [![][zero]](https://grab3d.com/license/)
-    - [Mint Free 3D Models](https://mint.gg/free-3d-models) : Библиотека из 8 500+ бесплатных CC0 3D-моделей в формате GLB по 38 категориям с предпросмотром в браузере, количеством треугольников, прямой загрузкой без регистрации и открытым каталогом на GitHub. [![][repo]](https://github.com/mintdotgg/free-3d-models) ![][zero]
+    - [Mint Free 3D Models](https://mint.gg/free-3d-models) : Библиотека из 8 500+ бесплатных CC0 3D-моделей в формате GLB по 38 категориям с предпросмотром в браузере, количеством треугольников, прямой загрузкой без регистрации, открытым каталогом на GitHub и [аддоном для Blender](https://github.com/mintdotgg/mint-blender-addon). [![][repo]](https://github.com/mintdotgg/free-3d-models) ![][zero]
 - Маркетплейсы и каталоги со смешанными лицензиями:
     - [Fab (Quixel Megascans)](https://www.fab.com/) : Единый 3D-маркетплейс от Epic Games с полной бессрочно бесплатной библиотекой Quixel Megascans, а также бесплатными и коммерческими ассетами для Blender и других DCC-пакетов.
     - [Sofa3D Furniture Models](https://www.sofa3d.com/3d-models) : Модели мебели и декора в реальном масштабе в форматах GLB или OBJ. На страницах моделей указаны условия лицензий CC0 или CC BY 4.0 и требования к атрибуции. ![][cc]

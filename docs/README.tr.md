@@ -101,12 +101,12 @@
 ### [✨ Son Eklenenler](RECENT.md)
 
 - **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Ücretsiz MCP sunucusu ve eklentisi: Claude… _(21 Ara)_
+- **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Dışa aktarmadan önce Blender, STL, OBJ ve… _(21 Ara)_
 - **[LivePBR](https://livepbr.com/)** [`Dokular`](#-dokular) — Tarayıcıda WebGPU ile .sbsar parametre ayarı, Vertex Blend paketleri… _(21 Ara)_
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** [`Dokular`](#-dokular) — ComfyUI'nin açık ağırlıklı modeliyle üretilmiş yüzlerce… _(21 Ara)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Animasyon`](#%ef%b8%8f-mocapanimasyon) — Her iki el için 60 fps el ve kavrama animasyonları sunan a… _(17 Ara)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Oluşturucu/Üretici`](#-oluşturucuüretici) — 1.360+ hazır şablon, özel shader grafiği, LOD… _(14 Ara)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Oyun motoru ve grafik mühendisliği… _(14 Ara)_
-- **[foil](https://github.com/codepawl/foil)** [`3D Araçlar`](#-3d-araçlar) — Kıvrımlara dikiş gizleyen, esnemeyi düşük tutan ve non-manifold… _(14 Ara)_
 
 <!-- RECENT:END -->
 
@@ -375,6 +375,7 @@
 - [wrong.systems](https://wrong.systems/) : Altı hafif Rust/WASM motorunu (CAD, mesh onarımı/UV'ler, rigging, path tracing, arazi, 2D vektör) yönetmek için birleşik bir MCP sunucusu ve `llms.txt` içeren ajana hazır açık kaynaklı 3D yığını.
 - [Blueprint Bin](https://blueprintbin.com/) : Oyun motoru ve grafik mühendisliği tekniklerini birebir kaynak koduna bağlı rehberlerle sunan, kodlama ajanları için uzak MCP, CLI ve web destekli açık kaynak katalog. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 - [MifBlender](https://github.com/mifsopo1/MifBlender) : Ücretsiz MCP sunucusu ve eklentisi: Claude, Cursor veya herhangi bir MCP istemcisi, çalışan Blender 3.6–5.3 içinde sonucunu doğrulayan 750+ tipli araçla modelleme, rigging, render ve dışa aktarım yapar.
+- [Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp) : Dışa aktarmadan önce Blender, STL, OBJ ve CAD mesh kopyalarını denetleyen, onaran ve doğrulayan yerel MCP sunucusu, CLI ve Python araç seti. ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Yukarı çık</a></sub></p>
 
@@ -438,7 +439,7 @@
     - [Patch Toolbox](https://patch.gg/create/toolbox/assets) : Web, CLI ve MCP üzerinden erişilebilen, aranabilir 50.000'den fazla ücretsiz ve açık kaynaklı oyun uyumlu 3D model, doku ve rig'li karakter kütüphanesi.
     - [Polyfork](https://polyfork.dev/) : Tarayıcı içinde yeniden renklendirme/şekillendirme, GLB/FBX/USDZ dışa aktarma ve MCP sunucusu sunan, 3.600'den fazla ücretsiz parametrik low-poly 3D model ve temalı kit kütüphanesi (ticari kullanım, atıf gerektirmez).
     - [Grab3D](https://grab3d.com) : Tek bir stil ve ölçeği paylaşan temalı kitler ile 90 rig'li karakteri de içeren; .blend, GLB, FBX, OBJ ve USDZ indirme seçenekli 3.000'den fazla CC0 3D model. Bazı yüksek detaylı modeller bir 3D yapay zeka modeliyle üretilip Blender'da temizlenmiştir. [![][zero]](https://grab3d.com/license/)
-    - [Mint Free 3D Models](https://mint.gg/free-3d-models) : 38 kategoride, tarayıcı önizlemeleri, üçgen (triangle) sayıları, hesap gerektirmeden doğrudan indirme ve herkese açık GitHub kataloğu ile GLB formatında 8.500'den fazla ücretsiz CC0 3D model kütüphanesi. [![][repo]](https://github.com/mintdotgg/free-3d-models) ![][zero]
+    - [Mint Free 3D Models](https://mint.gg/free-3d-models) : 38 kategoride, tarayıcı önizlemeleri, üçgen (triangle) sayıları, hesap gerektirmeden doğrudan indirme, herkese açık GitHub kataloğu ve [Blender eklentisi](https://github.com/mintdotgg/mint-blender-addon) ile GLB formatında 8.500'den fazla ücretsiz CC0 3D model kütüphanesi. [![][repo]](https://github.com/mintdotgg/free-3d-models) ![][zero]
 - Pazar Yerleri ve Karma Lisanslı Merkezler:
     - [Fab (Quixel Megascans)](https://www.fab.com/) : Epic Games'in Blender ve diğer DCC araçları için ücretsiz ve ticari varlıkların yanı sıra kalıcı olarak ücretsiz olan tüm Quixel Megascans kütüphanesini de barındıran birleşik 3D pazaryeri.
     - [Sofa3D Furniture Models](https://www.sofa3d.com/3d-models) : Gerçek dünya ölçülerine sahip mobilya ve dekorasyon modellerini GLB veya OBJ formatında indirin. Model sayfalarında CC0 veya CC BY 4.0 koşulları ve atıf bilgileri belirtilir. ![][cc]

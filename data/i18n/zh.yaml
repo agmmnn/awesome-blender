@@ -516,6 +516,8 @@ entries:
     description: 面向编程智能体的开源游戏引擎与图形工程指南目录，每篇指南精确关联上游源码，并提供远程 MCP、CLI 与网页访问。
   mifblender:
     description: 免费的 Blender MCP 服务器与插件：让 Claude、Cursor 等 MCP 客户端通过 750+ 个带返回校验的类型化工具，在运行中的 Blender 3.6–5.3 中完成建模、绑定、渲染与导出。
+  mesh-repair-mcp:
+    description: 本地 MCP 服务器、CLI 与 Python 工具包，用于在导出前对 Blender、STL、OBJ 和 CAD 网格副本进行检查、修复与几何校验。
   comfyui-blenderai-node:
     description: Blender 中最受欢迎的节点式 ComfyUI 集成插件，用于 AI 3D 模型生成、纹理增强与 AI 渲染工作流。
   blenderaistudio:
@@ -597,7 +599,7 @@ entries:
   grab3d:
     description: 3,000+ CC0 3D 模型，提供 `.blend`、GLB、FBX、OBJ 与 USDZ 下载，包含统一风格和比例的主题套件及 90 个已绑定角色；部分高精度模型由 3D AI 生成并在 Blender 中手工清理。
   mint-free-3d-models:
-    description: 涵盖 38 个类别的 8,500+ 免费 CC0 GLB 3D 模型库，提供浏览器预览、三角面数标注、免账号直链下载与公开 GitHub 目录。
+    description: 涵盖 38 个类别的 8,500+ 免费 CC0 GLB 3D 模型库，提供浏览器预览、三角面数标注、免账号直链下载、公开 GitHub 目录及 [Blender 插件](https://github.com/mintdotgg/mint-blender-addon)。
   fab-quixel-megascans:
     description: Epic Games 旗下统一 3D 资产市场，提供完整的永久免费 Quixel Megascans 扫描库及各类免费与商用 Blender 资产。
   sofa3d-furniture-models:

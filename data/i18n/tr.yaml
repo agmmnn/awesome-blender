@@ -658,6 +658,8 @@ entries:
     description: Oyun motoru ve grafik mühendisliği tekniklerini birebir kaynak koduna bağlı rehberlerle sunan, kodlama ajanları için uzak MCP, CLI ve web destekli açık kaynak katalog.
   mifblender:
     description: 'Ücretsiz MCP sunucusu ve eklentisi: Claude, Cursor veya herhangi bir MCP istemcisi, çalışan Blender 3.6–5.3 içinde sonucunu doğrulayan 750+ tipli araçla modelleme, rigging, render ve dışa aktarım yapar.'
+  mesh-repair-mcp:
+    description: Dışa aktarmadan önce Blender, STL, OBJ ve CAD mesh kopyalarını denetleyen, onaran ve doğrulayan yerel MCP sunucusu, CLI ve Python araç seti.
   comfyui-blenderai-node:
     description: Yapay zekâ model üretimi, doku iyileştirme ve yapay zekâ destekli render için Blender içinde popüler düğüm tabanlı ComfyUI entegrasyonu.
   blenderaistudio:
@@ -741,7 +743,7 @@ entries:
   grab3d:
     description: Tek bir stil ve ölçeği paylaşan temalı kitler ile 90 rig'li karakteri de içeren; .blend, GLB, FBX, OBJ ve USDZ indirme seçenekli 3.000'den fazla CC0 3D model. Bazı yüksek detaylı modeller bir 3D yapay zeka modeliyle üretilip Blender'da temizlenmiştir.
   mint-free-3d-models:
-    description: 38 kategoride, tarayıcı önizlemeleri, üçgen (triangle) sayıları, hesap gerektirmeden doğrudan indirme ve herkese açık GitHub kataloğu ile GLB formatında 8.500'den fazla ücretsiz CC0 3D model kütüphanesi.
+    description: 38 kategoride, tarayıcı önizlemeleri, üçgen (triangle) sayıları, hesap gerektirmeden doğrudan indirme, herkese açık GitHub kataloğu ve [Blender eklentisi](https://github.com/mintdotgg/mint-blender-addon) ile GLB formatında 8.500'den fazla ücretsiz CC0 3D model kütüphanesi.
   fab-quixel-megascans:
     description: Epic Games'in Blender ve diğer DCC araçları için ücretsiz ve ticari varlıkların yanı sıra kalıcı olarak ücretsiz olan tüm Quixel Megascans kütüphanesini de barındıran birleşik 3D pazaryeri.
   sofa3d-furniture-models:
