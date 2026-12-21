@@ -136,6 +136,16 @@ entries:
     - texturing
     - materials
     added: '2020-05-02'
+  - id: livepbr
+    title: LivePBR
+    url: https://livepbr.com/
+    description: Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+ materials) with browser WebGPU .sbsar parameter tweaking, Vertex Blend packs, and a free Blender 4.2+ add-on.
+    license: zero
+    license_url: https://livepbr.com/license/
+    tags:
+    - texturing
+    - materials
+    - procedural
 - id: freemium-commercial-specialized-libraries
   group: Freemium, Commercial & Specialized Libraries
   entries:
