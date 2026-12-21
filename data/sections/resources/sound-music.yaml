@@ -47,6 +47,13 @@ entries:
     tags:
     - audio
     added: '2026-11-11'
+  - id: soundza
+    title: Soundza
+    url: https://soundza.com
+    description: Free library of 20,000+ sound effects, music loops and ambience for animations, games and video. Download WAV or MP3, or generate new sounds from a text prompt. No attribution needed.
+    tags:
+    - audio
+    added: '2026-12-21'
   - id: 99soundsorg
     title: 99Sounds.org
     url: https://99sounds.org/free-sound-effects/
