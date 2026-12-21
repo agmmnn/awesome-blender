@@ -6,7 +6,23 @@
     <atom:link href="https://awesome-blender.vercel.app/feed.xml" rel="self" type="application/rss+xml" />
     <description>Latest curated Blender add-ons, AI &amp; MCP tools, 3D assets, standalone software, tutorials, and community links.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <item>
+      <title>MifBlender</title>
+      <link>https://github.com/mifsopo1/MifBlender</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#mifblender</guid>
+      <category>AI &amp; MCP / MCP, Agents &amp; Skills</category>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back. — https://github.com/mifsopo1/MifBlender</description>
+    </item>
+    <item>
+      <title>LivePBR</title>
+      <link>https://livepbr.com/</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#livepbr</guid>
+      <category>Resources / Textures</category>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+ materials) with browser WebGPU .sbsar parameter tweaking, Vertex Blend packs, and a free Blender 4.2+ add-on. — https://livepbr.com/</description>
+    </item>
     <item>
       <title>Handcraft</title>
       <link>https://kevintngo.github.io/handcraft/</link>
@@ -390,22 +406,6 @@
       <category>AI &amp; MCP / Synthetic Data &amp; Benchmarks</category>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
       <description>CVPR VLM benchmark evaluating code-based 3D graphics editing in Blender across 245 scenes (procedural geometry, lighting, materials, blend shapes, and placement). — https://github.com/richard-guyunqi/BlenderGym-Open</description>
-    </item>
-    <item>
-      <title>BlenderAlchemy</title>
-      <link>https://github.com/ianhuang0630/BlenderAlchemyOfficial</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#blenderalchemy</guid>
-      <category>AI &amp; MCP / Synthetic Data &amp; Benchmarks</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>ECCV 2024 Stanford research framework treating VLM-driven 3D Blender scene edits as iterative visual programs. — https://github.com/ianhuang0630/BlenderAlchemyOfficial</description>
-    </item>
-    <item>
-      <title>Kenney 3D Assets</title>
-      <link>https://kenney.nl/assets/category:3D</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#kenney-3d-assets</guid>
-      <category>Resources / 3D Models</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>Hundreds of clean CC0 low-poly and game-ready 3D models ready for Blender and game engines. — https://kenney.nl/assets/category:3D</description>
     </item>
   </channel>
 </rss>

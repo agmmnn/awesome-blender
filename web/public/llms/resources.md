@@ -1,6 +1,6 @@
 # Resources
 
-> 135 curated entries across 8 categories. Index: https://awesome-blender.vercel.app/llms.txt
+> 136 curated entries across 8 categories. Index: https://awesome-blender.vercel.app/llms.txt
 
 ## 3D Models
 
@@ -107,6 +107,7 @@
 - [3DTexel](https://3dtexel.com/pbr-material/): 1,000+ handmade seamless PBR materials in 4K (some up to 8K), including stylized/hand-painted ones. Free account required. `[ZERO]`
 - [Texture Box](https://texturebox.com/): We are making free textures for 3D Artists from all over the world. Also, we offer custome texture services.
 - [MatCaps](https://github.com/nidorx/matcaps): Huge library of matcap PNG textures organized by color. `[open-source]`
+- [LivePBR](https://livepbr.com/): Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+ materials) with browser WebGPU .sbsar parameter tweaking, Vertex Blend packs, and a free Blender 4.2+ add-on. `[ZERO]`
 
 ### Freemium, Commercial & Specialized Libraries
 

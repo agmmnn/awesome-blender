@@ -146,6 +146,7 @@ entries:
     - texturing
     - materials
     - procedural
+    added: '2026-12-21'
 - id: freemium-commercial-specialized-libraries
   group: Freemium, Commercial & Specialized Libraries
   entries:

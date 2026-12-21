@@ -1,6 +1,6 @@
 # Awesome Blender — Full Catalog
 
-> Complete plain-Markdown index of 605 curated Blender add-ons, AI & MCP workflows, 3D assets, standalone tools, tutorials, and community links (573 free, 32 paid, 212 GitHub repos, 54 Blender Extensions). Index: https://awesome-blender.vercel.app/llms.txt
+> Complete plain-Markdown index of 607 curated Blender add-ons, AI & MCP workflows, 3D assets, standalone tools, tutorials, and community links (575 free, 32 paid, 213 GitHub repos, 54 Blender Extensions). Index: https://awesome-blender.vercel.app/llms.txt
 ## Add-ons
 
 - [Blender Extensions Platform](https://extensions.blender.org/)
@@ -284,6 +284,7 @@
 - [Sculta](https://github.com/wrong-nebula/sculta): Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender. `[GPL]`
 - [wrong.systems](https://wrong.systems/): Agent-ready open-source 3D stack with a unified MCP server and `llms.txt` to drive six lightweight Rust/WASM engines (CAD, mesh repair/UVs, rigging, path tracing, terrain, 2D vector).
 - [Blueprint Bin](https://blueprintbin.com/): Open-source registry of game-engine and graphics engineering guides tied to exact upstream code, served via remote MCP, CLI, and web for coding agents. `[MIT]` ([Repository](https://github.com/portons/blueprintbin))
+- [MifBlender](https://github.com/mifsopo1/MifBlender): Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back. `[open-source]`
 
 ### Generative 3D & ComfyUI
 
@@ -432,6 +433,7 @@
 - [3DTexel](https://3dtexel.com/pbr-material/): 1,000+ handmade seamless PBR materials in 4K (some up to 8K), including stylized/hand-painted ones. Free account required. `[ZERO]`
 - [Texture Box](https://texturebox.com/): We are making free textures for 3D Artists from all over the world. Also, we offer custome texture services.
 - [MatCaps](https://github.com/nidorx/matcaps): Huge library of matcap PNG textures organized by color. `[open-source]`
+- [LivePBR](https://livepbr.com/): Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+ materials) with browser WebGPU .sbsar parameter tweaking, Vertex Blend packs, and a free Blender 4.2+ add-on. `[ZERO]`
 
 #### Freemium, Commercial & Specialized Libraries
 

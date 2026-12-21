@@ -100,13 +100,13 @@
 
 ### [✨ Недавно добавлено](RECENT.md)
 
+- **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Free MCP server and add-on: Claude, Cursor or any… _(21 дек)_
+- **[LivePBR](https://livepbr.com/)** [`Текстуры`](#-текстуры) — Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+… _(21 дек)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Анимация`](#%ef%b8%8f-mocapанимация) — Открытая библиотека анимаций кистей и хватов (60 fps) для о… _(17 дек)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Генераторы/конструкторы`](#-генераторыконструкторы) — Открытый браузерный (WebGL2) и офлайн-генерат… _(14 дек)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Открытый реестр инженерных руководств по игровым… _(14 дек)_
 - **[foil](https://github.com/codepawl/foil)** [`3D-инструменты`](#-3d-инструменты) — Автоматическая UV-развёртка и упаковка атласов на Rust (CLI, биб… _(14 дек)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Синтетические данные и бенчмарки`](#-синтетические-данные-и-бенчмарки) — Промпты для сцен и анимаций… _(13 дек)_
-- **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Лёгкий headless B-rep движок 3D-моделирования на чистом… _(9 дек)_
-- **[wrong.systems](https://wrong.systems/)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Open-source 3D-стек для агентов с единым MCP-серве… _(9 дек)_
 
 <!-- RECENT:END -->
 
@@ -374,6 +374,7 @@
 - [Sculta](https://github.com/wrong-nebula/sculta) : Лёгкий headless B-rep движок 3D-моделирования на чистом Rust, CLI и MCP-сервер для ИИ-агентов, созданный как независимая альтернатива или дополнение к headless Blender. ![][gpl]
 - [wrong.systems](https://wrong.systems/) : Open-source 3D-стек для агентов с единым MCP-сервером и `llms.txt` для управления шестью лёгкими движками на Rust/WASM (CAD, лечение мешей/UV, риггинг, трассировка путей, ландшафты, 2D-вектор).
 - [Blueprint Bin](https://blueprintbin.com/) : Открытый реестр инженерных руководств по игровым движкам и компьютерной графике с привязкой к точному исходному коду — доступен через удалённый MCP, CLI и веб для ИИ-агентов. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
+- [MifBlender](https://github.com/mifsopo1/MifBlender) : Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back.
 
 <p align="right"><sub><a href="#table">↑ Наверх</a></sub></p>
 
@@ -512,6 +513,7 @@
     - [3DTexel](https://3dtexel.com/pbr-material/) : Более 1000 бесшовных PBR-материалов ручной работы в 4K (некоторые до 8K), включая стилизованные и нарисованные вручную. Требуется бесплатный аккаунт. [![][zero]](https://3dtexel.com/asset-license/)
     - [Texture Box](https://texturebox.com/) : Бесплатные текстуры для 3D-художников со всего мира, а также услуги по созданию текстур на заказ.
     - [MatCaps](https://github.com/nidorx/matcaps) : Огромная библиотека маткап-текстур (matcap) в PNG, сгруппированных по цветам.
+    - [LivePBR](https://livepbr.com/) : Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+ materials) with browser WebGPU .sbsar parameter tweaking, Vertex Blend packs, and a free Blender 4.2+ add-on. [![][zero]](https://livepbr.com/license/)
 - Freemium, коммерческие и специализированные библиотеки:
     - [Textures.com](https://www.textures.com/) 💰 : Сайт с цифровыми фотографиями всевозможных материалов. Бесплатная регистрация даёт возможность скачивать по 15 изображений в день.
     - [LotPixel](https://www.lotpixel.com/texture-library?credit=free) : Бесплатные отсканированные текстуры материалов для интерьеров и экстерьеров в разрешении до 8K. Подходят для коммерческого использования.

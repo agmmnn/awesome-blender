@@ -100,13 +100,13 @@
 
 ### [✨ Añadidos recientemente](RECENT.md)
 
+- **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Free MCP server and add-on: Claude, Cursor or any… _(21 dic)_
+- **[LivePBR](https://livepbr.com/)** [`Texturas`](#-texturas) — Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+… _(21 dic)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Animación`](#%ef%b8%8f-mocapanimación) — Biblioteca open-source de animaciones de manos y agarres a… _(17 dic)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Generadores y constructores`](#-generadores-y-constructores) — Generador procedural open-source (WebGL2… _(14 dic)_
 - **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Registro open-source de guías de ingeniería de… _(14 dic)_
 - **[foil](https://github.com/codepawl/foil)** [`Herramientas 3D`](#-herramientas-3d) — Desplegado UV automático y empaquetado de atlas en Rust (CLI… _(14 dic)_
 - **[Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts)** [`Datos sintéticos y benchmarks`](#-datos-sintéticos-y-benchmarks) — Combina prompts de escenas y… _(13 dic)_
-- **[Sculta](https://github.com/wrong-nebula/sculta)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Motor ligero de modelado 3D B-rep headless escrito en… _(9 dic)_
-- **[wrong.systems](https://wrong.systems/)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Stack 3D de código abierto preparado para agentes… _(9 dic)_
 
 <!-- RECENT:END -->
 
@@ -374,6 +374,7 @@
 - [Sculta](https://github.com/wrong-nebula/sculta) : Motor ligero de modelado 3D B-rep headless escrito en Rust puro, CLI y servidor MCP para agentes de IA, concebido como alternativa o complemento independiente al Blender headless. ![][gpl]
 - [wrong.systems](https://wrong.systems/) : Stack 3D de código abierto preparado para agentes con un servidor MCP unificado y `llms.txt` para controlar seis motores ligeros en Rust/WASM (CAD, reparación de mallas/UVs, rigging, path tracing, terrenos y vectores 2D).
 - [Blueprint Bin](https://blueprintbin.com/) : Registro open-source de guías de ingeniería de motores gráficos y videojuegos vinculadas al código fuente exacto, disponible por MCP remoto, CLI y web para agentes de programación. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
+- [MifBlender](https://github.com/mifsopo1/MifBlender) : Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back.
 
 <p align="right"><sub><a href="#table">↑ Volver arriba</a></sub></p>
 
@@ -512,6 +513,7 @@
     - [3DTexel](https://3dtexel.com/pbr-material/) : Más de 1.000 materiales PBR sin costuras hechos a mano en 4K (algunos hasta 8K), incluidos estilos estilizados y pintados a mano. Requiere cuenta gratuita. [![][zero]](https://3dtexel.com/asset-license/)
     - [Texture Box](https://texturebox.com/) : Creamos texturas gratuitas para artistas 3D de todo el mundo. También ofrecemos servicios de texturas personalizadas.
     - [MatCaps](https://github.com/nidorx/matcaps) : Enorme biblioteca de texturas matcap en PNG organizadas por color.
+    - [LivePBR](https://livepbr.com/) : Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+ materials) with browser WebGPU .sbsar parameter tweaking, Vertex Blend packs, and a free Blender 4.2+ add-on. [![][zero]](https://livepbr.com/license/)
 - Bibliotecas freemium, comerciales y especializadas:
     - [Textures.com](https://www.textures.com/) 💰 : Sitio web con fotografías digitales de todo tipo de materiales. Regístrate gratis y descarga 15 imágenes gratuitas al día.
     - [LotPixel](https://www.lotpixel.com/texture-library?credit=free) : Texturas gratuitas basadas en escaneos de materiales de interior y exterior en resolución de hasta 8K. Para uso comercial.
