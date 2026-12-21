@@ -104,9 +104,9 @@
 - **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 本地 MCP 服务器、CLI 与 Python 工具包，用于在导… _(12月21日)_
 - **[LivePBR](https://livepbr.com/)** [`纹理`](#-纹理) — 免费 CC0 4K/16-bit 程序化 PBR 与 OpenPBR 材质库（770+ 材质），支持浏… _(12月21日)_
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** [`纹理`](#-纹理) — 基于 ComfyUI 开放权重模型生成的数百套免费无缝 1K–4K PBR… _(12月21日)_
+- **[Soundza](https://soundza.com)** [`声音/音乐`](#-声音音乐) — Free library of 20,000+ sound effects, music loops and ambience… _(12月21日)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`动作捕捉/动画`](#%ef%b8%8f-动作捕捉动画) — 开源的 60 fps 双手与抓握动画库，支持浏览器 3D 预览、骨架适… _(12月17日)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`生成器/构建器`](#-生成器构建器) — 开源的 WebGL2 / 离线程序化树木、植物与岩石生成器，内… _(12月14日)_
-- **[Blueprint Bin](https://blueprintbin.com/)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 面向编程智能体的开源游戏引擎与图形工程指南目录，每… _(12月14日)_
 
 <!-- RECENT:END -->
 
@@ -591,6 +591,7 @@
     - [Kenney Audio](https://kenney.nl/assets/category:Audio)：干净整洁的 CC0 游戏、UI 与交互音效包，适合游戏与动画项目。![][zero]
     - [Pixabay Sound Effects](https://pixabay.com/sound-effects/)：无需署名的免费可商用音效与环境声库。
     - [SFXMint](https://sfxmint.com/)：拥有 10,300+ 音效的 CC0 免费音效库，涵盖由 AI 生成或合成的游戏与视频音效。[![][zero]](https://sfxmint.com/license)
+    - [Soundza](https://soundza.com)：Free library of 20,000+ sound effects, music loops and ambience for animations, games and video. Download WAV or MP3, or generate new sounds from a text prompt. No attribution needed.
     - [99Sounds.org](https://99sounds.org/free-sound-effects/)：是一个网站，提供用户生成的无版税内容的免费下载。
     - [OpenGameArt.org/Sound](https://opengameart.org/art-search-advanced?keys=&title=&field_art_tags_tid_op=or&field_art_tags_tid=&name=&field_art_type_tid%5B%5D=13&sort_by=created&sort_order=DESC&items_per_page=24&Collection=)：OpenGameArt中的声音效果。
     - [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/)：BBC 公开的 33,000+ 真实世界音效档案库（个人、教育与研究用途在 RemArc 许可下免费）。

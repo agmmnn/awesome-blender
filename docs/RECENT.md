@@ -2,12 +2,13 @@
 
 > Latest 100 curated additions to [Awesome Blender](../README.md) (auto-generated, capped at 100 entries). Browse interactively at [Web Directory](https://awesome-blender.vercel.app/?sort=added) · [RSS Feed](https://awesome-blender.vercel.app/feed.xml)
 
-## 2026-12-21 · 4 new
+## 2026-12-21 · 5 new
 
 - **[MifBlender](https://github.com/mifsopo1/MifBlender)** ([`🤖 AI & MCP · MCP, Agents & Skills`](../README.md#-mcp-agents--skills)) — Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back. · [Details](https://awesome-blender.vercel.app/#mifblender)
 - **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** ([`🤖 AI & MCP · MCP, Agents & Skills`](../README.md#-mcp-agents--skills)) — Local MCP server, CLI, and Python toolkit for inspecting, repairing, and verifying Blender, STL, OBJ, and CAD meshes on copies before export. · [Details](https://awesome-blender.vercel.app/#mesh-repair-mcp)
 - **[LivePBR](https://livepbr.com/)** ([`📦 Resources · Textures`](../README.md#-textures)) — Procedural CC0 4K/16-bit PBR and OpenPBR texture library (770+ materials) with browser WebGPU .sbsar parameter tweaking, Vertex Blend packs, and a free Blender 4.2+ add-on. · [Details](https://awesome-blender.vercel.app/#livepbr)
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** ([`📦 Resources · Textures`](../README.md#-textures)) — Hundreds of free, tileable 1K–4K PBR materials (16-bit height, OpenGL normals) generated with ComfyUI's open-weight model, with a 3D browser viewer, Blender/glTF and Unreal export, bulk packs, and a JSON API. · [Details](https://awesome-blender.vercel.app/#pbr-surface-library)
+- **[Soundza](https://soundza.com)** ([`📦 Resources · Sound/Music`](../README.md#-soundmusic)) — Free library of 20,000+ sound effects, music loops and ambience for animations, games and video. Download WAV or MP3, or generate new sounds from a text prompt. No attribution needed. · [Details](https://awesome-blender.vercel.app/#soundza)
 
 ## 2026-12-17 · 1 new
 
@@ -69,7 +70,7 @@
 - **[Potemkin 3D](https://github.com/wrong-nebula/potemkin3D)** ([`🤖 AI & MCP · Generative 3D & ComfyUI`](../README.md#-generative-3d--comfyui)) — Extends trompe with automatic xatlas UV unwrapping, SAM/MoGe seam and geometry checks, surface relief, KTX2 GLB export, an MCP server, and Blender dcc-sync. · [Details](https://awesome-blender.vercel.app/#potemkin-3d)
 - **[Patch Toolbox](https://patch.gg/create/toolbox/assets)** ([`📦 Resources · 3D Models`](../README.md#-3d-models)) — Searchable library of 50,000+ free, open-source game-ready 3D models, textures, and rigged characters accessible via web, CLI, and MCP. · [Details](https://awesome-blender.vercel.app/#patch-toolbox)
 
-## 2026-11-18 · 75 new
+## 2026-11-18 · 74 new
 
 - **[LoopTools](https://extensions.blender.org/add-ons/looptools/)** ([`🧩 Add-ons · Modeling`](../README.md#-modeling)) — Essential Edit Mode mesh utilities including bridge, loft, circle, flatten, relax, and space tools. · [Details](https://awesome-blender.vercel.app/#looptools)
 - **[F2](https://extensions.blender.org/add-ons/f2/)** ([`🧩 Add-ons · Modeling`](../README.md#-modeling)) — Extends single-vertex and edge face creation in Edit Mode for faster quad retopology and modeling. · [Details](https://awesome-blender.vercel.app/#f2)
@@ -145,4 +146,3 @@
 - **[Blender Mesh Modeling Fundamentals by CG Cookie](https://www.youtube.com/playlist?list=PL3GeP3YLZn5hcjK8AtK-oyqd0nYYb5ZDX)** ([`🎓 Tutorials · Modeling`](../README.md#-modeling-1)) · [Details](https://awesome-blender.vercel.app/#blender-mesh-modeling-fundamentals-by-cg-cookie)
 - **[Geometry Nodes for Beginners (Complete Course) by Ryan King Art](https://www.youtube.com/watch?v=188IeRY-ch0)** ([`🎓 Tutorials · Geometry Nodes`](../README.md#-geometry-nodes)) · [Details](https://awesome-blender.vercel.app/#geometry-nodes-for-beginners-complete-course-by-)
 - **[The ONLY Geometry Nodes Tutorial You'll Ever Need! by SharpWind](https://www.youtube.com/watch?v=aTeLyeVO0Dc)** ([`🎓 Tutorials · Geometry Nodes`](../README.md#-geometry-nodes)) · [Details](https://awesome-blender.vercel.app/#the-only-geometry-nodes-tutorial-youll-ever-need)
-- **[Poppin' Heads with Geometry Nodes (Blender 5.2) by Joey Carlino](https://www.youtube.com/watch?v=ARKadD7yZWA)** ([`🎓 Tutorials · Geometry Nodes`](../README.md#-geometry-nodes)) · [Details](https://awesome-blender.vercel.app/#poppin-heads-with-geometry-nodes-blender-52-by-j)

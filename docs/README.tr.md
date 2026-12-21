@@ -104,9 +104,9 @@
 - **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Dışa aktarmadan önce Blender, STL, OBJ ve… _(21 Ara)_
 - **[LivePBR](https://livepbr.com/)** [`Dokular`](#-dokular) — Tarayıcıda WebGPU ile .sbsar parametre ayarı, Vertex Blend paketleri… _(21 Ara)_
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** [`Dokular`](#-dokular) — ComfyUI'nin açık ağırlıklı modeliyle üretilmiş yüzlerce… _(21 Ara)_
+- **[Soundza](https://soundza.com)** [`Ses/Müzik`](#-sesmüzik) — Free library of 20,000+ sound effects, music loops and ambience… _(21 Ara)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Animasyon`](#%ef%b8%8f-mocapanimasyon) — Her iki el için 60 fps el ve kavrama animasyonları sunan a… _(17 Ara)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Oluşturucu/Üretici`](#-oluşturucuüretici) — 1.360+ hazır şablon, özel shader grafiği, LOD… _(14 Ara)_
-- **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Oyun motoru ve grafik mühendisliği… _(14 Ara)_
 
 <!-- RECENT:END -->
 
@@ -591,6 +591,7 @@
     - [Kenney Audio](https://kenney.nl/assets/category:Audio) : Oyunlar ve animasyonlar için hazır, temiz CC0 oyun, UI ve arayüz ses efekti paketleri. ![][zero]
     - [Pixabay Sound Effects](https://pixabay.com/sound-effects/) : Atıf gerektirmeden ticari projelerde kullanıma hazır telifsiz ses efektleri ve ortam sesleri.
     - [SFXMint](https://sfxmint.com/) : Oyunlar ve videolar için AI ile üretilmiş veya sentezlenmiş 10.300'den fazla CC0 ses efekti kütüphanesi. [![][zero]](https://sfxmint.com/license)
+    - [Soundza](https://soundza.com) : Free library of 20,000+ sound effects, music loops and ambience for animations, games and video. Download WAV or MP3, or generate new sounds from a text prompt. No attribution needed.
     - [99Sounds.org](https://99sounds.org/free-sound-effects/) : Kullanıcıları tarafından üretilen telifsiz içeriklerin ücretsiz indirilebildiği web sitesi.
     - [OpenGameArt.org/Sound](https://opengameart.org/art-search-advanced?keys=&title=&field_art_tags_tid_op=or&field_art_tags_tid=&name=&field_art_type_tid%5B%5D=13&sort_by=created&sort_order=DESC&items_per_page=24&Collection=) : OpenGameArt'tan ses efektleri.
     - [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/) : 33.000'den fazla gerçek dünya ses efekti arşivi (RemArc lisansı altında kişisel, eğitim ve araştırma amaçlı kullanım için ücretsizdir).

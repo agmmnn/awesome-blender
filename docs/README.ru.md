@@ -104,9 +104,9 @@
 - **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Локальный MCP-сервер, CLI и Python-инструментар… _(21 дек)_
 - **[LivePBR](https://livepbr.com/)** [`Текстуры`](#-текстуры) — Бесплатная процедурная CC0-библиотека 4K/16-bit PBR и OpenPBR-текст… _(21 дек)_
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** [`Текстуры`](#-текстуры) — Сотни бесплатных бесшовных 1K–4K PBR-материалов (16-bit… _(21 дек)_
+- **[Soundza](https://soundza.com)** [`Звук и музыка`](#-звук-и-музыка) — Free library of 20,000+ sound effects, music loops and… _(21 дек)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Анимация`](#%ef%b8%8f-mocapанимация) — Открытая библиотека анимаций кистей и хватов (60 fps) для о… _(17 дек)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Генераторы/конструкторы`](#-генераторыконструкторы) — Открытый браузерный (WebGL2) и офлайн-генерат… _(14 дек)_
-- **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Открытый реестр инженерных руководств по игровым… _(14 дек)_
 
 <!-- RECENT:END -->
 
@@ -591,6 +591,7 @@
     - [Kenney Audio](https://kenney.nl/assets/category:Audio) : Чистые наборы CC0-звуков и UI-эффектов интерфейса, готовые для игр и анимации. ![][zero]
     - [Pixabay Sound Effects](https://pixabay.com/sound-effects/) : Звуковые эффекты и эмбиент-треки без роялти (royalty-free) для коммерческих проектов без указания авторства.
     - [SFXMint](https://sfxmint.com/) : Библиотека CC0 из более чем 10 300 звуковых эффектов для игр и видео (синтезированных или сгенерированных ИИ). [![][zero]](https://sfxmint.com/license)
+    - [Soundza](https://soundza.com) : Free library of 20,000+ sound effects, music loops and ambience for animations, games and video. Download WAV or MP3, or generate new sounds from a text prompt. No attribution needed.
     - [99Sounds.org](https://99sounds.org/free-sound-effects/) : Сайт с бесплатными звуками без роялти (royalty-free), созданными пользователями сообщества.
     - [OpenGameArt.org/Sound](https://opengameart.org/art-search-advanced?keys=&title=&field_art_tags_tid_op=or&field_art_tags_tid=&name=&field_art_type_tid%5B%5D=13&sort_by=created&sort_order=DESC&items_per_page=24&Collection=) : Звуковые эффекты с OpenGameArt.
     - [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/) : Архив из более чем 33 000 записей реальных звуковых эффектов (бесплатно для личного, образовательного и исследовательского использования по лицензии RemArc).

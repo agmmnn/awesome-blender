@@ -40,6 +40,14 @@
       <description>Hundreds of free, tileable 1K–4K PBR materials (16-bit height, OpenGL normals) generated with ComfyUI&#x27;s open-weight model, with a 3D browser viewer, Blender/glTF and Unreal export, bulk packs, and a JSON API. — https://pbr.corysimmons.com/</description>
     </item>
     <item>
+      <title>Soundza</title>
+      <link>https://soundza.com</link>
+      <guid isPermaLink="true">https://awesome-blender.vercel.app/#soundza</guid>
+      <category>Resources / Sound/Music</category>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Free library of 20,000+ sound effects, music loops and ambience for animations, games and video. Download WAV or MP3, or generate new sounds from a text prompt. No attribution needed. — https://soundza.com</description>
+    </item>
+    <item>
       <title>Handcraft</title>
       <link>https://kevintngo.github.io/handcraft/</link>
       <guid isPermaLink="true">https://awesome-blender.vercel.app/#handcraft</guid>
@@ -398,14 +406,6 @@
       <category>AI &amp; MCP / Generative 3D &amp; ComfyUI</category>
       <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
       <description>ComfyUI low-poly remeshing node designed to convert dense AI-generated meshes (TRELLIS.2, Hunyuan3D, 3D scans) into clean quad/low-poly topology. — https://github.com/sakalond/ComfyUI-LATO2</description>
-    </item>
-    <item>
-      <title>SceneWeaver</title>
-      <link>https://github.com/Scene-Weaver/SceneWeaver</link>
-      <guid isPermaLink="true">https://awesome-blender.vercel.app/#sceneweaver</guid>
-      <category>AI &amp; MCP / Synthetic Data &amp; Benchmarks</category>
-      <pubDate>Wed, 18 Nov 2026 12:00:00 GMT</pubDate>
-      <description>NeurIPS 2025 extensible, self-reflective agent framework for all-in-one 3D scene synthesis built on Infinigen and Blender. — https://github.com/Scene-Weaver/SceneWeaver</description>
     </item>
   </channel>
 </rss>

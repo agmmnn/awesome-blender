@@ -104,9 +104,9 @@
 - **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — エクスポート前に Blender・STL・OBJ・CAD… _(12月21日)_
 - **[LivePBR](https://livepbr.com/)** [`テクスチャ`](#-テクスチャ) — 770 種以上の CC0 4K/16-bit プロシージャル PBR・OpenPBR テクスチ… _(12月21日)_
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** [`テクスチャ`](#-テクスチャ) — ComfyUI のオープンウェイトモデルで生成された数百種… _(12月21日)_
+- **[Soundza](https://soundza.com)** [`サウンド・音楽`](#-サウンド音楽) — Free library of 20,000+ sound effects, music loops and… _(12月21日)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`モーションキャプチャ/アニメーション`](#%ef%b8%8f-モーションキャプチャアニメーション) — 左右両手対応のオープンソース 60 fps… _(12月17日)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`ジェネレーター/ビルダー`](#-ジェネレータービルダー) — 1,360 種以上のプリセット、カスタムシェーダ… _(12月14日)_
-- **[Blueprint Bin](https://blueprintbin.com/)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — ゲームエンジンやグラフィックス技術の実装ガ… _(12月14日)_
 
 <!-- RECENT:END -->
 
@@ -591,6 +591,7 @@
     - [Kenney Audio](https://kenney.nl/assets/category:Audio)：ゲームやアニメーションにすぐ使えるクリアなCC0ゲーム・UI・インターフェース効果音パック。 ![][zero]
     - [Pixabay Sound Effects](https://pixabay.com/sound-effects/)：クレジット表記不要で商用プロジェクトに使えるロイヤリティフリーの効果音・環境音トラック。
     - [SFXMint](https://sfxmint.com/)：ゲーム・動画向けの10,300点以上のCC0効果音ライブラリ（AI生成およびシンセサイズ音源）。 [![][zero]](https://sfxmint.com/license)
+    - [Soundza](https://soundza.com)：Free library of 20,000+ sound effects, music loops and ambience for animations, games and video. Download WAV or MP3, or generate new sounds from a text prompt. No attribution needed.
     - [99Sounds.org](https://99sounds.org/free-sound-effects/)：ユーザー制作によるロイヤリティフリーの効果音・サウンド素材を無料ダウンロードできるサイト。
     - [OpenGameArt.org/Sound](https://opengameart.org/art-search-advanced?keys=&title=&field_art_tags_tid_op=or&field_art_tags_tid=&name=&field_art_type_tid%5B%5D=13&sort_by=created&sort_order=DESC&items_per_page=24&Collection=)：OpenGameArt提供の効果音集。
     - [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/)：33,000点以上の実録効果音アーカイブ（RemArcライセンスのもと個人・教育・研究用途で無料利用可能）。

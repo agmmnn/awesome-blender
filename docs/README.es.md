@@ -104,9 +104,9 @@
 - **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Servidor MCP local, CLI y kit Python para… _(21 dic)_
 - **[LivePBR](https://livepbr.com/)** [`Texturas`](#-texturas) — Biblioteca procedural gratuita CC0 de texturas PBR y OpenPBR en… _(21 dic)_
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** [`Texturas`](#-texturas) — Cientos de materiales PBR gratuitos y repetibles en… _(21 dic)_
+- **[Soundza](https://soundza.com)** [`Sonido/Música`](#-sonidomúsica) — Free library of 20,000+ sound effects, music loops and… _(21 dic)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Animación`](#%ef%b8%8f-mocapanimación) — Biblioteca open-source de animaciones de manos y agarres a… _(17 dic)_
 - **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Generadores y constructores`](#-generadores-y-constructores) — Generador procedural open-source (WebGL2… _(14 dic)_
-- **[Blueprint Bin](https://blueprintbin.com/)** [`MCP, agentes y skills`](#-mcp-agentes-y-skills) — Registro open-source de guías de ingeniería de… _(14 dic)_
 
 <!-- RECENT:END -->
 
@@ -591,6 +591,7 @@
     - [Kenney Audio](https://kenney.nl/assets/category:Audio) : Paquetes limpios de efectos de sonido CC0 para videojuegos, UI e interfaces, listos para juegos y animaciones. ![][zero]
     - [Pixabay Sound Effects](https://pixabay.com/sound-effects/) : Efectos de sonido y pistas ambientales libres de regalías, listos para proyectos comerciales sin necesidad de atribución.
     - [SFXMint](https://sfxmint.com/) : Biblioteca CC0 de más de 10.300 efectos de sonido para videojuegos y vídeos; los sonidos son sintetizados o generados con IA. [![][zero]](https://sfxmint.com/license)
+    - [Soundza](https://soundza.com) : Free library of 20,000+ sound effects, music loops and ambience for animations, games and video. Download WAV or MP3, or generate new sounds from a text prompt. No attribution needed.
     - [99Sounds.org](https://99sounds.org/free-sound-effects/) : Sitio web que ofrece descargas gratuitas de contenido libre de regalías generado por sus propios usuarios.
     - [OpenGameArt.org/Sound](https://opengameart.org/art-search-advanced?keys=&title=&field_art_tags_tid_op=or&field_art_tags_tid=&name=&field_art_type_tid%5B%5D=13&sort_by=created&sort_order=DESC&items_per_page=24&Collection=) : Efectos de sonido de OpenGameArt.
     - [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/) : Archivo de más de 33.000 efectos de sonido del mundo real (gratuito para uso personal, educativo y de investigación bajo la licencia RemArc).
