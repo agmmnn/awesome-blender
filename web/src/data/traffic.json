@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:00:02Z",
+  "updatedAt": "2026-12-21T22:06:06Z",
   "repo": "agmmnn/awesome-blender",
   "github": {
     "daily": [
@@ -239,8 +239,8 @@
       },
       {
         "date": "2026-12-21",
-        "stars": 8107,
-        "forks": 537
+        "stars": 8113,
+        "forks": 538
       }
     ],
     "starHistory": [
@@ -661,8 +661,8 @@
       },
       {
         "date": "2026-12-01",
-        "added": 317,
-        "total": 8107
+        "added": 323,
+        "total": 8113
       }
     ],
     "createdAt": "2020-01-19",
@@ -672,7 +672,7 @@
         {
           "login": "agmmnn",
           "avatar": "https://avatars.githubusercontent.com/u/16024979?v=4",
-          "contributions": 91
+          "contributions": 92
         },
         {
           "login": "foggrape",
@@ -760,10 +760,10 @@
           "contributions": 1
         }
       ],
-      "mergedPrs": 85,
+      "mergedPrs": 86,
       "openPrs": 23,
-      "closedIssues": 33,
-      "openIssues": 4
+      "closedIssues": 35,
+      "openIssues": 2
     }
   },
   "vercel": {
@@ -925,14 +925,14 @@
       },
       {
         "date": "2026-12-21",
-        "pageviews": 15,
-        "visitors": 12
+        "pageviews": 40,
+        "visitors": 26
       }
     ],
     "window": {
       "days": 30,
-      "pageviews": 573,
-      "visitors": 393
+      "pageviews": 598,
+      "visitors": 407
     },
     "referrers": [
       {
@@ -1575,8 +1575,8 @@
     ]
   },
   "catalog": {
-    "total": 533,
-    "addedLast30": 20,
+    "total": 535,
+    "addedLast30": 22,
     "monthly": [
       {
         "date": "2020-01-01",
@@ -1995,8 +1995,8 @@
       },
       {
         "date": "2026-12-01",
-        "added": 14,
-        "total": 533
+        "added": 16,
+        "total": 535
       }
     ],
     "sections": [
@@ -2010,7 +2010,7 @@
         "id": "resources",
         "title": "Resources",
         "emoji": "📦",
-        "count": 104
+        "count": 105
       },
       {
         "id": "tutorials",
@@ -2034,7 +2034,7 @@
         "id": "ai-mcp",
         "title": "AI & MCP",
         "emoji": "🤖",
-        "count": 48
+        "count": 49
       }
     ]
   }
