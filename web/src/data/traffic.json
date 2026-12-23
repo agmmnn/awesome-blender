@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:37:48Z",
+  "updatedAt": "2026-12-23T10:38:42Z",
   "repo": "agmmnn/awesome-blender",
   "github": {
     "daily": [
@@ -121,49 +121,61 @@
         "uniques": 305,
         "clones": 288,
         "cloneUniques": 161
+      },
+      {
+        "date": "2026-12-22",
+        "views": 415,
+        "uniques": 257,
+        "clones": 571,
+        "cloneUniques": 192
       }
     ],
     "window": {
-      "views": 6010,
-      "uniques": 3277,
-      "clones": 2741,
-      "cloneUniques": 1294
+      "views": 6170,
+      "uniques": 3343,
+      "clones": 3191,
+      "cloneUniques": 1355
     },
     "referrers": [
       {
         "name": "github.com",
-        "views": 2299,
-        "uniques": 1562
+        "views": 2347,
+        "uniques": 1580
       },
       {
         "name": "Google",
-        "views": 688,
-        "uniques": 441
+        "views": 710,
+        "uniques": 466
       },
       {
         "name": "t.co",
-        "views": 332,
-        "uniques": 246
+        "views": 327,
+        "uniques": 239
       },
       {
         "name": "search.brave.com",
-        "views": 77,
-        "uniques": 40
+        "views": 80,
+        "uniques": 42
       },
       {
         "name": "reddit.com",
-        "views": 61,
-        "uniques": 47
-      },
-      {
-        "name": "chatgpt.com",
-        "views": 33,
-        "uniques": 28
+        "views": 60,
+        "uniques": 45
       },
       {
         "name": "yandex.ru",
-        "views": 32,
-        "uniques": 26
+        "views": 39,
+        "uniques": 29
+      },
+      {
+        "name": "chatgpt.com",
+        "views": 34,
+        "uniques": 29
+      },
+      {
+        "name": "DuckDuckGo",
+        "views": 19,
+        "uniques": 15
       },
       {
         "name": "zhurnalus.artlebedev.ru",
@@ -174,42 +186,37 @@
         "name": "Bing",
         "views": 17,
         "uniques": 15
-      },
-      {
-        "name": "DuckDuckGo",
-        "views": 17,
-        "uniques": 14
       }
     ],
     "paths": [
       {
         "path": "/",
-        "views": 4589,
-        "uniques": 2863
+        "views": 4708,
+        "uniques": 2922
       },
       {
         "path": "/blob/master/docs/README.zh.md",
-        "views": 201,
-        "uniques": 109
+        "views": 214,
+        "uniques": 118
       },
       {
         "path": "/blob/master/README_ZH.md",
-        "views": 148,
-        "uniques": 91
+        "views": 127,
+        "uniques": 77
       },
       {
         "path": "/blob/master/README.md",
-        "views": 88,
+        "views": 86,
         "uniques": 64
       },
       {
         "path": "/tree/master",
-        "views": 61,
-        "uniques": 52
+        "views": 63,
+        "uniques": 53
       },
       {
         "path": "/issues",
-        "views": 57,
+        "views": 58,
         "uniques": 37
       },
       {
@@ -219,18 +226,18 @@
       },
       {
         "path": "/blob/master/imgs/1.jpg",
-        "views": 27,
-        "uniques": 27
-      },
-      {
-        "path": "/pulls",
-        "views": 26,
-        "uniques": 20
+        "views": 28,
+        "uniques": 28
       },
       {
         "path": "/discussions",
-        "views": 26,
-        "uniques": 17
+        "views": 28,
+        "uniques": 18
+      },
+      {
+        "path": "/pulls",
+        "views": 27,
+        "uniques": 20
       }
     ],
     "stars": [
@@ -253,6 +260,11 @@
         "date": "2026-12-22",
         "stars": 8116,
         "forks": 539
+      },
+      {
+        "date": "2026-12-23",
+        "stars": 8131,
+        "forks": 541
       }
     ],
     "starHistory": [
@@ -673,8 +685,8 @@
       },
       {
         "date": "2026-12-01",
-        "added": 326,
-        "total": 8116
+        "added": 341,
+        "total": 8131
       }
     ],
     "createdAt": "2020-01-19",
@@ -773,9 +785,9 @@
         }
       ],
       "mergedPrs": 86,
-      "openPrs": 24,
+      "openPrs": 26,
       "closedIssues": 35,
-      "openIssues": 2
+      "openIssues": 3
     }
   },
   "vercel": {
@@ -942,35 +954,45 @@
       },
       {
         "date": "2026-12-22",
-        "pageviews": 12,
-        "visitors": 12
+        "pageviews": 37,
+        "visitors": 28
+      },
+      {
+        "date": "2026-12-23",
+        "pageviews": 16,
+        "visitors": 13
       }
     ],
     "window": {
       "days": 30,
-      "pageviews": 616,
-      "visitors": 422
+      "pageviews": 657,
+      "visitors": 451
     },
     "referrers": [
       {
         "name": "Direct",
-        "visitors": 328,
-        "pageviews": 481
+        "visitors": 346,
+        "pageviews": 507
       },
       {
         "name": "github.com",
-        "visitors": 69,
-        "pageviews": 86
+        "visitors": 74,
+        "pageviews": 91
       },
       {
         "name": "zhurnalus.artlebedev.ru",
+        "visitors": 10,
+        "pageviews": 11
+      },
+      {
+        "name": "google.com",
         "visitors": 9,
         "pageviews": 10
       },
       {
-        "name": "google.com",
-        "visitors": 8,
-        "pageviews": 9
+        "name": "bing.com",
+        "visitors": 4,
+        "pageviews": 5
       },
       {
         "name": "search.yahoo.com",
@@ -984,11 +1006,6 @@
       },
       {
         "name": "aocr.org",
-        "visitors": 1,
-        "pageviews": 1
-      },
-      {
-        "name": "bing.com",
         "visitors": 1,
         "pageviews": 1
       },
@@ -1011,25 +1028,25 @@
     "pages": [
       {
         "name": "/",
-        "visitors": 411,
-        "pageviews": 566
+        "visitors": 438,
+        "pageviews": 602
       },
       {
         "name": "/stats",
-        "visitors": 8,
-        "pageviews": 39
+        "visitors": 9,
+        "pageviews": 40
       }
     ],
     "countries": [
       {
-        "name": "IN",
-        "visitors": 73,
-        "pageviews": 97
+        "name": "US",
+        "visitors": 77,
+        "pageviews": 89
       },
       {
-        "name": "US",
-        "visitors": 70,
-        "pageviews": 82
+        "name": "IN",
+        "visitors": 75,
+        "pageviews": 101
       },
       {
         "name": "TR",
@@ -1037,14 +1054,29 @@
         "pageviews": 136
       },
       {
-        "name": "ID",
-        "visitors": 14,
-        "pageviews": 17
+        "name": "DE",
+        "visitors": 16,
+        "pageviews": 25
       },
       {
-        "name": "DE",
+        "name": "ID",
+        "visitors": 16,
+        "pageviews": 19
+      },
+      {
+        "name": "JP",
+        "visitors": 14,
+        "pageviews": 14
+      },
+      {
+        "name": "FR",
+        "visitors": 13,
+        "pageviews": 15
+      },
+      {
+        "name": "BR",
         "visitors": 12,
-        "pageviews": 17
+        "pageviews": 16
       },
       {
         "name": "HK",
@@ -1052,24 +1084,14 @@
         "pageviews": 14
       },
       {
-        "name": "JP",
-        "visitors": 12,
-        "pageviews": 12
-      },
-      {
         "name": "VN",
         "visitors": 12,
         "pageviews": 13
       },
       {
-        "name": "FR",
-        "visitors": 11,
-        "pageviews": 13
-      },
-      {
-        "name": "BR",
+        "name": "ES",
         "visitors": 10,
-        "pageviews": 14
+        "pageviews": 11
       },
       {
         "name": "IT",
@@ -1077,14 +1099,9 @@
         "pageviews": 11
       },
       {
-        "name": "ES",
-        "visitors": 9,
-        "pageviews": 10
-      },
-      {
         "name": "SG",
-        "visitors": 9,
-        "pageviews": 11
+        "visitors": 10,
+        "pageviews": 12
       },
       {
         "name": "CA",
@@ -1127,6 +1144,11 @@
         "pageviews": 5
       },
       {
+        "name": "CH",
+        "visitors": 4,
+        "pageviews": 9
+      },
+      {
         "name": "EE",
         "visitors": 4,
         "pageviews": 4
@@ -1152,11 +1174,6 @@
         "pageviews": 3
       },
       {
-        "name": "CH",
-        "visitors": 3,
-        "pageviews": 6
-      },
-      {
         "name": "CZ",
         "visitors": 3,
         "pageviews": 3
@@ -1179,6 +1196,16 @@
       {
         "name": "YE",
         "visitors": 3,
+        "pageviews": 3
+      },
+      {
+        "name": "CO",
+        "visitors": 2,
+        "pageviews": 2
+      },
+      {
+        "name": "NG",
+        "visitors": 2,
         "pageviews": 3
       },
       {
@@ -1237,11 +1264,6 @@
         "pageviews": 1
       },
       {
-        "name": "CO",
-        "visitors": 1,
-        "pageviews": 1
-      },
-      {
         "name": "CR",
         "visitors": 1,
         "pageviews": 1
@@ -1253,6 +1275,11 @@
       },
       {
         "name": "ET",
+        "visitors": 1,
+        "pageviews": 1
+      },
+      {
+        "name": "FI",
         "visitors": 1,
         "pageviews": 1
       },
@@ -1360,58 +1387,58 @@
     "heatmap": [
       [
         0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        23,
+        3,
+        3,
+        2,
         5,
         1,
-        3,
-        4,
-        3,
-        4,
-        4,
-        6,
-        8,
         5,
-        0,
-        3,
-        5,
-        15,
-        12,
-        3,
+        1,
         7,
+        4,
+        4,
         3,
+        3,
+        3,
+        6,
         3,
         5,
-        2,
+        5,
+        0,
         9,
+        4,
+        5,
         1
       ],
       [
         1,
-        22,
-        3,
-        2,
-        2,
-        3,
-        0,
-        3,
-        1,
-        3,
-        2,
-        4,
-        2,
-        2,
-        3,
-        3,
-        2,
-        1,
-        2,
-        0,
-        1,
-        3,
-        4,
-        1
-      ],
-      [
-        0,
         0,
         2,
         1,
@@ -1516,41 +1543,41 @@
       ],
       [
         16,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0
+        9,
+        5,
+        3,
+        3,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        4,
+        6,
+        9,
+        10,
+        2,
+        8,
+        5,
+        9,
+        4,
+        3,
+        8,
+        2,
+        5
       ]
     ],
     "devices": [
       {
         "name": "desktop",
-        "visitors": 329,
-        "pageviews": 498
+        "visitors": 354,
+        "pageviews": 532
       },
       {
         "name": "mobile",
-        "visitors": 74,
-        "pageviews": 97
+        "visitors": 77,
+        "pageviews": 100
       },
       {
         "name": "tablet",
@@ -1566,18 +1593,18 @@
     "os": [
       {
         "name": "Windows",
-        "visitors": 202,
-        "pageviews": 251
+        "visitors": 220,
+        "pageviews": 274
       },
       {
         "name": "Mac",
-        "visitors": 90,
-        "pageviews": 207
+        "visitors": 97,
+        "pageviews": 218
       },
       {
         "name": "Android",
-        "visitors": 49,
-        "pageviews": 61
+        "visitors": 50,
+        "pageviews": 62
       },
       {
         "name": "GNU/Linux",
@@ -1586,8 +1613,8 @@
       },
       {
         "name": "iOS",
-        "visitors": 31,
-        "pageviews": 44
+        "visitors": 33,
+        "pageviews": 46
       },
       {
         "name": "Unknown",
@@ -1603,7 +1630,7 @@
   },
   "catalog": {
     "total": 535,
-    "addedLast30": 22,
+    "addedLast30": 21,
     "monthly": [
       {
         "date": "2020-01-01",
