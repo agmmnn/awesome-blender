@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:47:44Z",
+  "updatedAt": "2026-12-25T10:56:20Z",
   "repo": "agmmnn/awesome-blender",
   "github": {
     "daily": [
@@ -128,116 +128,130 @@
         "uniques": 257,
         "clones": 571,
         "cloneUniques": 192
+      },
+      {
+        "date": "2026-12-23",
+        "views": 457,
+        "uniques": 270,
+        "clones": 393,
+        "cloneUniques": 178
+      },
+      {
+        "date": "2026-12-24",
+        "views": 439,
+        "uniques": 284,
+        "clones": 323,
+        "cloneUniques": 187
       }
     ],
     "window": {
-      "views": 6170,
-      "uniques": 3343,
-      "clones": 3191,
-      "cloneUniques": 1355
+      "views": 6468,
+      "uniques": 3431,
+      "clones": 3683,
+      "cloneUniques": 1499
     },
     "referrers": [
       {
         "name": "github.com",
-        "views": 2347,
-        "uniques": 1580
+        "views": 2412,
+        "uniques": 1599
       },
       {
         "name": "Google",
-        "views": 710,
-        "uniques": 466
+        "views": 753,
+        "uniques": 486
       },
       {
         "name": "t.co",
-        "views": 327,
-        "uniques": 239
+        "views": 335,
+        "uniques": 238
       },
       {
         "name": "search.brave.com",
-        "views": 80,
-        "uniques": 42
-      },
-      {
-        "name": "reddit.com",
-        "views": 60,
+        "views": 84,
         "uniques": 45
       },
       {
+        "name": "reddit.com",
+        "views": 66,
+        "uniques": 51
+      },
+      {
         "name": "yandex.ru",
-        "views": 39,
-        "uniques": 29
+        "views": 46,
+        "uniques": 33
       },
       {
         "name": "chatgpt.com",
-        "views": 34,
-        "uniques": 29
+        "views": 37,
+        "uniques": 31
       },
       {
         "name": "DuckDuckGo",
-        "views": 19,
-        "uniques": 15
+        "views": 24,
+        "uniques": 19
       },
       {
         "name": "zhurnalus.artlebedev.ru",
-        "views": 18,
-        "uniques": 17
+        "views": 21,
+        "uniques": 20
       },
       {
         "name": "Bing",
-        "views": 17,
-        "uniques": 15
+        "views": 16,
+        "uniques": 14
       }
     ],
     "paths": [
       {
         "path": "/",
-        "views": 4708,
-        "uniques": 2922
+        "views": 4945,
+        "uniques": 3028
       },
       {
         "path": "/blob/master/docs/README.zh.md",
-        "views": 214,
-        "uniques": 118
-      },
-      {
-        "path": "/blob/master/README_ZH.md",
-        "views": 127,
-        "uniques": 77
+        "views": 271,
+        "uniques": 152
       },
       {
         "path": "/blob/master/README.md",
-        "views": 86,
-        "uniques": 64
+        "views": 91,
+        "uniques": 68
       },
       {
-        "path": "/tree/master",
-        "views": 63,
-        "uniques": 53
+        "path": "/blob/master/README_ZH.md",
+        "views": 91,
+        "uniques": 61
       },
       {
         "path": "/issues",
+        "views": 60,
+        "uniques": 39
+      },
+      {
+        "path": "/tree/master",
         "views": 58,
-        "uniques": 37
+        "uniques": 48
       },
       {
         "path": "/tree/master/imgs",
-        "views": 45,
-        "uniques": 40
-      },
-      {
-        "path": "/blob/master/imgs/1.jpg",
-        "views": 28,
-        "uniques": 28
-      },
-      {
-        "path": "/discussions",
-        "views": 28,
-        "uniques": 18
+        "views": 42,
+        "uniques": 37
       },
       {
         "path": "/pulls",
+        "views": 31,
+        "uniques": 23
+      },
+      {
+        "path": "/discussions",
+        "views": 31,
+        "uniques": 21
+      },
+      {
+        "path": "/blob/master/imgs/1.jpg",
         "views": 27,
-        "uniques": 20
+        "uniques": 25
       }
     ],
     "stars": [
@@ -270,6 +284,11 @@
         "date": "2026-12-24",
         "stars": 8148,
         "forks": 542
+      },
+      {
+        "date": "2026-12-25",
+        "stars": 8162,
+        "forks": 544
       }
     ],
     "starHistory": [
@@ -690,8 +709,8 @@
       },
       {
         "date": "2026-12-01",
-        "added": 358,
-        "total": 8148
+        "added": 372,
+        "total": 8162
       }
     ],
     "createdAt": "2020-01-19",
@@ -790,7 +809,7 @@
         }
       ],
       "mergedPrs": 86,
-      "openPrs": 27,
+      "openPrs": 29,
       "closedIssues": 35,
       "openIssues": 3
     }
@@ -969,30 +988,35 @@
       },
       {
         "date": "2026-12-24",
-        "pageviews": 19,
-        "visitors": 16
+        "pageviews": 37,
+        "visitors": 31
+      },
+      {
+        "date": "2026-12-25",
+        "pageviews": 18,
+        "visitors": 15
       }
     ],
     "window": {
       "days": 30,
-      "pageviews": 705,
-      "visitors": 493
+      "pageviews": 741,
+      "visitors": 523
     },
     "referrers": [
       {
         "name": "Direct",
-        "visitors": 375,
-        "pageviews": 541
+        "visitors": 402,
+        "pageviews": 570
       },
       {
         "name": "github.com",
-        "visitors": 79,
-        "pageviews": 96
+        "visitors": 81,
+        "pageviews": 100
       },
       {
         "name": "zhurnalus.artlebedev.ru",
-        "visitors": 10,
-        "pageviews": 11
+        "visitors": 11,
+        "pageviews": 12
       },
       {
         "name": "google.com",
@@ -1003,6 +1027,11 @@
         "name": "bing.com",
         "visitors": 6,
         "pageviews": 7
+      },
+      {
+        "name": "chatgpt.com",
+        "visitors": 4,
+        "pageviews": 9
       },
       {
         "name": "duckduckgo.com",
@@ -1020,11 +1049,6 @@
         "pageviews": 2
       },
       {
-        "name": "chatgpt.com",
-        "visitors": 2,
-        "pageviews": 6
-      },
-      {
         "name": "vercel.com",
         "visitors": 1,
         "pageviews": 6
@@ -1038,30 +1062,30 @@
     "pages": [
       {
         "name": "/",
-        "visitors": 476,
-        "pageviews": 644
+        "visitors": 507,
+        "pageviews": 679
       },
       {
         "name": "/stats",
-        "visitors": 11,
-        "pageviews": 42
+        "visitors": 12,
+        "pageviews": 44
       }
     ],
     "countries": [
       {
         "name": "US",
-        "visitors": 87,
-        "pageviews": 99
+        "visitors": 93,
+        "pageviews": 106
       },
       {
         "name": "IN",
-        "visitors": 82,
-        "pageviews": 109
+        "visitors": 89,
+        "pageviews": 117
       },
       {
         "name": "TR",
-        "visitors": 33,
-        "pageviews": 139
+        "visitors": 34,
+        "pageviews": 143
       },
       {
         "name": "DE",
@@ -1074,9 +1098,19 @@
         "pageviews": 19
       },
       {
+        "name": "SG",
+        "visitors": 16,
+        "pageviews": 18
+      },
+      {
         "name": "BR",
         "visitors": 15,
         "pageviews": 19
+      },
+      {
+        "name": "JP",
+        "visitors": 15,
+        "pageviews": 15
       },
       {
         "name": "FR",
@@ -1084,34 +1118,24 @@
         "pageviews": 16
       },
       {
-        "name": "JP",
-        "visitors": 14,
-        "pageviews": 14
-      },
-      {
-        "name": "SG",
-        "visitors": 14,
-        "pageviews": 16
-      },
-      {
         "name": "VN",
-        "visitors": 13,
-        "pageviews": 14
+        "visitors": 14,
+        "pageviews": 15
       },
       {
         "name": "HK",
-        "visitors": 12,
-        "pageviews": 14
+        "visitors": 13,
+        "pageviews": 15
       },
       {
         "name": "ES",
-        "visitors": 10,
-        "pageviews": 11
+        "visitors": 11,
+        "pageviews": 12
       },
       {
         "name": "IT",
-        "visitors": 10,
-        "pageviews": 11
+        "visitors": 11,
+        "pageviews": 12
       },
       {
         "name": "CA",
@@ -1139,6 +1163,16 @@
         "pageviews": 6
       },
       {
+        "name": "CH",
+        "visitors": 5,
+        "pageviews": 10
+      },
+      {
+        "name": "EE",
+        "visitors": 5,
+        "pageviews": 5
+      },
+      {
         "name": "IE",
         "visitors": 5,
         "pageviews": 5
@@ -1154,19 +1188,14 @@
         "pageviews": 5
       },
       {
+        "name": "AT",
+        "visitors": 4,
+        "pageviews": 4
+      },
+      {
         "name": "BF",
         "visitors": 4,
         "pageviews": 5
-      },
-      {
-        "name": "CH",
-        "visitors": 4,
-        "pageviews": 9
-      },
-      {
-        "name": "EE",
-        "visitors": 4,
-        "pageviews": 4
       },
       {
         "name": "EG",
@@ -1189,9 +1218,14 @@
         "pageviews": 8
       },
       {
-        "name": "AT",
+        "name": "AU",
         "visitors": 3,
         "pageviews": 3
+      },
+      {
+        "name": "CO",
+        "visitors": 3,
+        "pageviews": 4
       },
       {
         "name": "CZ",
@@ -1214,17 +1248,17 @@
         "pageviews": 10
       },
       {
+        "name": "TW",
+        "visitors": 3,
+        "pageviews": 3
+      },
+      {
         "name": "YE",
         "visitors": 3,
         "pageviews": 3
       },
       {
-        "name": "AU",
-        "visitors": 2,
-        "pageviews": 2
-      },
-      {
-        "name": "CO",
+        "name": "AR",
         "visitors": 2,
         "pageviews": 2
       },
@@ -1239,7 +1273,7 @@
         "pageviews": 2
       },
       {
-        "name": "TW",
+        "name": "UA",
         "visitors": 2,
         "pageviews": 2
       },
@@ -1259,14 +1293,14 @@
         "pageviews": 1
       },
       {
-        "name": "AR",
-        "visitors": 1,
-        "pageviews": 1
-      },
-      {
         "name": "BD",
         "visitors": 1,
         "pageviews": 2
+      },
+      {
+        "name": "BE",
+        "visitors": 1,
+        "pageviews": 1
       },
       {
         "name": "BH",
@@ -1349,6 +1383,11 @@
         "pageviews": 1
       },
       {
+        "name": "MD",
+        "visitors": 1,
+        "pageviews": 1
+      },
+      {
         "name": "MN",
         "visitors": 1,
         "pageviews": 2
@@ -1397,11 +1436,6 @@
         "name": "TZ",
         "visitors": 1,
         "pageviews": 1
-      },
-      {
-        "name": "UA",
-        "visitors": 1,
-        "pageviews": 1
       }
     ],
     "heatmap": [
@@ -1429,6 +1463,32 @@
         5,
         2,
         9,
+        1
+      ],
+      [
+        1,
+        23,
+        3,
+        3,
+        2,
+        5,
+        1,
+        5,
+        1,
+        7,
+        4,
+        4,
+        3,
+        3,
+        3,
+        6,
+        3,
+        5,
+        5,
+        0,
+        9,
+        4,
+        5,
         1
       ],
       [
@@ -1461,53 +1521,27 @@
         1,
         3,
         3,
-        1,
-        6,
         4,
-        6,
-        4,
-        4,
-        3,
-        4,
-        5,
-        4,
-        5,
-        7,
-        8,
-        4,
-        7,
-        8,
-        6,
-        0,
-        5,
-        1,
-        0
-      ],
-      [
-        1,
-        3,
         2,
-        3,
-        2,
-        3,
+        5,
+        12,
+        5,
         6,
-        3,
-        3,
-        7,
-        1,
-        7,
-        1,
-        4,
         10,
-        2,
-        6,
-        4,
-        5,
+        3,
+        8,
         1,
+        5,
+        11,
+        3,
+        7,
+        6,
+        5,
         2,
         3,
-        5,
-        0
+        7,
+        6,
+        3
       ],
       [
         2,
@@ -1591,13 +1625,13 @@
     "devices": [
       {
         "name": "desktop",
-        "visitors": 386,
-        "pageviews": 567
+        "visitors": 408,
+        "pageviews": 593
       },
       {
         "name": "mobile",
-        "visitors": 83,
-        "pageviews": 109
+        "visitors": 90,
+        "pageviews": 118
       },
       {
         "name": "tablet",
@@ -1606,45 +1640,50 @@
       },
       {
         "name": "Unknown",
-        "visitors": 2,
-        "pageviews": 2
+        "visitors": 4,
+        "pageviews": 4
       }
     ],
     "os": [
       {
         "name": "Windows",
-        "visitors": 243,
-        "pageviews": 298
+        "visitors": 256,
+        "pageviews": 312
       },
       {
         "name": "Mac",
-        "visitors": 104,
-        "pageviews": 227
+        "visitors": 111,
+        "pageviews": 237
       },
       {
         "name": "Android",
-        "visitors": 53,
-        "pageviews": 65
+        "visitors": 57,
+        "pageviews": 70
       },
       {
         "name": "GNU/Linux",
-        "visitors": 37,
-        "pageviews": 40
+        "visitors": 39,
+        "pageviews": 42
       },
       {
         "name": "iOS",
-        "visitors": 36,
-        "pageviews": 52
+        "visitors": 39,
+        "pageviews": 56
       },
       {
         "name": "Unknown",
-        "visitors": 2,
-        "pageviews": 2
+        "visitors": 3,
+        "pageviews": 3
       },
       {
         "name": "Ubuntu",
         "visitors": 2,
         "pageviews": 2
+      },
+      {
+        "name": "Chrome OS",
+        "visitors": 1,
+        "pageviews": 1
       }
     ]
   },
