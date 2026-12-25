@@ -658,6 +658,7 @@
     - [Spline](https://spline.design/) : Browser-based 3D design and interactive web experience tool.
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
+- [Sculta Studio](https://sculta.org/) : Browser-based parametric 3D CAD workbench powered by the open-source pure-Rust `sculta-3d` WebAssembly engine, with free local editing, mesh repair, GLB/STL/3MF/STEP export, and an MCP endpoint for AI agents. ![][gpl]
 
 ### 🧰 Various Tools
 
