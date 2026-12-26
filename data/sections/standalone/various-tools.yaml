@@ -141,6 +141,13 @@ entries:
       cli: true
       python_api: true
     added: '2023-05-25'
+  - id: almighty-blend-viewer
+    title: Almighty Blend Viewer
+    url: https://almighty.you/blend-viewer
+    description: Opens `.blend` files (2.7 to 5.x) in a browser without Blender, on desktop or phone, showing meshes with modifiers, materials and textures. Files are read on the device; exports to GLB, FBX, OBJ and STL, two models a day free.
+    tags:
+    - import-export
+    - web-3d
   - id: processing
     title: Processing
     url: https://processing.org/
