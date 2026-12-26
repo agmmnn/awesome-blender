@@ -253,6 +253,14 @@ entries:
     python_api: true
     headless: true
   added: '2026-11-18'
+- id: dcc-mcp-core
+  title: dcc-mcp-core
+  url: https://github.com/dcc-mcp/dcc-mcp-core
+  description: Multi-DCC MCP control plane and REST gateway for discovering and invoking tools in already-running hosts such as Blender, Maya, Houdini, Photoshop and Unreal, with per-session routing and a shared Python/Rust runtime. Requires a separate adapter and a running host per application, and a Blender adapter with Blender 4.5 or newer for Blender sessions; Python 3.7 to 3.14, with Python 3.7 support maintained through 2026-12-31.
+  license: mit
+  tags:
+  - mcp-server
+  - llm-agent
 - id: sculta
   title: Sculta
   url: https://github.com/wrong-nebula/sculta
