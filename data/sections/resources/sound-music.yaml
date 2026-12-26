@@ -164,6 +164,13 @@ entries:
     - game-assets
     - audio
     added: '2026-11-18'
+  - id: chroma-pocket
+    title: Chroma Pocket
+    url: https://haidood.github.io/chroma-release/pocket/
+    description: Free zero-signup browser beatmaker and 8-track step-sequencer synthesizer for sketching background music and rhythm stems for animations, games, and video via local WebAudio.
+    tags:
+    - game-assets
+    - audio
   - id: elevenlabs-sound-effects
     title: ElevenLabs Sound Effects
     url: https://elevenlabs.io/sound-effects
