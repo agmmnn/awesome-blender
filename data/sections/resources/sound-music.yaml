@@ -54,6 +54,13 @@ entries:
     tags:
     - audio
     added: '2026-12-21'
+  - id: soundboardtap
+    title: SoundboardTap
+    url: https://soundboardtap.com/
+    description: Free browser-based Web Audio API soundboard and 12-pad synth studio with 376 procedural sound effect presets, zero external MP3s, and local 44.1kHz 16-bit WAV export. No signup required.
+    tags:
+    - audio
+    added: '2026-12-23'
   - id: 99soundsorg
     title: 99Sounds.org
     url: https://99sounds.org/free-sound-effects/
