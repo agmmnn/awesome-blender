@@ -100,13 +100,13 @@
 
 ### [✨ Недавно добавлено](RECENT.md)
 
+- **[MartLLM](https://martllm.com/docs/mcp)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Hosted MCP server and API for image, video, music and… _(26 дек)_
 - **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Бесплатный MCP-сервер и аддон: Claude, Cursor и друг… _(21 дек)_
 - **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** [`MCP, агенты и навыки`](#-mcp-агенты-и-навыки) — Локальный MCP-сервер, CLI и Python-инструментар… _(21 дек)_
 - **[LivePBR](https://livepbr.com/)** [`Текстуры`](#-текстуры) — Бесплатная процедурная CC0-библиотека 4K/16-bit PBR и OpenPBR-текст… _(21 дек)_
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** [`Текстуры`](#-текстуры) — Сотни бесплатных бесшовных 1K–4K PBR-материалов (16-bit… _(21 дек)_
 - **[Soundza](https://soundza.com)** [`Звук и музыка`](#-звук-и-музыка) — Free library of 20,000+ sound effects, music loops and… _(21 дек)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Анимация`](#%ef%b8%8f-mocapанимация) — Открытая библиотека анимаций кистей и хватов (60 fps) для о… _(17 дек)_
-- **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Генераторы/конструкторы`](#-генераторыконструкторы) — Открытый браузерный (WebGL2) и офлайн-генерат… _(14 дек)_
 
 <!-- RECENT:END -->
 
@@ -376,6 +376,7 @@
 - [Blueprint Bin](https://blueprintbin.com/) : Открытый реестр инженерных руководств по игровым движкам и компьютерной графике с привязкой к точному исходному коду — доступен через удалённый MCP, CLI и веб для ИИ-агентов. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 - [MifBlender](https://github.com/mifsopo1/MifBlender) : Бесплатный MCP-сервер и аддон: Claude, Cursor и другие MCP-клиенты моделируют, риггают, рендерят и экспортируют в запущенном Blender 3.6–5.3 через 750+ типизированных инструментов с обратной связью.
 - [Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp) : Локальный MCP-сервер, CLI и Python-инструментарий для проверки, исправления и верификации копий мешей Blender, STL, OBJ и CAD перед экспортом. ![][mit]
+- [MartLLM](https://martllm.com/docs/mcp) : Hosted MCP server and API for image, video, music and speech models, with the price of each job quoted and a ceiling it refuses to pass. No Blender add-on of its own; useful for renders and voice-over alongside Blender work. [![][repo]](https://github.com/AL-Global-Org/martllm-mcp-local) ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Наверх</a></sub></p>
 

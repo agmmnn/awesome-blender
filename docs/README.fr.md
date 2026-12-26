@@ -100,13 +100,13 @@
 
 ### [✨ Récemment ajoutés](RECENT.md)
 
+- **[MartLLM](https://martllm.com/docs/mcp)** [`MCP, agents et skills`](#-mcp-agents-et-skills) — Hosted MCP server and API for image, video, music and… _(26 déc)_
 - **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, agents et skills`](#-mcp-agents-et-skills) — Serveur MCP et add-on gratuit : Claude, Cursor ou… _(21 déc)_
 - **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** [`MCP, agents et skills`](#-mcp-agents-et-skills) — Serveur MCP local, CLI et boîte à outils… _(21 déc)_
 - **[LivePBR](https://livepbr.com/)** [`Textures`](#-textures) — Bibliothèque procédurale gratuite CC0 de textures PBR et OpenPBR… _(21 déc)_
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** [`Textures`](#-textures) — Des centaines de matériaux PBR gratuits et raccords en… _(21 déc)_
 - **[Soundza](https://soundza.com)** [`Son/Musique`](#-sonmusique) — Free library of 20,000+ sound effects, music loops and ambience… _(21 déc)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap / Animation`](#%ef%b8%8f-mocap--animation) — Bibliothèque open-source d'animations de mains et de… _(17 déc)_
-- **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Générateurs et constructeurs`](#-générateurs-et-constructeurs) — Générateur procédural open-source… _(14 déc)_
 
 <!-- RECENT:END -->
 
@@ -376,6 +376,7 @@
 - [Blueprint Bin](https://blueprintbin.com/) : Répertoire open-source de guides d'ingénierie moteur de jeu et rendu graphique liés au code source exact, accessible via MCP distant, CLI et web pour agents de code. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 - [MifBlender](https://github.com/mifsopo1/MifBlender) : Serveur MCP et add-on gratuit : Claude, Cursor ou tout client MCP modélise, rigge, rend et exporte dans un Blender 3.6 à 5.3 actif via plus de 750 outils typés avec retour d'état.
 - [Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp) : Serveur MCP local, CLI et boîte à outils Python pour inspecter, réparer et vérifier des copies de maillages Blender, STL, OBJ et CAD avant export. ![][mit]
+- [MartLLM](https://martllm.com/docs/mcp) : Hosted MCP server and API for image, video, music and speech models, with the price of each job quoted and a ceiling it refuses to pass. No Blender add-on of its own; useful for renders and voice-over alongside Blender work. [![][repo]](https://github.com/AL-Global-Org/martllm-mcp-local) ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Haut de page</a></sub></p>
 

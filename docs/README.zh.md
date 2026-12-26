@@ -100,13 +100,13 @@
 
 ### [✨ 最近新增](RECENT.md)
 
+- **[MartLLM](https://martllm.com/docs/mcp)** [`MCP、智能体与技能`](#-mcp智能体与技能) — Hosted MCP server and API for image, video, music and… _(12月26日)_
 - **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 免费的 Blender MCP 服务器与插件：让 Claude、Cursor 等… _(12月21日)_
 - **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** [`MCP、智能体与技能`](#-mcp智能体与技能) — 本地 MCP 服务器、CLI 与 Python 工具包，用于在导… _(12月21日)_
 - **[LivePBR](https://livepbr.com/)** [`纹理`](#-纹理) — 免费 CC0 4K/16-bit 程序化 PBR 与 OpenPBR 材质库（770+ 材质），支持浏… _(12月21日)_
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** [`纹理`](#-纹理) — 基于 ComfyUI 开放权重模型生成的数百套免费无缝 1K–4K PBR… _(12月21日)_
 - **[Soundza](https://soundza.com)** [`声音/音乐`](#-声音音乐) — Free library of 20,000+ sound effects, music loops and ambience… _(12月21日)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`动作捕捉/动画`](#%ef%b8%8f-动作捕捉动画) — 开源的 60 fps 双手与抓握动画库，支持浏览器 3D 预览、骨架适… _(12月17日)_
-- **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`生成器/构建器`](#-生成器构建器) — 开源的 WebGL2 / 离线程序化树木、植物与岩石生成器，内… _(12月14日)_
 
 <!-- RECENT:END -->
 
@@ -376,6 +376,7 @@
 - [Blueprint Bin](https://blueprintbin.com/)：面向编程智能体的开源游戏引擎与图形工程指南目录，每篇指南精确关联上游源码，并提供远程 MCP、CLI 与网页访问。[![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 - [MifBlender](https://github.com/mifsopo1/MifBlender)：免费的 Blender MCP 服务器与插件：让 Claude、Cursor 等 MCP 客户端通过 750+ 个带返回校验的类型化工具，在运行中的 Blender 3.6–5.3 中完成建模、绑定、渲染与导出。
 - [Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)：本地 MCP 服务器、CLI 与 Python 工具包，用于在导出前对 Blender、STL、OBJ 和 CAD 网格副本进行检查、修复与几何校验。![][mit]
+- [MartLLM](https://martllm.com/docs/mcp)：Hosted MCP server and API for image, video, music and speech models, with the price of each job quoted and a ceiling it refuses to pass. No Blender add-on of its own; useful for renders and voice-over alongside Blender work.[![][repo]](https://github.com/AL-Global-Org/martllm-mcp-local) ![][mit]
 
 <p align="right"><sub><a href="#table">↑ 返回顶部</a></sub></p>
 

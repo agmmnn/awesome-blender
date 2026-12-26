@@ -328,3 +328,17 @@ entries:
     cli: true
     python_api: true
   added: '2026-12-21'
+- id: martllm
+  title: MartLLM
+  url: https://martllm.com/docs/mcp
+  description: Hosted MCP server and API for image, video, music and speech models, with the price of each job quoted and a ceiling it refuses to pass. No Blender add-on of its own; useful for renders and voice-over alongside Blender work.
+  repo: https://github.com/AL-Global-Org/martllm-mcp-local
+  license: mit
+  install: web
+  tags:
+  - mcp-server
+  - llm-agent
+  - ai-generation
+  agent:
+    mcp: true
+  added: '2026-12-26'

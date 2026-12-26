@@ -100,13 +100,13 @@
 
 ### [✨ 新着](RECENT.md)
 
+- **[MartLLM](https://martllm.com/docs/mcp)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — Hosted MCP server and API for image, video… _(12月26日)_
 - **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — 無料の MCP サーバー＆アドオン。Claude・Cursor… _(12月21日)_
 - **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** [`MCP・エージェント・スキル`](#-mcpエージェントスキル) — エクスポート前に Blender・STL・OBJ・CAD… _(12月21日)_
 - **[LivePBR](https://livepbr.com/)** [`テクスチャ`](#-テクスチャ) — 770 種以上の CC0 4K/16-bit プロシージャル PBR・OpenPBR テクスチ… _(12月21日)_
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** [`テクスチャ`](#-テクスチャ) — ComfyUI のオープンウェイトモデルで生成された数百種… _(12月21日)_
 - **[Soundza](https://soundza.com)** [`サウンド・音楽`](#-サウンド音楽) — Free library of 20,000+ sound effects, music loops and… _(12月21日)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`モーションキャプチャ/アニメーション`](#%ef%b8%8f-モーションキャプチャアニメーション) — 左右両手対応のオープンソース 60 fps… _(12月17日)_
-- **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`ジェネレーター/ビルダー`](#-ジェネレータービルダー) — 1,360 種以上のプリセット、カスタムシェーダ… _(12月14日)_
 
 <!-- RECENT:END -->
 
@@ -376,6 +376,7 @@
 - [Blueprint Bin](https://blueprintbin.com/)：ゲームエンジンやグラフィックス技術の実装ガイドを正確なソースコード行と紐づけたオープンソースレジストリ。コーディングエージェント向けにリモート MCP・CLI・Web で提供。 [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 - [MifBlender](https://github.com/mifsopo1/MifBlender)：無料の MCP サーバー＆アドオン。Claude・Cursor などの MCP クライアントが、実行中の Blender 3.6–5.3 を 750 以上の型付きツールでモデリング・リギング・レンダリング・書き出しまで操作可能。
 - [Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)：エクスポート前に Blender・STL・OBJ・CAD メッシュのコピーを検査・修復・検証するローカル MCP サーバー、CLI、Python ツールキット。 ![][mit]
+- [MartLLM](https://martllm.com/docs/mcp)：Hosted MCP server and API for image, video, music and speech models, with the price of each job quoted and a ceiling it refuses to pass. No Blender add-on of its own; useful for renders and voice-over alongside Blender work. [![][repo]](https://github.com/AL-Global-Org/martllm-mcp-local) ![][mit]
 
 <p align="right"><sub><a href="#table">↑ トップへ戻る</a></sub></p>
 

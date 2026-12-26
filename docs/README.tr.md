@@ -100,13 +100,13 @@
 
 ### [✨ Son Eklenenler](RECENT.md)
 
+- **[MartLLM](https://martllm.com/docs/mcp)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Hosted MCP server and API for image, video, music… _(26 Ara)_
 - **[MifBlender](https://github.com/mifsopo1/MifBlender)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Ücretsiz MCP sunucusu ve eklentisi: Claude… _(21 Ara)_
 - **[Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp)** [`MCP, Ajanlar ve Beceriler`](#-mcp-ajanlar-ve-beceriler) — Dışa aktarmadan önce Blender, STL, OBJ ve… _(21 Ara)_
 - **[LivePBR](https://livepbr.com/)** [`Dokular`](#-dokular) — Tarayıcıda WebGPU ile .sbsar parametre ayarı, Vertex Blend paketleri… _(21 Ara)_
 - **[PBR Surface Library](https://pbr.corysimmons.com/)** [`Dokular`](#-dokular) — ComfyUI'nin açık ağırlıklı modeliyle üretilmiş yüzlerce… _(21 Ara)_
 - **[Soundza](https://soundza.com)** [`Ses/Müzik`](#-sesmüzik) — Free library of 20,000+ sound effects, music loops and ambience… _(21 Ara)_
 - **[Handcraft](https://kevintngo.github.io/handcraft/)** [`Mocap/Animasyon`](#%ef%b8%8f-mocapanimasyon) — Her iki el için 60 fps el ve kavrama animasyonları sunan a… _(17 Ara)_
-- **[TreeGen Studio](https://samg-coder.github.io/ProcThreeTree/)** [`Oluşturucu/Üretici`](#-oluşturucuüretici) — 1.360+ hazır şablon, özel shader grafiği, LOD… _(14 Ara)_
 
 <!-- RECENT:END -->
 
@@ -376,6 +376,7 @@
 - [Blueprint Bin](https://blueprintbin.com/) : Oyun motoru ve grafik mühendisliği tekniklerini birebir kaynak koduna bağlı rehberlerle sunan, kodlama ajanları için uzak MCP, CLI ve web destekli açık kaynak katalog. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 - [MifBlender](https://github.com/mifsopo1/MifBlender) : Ücretsiz MCP sunucusu ve eklentisi: Claude, Cursor veya herhangi bir MCP istemcisi, çalışan Blender 3.6–5.3 içinde sonucunu doğrulayan 750+ tipli araçla modelleme, rigging, render ve dışa aktarım yapar.
 - [Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp) : Dışa aktarmadan önce Blender, STL, OBJ ve CAD mesh kopyalarını denetleyen, onaran ve doğrulayan yerel MCP sunucusu, CLI ve Python araç seti. ![][mit]
+- [MartLLM](https://martllm.com/docs/mcp) : Hosted MCP server and API for image, video, music and speech models, with the price of each job quoted and a ceiling it refuses to pass. No Blender add-on of its own; useful for renders and voice-over alongside Blender work. [![][repo]](https://github.com/AL-Global-Org/martllm-mcp-local) ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Yukarı çık</a></sub></p>
 
