@@ -311,6 +311,20 @@ fastmcp-for-blender:
     quote: Download the `.mcpb` from [Releases](https://github.com/sandraschi/blender-mcp/releases/latest)
     checked: '2026-12-13'
     confidence: high
+martllm:
+  agent:
+    value:
+      mcp: true
+    source: https://github.com/AL-Global-Org/martllm-mcp-local/blob/HEAD/src/index.mjs
+    quote: Local MCP server for MartLLM over stdio.
+    checked: '2026-12-26'
+    confidence: high
+  install:
+    value: web
+    source: https://martllm.com/docs/mcp
+    quote: claude mcp add --transport http martllm-prices https://api.martllm.com/mcp/public
+    checked: '2026-12-26'
+    confidence: high
 mesh-repair-mcp:
   agent:
     value:
