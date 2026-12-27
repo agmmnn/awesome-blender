@@ -353,6 +353,7 @@
 ---
 
 ## 🤖 AI & MCP
+- [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) - Free remote MCP server for searching 7.2M US and EP mechanical patents and running pay-per-run claim charts.
 
 ### 🔌 MCP, Agents & Skills
 
