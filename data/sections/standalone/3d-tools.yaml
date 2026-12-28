@@ -221,3 +221,13 @@ entries:
     - animation
     - web-3d
     added: '2021-09-04'
+  - id: meshshift
+    title: MeshShift
+    url: https://meshshift.app/
+    description: Browser-based 3D file converter and 3D print preparation tool (STL, OBJ, GLB, FBX, DXF) for turning images or meshes into printable models without CAD software.
+    install: web
+    tags:
+    - conversion
+    - 3d-printing
+    - web-3d
+    added: '2026-12-28'
