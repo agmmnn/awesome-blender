@@ -558,6 +558,7 @@
     - [ambientCG/HDRIs](https://ambientcg.com/list?type=hdri) : Free CC0 public-domain HDRI environment maps in multiple resolutions up to 16K+. [![][zero]](https://docs.ambientcg.com/license/)
     - [Pixar/HDRI](https://renderman.pixar.com/category/111-hdri) : Free production-ready HDRI environments from Pixar RenderMan resources.
     - [HDRMaps/Freebies](https://hdrmaps.com/freebies/) : Free high-dynamic-range panoramas and photogrammetry backgrounds.
+    - [Oddwave Sky Forge](https://oddwavelab.com/forge/) : Free zero-login browser 4K/8K 16-bit EXR space HDRI & orbital skybox generator with sun-masked IBL and a 1-click MIT Blender Cycles/EEVEE importer. [![][repo]](https://github.com/silvagb-spec/oddwave-sky-forge-importers)
 - Other Free HDRI Libraries : [Openfootage](https://www.openfootage.net/hdri-panorama/), [HDRI-Skies](https://hdri-skies.com/free-hdris/), [HDRI-Hub](https://www.hdri-hub.com/shop/free-samples/free-hdri-downloads), [Viz-People](https://www.viz-people.com/portfolio/free-hdri-maps/), [Noah Witchell](https://www.noahwitchell.com/freebies).
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
