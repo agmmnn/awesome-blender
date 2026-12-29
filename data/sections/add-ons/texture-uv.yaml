@@ -81,6 +81,10 @@ entries:
     - texturing
     - optimization
     added: '2020-01-20'
+  - id: uv-squares
+    title: UV Squares
+    url: https://github.com/Radivarig/UvSquares
+    description: Reshapes selected UV quads into a grid of squares or rectangles in the UV Editor.
 - id: texture-baking
   group: Texture Baking
   entries:
