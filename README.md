@@ -376,6 +376,7 @@
 - [Blueprint Bin](https://blueprintbin.com/) : Open-source registry of game-engine and graphics engineering guides tied to exact upstream code, served via remote MCP, CLI, and web for coding agents. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
 - [MifBlender](https://github.com/mifsopo1/MifBlender) : Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back.
 - [Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp) : Local MCP server, CLI, and Python toolkit for inspecting, repairing, and verifying Blender, STL, OBJ, and CAD meshes on copies before export. ![][mit]
+- [Datawren](https://datawren.norynta.com/) : MCP server and web interface providing live US building permit data for Austin, Los Angeles, and Seattle, plus health checks for remote MCP servers in the official registry, with source attribution.
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
