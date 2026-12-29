@@ -173,3 +173,11 @@ entries:
     - ai-generation
     - audio
     added: '2026-11-18'
+  - id: kavel-sound-effects
+    title: AI sound effect generator
+    url: https://www.kavel.ai/music/ai-sound-effect-generator
+    description: Kavel is a free AI video generator and AI image generator — 4K clips with sound, and images you can run without an account or a card. Text-to-SFX tool for custom foley, transitions, and ambient audio clips for Blender animations.
+    tags:
+    - ai-generation
+    - audio
+    added: '2026-12-29'
