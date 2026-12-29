@@ -410,6 +410,7 @@
     - [BlenderSynth](https://github.com/OllieBoyne/BlenderSynth) : Blender scripting for generating synthetic datasets at scale. ![][mit]
     - [Kubric](https://github.com/google-research/kubric) : Data generation pipeline by Google Research for creating semi-realistic synthetic multi-object videos with rich ground-truth annotations using Blender and PyBullet.
     - [SceneWeaver](https://github.com/Scene-Weaver/SceneWeaver) : NeurIPS 2025 extensible, self-reflective agent framework for all-in-one 3D scene synthesis built on Infinigen and Blender.
+    - [PhysMat 4-Modality 50K Dataset](https://github.com/physmat-lab/physmat-4modality-50k-dataset) : Open 50K conservation-verified 4-modality physical sensor dataset (RGB + 8-14 um Planck LWIR + spectral + Stokes polarization, 0 violations across 6.29M px) paired with a free browser-local PBR energy-conservation calibrator ([tool](https://physmatlab.com/calibrator.html)).
 - Benchmarks & Prompts:
     - [BlenderWorld](https://github.com/QwenLM/BlenderWorld) : Visual agent benchmark by QwenLM containing 223 tasks and 2,651 criteria evaluating editable 3D Blender scene creation from real-world references. ![][mit]
     - [BlenderGym](https://github.com/richard-guyunqi/BlenderGym-Open) : CVPR VLM benchmark evaluating code-based 3D graphics editing in Blender across 245 scenes (procedural geometry, lighting, materials, blend shapes, and placement).
