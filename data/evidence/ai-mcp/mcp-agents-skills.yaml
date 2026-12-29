@@ -374,3 +374,36 @@ wrongsystems:
     quote: A 3D Stack of six zero-dependency pure-Rust and WebAssembly engines
     checked: '2026-12-13'
     confidence: medium
+meebits-kit:
+  agent:
+    value:
+      cli: true
+      python_api: true
+      headless: true
+    source: https://github.com/MeebCo/meebits-kit/blob/main/README.md
+    quote: from meebits_kit import core, look, motion
+    checked: '2026-12-29'
+    confidence: high
+  blender:
+    value:
+      min: '4.2'
+    source: https://github.com/MeebCo/meebits-kit/blob/main/README.md
+    quote: The Blender add-on (Blender 4.2 or newer, tested on 5.2)
+    checked: '2026-12-29'
+    confidence: high
+  engines:
+    value:
+    - unreal
+    - three-js
+    - godot
+    - unity
+    source: https://github.com/MeebCo/meebits-kit/blob/main/README.md
+    quote: Use them in Blender, Unreal Engine, Three.js, Godot, or Unity.
+    checked: '2026-12-29'
+    confidence: high
+  install:
+    value: github-release
+    source: https://github.com/MeebCo/meebits-kit/blob/main/README.md
+    quote: Download the Blender extension (`meebits_kit-0.3.0.zip`)
+    checked: '2026-12-29'
+    confidence: high

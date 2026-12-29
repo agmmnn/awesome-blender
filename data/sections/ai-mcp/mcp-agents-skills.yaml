@@ -328,3 +328,25 @@ entries:
     cli: true
     python_api: true
   added: '2026-12-21'
+- id: meebits-kit
+  title: Meebits Kit
+  url: https://github.com/MeebCo/meebits-kit
+  description: Blender 4.2+/5.2 toolkit for loading rigged Meebit characters, applying 122 MIT-licensed motion clips, adding MeebMouth lip sync (5.2+), checking animation offline, and batch-baking GLBs via Python. (Code and motions MIT; character artwork separately licensed.)
+  install: github-release
+  blender:
+    min: '4.2'
+  engines:
+  - unreal
+  - three-js
+  - godot
+  - unity
+  tags:
+  - animation
+  - retargeting
+  - facial-animation
+  - game-assets
+  - agent-skill
+  agent:
+    cli: true
+    python_api: true
+    headless: true
