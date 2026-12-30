@@ -400,6 +400,7 @@
 - [Dream Textures](https://github.com/carson-katri/dream-textures) : Stable Diffusion built-in to the Blender shader editor, image editor, and compositor. ![][gpl]
 - [AI Render](https://github.com/benrugg/AI-Render) : Stable Diffusion in Blender. This add-on renders an AI generated image based on a text prompt and your scene. ![][mit]
 - [Pallaidium](https://github.com/tin2tin/Pallaidium) : Generative AI movie studio integrated into the Blender Video Sequence Editor (VSE) for text, image, audio, and video generation. ![][gpl]
+- [Idea Grasp MCP](https://ideagrasp.io/models/tripo-h3-1) 💰 : Hosted MCP studio and MIT stdio bridge for Claude, Cursor, and Codex converting 1–4 reference images into textured PBR `.glb` meshes via Tripo3D H3.1 or auto-rigged humanoids via Meshy 7.1 for direct Blender import, plus 2K reference stills and video tools. [![][repo]](https://github.com/ideagrasp/ideagrasp-mcp) ![][mit]
 
 <p align="right"><sub><a href="#table">↑ Back to top</a></sub></p>
 
