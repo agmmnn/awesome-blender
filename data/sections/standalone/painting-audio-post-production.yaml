@@ -62,3 +62,9 @@ entries:
   license: gpl
   install: standalone
   added: '2020-04-26'
+- id: phosphene
+  title: Phosphene
+  url: https://phosphene.video/
+  description: Offline Apple Silicon MLX studio for post-production AI video, lookdev stills, soundtracks, and foley alongside Blender renders.
+  repo: https://github.com/mrbizarro/phosphene
+  license: mit
