@@ -78,6 +78,13 @@ entries:
     - animation
     - motion-capture
     added: '2021-04-26'
+  - id: cosindra-free-animations
+    title: Cosindra Free Animations
+    url: https://cosindra.ai/motionsmith/free-animations/blender
+    description: Over 1,300 AI-generated humanoid animations as `GLB`, `FBX` and `BVH` on the Unreal Engine 5 Manny skeleton, with Blender import steps. One take of each is free with an account, up to 5 a day.
+    tags:
+    - animation
+    - game-assets
   - id: turbosquid-motion-capture-sketchfab-animated
     kind: collection
     links:
