@@ -328,3 +328,12 @@ entries:
     cli: true
     python_api: true
   added: '2026-12-21'
+- id: archrefine-blender-bridge
+  title: ArchRefine Blender MCP
+  url: https://github.com/dengking-lab/archrefine-blender-bridge
+  description: Zero-dependency MCP `stdio` server (`mcp_server.py`) and localhost TCP bridge add-on (`127.0.0.1:9876`) for Blender 4.2+/5.x with 6 typed tools for scene inspection, viewport shading/camera control, safe `.blend` snapshots, and main-thread hot-reload.
+  license: gpl
+  tags:
+  - mcp-server
+  - llm-agent
+  - rendering
