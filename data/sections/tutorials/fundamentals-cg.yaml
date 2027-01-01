@@ -50,3 +50,14 @@ entries:
   tags:
   - rendering
   added: '2020-01-20'
+- id: blenderapi-render-glossary
+  media: doc
+  title: BlenderAPI 3D & Render Glossary
+  url: https://blenderapi.com/render-glossary/
+  description: Free reference on rendering, shading, color and 3D file formats that gives the Blender menu path for each term, with browser tools for depth of field, color temperature, normal maps and BVH construction.
+  tags:
+  - rendering
+  - materials
+  - camera
+  fmt:
+    no_period: true
