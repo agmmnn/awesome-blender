@@ -188,6 +188,17 @@ entries:
     - vfx
     - import-export
     added: '2020-03-21'
+  - id: openember
+    title: OpenEmber
+    url: https://opencodepers.github.io/openember/
+    description: 'Open-source standalone smoke and fire simulator written in Rust, with a 3D grid solver, node graph, volume export and a Blender bridge.'
+    repo: https://github.com/opencodepers/openember
+    license: mit
+    install: github-release
+    tags:
+    - fluids
+    - vfx
+    - import-export
   - id: fspy
     title: fSpy
     url: https://fspy.io/

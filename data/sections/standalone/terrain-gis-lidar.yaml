@@ -68,6 +68,17 @@ entries:
     agent:
       python_api: true
     added: '2020-11-13'
+  - id: terrane
+    title: Terrane
+    url: https://opencodepers.github.io/terrane/
+    description: 'Open-source standalone terrain studio written in Rust, with hydraulic and thermal erosion, heightfield brushes, and OBJ, STL and PNG export.'
+    repo: https://github.com/opencodepers/terrane
+    license: mit
+    install: github-release
+    tags:
+    - procedural
+    - terrain
+    - import-export
 - id: real-world-dem-lidar-data
   group: Real-World DEM & LiDAR Data
   entries:
