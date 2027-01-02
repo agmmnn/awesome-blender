@@ -230,6 +230,16 @@ entries:
     tags:
     - 3d-scanning
     added: '2020-01-20'
+  - id: strict-cc0-3d-scans
+    title: Strict-CC0 3D Scans
+    url: https://cc0-3d.veribulletin.com/
+    description: Cross-institution index of verified CC0 1.0 and PDM 1.0 museum artifact and fossil 3D scans (Smithsonian, SMK Open, PRI Digital Atlas) with direct GLB, STL, OBJ, USDZ, and PLY links.
+    license: zero
+    license_url: https://creativecommons.org/publicdomain/zero/1.0/
+    tags:
+    - 3d-scanning
+    - photogrammetry
+    - 3d-printing
   - id: featured-free-scan-collections
     kind: collection
     label: Featured Free Scan Collections
