@@ -253,6 +253,14 @@ entries:
     python_api: true
     headless: true
   added: '2026-11-18'
+- id: dcc-cua
+  title: dcc-cua
+  url: https://github.com/dcc-mcp/dcc-cua
+  description: Cross-platform computer-use runtime and CLI for observing and operating a scope-limited application window, with interface profiles for Blender, Maya, Houdini, Nuke, 3ds Max and Unreal and CDP browser control. Requires a companion runtime and exact-window binding; exact-window pixel capture is currently Windows-only.
+  license: mit
+  tags:
+  - mcp-server
+  - llm-agent
 - id: sculta
   title: Sculta
   url: https://github.com/wrong-nebula/sculta
