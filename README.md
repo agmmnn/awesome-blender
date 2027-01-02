@@ -374,6 +374,7 @@
 - [Sculta](https://github.com/wrong-nebula/sculta) : Lightweight pure-Rust headless B-rep 3D modeling engine, CLI, and MCP server for AI agents built as an independent alternative/companion to headless Blender. ![][gpl]
 - [wrong.systems](https://wrong.systems/) : Agent-ready open-source 3D stack with a unified MCP server and `llms.txt` to drive six lightweight Rust/WASM engines (CAD, mesh repair/UVs, rigging, path tracing, terrain, 2D vector).
 - [Blueprint Bin](https://blueprintbin.com/) : Open-source registry of game-engine and graphics engineering guides tied to exact upstream code, served via remote MCP, CLI, and web for coding agents. [![][repo]](https://github.com/portons/blueprintbin) ![][mit]
+- [MOV.3D](https://github.com/davisoare55/mov-to-3d) : Local 3D camera, object, body, hand, and face tracking plus 4D Gaussian Splatting from a single video on macOS (Apple silicon) and Windows 11, with a Blender add-on, editable `.blend` / After Effects / Fusion exports, CLI, and MCP server. ![][gpl]
 - [MifBlender](https://github.com/mifsopo1/MifBlender) : Free MCP server and add-on: Claude, Cursor or any MCP client models, rigs, renders and exports in a running Blender 3.6 to 5.3 through 750+ typed tools that read their result back.
 - [Mesh Repair MCP](https://github.com/alphadl/mesh-repair-mcp) : Local MCP server, CLI, and Python toolkit for inspecting, repairing, and verifying Blender, STL, OBJ, and CAD meshes on copies before export. ![][mit]
 
